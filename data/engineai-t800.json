@@ -2,6 +2,7 @@
   {
     "id": "engineai-t800",
     "name": "ENGINEAI T800 系列",
+    "short_name": "T800",
     "maker": "众擎机器人 / ENGINEAI",
     "category": "humanoid",
     "summary": "众擎的全尺寸双足人形平台，覆盖基础版、开源版、Pro 和 Max，公开了 Native SDK、ROS 2 接口及动作重定向资产。",

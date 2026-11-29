@@ -592,6 +592,7 @@
   {
     "id": "agibot-genie-g1",
     "name": "AGIBOT Genie G1",
+    "short_name": "精灵G1",
     "maker": "AGIBOT · 智元机器人",
     "category": "wheeled-humanoid",
     "summary": "AgiBot World 采集体系使用的轮式双臂平台，具备可调腰部与模块化手部，用于规模化采集双臂、移动与视触觉任务。",

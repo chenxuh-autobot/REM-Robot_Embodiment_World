@@ -2,6 +2,7 @@
   {
     "id": "agibot-x2",
     "name": "AGIBOT 灵犀 X2",
+    "short_name": "灵犀X2",
     "maker": "智元机器人 / AGIBOT",
     "category": "compact",
     "summary": "面向交互和开发的紧凑双足人形系列。原厂已提供 X2 Ultra 的 AimDK，也发布了 EDU 与 Ultra 对应的 URDF 和 MuJoCo 模型。",
@@ -118,6 +119,7 @@
   {
     "id": "engineai-pm01",
     "name": "ENGINEAI PM01",
+    "short_name": "PM01",
     "maker": "众擎机器人 / ENGINEAI",
     "category": "compact",
     "summary": "众擎的紧凑双足人形，公开 ROS 2 文档、机器人描述与运动重定向资源。现行教育版、导航版分列。",
@@ -231,6 +233,7 @@
   {
     "id": "xhumanoid-tienkung3",
     "name": "具身天工 3.0",
+    "short_name": "天工3.0",
     "maker": "北京人形机器人创新中心 / X-Humanoid",
     "category": "humanoid",
     "summary": "全尺寸通用人形平台，具身天工 3.0 提供 ROS 2 Jazzy SDK 示例与对应 MuJoCo 资源。",

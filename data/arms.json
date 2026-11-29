@@ -285,6 +285,7 @@
   {
     "id": "franka-fr3",
     "name": "Franka Research 3",
+    "short_name": "FR3",
     "maker": "Franka Robotics",
     "category": "arm",
     "summary": "用于研究的七轴力敏机械臂。每个关节都有力矩传感器，可用 1 kHz Franka Control Interface 研究力控、阻抗控制和七轴冗余。",
@@ -433,6 +434,7 @@
   {
     "id": "franka-panda",
     "name": "Franka Panda",
+    "short_name": "Panda",
     "maker": "Franka Emika（现 Franka Robotics）",
     "category": "arm",
     "summary": "早期七轴力敏科研臂，厂商后称 Franka Emika Robot（FER）。DROID 和 OpenVLA 使用 Panda 做实机采集和评估。",
@@ -727,6 +729,7 @@
   {
     "id": "xarm-7",
     "name": "UFACTORY xArm 7",
+    "short_name": "xArm 7",
     "maker": "UFACTORY",
     "category": "arm",
     "summary": "碳纤维七轴协作臂，可用 Python 或 C++ 进行程序控制，也支持 ROS 2、MoveIt 和 Gazebo。",
@@ -994,6 +997,7 @@
   {
     "id": "kinova-gen3",
     "name": "Kinova Gen3",
+    "short_name": "Gen3",
     "maker": "Kinova Robotics",
     "category": "arm",
     "summary": "轻量科研机械臂，提供六轴与七轴版本、Kortex API 和可选视觉模块。本条主要列七轴版本规格。",

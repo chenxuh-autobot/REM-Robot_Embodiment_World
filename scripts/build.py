@@ -147,6 +147,10 @@ def category_url(base, category):
     return f"{base}catalog/?category={category}"
 
 
+def display_name(row):
+    return row.get("short_name", row["name"])
+
+
 def icon(name):
     # CSS draws the small functional icons, keeping content images separate.
     return f'<span class="icon icon--{name}" aria-hidden="true"></span>'
@@ -232,15 +236,17 @@ def page(title, description, path, base, active, body, *, social=None, moment=Fa
 def card(row, base):
     slug = row["id"]
     category = row["category"]
+    name = display_name(row)
     release = row["release"]["date"] or ""
     year = release[:4] if release else "日期待核实"
     kinds = set(res["kind"] for res in row["resources"])
     models = row.get("profile", {}).get("variants", ())
-    tokens = " ".join([slug, row["name"], row["maker"], *CATEGORIES[category][:2], row["summary"],
+    names = dict.fromkeys((name, row["name"]))
+    tokens = " ".join([slug, *names, row["maker"], *CATEGORIES[category][:2], row["summary"],
                        *row["tags"], *(item["name"] for item in row["variants"] + list(models))])
     card_img = picture(slug, base, css="robot-card__image")
     return f'''
-  <article class="robot-card card" data-robot data-id="{slug}" data-category="{category}" data-date="{release}" data-name="{esc(row["name"])}" data-kinds="{esc(" ".join(kind for kind in ("SDK", "仿真") if kind in kinds))}" data-search="{esc(tokens)}">
+  <article class="robot-card card" data-robot data-id="{slug}" data-category="{category}" data-date="{release}" data-name="{esc(name)}" data-kinds="{esc(" ".join(kind for kind in ("SDK", "仿真") if kind in kinds))}" data-search="{esc(tokens)}">
     <a class="robot-card__link" href="{base}robots/{slug}/">
       <div class="robot-card__visual robot-card__visual--{category}">
         <span class="robot-card__category">{CATEGORIES[category][0]}</span>
@@ -248,7 +254,7 @@ def card(row, base):
       </div>
       <div class="robot-card__body">
         <div class="robot-card__eyebrow"><span>{esc(row["maker"])}</span><span>{year}</span></div>
-        <h3>{esc(row["name"])}</h3>
+        <h3>{esc(name)}</h3>
         <div class="robot-card__flags">{''.join(f'<span>{kind}</span>' for kind in ("SDK", "仿真") if kind in kinds)}</div>
       </div>
     </a>
@@ -457,7 +463,7 @@ def robot_detail(row, rows, profile=None):
       <nav class="breadcrumb" aria-label="面包屑"><a href="{base}catalog/">本体目录</a><span aria-hidden="true">/</span><a href="{category_url(base, category)}">{label}</a></nav>
       <div class="detail-hero__grid">
         <div class="detail-hero__copy">
-          <p class="kicker">{english}</p><h1>{esc(row["name"])}</h1>
+          <p class="kicker">{english}</p><h1>{esc(display_name(row))}</h1>
           {hero_details}
         </div>
         <div class="detail-hero__art detail-hero__art--{category}" data-visual>{detail_img}</div>
@@ -561,7 +567,7 @@ def build(check=False):
     for row in rows:
         slug = row["id"]
         path = f"robots/{slug}/"
-        write(path + "index.html", page(f'{row["name"]} | {TITLE}', row["summary"], path, "../../", "detail",
+        write(path + "index.html", page(f'{display_name(row)} | {TITLE}', row["summary"], path, "../../", "detail",
                                        robot_detail(row, rows, row.get("profile")), social=slug), check)
     old = set(DOCS.glob("robots/*/index.html")) - {DOCS / "robots" / row["id"] / "index.html" for row in rows}
     if old:

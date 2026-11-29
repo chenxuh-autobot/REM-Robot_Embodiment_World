@@ -2,6 +2,7 @@
   {
     "id": "agibot-genie-g1-max",
     "name": "智元精灵 G1 MAX",
+    "short_name": "精灵G1 MAX",
     "maker": "智元机器人 AGIBOT",
     "category": "wheeled-humanoid",
     "summary": "面向柔性制造的轮式双臂本体，支持升降俯仰、四轮四驱和热插拔换电。适合上下料、搬运和插接等移动操作任务。",
@@ -129,6 +130,7 @@
   {
     "id": "agibot-genie-g2",
     "name": "智元精灵 G2",
+    "short_name": "精灵G2",
     "maker": "智元机器人 AGIBOT",
     "category": "wheeled-humanoid",
     "summary": "新一代轮式双臂作业平台，配备全关节力矩传感的七轴双臂和四舵轮底盘，可用于移动操作和精密装配。",

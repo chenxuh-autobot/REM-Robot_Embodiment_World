@@ -2,6 +2,7 @@
   {
     "id": "agibot-a2",
     "name": "智元远征 A2",
+    "short_name": "远征A2",
     "maker": "智元机器人 · AGIBOT",
     "category": "humanoid",
     "summary": "智元全尺寸人形系列，覆盖多模态交互与商演。A2 Ultra 和 A2 Lite 采用双足架构，A2-W 采用轮式移动底盘。",
@@ -134,6 +135,7 @@
   {
     "id": "agibot-a3",
     "name": "智元远征 A3",
+    "short_name": "远征A3",
     "maker": "智元机器人 · AGIBOT",
     "category": "humanoid",
     "summary": "1.73 米级的全尺寸双足平台。A3 面向轻量化动态运动与互动商演，A3 Ultra 加强了商业服务所需的感知和续航配置。",
