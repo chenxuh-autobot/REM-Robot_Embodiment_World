@@ -1,0 +1,252 @@
+{
+  "unitree-g1": {
+    "file": "unitree-g1.png",
+    "width": 500,
+    "height": 500,
+    "alt": "Unitree G1 · 仿真模型图",
+    "credit": "MuJoCo Menagerie / 模型贡献者",
+    "license": "BSD-3-Clause",
+    "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/unitree_g1/LICENSE",
+    "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/assets/unitree_g1-g1.png"
+  },
+  "unitree-h1": {
+    "file": "unitree-h1.png",
+    "width": 500,
+    "height": 500,
+    "alt": "Unitree H1 · 仿真模型图",
+    "credit": "MuJoCo Menagerie / 模型贡献者",
+    "license": "BSD-3-Clause",
+    "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/unitree_h1/LICENSE",
+    "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/assets/unitree_h1-h1.png"
+  },
+  "unitree-go2": {
+    "file": "unitree-go2.png",
+    "width": 500,
+    "height": 500,
+    "alt": "Unitree Go2 · 仿真模型图",
+    "credit": "MuJoCo Menagerie / 模型贡献者",
+    "license": "BSD-3-Clause",
+    "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/unitree_go2/LICENSE",
+    "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/assets/unitree_go2-go2.png"
+  },
+  "spot": {
+    "file": "spot.png",
+    "width": 500,
+    "height": 500,
+    "alt": "Boston Dynamics Spot + Arm · 仿真模型图",
+    "credit": "MuJoCo Menagerie / 模型贡献者",
+    "license": "BSD-3-Clause",
+    "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/boston_dynamics_spot/LICENSE",
+    "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/assets/boston_dynamics_spot-spot_arm.png"
+  },
+  "anymal": {
+    "file": "anymal.png",
+    "width": 500,
+    "height": 500,
+    "alt": "ANYmal C · 仿真模型图",
+    "credit": "MuJoCo Menagerie / 模型贡献者",
+    "license": "BSD-3-Clause",
+    "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/anybotics_anymal_c/LICENSE",
+    "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/assets/anybotics_anymal_c-anymal_c.png"
+  },
+  "booster-t1": {
+    "file": "booster-t1.png",
+    "width": 500,
+    "height": 500,
+    "alt": "Booster T1 · 仿真模型图",
+    "credit": "MuJoCo Menagerie / 模型贡献者",
+    "license": "Apache-2.0",
+    "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/booster_t1/LICENSE",
+    "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/assets/booster_t1-t1.png"
+  },
+  "toddlerbot": {
+    "file": "toddlerbot.png",
+    "width": 500,
+    "height": 500,
+    "alt": "ToddlerBot 2XC · 仿真模型图",
+    "credit": "MuJoCo Menagerie / 模型贡献者",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/toddlerbot_2xc/LICENSE",
+    "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/assets/toddlerbot_2xc-toddlerbot_2xc.png"
+  },
+  "fourier-n1": {
+    "file": "fourier-n1.png",
+    "width": 500,
+    "height": 500,
+    "alt": "Fourier N1 · 仿真模型图",
+    "credit": "MuJoCo Menagerie / 模型贡献者",
+    "license": "Apache-2.0",
+    "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/fourier_n1/LICENSE",
+    "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/assets/fourier_n1-n1.png"
+  },
+  "apptronik-apollo": {
+    "file": "apptronik-apollo.png",
+    "width": 500,
+    "height": 500,
+    "alt": "Apptronik Apollo · 仿真模型图",
+    "credit": "MuJoCo Menagerie / 模型贡献者",
+    "license": "Apache-2.0",
+    "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/apptronik_apollo/LICENSE",
+    "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/assets/apptronik_apollo-apptronik_apollo.png"
+  },
+  "aloha-2": {
+    "file": "aloha-2.png",
+    "width": 500,
+    "height": 500,
+    "alt": "ALOHA 2 · 仿真模型图",
+    "credit": "MuJoCo Menagerie / 模型贡献者",
+    "license": "BSD-3-Clause",
+    "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/aloha/LICENSE",
+    "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/assets/aloha-aloha.png"
+  },
+  "so-101": {
+    "file": "so-101.png",
+    "width": 500,
+    "height": 500,
+    "alt": "SO-101 · 仿真模型图",
+    "credit": "MuJoCo Menagerie / 模型贡献者",
+    "license": "Apache-2.0",
+    "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/robotstudio_so101/LICENSE",
+    "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/assets/robotstudio_so101-so101.png"
+  },
+  "piper": {
+    "file": "piper.png",
+    "width": 500,
+    "height": 500,
+    "alt": "PiPER · 仿真模型图",
+    "credit": "MuJoCo Menagerie / 模型贡献者",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/agilex_piper/LICENSE",
+    "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/assets/agilex_piper-piper.png"
+  },
+  "franka-fr3": {
+    "file": "franka-fr3.png",
+    "width": 500,
+    "height": 500,
+    "alt": "Franka Research 3 · 仿真模型图",
+    "credit": "MuJoCo Menagerie / 模型贡献者",
+    "license": "Apache-2.0",
+    "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/franka_fr3/LICENSE",
+    "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/assets/franka_fr3-fr3.png"
+  },
+  "franka-panda": {
+    "file": "franka-panda.png",
+    "width": 500,
+    "height": 500,
+    "alt": "Franka Emika Panda · 仿真模型图",
+    "credit": "MuJoCo Menagerie / 模型贡献者",
+    "license": "Apache-2.0",
+    "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/franka_emika_panda/LICENSE",
+    "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/assets/franka_emika_panda-panda.png"
+  },
+  "ur5e": {
+    "file": "ur5e.png",
+    "width": 500,
+    "height": 500,
+    "alt": "UR5e · 仿真模型图",
+    "credit": "MuJoCo Menagerie / 模型贡献者",
+    "license": "BSD-3-Clause",
+    "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/universal_robots_ur5e/LICENSE",
+    "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/assets/universal_robots_ur5e-ur5e.png"
+  },
+  "xarm-7": {
+    "file": "xarm-7.png",
+    "width": 500,
+    "height": 500,
+    "alt": "UFACTORY xArm 7 · 仿真模型图",
+    "credit": "MuJoCo Menagerie / 模型贡献者",
+    "license": "BSD-3-Clause",
+    "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/ufactory_xarm7/LICENSE",
+    "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/assets/ufactory_xarm7-xarm7.png"
+  },
+  "widowx-250s": {
+    "file": "widowx-250s.png",
+    "width": 500,
+    "height": 500,
+    "alt": "WidowX 250S · 仿真模型图",
+    "credit": "MuJoCo Menagerie / 模型贡献者",
+    "license": "BSD-3-Clause",
+    "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/trossen_wx250s/LICENSE",
+    "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/assets/trossen_wx250s-wx250s.png"
+  },
+  "kinova-gen3": {
+    "file": "kinova-gen3.png",
+    "width": 500,
+    "height": 500,
+    "alt": "Kinova Gen3 · 仿真模型图",
+    "credit": "MuJoCo Menagerie / 模型贡献者",
+    "license": "BSD-3-Clause",
+    "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/kinova_gen3/LICENSE",
+    "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/assets/kinova_gen3-gen3.png"
+  },
+  "limx-tron-1": {
+    "file": "limx-tron-1.png",
+    "width": 800,
+    "height": 800,
+    "alt": "LimX TRON 1 轮足 · 仿真模型图",
+    "credit": "LimX Dynamics",
+    "license": "Apache-2.0",
+    "licenseUrl": "https://github.com/limxdynamics/tron1-mujoco-sim/blob/988123a60bd27a32332529a916266b258c38f6ea/LICENSE",
+    "url": "https://github.com/limxdynamics/tron1-mujoco-sim/blob/988123a60bd27a32332529a916266b258c38f6ea/doc/model-wheelfoot.png"
+  },
+  "openarm": {
+    "file": "openarm.png",
+    "width": 1256,
+    "height": 1824,
+    "alt": "OpenArm 2.0 · 仿真模型图",
+    "credit": "Enactic",
+    "license": "Apache-2.0",
+    "licenseUrl": "https://github.com/enactic/openarm_mujoco/blob/6acd187a5f4176688476ad65ac33ca13b72a1502/LICENSE",
+    "url": "https://github.com/enactic/openarm_mujoco/blob/6acd187a5f4176688476ad65ac33ca13b72a1502/media/v2.png"
+  },
+  "unitree-h2": {
+    "file": "unitree-h2.webp",
+    "width": 620,
+    "height": 620,
+    "alt": "Unitree H2 · 仿真模型图",
+    "credit": "Unitree Robotics 原厂模型 / REM 渲染",
+    "license": "BSD-3-Clause",
+    "licenseUrl": "https://github.com/unitreerobotics/unitree_mujoco/blob/1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d/LICENSE",
+    "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d/unitree_robots/h2/h2_mujoco.xml"
+  },
+  "unitree-r1": {
+    "file": "unitree-r1.webp",
+    "width": 620,
+    "height": 620,
+    "alt": "Unitree R1 · 仿真模型图",
+    "credit": "Unitree Robotics 原厂模型 / REM 渲染",
+    "license": "BSD-3-Clause",
+    "licenseUrl": "https://github.com/unitreerobotics/unitree_mujoco/blob/1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d/LICENSE",
+    "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d/unitree_robots/r1/R1_C++.xml"
+  },
+  "unitree-b2": {
+    "file": "unitree-b2.webp",
+    "width": 620,
+    "height": 620,
+    "alt": "Unitree B2 · 仿真模型图",
+    "credit": "Unitree Robotics 原厂模型 / REM 渲染",
+    "license": "BSD-3-Clause",
+    "licenseUrl": "https://github.com/unitreerobotics/unitree_mujoco/blob/1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d/LICENSE",
+    "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d/unitree_robots/b2/b2.xml"
+  },
+  "unitree-go2-w": {
+    "file": "unitree-go2-w.webp",
+    "width": 620,
+    "height": 620,
+    "alt": "Unitree Go2-W · 仿真模型图",
+    "credit": "Unitree Robotics 原厂模型 / REM 渲染",
+    "license": "BSD-3-Clause",
+    "licenseUrl": "https://github.com/unitreerobotics/unitree_mujoco/blob/1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d/LICENSE",
+    "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d/unitree_robots/go2w/go2w.xml"
+  },
+  "unitree-b2-w": {
+    "file": "unitree-b2-w.webp",
+    "width": 620,
+    "height": 620,
+    "alt": "Unitree B2-W · 仿真模型图",
+    "credit": "Unitree Robotics 原厂模型 / REM 渲染",
+    "license": "BSD-3-Clause",
+    "licenseUrl": "https://github.com/unitreerobotics/unitree_mujoco/blob/1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d/LICENSE",
+    "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d/unitree_robots/b2w/b2w.xml"
+  }
+}

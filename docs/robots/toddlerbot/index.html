@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-CN" data-type="product" data-radius="soft" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ToddlerBot | REM-Robot_Embodiment_World</title>
+<meta name="description" content="斯坦福的开源小型人形研究平台，提供可制造硬件、遥操作采集、执行器辨识和全身策略训练代码。">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="page-type" content="product">
+<meta name="site-kind" content="tech">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ToddlerBot | REM-Robot_Embodiment_World">
+<meta property="og:description" content="斯坦福的开源小型人形研究平台，提供可制造硬件、遥操作采集、执行器辨识和全身策略训练代码。">
+<meta property="og:url" content="https://chenxuh-autobot.github.io/REM-Robot_Embodiment_World/robots/toddlerbot/">
+<meta property="og:image" content="https://chenxuh-autobot.github.io/REM-Robot_Embodiment_World/assets/media/toddlerbot.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="canonical" href="https://chenxuh-autobot.github.io/REM-Robot_Embodiment_World/robots/toddlerbot/">
+<link rel="icon" href="../../assets/rem.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&amp;family=Martian+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="../../assets/taste/motion.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+</head>
+<body class="page--detail">
+
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#main">跳到主要内容</a>
+    <a class="brand" href="../../" aria-label="REM 首页"><img src="../../assets/rem.svg" alt="" width="32" height="32"><span>REM<span class="brand__sub">本体图鉴</span></span></a>
+    <nav class="nav__links" aria-label="主导航">
+      <a class="nav__link" href="../../">首页</a><a class="nav__link" href="../../catalog/">本体目录</a><a class="nav__link" href="../../about/">资料口径</a>
+    </nav>
+    <a class="nav__repo" href="https://github.com/chenxuh-autobot/REM-Robot_Embodiment_World" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only">（新窗口）</span></a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero detail-hero" data-enter>
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="面包屑"><a href="../../catalog/">本体目录</a><span aria-hidden="true">/</span><a href="../../catalog/?category=compact">半尺寸人形</a></nav>
+      <div class="detail-hero__grid detail-hero__grid--with-art">
+        <div class="detail-hero__copy">
+          <p class="kicker">COMPACT HUMANOIDS</p><h1>ToddlerBot</h1>
+          <p class="detail-maker">Stanford · TML Lab</p>
+          <p class="detail-summary">斯坦福的开源小型人形研究平台，提供可制造硬件、遥操作采集、执行器辨识和全身策略训练代码。</p>
+          <p class="detail-release"><span>公开时间</span> <time datetime="2025-02-03">2025-02-03</time> <span class="dim">· 开发者仓库记录的项目首次发布</span> · <a class="" href="https://github.com/hshi74/toddlerbot" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></p>
+          <div class="btn-row"><a class="btn btn--primary" href="https://toddlerbot.github.io/" target="_blank" rel="noopener noreferrer">研究项目页<span class="sr-only">（新窗口）</span></a><a class="btn btn--secondary" href="#resources">找开发资源</a></div>
+        </div>
+        <div class="detail-hero__art detail-hero__art--compact" data-visual><img class="detail-hero__img" src="../../assets/media/toddlerbot.png" alt="ToddlerBot 2XC · 仿真模型图" width="500" height="500" fetchpriority="high"></div>
+      </div>
+      <dl class="detail-key-specs"><div><dt>论文平台高度</dt><dd>0.56 m</dd></div><div><dt>论文平台重量</dt><dd>3.4 kg</dd></div></dl>
+    </div>
+  </section>
+  <nav class="section-nav" aria-label="机型详情导航"><div class="wrap"><a href="#specifications">本体参数</a><a href="#variants">型号差异</a><a href="#resources">开发资源</a><a href="#notes">开发笔记</a></div></nav>
+  <section id="specifications" class="detail-section">
+    <div class="wrap detail-layout">
+      <div><p class="kicker">SPECIFICATIONS</p><h2>本体参数</h2></div>
+      <dl class="spec-list"><div class="spec-row"><dt>论文平台高度</dt><dd>0.56 m</dd><dd class="spec-ref"><a class="" href="https://proceedings.mlr.press/v305/shi25a.html" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></dd></div><div class="spec-row"><dt>论文平台重量</dt><dd>3.4 kg</dd><dd class="spec-ref"><a class="" href="https://proceedings.mlr.press/v305/shi25a.html" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></dd></div><div class="spec-row"><dt>主动自由度</dt><dd>30</dd><dd class="spec-ref"><a class="" href="https://toddlerbot.github.io/" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></dd></div><div class="spec-row"><dt>关节布局</dt><dd>每臂 7、每腿 6、颈 2、腰 2</dd><dd class="spec-ref"><a class="" href="https://toddlerbot.github.io/" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></dd></div><div class="spec-row"><dt>机载感知</dt><dd>双鱼眼相机、IMU、双麦克风</dd><dd class="spec-ref"><a class="" href="https://toddlerbot.github.io/" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></dd></div><div class="spec-row"><dt>机载计算</dt><dd>Jetson Orin NX</dd><dd class="spec-ref"><a class="" href="https://toddlerbot.github.io/" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></dd></div><div class="spec-row"><dt>末端选项</dt><dd>柔顺掌、平行夹爪</dd><dd class="spec-ref"><a class="" href="https://toddlerbot.github.io/" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></dd></div></dl>
+    </div>
+  </section>
+  <section id="variants" class="detail-section">
+    <div class="wrap detail-layout">
+      <div><p class="kicker">CONFIGURATIONS</p><h2>型号和配置</h2></div>
+      <ul class="version-list"><li class="version-row"><h3>v1.0.0</h3><p>初代开源方案，论文以这一平台为参考描述整机。</p><a class="version-source" href="https://github.com/hshi74/toddlerbot" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></li><li class="version-row"><h3>v2.0.0 · 2XC</h3><p>第二代结构，保留 v1.0.0 的电机选型。</p><a class="version-source" href="https://github.com/hshi74/toddlerbot/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></li><li class="version-row"><h3>v2.0.0 · 2XM</h3><p>第二代结构，升级髋部和手臂电机。</p><a class="version-source" href="https://github.com/hshi74/toddlerbot/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></li></ul>
+    </div>
+  </section>
+  <section id="resources" class="detail-section resources">
+    <div class="wrap">
+      <div class="section-head"><div><p class="kicker">DEVELOPER RESOURCES</p><h2>开发资源</h2></div></div>
+      <div class="resource-grid"><section class="resource-group"><h3>SDK</h3><p>控制、状态读取与策略部署</p><ul><li><a class="resource-title" href="https://github.com/hshi74/toddlerbot" target="_blank" rel="noopener noreferrer">ToddlerBot 控制与训练代码<span class="sr-only">（新窗口）</span></a><p>原作者维护的 Python API、C++ Dynamixel 控制、遥操作、训练和部署代码。</p></li></ul></section><section class="resource-group"><h3>仿真</h3><p>从 URDF、MJCF 或仿真工程开始</p><ul><li><a class="resource-title" href="https://github.com/google-deepmind/mujoco_menagerie/tree/main/toddlerbot_2xc" target="_blank" rel="noopener noreferrer">MuJoCo Menagerie · 2XC<span class="sr-only">（新窗口）</span></a><p>2XC MJCF，包含传动与模型从动关节。</p></li><li><a class="resource-title" href="https://github.com/google-deepmind/mujoco_menagerie/tree/main/toddlerbot_2xm" target="_blank" rel="noopener noreferrer">MuJoCo Menagerie · 2XM<span class="sr-only">（新窗口）</span></a><p>2XM MJCF，检查其与 2XC 电机参数的差异。</p></li></ul></section><section class="resource-group"><h3>文档</h3><p>厂商手册、接口说明与指南</p><ul><li><a class="resource-title" href="https://hshi74.github.io/toddlerbot/sections/06_api.html" target="_blank" rel="noopener noreferrer">ToddlerBot API<span class="sr-only">（新窗口）</span></a><p>项目 API 文档。</p></li></ul></section><section class="resource-group"><h3>论文</h3><p>平台、实验及复现背景</p><ul><li><a class="resource-title" href="https://proceedings.mlr.press/v305/shi25a.html" target="_blank" rel="noopener noreferrer">ToddlerBot · CoRL 2025<span class="sr-only">（新窗口）</span></a><p>机械设计、电机系统辨识、遥操作和行走操作实验。</p></li></ul></section><section class="resource-group"><h3>硬件</h3><p>CAD、BOM 与硬件结构</p><ul><li><a class="resource-title" href="https://hshi74.github.io/toddlerbot/" target="_blank" rel="noopener noreferrer">ToddlerBot 组装与 CAD<span class="sr-only">（新窗口）</span></a><p>原作者的零件、3D 打印、装配与标定文档。</p></li></ul></section></div>
+    </div>
+  </section>
+  <section id="notes" class="detail-section">
+    <div class="wrap detail-layout">
+      <div><p class="kicker">INTEGRATION NOTES</p><h2>开发笔记</h2></div>
+      <div class="detail-notes">
+        <ul><li>30 是本体主动自由度。Menagerie 的关节数量还计入耦合和从动关节。代码为 MIT，硬件设计文件另用 CC BY-NC-SA。</li></ul>
+        <h3>官方资料</h3><ul class="official-list"><li><a class="" href="https://toddlerbot.github.io/" target="_blank" rel="noopener noreferrer">研究项目页<span class="sr-only">（新窗口）</span></a></li><li><a class="" href="https://hshi74.github.io/toddlerbot/" target="_blank" rel="noopener noreferrer">开发者文档<span class="sr-only">（新窗口）</span></a></li></ul>
+      </div>
+    </div>
+  </section>
+  <section class="detail-section related">
+    <div class="wrap">
+      <div class="section-head"><div><p class="kicker">IN THIS CATEGORY</p><h2>同类平台</h2></div><a class="section-link" href="../../catalog/?category=compact">查看半尺寸人形</a></div>
+      <div class="robot-grid grid">
+  <article class="robot-card card" data-robot data-id="booster-k1" data-category="compact" data-date="2025-10-24" data-name="Booster K1" data-kinds="SDK 仿真" data-search="booster-k1 Booster K1 加速进化 · Booster Robotics 半尺寸人形 COMPACT HUMANOIDS 面向教学、机器人足球和入门研究的小型双足平台，三种主配置共用 22 自由度本体。 教学 RoboCup 全身控制 ROS 2 极客版 Geek 教育版 Education 专业版 Professional K1 Air K1 探索版">
+    <a class="robot-card__link" href="../../robots/booster-k1/">
+      <div class="robot-card__visual robot-card__visual--compact">
+        <span class="robot-card__category">半尺寸人形</span>
+        <div class="robot-card__metrics"><span>加速进化 · Booster Robotics</span><span>0.95 m</span><span>约 19.5 kg</span></div>
+      </div>
+      <div class="robot-card__body">
+        <div class="robot-card__eyebrow"><span>加速进化 · Booster Robotics</span><span>2025</span></div>
+        <h3>Booster K1</h3>
+        <div class="robot-card__flags"><span>SDK</span><span>仿真</span></div>
+      </div>
+    </a>
+  </article>
+  <article class="robot-card card" data-robot data-id="booster-t1" data-category="compact" data-date="2024-08" data-name="Booster T1" data-kinds="SDK 仿真" data-search="booster-t1 Booster T1 加速进化 · Booster Robotics 半尺寸人形 COMPACT HUMANOIDS 在 RoboCup 和高校研究中使用的小型双足平台，适合步态控制、强化学习和仿真到实机部署。 RoboCup 全身控制 ROS 2 Sim-to-Real 基础版 Basic 标准版 Standard 7 自由度双臂模型">
+    <a class="robot-card__link" href="../../robots/booster-t1/">
+      <div class="robot-card__visual robot-card__visual--compact">
+        <span class="robot-card__category">半尺寸人形</span>
+        <img class="robot-card__image" src="../../assets/media/booster-t1.png" alt="Booster T1 · 仿真模型图" width="500" height="500" loading="lazy" decoding="async">
+      </div>
+      <div class="robot-card__body">
+        <div class="robot-card__eyebrow"><span>加速进化 · Booster Robotics</span><span>2024</span></div>
+        <h3>Booster T1</h3>
+        <div class="robot-card__flags"><span>SDK</span><span>仿真</span></div>
+      </div>
+    </a>
+  </article>
+  <article class="robot-card card" data-robot data-id="booster-t2" data-category="compact" data-date="2026-07-10" data-name="Booster T2" data-kinds="SDK 仿真" data-search="booster-t2 Booster T2 加速进化 · Booster Robotics 半尺寸人形 COMPACT HUMANOIDS 1.4 米具身开发平台，双臂各有七个关节，提供教育和专业两条配置线。 七轴双臂 全身控制 Sim-to-Real 教育版 E1 / E2 / E3 专业版 P1 / P2 / P3">
+    <a class="robot-card__link" href="../../robots/booster-t2/">
+      <div class="robot-card__visual robot-card__visual--compact">
+        <span class="robot-card__category">半尺寸人形</span>
+        <div class="robot-card__metrics"><span>加速进化 · Booster Robotics</span><span>约 1.4 m</span><span>约 42–43 kg，随末端配置变化</span></div>
+      </div>
+      <div class="robot-card__body">
+        <div class="robot-card__eyebrow"><span>加速进化 · Booster Robotics</span><span>2026</span></div>
+        <h3>Booster T2</h3>
+        <div class="robot-card__flags"><span>SDK</span><span>仿真</span></div>
+      </div>
+    </a>
+  </article></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer closing">
+  <div class="wrap footer__inner">
+    <div><a class="footer__brand" href="../../">REM-Robot_Embodiment_World</a><p>个人整理资料，仅供学习参考使用。</p></div>
+    <div class="footer__links"><a href="../../about/#media">图像来源</a><a href="../../catalog/#filters">检索机型</a><a class="" href="https://github.com/chenxuh-autobot/REM-Robot_Embodiment_World" target="_blank" rel="noopener noreferrer">GitHub 源码<span class="sr-only">（新窗口）</span></a></div>
+  </div>
+</footer>
+<script type="module" src="../../assets/taste/motion.js"></script>
+<script type="module" src="../../assets/site.js"></script>
+
+</body>
+</html>

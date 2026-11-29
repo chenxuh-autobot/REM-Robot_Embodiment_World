@@ -1,0 +1,1981 @@
+[
+  {
+    "id": "unitree-g1",
+    "name": "Unitree G1",
+    "maker": "宇树科技 / Unitree",
+    "category": "compact",
+    "summary": "1.32 米小型双足平台。23 轴基础机身与可加装腰、腕、手部的 EDU 配置覆盖步态、全身控制、遥操作和灵巧手研究。",
+    "release": {
+      "date": "2024-05-13",
+      "meaning": "宇树官网记载首次正式发布",
+      "url": "https://www.unitree.com/operate/g1/"
+    },
+    "official": [
+      {
+        "title": "查看官网",
+        "url": "https://www.unitree.com/g1/"
+      },
+      {
+        "title": "宇树 G1 首发页",
+        "url": "https://www.unitree.com/operate/g1/"
+      },
+      {
+        "title": "G1-A / G1-D 官方页面",
+        "url": "https://www.unitree.com/G1-D/"
+      }
+    ],
+    "specs": [
+      {
+        "label": "站立尺寸",
+        "value": "1320 × 450 × 200 mm",
+        "url": "https://www.unitree.com/g1/"
+      },
+      {
+        "label": "本体总关节自由度",
+        "value": "G1 23；G1 EDU 23–43，依配置含腕部与手部",
+        "url": "https://www.unitree.com/g1/"
+      },
+      {
+        "label": "折叠尺寸",
+        "value": "690 × 450 × 200 mm",
+        "url": "https://www.unitree.com/g1/"
+      },
+      {
+        "label": "含电池质量",
+        "value": "标准版约 35 kg；EDU 约 35 kg 或以上",
+        "url": "https://www.unitree.com/g1/"
+      },
+      {
+        "label": "腿 / 臂 / 腰",
+        "value": "每腿 6 轴；每臂基础 5 轴；腰基础 1 轴，EDU 可再选 2 轴",
+        "url": "https://www.unitree.com/g1/"
+      },
+      {
+        "label": "峰值膝关节力矩",
+        "value": "标准版 90 N·m；EDU 120 N·m",
+        "url": "https://www.unitree.com/g1/"
+      },
+      {
+        "label": "手臂最大负载",
+        "value": "标准版约 2 kg；EDU 约 3 kg，随臂展姿态变化",
+        "url": "https://www.unitree.com/g1/"
+      },
+      {
+        "label": "计算",
+        "value": "8 核 CPU；EDU 可选高算力模块",
+        "url": "https://www.unitree.com/g1/"
+      },
+      {
+        "label": "感知",
+        "value": "深度相机、3D LiDAR、4 麦阵列",
+        "url": "https://www.unitree.com/g1/"
+      },
+      {
+        "label": "电池与续航",
+        "value": "9000 mAh 快拆；厂商标称约 2 h",
+        "url": "https://www.unitree.com/g1/"
+      }
+    ],
+    "variants": [
+      {
+        "name": "G1 标准版",
+        "detail": "23 轴，腰部 1 轴，基础每臂 5 轴，膝关节峰值 90 N·m。官网未标注支持二次开发。",
+        "url": "https://www.unitree.com/g1/"
+      },
+      {
+        "name": "G1 EDU",
+        "detail": "23–43 轴随配置变化。可选附加腰轴、腕轴、灵巧手和高算力模块。官网标注支持二次开发。",
+        "url": "https://www.unitree.com/g1/"
+      },
+      {
+        "name": "G1 29-DoF 模型",
+        "detail": "官方仓库提供 29 轴机身描述和部分末端组合，29-DoF 是模型构型。",
+        "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/g1_description"
+      },
+      {
+        "name": "旗舰版 A / B",
+        "detail": "官方安装指南合并列出 A、B 与三指 Dex3-1 的装配。具体整机 BOM 和硬件差异以原厂配置单为准。",
+        "url": "https://www.unitree.com/images/G1-Flagship%20Version%20A%26B%20Terminal%20Three-Fingered%20Dexterous%20Hand%20Dex3-1%20Disassembly%20and%20Assembly%20Guide%20Manual.pdf"
+      },
+      {
+        "name": "旗舰版 C",
+        "detail": "官方另有 C 版末端灵巧手安装指南。下单和选仿真资产前需核对手部型号。",
+        "url": "https://www.unitree.com/images/G1-Flagship%20Version%20C%20End%20Dexterous%20Hand%20Disassembly%20and%20Assembly%20Guide%20Manual.pdf"
+      },
+      {
+        "name": "G1-A 标准版",
+        "detail": "固定底座，19 轴。双臂各 7 轴，腰 3 轴、头 2 轴。",
+        "url": "https://www.unitree.com/G1-D/"
+      },
+      {
+        "name": "G1-D 标准版",
+        "detail": "手动移动底盘，19 轴。双臂各 7 轴，腰 2 轴、头 2 轴、升降柱 1 轴。",
+        "url": "https://www.unitree.com/G1-D/"
+      },
+      {
+        "name": "G1-D 旗舰版",
+        "detail": "主动移动底盘，21 轴。相较标准版增加 2 个底盘自由度、底盘视觉和 LiDAR。",
+        "url": "https://www.unitree.com/G1-D/"
+      },
+      {
+        "name": "G1-Comp",
+        "detail": "RoboCup 足球专项平台，独立应用配置。",
+        "url": "https://www.unitree.com/robocup/"
+      },
+      {
+        "name": "G1-Boxing",
+        "detail": "独立的赛事演示配置，官网提供独立产品介绍。",
+        "url": "https://www.unitree.com/boxing/"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "SDK",
+        "title": "Unitree SDK2 · C++",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2",
+        "scope": "原厂 Cyclone DDS 接口及 C++ 示例。实机访问取决于 SKU、固件与控制模式。"
+      },
+      {
+        "kind": "SDK",
+        "title": "Unitree SDK2 Python · g1",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/g1",
+        "scope": "原厂 Python 的 g1 示例入口。按本体文档确认示例与固件的兼容性。"
+      },
+      {
+        "kind": "仿真",
+        "title": "原厂 MuJoCo · g1",
+        "url": "https://github.com/unitreerobotics/unitree_mujoco/tree/main/unitree_robots/g1",
+        "scope": "原厂 XML、网格与场景。"
+      },
+      {
+        "kind": "仿真",
+        "title": "原厂 URDF · g1",
+        "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/g1_description",
+        "scope": "原厂关节描述和网格。用于 ROS、运动学和资产转换。"
+      },
+      {
+        "kind": "文档",
+        "title": "二次开发文档",
+        "url": "https://support.unitree.com/home/en/G1_developer/quick_development",
+        "scope": "原厂接口和开发环境说明。"
+      },
+      {
+        "kind": "仿真",
+        "title": "MuJoCo Menagerie · G1 29-DoF",
+        "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/unitree_g1",
+        "scope": "Google DeepMind 维护，仓库有基础 MJCF 和多种手部配置。"
+      },
+      {
+        "kind": "仿真",
+        "title": "Unitree RL MJLab",
+        "url": "https://github.com/unitreerobotics/unitree_rl_mjlab",
+        "scope": "原厂强化学习与策略部署项目。"
+      },
+      {
+        "kind": "文档",
+        "title": "LeRobot · Unitree G1",
+        "url": "https://huggingface.co/docs/lerobot/main/unitree_g1",
+        "scope": "Hugging Face 的 G1 适配、遥操作和训练入口。请按文档核对所需构型。"
+      },
+      {
+        "kind": "数据",
+        "title": "Unitree XR Teleoperate",
+        "url": "https://github.com/unitreerobotics/xr_teleoperate",
+        "scope": "原厂 XR 遥操作和采集代码，配置取决于本体和夹爪。"
+      },
+      {
+        "kind": "数据",
+        "title": "宇树全栈数据采集方案",
+        "url": "https://www.unitree.com/industry/DataCollection/",
+        "scope": "原厂遥操作、实机采集与训练工作流入口。"
+      },
+      {
+        "kind": "仿真",
+        "title": "G1-D URDF",
+        "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/g1_d_description",
+        "scope": "原厂 G1-D 双臂衍生配置描述，不是双足 G1 模型。"
+      }
+    ],
+    "notes": [
+      "Lite／Pro 命名待核实：宇树 G1 官网参数表目前列 G1 与 G1 EDU，未把 Lite、Pro 列作正式型号。渠道使用这两个名称时，需按书面 SKU、关节数、末端和 SDK 权限逐项对应。",
+      "23、29 等机身关节数与附加灵巧手的总自由度统计不同。选模型和发布关节指令前须核对关节顺序、腰腕轴、夹爪、固件和低层权限。",
+      "G1-A/G1-D 的 19 或 21 轴按末端不计口径，与双足 G1 的 23–43 轴不可直接比较。"
+    ],
+    "tags": [
+      "宇树 G1",
+      "G1 EDU",
+      "Lite",
+      "Pro",
+      "29 DoF",
+      "whole-body",
+      "sim2real",
+      "dexterous hand"
+    ]
+  },
+  {
+    "id": "unitree-r1",
+    "name": "Unitree R1",
+    "maker": "宇树科技 / Unitree",
+    "category": "compact",
+    "summary": "1.23 米轻量人形。AIR、标准与 EDU 的驱动轴、相机和二次开发权限不同，适合按活动关节与接口需求选型。",
+    "release": {
+      "date": "2025-07",
+      "meaning": "宇树官方首次介绍视频",
+      "url": "https://www.youtube.com/watch?v=v1Q4Su54iho"
+    },
+    "official": [
+      {
+        "title": "查看官网",
+        "url": "https://www.unitree.com/R1/"
+      }
+    ],
+    "specs": [
+      {
+        "label": "站立尺寸",
+        "value": "1230 × 357 × 190 mm",
+        "url": "https://www.unitree.com/R1/"
+      },
+      {
+        "label": "总关节自由度",
+        "value": "AIR 20；R1 26；EDU 26–40",
+        "url": "https://www.unitree.com/R1/"
+      },
+      {
+        "label": "含电池重量",
+        "value": "AIR 约 27 kg；R1 / EDU 约 29 kg",
+        "url": "https://www.unitree.com/R1/"
+      },
+      {
+        "label": "腿部自由度",
+        "value": "每腿 6",
+        "url": "https://www.unitree.com/R1/"
+      },
+      {
+        "label": "手臂自由度",
+        "value": "AIR 每臂 4；R1 / EDU 每臂 5",
+        "url": "https://www.unitree.com/R1/"
+      },
+      {
+        "label": "腰与头",
+        "value": "R1 / EDU 各 2 轴；AIR 规格表未列驱动腰和头",
+        "url": "https://www.unitree.com/R1/"
+      },
+      {
+        "label": "视觉",
+        "value": "AIR 单目；R1 / EDU 双目",
+        "url": "https://www.unitree.com/R1/"
+      },
+      {
+        "label": "续航",
+        "value": "约 1 h，快拆电池",
+        "url": "https://www.unitree.com/R1/"
+      },
+      {
+        "label": "扩展算力",
+        "value": "EDU 可选 Orin 等；标准和 AIR 未列同项",
+        "url": "https://www.unitree.com/R1/"
+      }
+    ],
+    "variants": [
+      {
+        "name": "R1 AIR",
+        "detail": "20 轴，约 27 kg，单目相机。官网未标注二次开发。",
+        "url": "https://www.unitree.com/R1/"
+      },
+      {
+        "name": "R1",
+        "detail": "26 轴，约 29 kg，双目相机。官网未标注二次开发。",
+        "url": "https://www.unitree.com/R1/"
+      },
+      {
+        "name": "R1 EDU",
+        "detail": "26–40 轴，手部和高算力模块按订单选配，开放二次开发。",
+        "url": "https://www.unitree.com/R1/"
+      },
+      {
+        "name": "R1-A5 / A7 / A5-D / A7-D",
+        "detail": "R1 衍生双臂应用配置。A5 与 A7 分别为单臂 5 轴和 7 轴，-D 型配升降底座。",
+        "url": "https://www.unitree.com/R1-D/"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "SDK",
+        "title": "Unitree SDK2 · C++",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2",
+        "scope": "原厂 Cyclone DDS 接口及 C++ 示例。实机访问取决于 SKU、固件与控制模式。"
+      },
+      {
+        "kind": "SDK",
+        "title": "Unitree SDK2 Python · r1",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/r1",
+        "scope": "原厂 Python 的 r1 示例入口。按本体文档确认示例与固件的兼容性。"
+      },
+      {
+        "kind": "仿真",
+        "title": "原厂 MuJoCo · r1",
+        "url": "https://github.com/unitreerobotics/unitree_mujoco/tree/main/unitree_robots/r1",
+        "scope": "原厂 XML、网格与场景。"
+      },
+      {
+        "kind": "仿真",
+        "title": "原厂 URDF · r1",
+        "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/r1_description",
+        "scope": "原厂关节描述和网格。用于 ROS、运动学和资产转换。"
+      },
+      {
+        "kind": "仿真",
+        "title": "R1 AIR URDF",
+        "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/r1_air_description",
+        "scope": "原厂 AIR 版本模型，关节数与默认 R1 不同。"
+      },
+      {
+        "kind": "仿真",
+        "title": "R1 双臂 R1-D URDF",
+        "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/r1d_description",
+        "scope": "原厂衍生双臂构型的 URDF。"
+      }
+    ],
+    "notes": [
+      "官网 R1 系列页标题的开放接口描述要与逐版本的二次开发表一起查看。实机实验优先拿到 SKU 与固件确认。",
+      "发布视频的初代展示配置和现行表格存在口径变化，此处规格均采用现行参数表。"
+    ],
+    "tags": [
+      "宇树 R1",
+      "R1 Air",
+      "R1 EDU",
+      "R1-D",
+      "R1-A"
+    ]
+  },
+  {
+    "id": "unitree-h1",
+    "name": "Unitree H1 / H1-2",
+    "maker": "宇树科技 / Unitree",
+    "category": "humanoid",
+    "summary": "全尺寸人形 H1 系列。H1 较轻并侧重运动，H1-2 增加踝和腕轴，适合对照全身控制与上肢任务。",
+    "release": {
+      "date": "2023-08",
+      "meaning": "H1 官方首次介绍视频",
+      "url": "https://www.youtube.com/watch?v=GtPs_ygfaEA"
+    },
+    "official": [
+      {
+        "title": "查看官网",
+        "url": "https://www.unitree.com/h1/"
+      }
+    ],
+    "specs": [
+      {
+        "label": "站立高度",
+        "value": "H1 约 1.80 m；H1-2 约 1.78 m",
+        "url": "https://www.unitree.com/h1/"
+      },
+      {
+        "label": "含电池质量",
+        "value": "H1 约 47 kg；H1-2 约 70 kg",
+        "url": "https://www.unitree.com/h1/"
+      },
+      {
+        "label": "单腿自由度",
+        "value": "H1 5；H1-2 6",
+        "url": "https://www.unitree.com/h1/"
+      },
+      {
+        "label": "单臂自由度",
+        "value": "H1 4（可拓展）；H1-2 7",
+        "url": "https://www.unitree.com/h1/"
+      },
+      {
+        "label": "最大膝关节力矩",
+        "value": "约 360 N·m",
+        "url": "https://www.unitree.com/h1/"
+      },
+      {
+        "label": "电池",
+        "value": "864 Wh / 15 Ah，最高 67.2 V",
+        "url": "https://www.unitree.com/h1/"
+      },
+      {
+        "label": "感知",
+        "value": "3D LiDAR 与深度相机",
+        "url": "https://www.unitree.com/h1/"
+      },
+      {
+        "label": "厂商报告速度",
+        "value": "H1 3.3 m/s；H1-2 <2 m/s",
+        "url": "https://www.unitree.com/h1/"
+      }
+    ],
+    "variants": [
+      {
+        "name": "H1",
+        "detail": "约 47 kg，腿部 5 轴。Menagerie 基础模型有 19 个自由度。",
+        "url": "https://www.unitree.com/h1/"
+      },
+      {
+        "name": "H1-2",
+        "detail": "约 70 kg，27 自由度，手臂 7 轴。拷贝 H1 策略前需重做输入输出映射与模型匹配。",
+        "url": "https://www.unitree.com/h1/"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "SDK",
+        "title": "Unitree SDK2 · C++",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2",
+        "scope": "原厂 Cyclone DDS 接口及 C++ 示例。实机访问取决于 SKU、固件与控制模式。"
+      },
+      {
+        "kind": "SDK",
+        "title": "Unitree SDK2 Python · h1",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/h1",
+        "scope": "原厂 Python 的 h1 示例入口。按本体文档确认示例与固件的兼容性。"
+      },
+      {
+        "kind": "仿真",
+        "title": "原厂 MuJoCo · h1",
+        "url": "https://github.com/unitreerobotics/unitree_mujoco/tree/main/unitree_robots/h1",
+        "scope": "原厂 XML、网格与场景。"
+      },
+      {
+        "kind": "仿真",
+        "title": "原厂 URDF · h1",
+        "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/h1_description",
+        "scope": "原厂关节描述和网格。用于 ROS、运动学和资产转换。"
+      },
+      {
+        "kind": "文档",
+        "title": "二次开发文档",
+        "url": "https://support.unitree.com/home/en/H1_developer",
+        "scope": "原厂接口和开发环境说明。"
+      },
+      {
+        "kind": "SDK",
+        "title": "Unitree SDK2 Python · H1-2",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/h1_2",
+        "scope": "H1-2 的独立 Python 例程。"
+      },
+      {
+        "kind": "仿真",
+        "title": "H1-2 原厂 MuJoCo",
+        "url": "https://github.com/unitreerobotics/unitree_mujoco/tree/main/unitree_robots/h1_2",
+        "scope": "H1-2 的原厂场景及 MJCF。"
+      },
+      {
+        "kind": "仿真",
+        "title": "H1-2 原厂 URDF",
+        "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/h1_2_description",
+        "scope": "H1-2 的原厂机器人描述。"
+      },
+      {
+        "kind": "仿真",
+        "title": "MuJoCo Menagerie · H1",
+        "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/unitree_h1",
+        "scope": "Google DeepMind 的 19-DoF 基础 H1 模型。"
+      }
+    ],
+    "notes": [
+      "不同实机的消息定义、关节顺序和控制模式应逐机型核对。H1 和 H1-2 的腿、腕部件不能混用资产。",
+      "速度和最大扭矩为厂商的测试或峰值，不直接等于连续可用值。"
+    ],
+    "tags": [
+      "宇树 H1",
+      "H1-2",
+      "全尺寸",
+      "全身控制"
+    ]
+  },
+  {
+    "id": "unitree-h2",
+    "name": "Unitree H2",
+    "maker": "宇树科技 / Unitree",
+    "category": "humanoid",
+    "summary": "1.82 米、31 自由度的人形平台。每臂 7 轴、每腿 6 轴、腰 3 轴，EDU 提供实验接口和末端选项。",
+    "release": {
+      "date": "2025-10",
+      "meaning": "宇树发布 H2 介绍视频",
+      "url": "https://www.youtube.com/watch?v=eUdBIFkMh-M"
+    },
+    "official": [
+      {
+        "title": "查看官网",
+        "url": "https://www.unitree.com/H2/"
+      }
+    ],
+    "specs": [
+      {
+        "label": "站立尺寸",
+        "value": "1820 × 456 × 218 mm",
+        "url": "https://www.unitree.com/H2/"
+      },
+      {
+        "label": "本体关节自由度",
+        "value": "31",
+        "url": "https://www.unitree.com/H2/"
+      },
+      {
+        "label": "含电池质量",
+        "value": "约 70 kg",
+        "url": "https://www.unitree.com/H2/"
+      },
+      {
+        "label": "单臂 / 单腿 / 腰",
+        "value": "7 / 6 / 3 轴，头部另有 2 轴",
+        "url": "https://www.unitree.com/H2/"
+      },
+      {
+        "label": "手臂额定 / 峰值载荷",
+        "value": "约 7 / 15 kg",
+        "url": "https://www.unitree.com/H2/"
+      },
+      {
+        "label": "手臂 / 腿部最大关节力矩",
+        "value": "120 / 360 N·m",
+        "url": "https://www.unitree.com/H2/"
+      },
+      {
+        "label": "感知",
+        "value": "广角双目相机、阵列麦克风",
+        "url": "https://www.unitree.com/H2/"
+      },
+      {
+        "label": "电池",
+        "value": "972 Wh / 15 Ah，最高 75.6 V",
+        "url": "https://www.unitree.com/H2/"
+      },
+      {
+        "label": "续航与速度",
+        "value": "约 3 h；最大速度 ≥2 m/s（官网标称）",
+        "url": "https://www.unitree.com/H2/"
+      }
+    ],
+    "variants": [
+      {
+        "name": "H2",
+        "detail": "31 轴；原厂表格未标明支持二次开发，也未列标配灵巧手。",
+        "url": "https://www.unitree.com/H2/"
+      },
+      {
+        "name": "H2 EDU",
+        "detail": "31 轴，可选灵巧手、高算力模块，另列 i7 供用户开发，并支持二次开发。",
+        "url": "https://www.unitree.com/H2/"
+      },
+      {
+        "name": "H2-A / H2-D",
+        "detail": "H2 架构的双臂应用平台，具有独立描述。",
+        "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/h2d_description"
+      },
+      {
+        "name": "H2-X",
+        "detail": "官网单独归列的新一代全尺寸平台，有独立描述，整机参数按 H2-X 资料核对。",
+        "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/h2x_description"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "SDK",
+        "title": "Unitree SDK2 · C++",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2",
+        "scope": "原厂 Cyclone DDS 接口及 C++ 示例。实机访问取决于 SKU、固件与控制模式。"
+      },
+      {
+        "kind": "SDK",
+        "title": "Unitree SDK2 Python · h2",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/h2",
+        "scope": "原厂 Python 的 h2 示例入口。按本体文档确认示例与固件的兼容性。"
+      },
+      {
+        "kind": "仿真",
+        "title": "原厂 MuJoCo · h2",
+        "url": "https://github.com/unitreerobotics/unitree_mujoco/tree/main/unitree_robots/h2",
+        "scope": "原厂 XML、网格与场景。"
+      },
+      {
+        "kind": "仿真",
+        "title": "原厂 URDF · h2",
+        "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/h2_description",
+        "scope": "原厂关节描述和网格。用于 ROS、运动学和资产转换。"
+      },
+      {
+        "kind": "仿真",
+        "title": "H2-D 原厂 URDF",
+        "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/h2d_description",
+        "scope": "H2-D 双臂应用版本的独立模型。"
+      },
+      {
+        "kind": "仿真",
+        "title": "H2-X 原厂 URDF",
+        "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/h2x_description",
+        "scope": "H2-X 的独立描述，关节表与 H2 分开。"
+      }
+    ],
+    "notes": [
+      "厂商 H2 规格中的 31 自由度对应机身。装末端、换版本后请使用对应机器人描述。",
+      "在 SDK 示例或 URDF 可见的情况下，标准版的实机开发接口仍需按官网版本表及合同核对。"
+    ],
+    "tags": [
+      "宇树 H2",
+      "H2 EDU",
+      "H2-X",
+      "H2-D",
+      "31 DOF"
+    ]
+  },
+  {
+    "id": "unitree-go2",
+    "name": "Unitree Go2",
+    "maker": "宇树科技 / Unitree",
+    "category": "quadruped",
+    "summary": "约 15 kg 的小型四足平台，具有 12 个腿部关节，常用于强化学习步态、地形适应和轻量移动感知。",
+    "release": {
+      "date": "2023-07",
+      "meaning": "宇树官方 Go2 首发视频",
+      "url": "https://www.youtube.com/watch?v=6zPvT0ig1VM"
+    },
+    "official": [
+      {
+        "title": "查看官网",
+        "url": "https://www.unitree.com/go2/"
+      }
+    ],
+    "specs": [
+      {
+        "label": "含电池质量",
+        "value": "约 15 kg",
+        "url": "https://www.unitree.com/go2/"
+      },
+      {
+        "label": "腿部关节",
+        "value": "12 轴，四腿各 3 轴",
+        "url": "https://www.unitree.com/go2/"
+      },
+      {
+        "label": "站立尺寸",
+        "value": "约 700 × 310 × 400 mm",
+        "url": "https://www.unitree.com/go2/"
+      },
+      {
+        "label": "厂商标称速度",
+        "value": "AIR 0–2.5 m/s；PRO 0–3.5 m/s；高配 0–3.7 m/s",
+        "url": "https://www.unitree.com/go2/"
+      },
+      {
+        "label": "常规载荷",
+        "value": "AIR 约 7 kg；其余表列约 8 kg",
+        "url": "https://www.unitree.com/go2/"
+      },
+      {
+        "label": "感知",
+        "value": "广角 4D LiDAR、广角相机，部分配置选配深度相机与足端力",
+        "url": "https://www.unitree.com/go2/"
+      },
+      {
+        "label": "膝关节峰值",
+        "value": "PRO 和开发配置约 45 N·m",
+        "url": "https://www.unitree.com/go2/"
+      },
+      {
+        "label": "连接",
+        "value": "Wi‑Fi / 蓝牙，部分版本提供 4G",
+        "url": "https://www.unitree.com/go2/"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Go2 AIR",
+        "detail": "轻量入门。标称约 7 kg 常规载荷，0–2.5 m/s，官网未标注二次开发。",
+        "url": "https://www.unitree.com/go2/"
+      },
+      {
+        "name": "Go2 PRO",
+        "detail": "带进一步的语音和联网能力，0–3.5 m/s，官网未标注二次开发。",
+        "url": "https://www.unitree.com/go2/"
+      },
+      {
+        "name": "Go2 X",
+        "detail": "现行产品表列介于 PRO 和 EDU 的版本，二次开发以部分支持标注。",
+        "url": "https://www.unitree.com/go2/"
+      },
+      {
+        "name": "Go2 EDU",
+        "detail": "官网完整二次开发选项，表列足端力传感器和深度相机。",
+        "url": "https://www.unitree.com/go2/"
+      },
+      {
+        "name": "Go2-W",
+        "detail": "带动力轮的独立轮足构型，轮关节、模型和支持文档单列。",
+        "url": "https://www.unitree.com/go2-w/"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "SDK",
+        "title": "Unitree SDK2 · C++",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2",
+        "scope": "原厂 Cyclone DDS 接口及 C++ 示例。实机访问取决于 SKU、固件与控制模式。"
+      },
+      {
+        "kind": "SDK",
+        "title": "Unitree SDK2 Python · go2",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/go2",
+        "scope": "原厂 Python 的 go2 示例入口。按本体文档确认示例与固件的兼容性。"
+      },
+      {
+        "kind": "仿真",
+        "title": "原厂 MuJoCo · go2",
+        "url": "https://github.com/unitreerobotics/unitree_mujoco/tree/main/unitree_robots/go2",
+        "scope": "原厂 XML、网格与场景。"
+      },
+      {
+        "kind": "仿真",
+        "title": "原厂 URDF · go2",
+        "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/go2_description",
+        "scope": "原厂关节描述和网格。用于 ROS、运动学和资产转换。"
+      },
+      {
+        "kind": "文档",
+        "title": "二次开发文档",
+        "url": "https://support.unitree.com/home/en/Go2_developer",
+        "scope": "原厂接口和开发环境说明。"
+      },
+      {
+        "kind": "仿真",
+        "title": "MuJoCo Menagerie · Go2",
+        "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/unitree_go2",
+        "scope": "Google DeepMind 维护，提供 MJCF 与 MJX 变体。"
+      },
+      {
+        "kind": "仿真",
+        "title": "Unitree RL MJLab",
+        "url": "https://github.com/unitreerobotics/unitree_rl_mjlab",
+        "scope": "原厂基于 MuJoCo 的学习步态、仿真和实机部署入口。"
+      }
+    ],
+    "notes": [
+      "使用 Go2 练步态部署时，先确认采购的是具备计划控制层权限的版本。不同型号的感知和足端反馈需分别校对。",
+      "Go2-W 为轮足，不能套用 Go2 的 12 轴动作定义。"
+    ],
+    "tags": [
+      "宇树机器狗",
+      "Go2 Air",
+      "Go2 Pro",
+      "Go2 X",
+      "Go2 EDU",
+      "unitree go2"
+    ]
+  },
+  {
+    "id": "unitree-b2",
+    "name": "Unitree B2",
+    "maker": "宇树科技 / Unitree",
+    "category": "quadruped",
+    "summary": "重载工业四足。厂家公布的承载与续航适合对照重型巡检需求，也提供可转换的同系轮足形态。",
+    "release": {
+      "date": "2023-11-03",
+      "meaning": "宇树公告正文记载首次发布 B2 工业四足",
+      "url": "https://shop.unitree.com/blogs/news/unitree-robotics-releases-industrial-quadruped-robot-b2-breaking-through-limits-with-hyper-evolution"
+    },
+    "official": [
+      {
+        "title": "查看官网",
+        "url": "https://www.unitree.com/b2/"
+      }
+    ],
+    "specs": [
+      {
+        "label": "含电池质量",
+        "value": "约 60 kg",
+        "url": "https://www.unitree.com/b2/"
+      },
+      {
+        "label": "站立尺寸",
+        "value": "约 1098 × 450 × 645 mm",
+        "url": "https://www.unitree.com/b2/"
+      },
+      {
+        "label": "持续行走负载",
+        "value": ">40 kg",
+        "url": "https://www.unitree.com/b2/"
+      },
+      {
+        "label": "静态站立负载",
+        "value": "≥120 kg",
+        "url": "https://www.unitree.com/b2/"
+      },
+      {
+        "label": "最高速度",
+        "value": ">6 m/s，厂商标称",
+        "url": "https://www.unitree.com/b2/"
+      },
+      {
+        "label": "峰值关节力矩",
+        "value": "约 360 N·m",
+        "url": "https://www.unitree.com/b2/"
+      },
+      {
+        "label": "电池",
+        "value": "2250 Wh / 45 Ah，58 V",
+        "url": "https://www.unitree.com/b2/"
+      },
+      {
+        "label": "续航",
+        "value": "空载持续行走 >5 h；20 kg 负载 >4 h",
+        "url": "https://www.unitree.com/b2/"
+      }
+    ],
+    "variants": [
+      {
+        "name": "B2 足式",
+        "detail": "12 个腿部关节，约 60 kg。按足端接触、坡度与载荷选控制方案。",
+        "url": "https://www.unitree.com/b2/"
+      },
+      {
+        "name": "B2-W 轮足",
+        "detail": "独立规格与电池／轮端参数，见 B2-W 产品。",
+        "url": "https://www.unitree.com/cn/b2-w/"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "SDK",
+        "title": "Unitree SDK2 · C++",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2",
+        "scope": "原厂 Cyclone DDS 接口及 C++ 示例。实机访问取决于 SKU、固件与控制模式。"
+      },
+      {
+        "kind": "SDK",
+        "title": "Unitree SDK2 Python · b2",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/b2",
+        "scope": "原厂 Python 的 b2 示例入口。按本体文档确认示例与固件的兼容性。"
+      },
+      {
+        "kind": "仿真",
+        "title": "原厂 MuJoCo · b2",
+        "url": "https://github.com/unitreerobotics/unitree_mujoco/tree/main/unitree_robots/b2",
+        "scope": "原厂 XML、网格与场景。"
+      },
+      {
+        "kind": "仿真",
+        "title": "原厂 URDF · b2",
+        "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/b2_description",
+        "scope": "原厂关节描述和网格。用于 ROS、运动学和资产转换。"
+      },
+      {
+        "kind": "文档",
+        "title": "二次开发文档",
+        "url": "https://support.unitree.com/home/en/B2_developer",
+        "scope": "原厂接口和开发环境说明。"
+      }
+    ],
+    "notes": [
+      "不要用站立承重替代连续动态负载。B2 与 B2-W 的 URDF、消息与轮部状态分别核实。",
+      "厂商公布续航取决于载荷和工况。"
+    ],
+    "tags": [
+      "宇树 B2",
+      "重载四足",
+      "Unitree B2"
+    ]
+  },
+  {
+    "id": "spot",
+    "name": "Boston Dynamics Spot",
+    "maker": "Boston Dynamics",
+    "category": "quadruped",
+    "summary": "有公开 API 与 GraphNav、任务、感知等服务的工业四足。可装配 Spot Arm 形成四足移动操作系统。",
+    "release": {
+      "date": "2020-06-16",
+      "meaning": "美国开放商售；此前已有限部署",
+      "url": "https://bostondynamics.com/news/boston-dynamics-launches-commercial-sales-of-spot-robot/"
+    },
+    "official": [
+      {
+        "title": "查看官网",
+        "url": "https://bostondynamics.com/products/spot"
+      }
+    ],
+    "specs": [
+      {
+        "label": "整机质量",
+        "value": "32.5 kg（基础 Spot）",
+        "url": "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf"
+      },
+      {
+        "label": "载荷",
+        "value": "最大 14 kg（基础 Spot）",
+        "url": "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf"
+      },
+      {
+        "label": "最高速度",
+        "value": "1.6 m/s（基础 Spot）",
+        "url": "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf"
+      },
+      {
+        "label": "典型运行时间",
+        "value": "约 90 min（基础 Spot）",
+        "url": "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf"
+      },
+      {
+        "label": "防护",
+        "value": "IP54（基础 Spot）",
+        "url": "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf"
+      },
+      {
+        "label": "手臂关节",
+        "value": "Spot Arm 6 DoF，夹爪另外",
+        "url": "https://bostondynamics.com/products/spot/arm"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Spot",
+        "detail": "基础四足，支持载荷扩展。",
+        "url": "https://bostondynamics.com/products/spot"
+      },
+      {
+        "name": "Spot + Arm",
+        "detail": "加装操作臂与夹爪，用于移动操作。",
+        "url": "https://bostondynamics.com/products/spot/arm"
+      },
+      {
+        "name": "Spot Enterprise 方案",
+        "detail": "支持基于 Dock 和任务工作流的持续运行配置。",
+        "url": "https://bostondynamics.com/products/spot"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "SDK",
+        "title": "Spot SDK · Python",
+        "url": "https://github.com/boston-dynamics/spot-sdk",
+        "scope": "Boston Dynamics 原厂 SDK、Protobuf 定义与示例。"
+      },
+      {
+        "kind": "文档",
+        "title": "Spot Developer Documentation",
+        "url": "https://dev.bostondynamics.com/",
+        "scope": "原厂 API 与 Spot、GraphNav、Arm 服务说明。"
+      },
+      {
+        "kind": "仿真",
+        "title": "MuJoCo Menagerie · Spot + Arm",
+        "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/boston_dynamics_spot",
+        "scope": "Google DeepMind 维护 Spot Arm 场景，提供机械模型，并不仿真原厂业务服务。"
+      },
+      {
+        "kind": "驱动",
+        "title": "Spot ROS 2",
+        "url": "https://github.com/bdaiinstitute/spot_ros2",
+        "scope": "Robotics and AI Institute 维护的 ROS 2 封装；注意 SDK 版本与功能范围。"
+      }
+    ],
+    "notes": [
+      "Spot 仿真资产和 Spot API 服务是不同层级。用仿真模型验证运动学后，需要再对接原厂任务和实机服务。",
+      "加装手臂与其它设备后应重新计算整机可分配载荷。"
+    ],
+    "tags": [
+      "Spot Arm",
+      "Boston Dynamics",
+      "波士顿动力",
+      "GraphNav"
+    ]
+  },
+  {
+    "id": "anymal",
+    "name": "ANYmal",
+    "maker": "ANYbotics",
+    "category": "quadruped",
+    "summary": "面向工业巡检的电动四足。公开研究和仿真常用 ANYmal B/C，采购资料还应区分现行 ANYmal 与防爆 ANYmal X。",
+    "release": {
+      "date": "2019-08-20",
+      "meaning": "ANYbotics 首次展示 ANYmal C",
+      "url": "https://www.anybotics.com/news/the-next-step-in-robotic-industrial-inspection/"
+    },
+    "official": [
+      {
+        "title": "查看官网",
+        "url": "https://www.anybotics.com/robotics/anymal/"
+      }
+    ],
+    "specs": [
+      {
+        "label": "参考构型",
+        "value": "ANYmal C，四腿各 3 轴",
+        "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/anybotics_anymal_c"
+      },
+      {
+        "label": "载荷",
+        "value": "ANYmal C 最大 10 kg",
+        "url": "https://www.anybotics.com/news/the-next-step-in-robotic-industrial-inspection/"
+      },
+      {
+        "label": "典型运行时间",
+        "value": "ANYmal C 单电约 2 h",
+        "url": "https://www.anybotics.com/news/the-next-step-in-robotic-industrial-inspection/"
+      },
+      {
+        "label": "巡检传感器",
+        "value": "可选视觉、热成像、声学等工业巡检载荷",
+        "url": "https://www.anybotics.com/robotics/anymal/"
+      },
+      {
+        "label": "补能",
+        "value": "支持自主对接充电站",
+        "url": "https://www.anybotics.com/news/the-next-step-in-robotic-industrial-inspection/"
+      }
+    ],
+    "variants": [
+      {
+        "name": "ANYmal B",
+        "detail": "研究常见上一代构型，有独立公开模型。",
+        "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/anybotics_anymal_b"
+      },
+      {
+        "name": "ANYmal C",
+        "detail": "2019 年公布的工业巡检代际，对应独立的研究资产。",
+        "url": "https://www.anybotics.com/news/the-next-step-in-robotic-industrial-inspection/"
+      },
+      {
+        "name": "ANYmal X",
+        "detail": "面向潜在爆炸环境的专用配置，认证与技术规格查独立产品页。",
+        "url": "https://www.anybotics.com/robotics/anymal-x/"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "仿真",
+        "title": "MuJoCo Menagerie · ANYmal C",
+        "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/anybotics_anymal_c",
+        "scope": "Google DeepMind 维护的 ANYmal C MJCF。"
+      },
+      {
+        "kind": "仿真",
+        "title": "MuJoCo Menagerie · ANYmal B",
+        "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/anybotics_anymal_b",
+        "scope": "Google DeepMind 维护的上一代 B 模型。"
+      },
+      {
+        "kind": "文档",
+        "title": "ANYbotics Support",
+        "url": "https://support.anybotics.com/",
+        "scope": "厂家支持入口，部分内容由授权账户访问。"
+      },
+      {
+        "kind": "论文",
+        "title": "ANYmal 实机地形运动研究",
+        "url": "https://www.science.org/doi/10.1126/scirobotics.abk2822",
+        "scope": "论文用于核对足式运动研究与平台背景。"
+      }
+    ],
+    "notes": [
+      "当前收录了公开模型和支持文档。未核实对所有 ANYmal SKU 开放的低层运动 SDK 下载地址，开发或采购时向原厂核对。",
+      "研究 B/C 和现行巡检机器人是不同代际。"
+    ],
+    "tags": [
+      "ANYmal B",
+      "ANYmal C",
+      "ANYmal X",
+      "ETH Zurich"
+    ]
+  },
+  {
+    "id": "deep-x30",
+    "name": "DEEP Robotics X30",
+    "maker": "云深处科技 / DEEP Robotics",
+    "category": "quadruped",
+    "summary": "面向室外与工业巡检的绝影 X30。X30 Pro 和 Max 对应不同算力、感知和整机质量。",
+    "release": {
+      "date": "2023",
+      "meaning": "云深处官方沿革记载 X30 发布",
+      "url": "https://www.deeprobotics.us/about/"
+    },
+    "official": [
+      {
+        "title": "查看官网",
+        "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
+      }
+    ],
+    "specs": [
+      {
+        "label": "整机质量",
+        "value": "Pro 约 56 kg；Max 约 59 kg",
+        "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
+      },
+      {
+        "label": "站立尺寸",
+        "value": "Pro 约 1000 × 470 × 695 mm；Max 高约 715 mm",
+        "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
+      },
+      {
+        "label": "额定载荷",
+        "value": "20 kg",
+        "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
+      },
+      {
+        "label": "速度",
+        "value": "峰值 4.5 m/s；行走 2.5 m/s（厂商表）",
+        "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
+      },
+      {
+        "label": "续航",
+        "value": "静置约 4 h，步行约 2.5 h，持续楼梯约 1.5 h（厂商表）",
+        "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
+      },
+      {
+        "label": "处理器",
+        "value": "Pro 为 2 个八核工业处理器；Max 为 3 个",
+        "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
+      },
+      {
+        "label": "场景",
+        "value": "工业楼梯、低光运动、自动回充，按配置选型",
+        "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
+      }
+    ],
+    "variants": [
+      {
+        "name": "X30 Pro",
+        "detail": "约 56 kg，双八核处理器，具体传感器组合按产品表。",
+        "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
+      },
+      {
+        "name": "X30 Max",
+        "detail": "约 59 kg，三八核处理器，外部接口和功能见产品对照表。",
+        "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "文档",
+        "title": "云深处开发者资源中心",
+        "url": "https://developer.deeprobotics.cn/",
+        "scope": "原厂开发文档入口。部分机型和接口可能需要联系供应商。"
+      },
+      {
+        "kind": "文档",
+        "title": "官方下载中心",
+        "url": "https://www.deeprobotics.us/downloads/",
+        "scope": "原厂产品资料、文档和演示。"
+      }
+    ],
+    "notes": [
+      "没有核实到公开、直接对应 X30 的低层 SDK 下载和整机模型。Lite3 或 M20 的公开部署代码不能当作 X30 接口依据。",
+      "云深处官方产品沿革核实了发布年份，早期新闻页面存在日期口径差异。"
+    ],
+    "tags": [
+      "绝影 X30",
+      "X30 Pro",
+      "X30 Max",
+      "industrial quadruped"
+    ]
+  },
+  {
+    "id": "deep-lite3",
+    "name": "DEEP Robotics Lite3",
+    "maker": "云深处科技 / DEEP Robotics",
+    "category": "quadruped",
+    "summary": "约 12 kg 的小型四足。有公开原厂 SDK 文档、关节状态接口与策略部署工程。",
+    "release": {
+      "date": "2023-04-18",
+      "meaning": "原厂基础开发 SDK v1.0.0 对外发布；整机首发待核实",
+      "url": "https://developer.deeprobotics.cn/docs/lite3/guide/software/release-notes/"
+    },
+    "official": [
+      {
+        "title": "查看官网",
+        "url": "https://www.deeprobotics.cn/products/detail/7.html"
+      }
+    ],
+    "specs": [
+      {
+        "label": "整机质量",
+        "value": "约 12 kg",
+        "url": "https://www.deeprobotics.cn/products/detail/7.html"
+      },
+      {
+        "label": "站立尺寸",
+        "value": "约 610 × 370 × 406 mm",
+        "url": "https://www.deeprobotics.cn/products/detail/7.html"
+      },
+      {
+        "label": "负载",
+        "value": "5 kg",
+        "url": "https://www.deeprobotics.cn/products/detail/7.html"
+      },
+      {
+        "label": "最高速度",
+        "value": "2.5 m/s（产品页标称）",
+        "url": "https://www.deeprobotics.cn/products/detail/7.html"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Lite3 基础平台",
+        "detail": "小型四足，适合基础控制与策略验证。",
+        "url": "https://www.deeprobotics.cn/products/detail/7.html"
+      },
+      {
+        "name": "感知扩展配置",
+        "detail": "原厂开发文档单列激光版配图及不同雷达的驱动启动方式。",
+        "url": "https://developer.deeprobotics.cn/docs/lite3/guide/software/release-notes/"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "SDK",
+        "title": "Lite3 开发者文档",
+        "url": "https://developer.deeprobotics.cn/docs/lite3/guide/software/release-notes/",
+        "scope": "原厂高低层 SDK 手册及版本入口。"
+      },
+      {
+        "kind": "SDK",
+        "title": "Lite3 原厂 SDK",
+        "url": "https://github.com/DeepRoboticsLab/Lite3_MotionSDK",
+        "scope": "运动 SDK 的公开仓库。按文档匹配机器人软件版本。"
+      },
+      {
+        "kind": "仿真",
+        "title": "Lite3 策略部署与仿真",
+        "url": "https://github.com/DeepRoboticsLab/sdk_deploy/tree/main/src/Lite3_sdk_deploy",
+        "scope": "原厂 sim-to-sim 与 sim-to-real 目录。"
+      }
+    ],
+    "notes": [
+      "同系列不同感知版本的 ROS 驱动需按雷达及固件确认。版本更新说明列出 ROS 2 支持记录。",
+      "发布日期一栏为 SDK 首次公开记录。"
+    ],
+    "tags": [
+      "绝影 Lite3",
+      "Lite 3",
+      "DEEP Lite3",
+      "sim2real"
+    ]
+  },
+  {
+    "id": "unitree-go2-w",
+    "name": "Unitree Go2-W",
+    "maker": "宇树科技 / Unitree",
+    "category": "wheeled",
+    "summary": "Go2 家族的轮足平台，四腿各增加动力轮。适合对照纯四足和轮足的接触建模、速度控制与策略部署。",
+    "release": {
+      "date": null,
+      "meaning": "原厂产品页可核实机型；首发日期待核实",
+      "url": null
+    },
+    "official": [
+      {
+        "title": "查看官网",
+        "url": "https://www.unitree.com/go2-w/"
+      }
+    ],
+    "specs": [
+      {
+        "label": "含电池质量",
+        "value": "约 18 kg",
+        "url": "https://www.unitree.com/go2-w/"
+      },
+      {
+        "label": "关节电机",
+        "value": "16 个",
+        "url": "https://www.unitree.com/go2-w/"
+      },
+      {
+        "label": "站立尺寸",
+        "value": "700 × 430 × 500 mm",
+        "url": "https://www.unitree.com/go2-w/"
+      },
+      {
+        "label": "轮胎",
+        "value": "7 英寸充气胎",
+        "url": "https://www.unitree.com/go2-w/"
+      },
+      {
+        "label": "速度",
+        "value": "0–2.5 m/s（产品页标称）",
+        "url": "https://www.unitree.com/go2-w/"
+      },
+      {
+        "label": "载荷",
+        "value": "约 8 kg，最大约 12 kg",
+        "url": "https://www.unitree.com/go2-w/"
+      },
+      {
+        "label": "最大关节扭矩",
+        "value": "约 45 N·m",
+        "url": "https://www.unitree.com/go2-w/"
+      },
+      {
+        "label": "续航",
+        "value": "1.5–3 h",
+        "url": "https://www.unitree.com/go2-w/"
+      },
+      {
+        "label": "感知",
+        "value": "3D LiDAR、广角相机",
+        "url": "https://www.unitree.com/go2-w/"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Go2-W",
+        "detail": "原厂公开规格列有低层开发入口，选配算力模块依订单。",
+        "url": "https://www.unitree.com/go2-w/"
+      },
+      {
+        "name": "Go2 足式",
+        "detail": "12 轴、无动力轮，控制和仿真单列。",
+        "url": "https://www.unitree.com/go2/"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "SDK",
+        "title": "Unitree SDK2 · C++",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2",
+        "scope": "原厂 Cyclone DDS 接口及 C++ 示例。实机访问取决于 SKU、固件与控制模式。"
+      },
+      {
+        "kind": "SDK",
+        "title": "Unitree SDK2 Python · go2w",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/go2w",
+        "scope": "原厂 Python 的 go2w 示例入口。按本体文档确认示例与固件的兼容性。"
+      },
+      {
+        "kind": "仿真",
+        "title": "原厂 MuJoCo · go2w",
+        "url": "https://github.com/unitreerobotics/unitree_mujoco/tree/main/unitree_robots/go2w",
+        "scope": "原厂 XML、网格与场景。"
+      },
+      {
+        "kind": "仿真",
+        "title": "原厂 URDF · go2w",
+        "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/go2w_description",
+        "scope": "原厂关节描述和网格。用于 ROS、运动学和资产转换。"
+      },
+      {
+        "kind": "文档",
+        "title": "二次开发文档",
+        "url": "https://support.unitree.com/home/en/Go2-W_developer/Quick_Start",
+        "scope": "原厂接口和开发环境说明。"
+      }
+    ],
+    "notes": [
+      "四个轮部状态与腿部状态均涉及控制。应使用 go2w 目录和同版本文档，核对轮子被控模式。",
+      "本体公开页面未标示可确认的正式首发日期。"
+    ],
+    "tags": [
+      "宇树 Go2-W",
+      "Go2W",
+      "wheel leg",
+      "轮足"
+    ]
+  },
+  {
+    "id": "unitree-b2-w",
+    "name": "Unitree B2-W",
+    "maker": "宇树科技 / Unitree",
+    "category": "wheeled",
+    "summary": "B2 的重型工业轮足配置，公开资料分别标注标准站姿、越障与带载续航，并提供单独轮足模型。",
+    "release": {
+      "date": null,
+      "meaning": "原厂在售规格已核实；首发日期待核实",
+      "url": null
+    },
+    "official": [
+      {
+        "title": "查看官网",
+        "url": "https://www.unitree.com/cn/b2-w/"
+      }
+    ],
+    "specs": [
+      {
+        "label": "含电池整机重量",
+        "value": "约 85 kg（含约 12 kg 电池）",
+        "url": "https://www.unitree.com/cn/b2-w/"
+      },
+      {
+        "label": "站立尺寸",
+        "value": "约 1098 × 550 × 758 mm",
+        "url": "https://www.unitree.com/cn/b2-w/"
+      },
+      {
+        "label": "轮径",
+        "value": "225 mm",
+        "url": "https://www.unitree.com/cn/b2-w/"
+      },
+      {
+        "label": "负载",
+        "value": "静态 120 kg，持续行走 >40 kg",
+        "url": "https://www.unitree.com/cn/b2-w/"
+      },
+      {
+        "label": "厂商标称最大续航里程",
+        "value": "空载约 30 km；40 kg 负载 25 km",
+        "url": "https://www.unitree.com/cn/b2-w/"
+      },
+      {
+        "label": "轮部输出峰值力矩",
+        "value": "40 N·m",
+        "url": "https://www.unitree.com/cn/b2-w/"
+      }
+    ],
+    "variants": [
+      {
+        "name": "B2-W",
+        "detail": "带轮式足端的工业构型，四轮与本体腿提供混合运动。",
+        "url": "https://www.unitree.com/cn/b2-w/"
+      },
+      {
+        "name": "B2 纯足式",
+        "detail": "独立的足端、尺寸与载荷参数，使用独立模型。",
+        "url": "https://www.unitree.com/b2/"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "SDK",
+        "title": "Unitree SDK2 · C++",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2",
+        "scope": "原厂 Cyclone DDS 接口及 C++ 示例。实机访问取决于 SKU、固件与控制模式。"
+      },
+      {
+        "kind": "SDK",
+        "title": "Unitree SDK2 Python · b2w",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/b2w",
+        "scope": "原厂 Python 的 b2w 示例入口。按本体文档确认示例与固件的兼容性。"
+      },
+      {
+        "kind": "仿真",
+        "title": "原厂 MuJoCo · b2w",
+        "url": "https://github.com/unitreerobotics/unitree_mujoco/tree/main/unitree_robots/b2w",
+        "scope": "原厂 XML、网格与场景。"
+      },
+      {
+        "kind": "仿真",
+        "title": "原厂 URDF · b2w",
+        "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/b2w_description",
+        "scope": "原厂关节描述和网格。用于 ROS、运动学和资产转换。"
+      },
+      {
+        "kind": "文档",
+        "title": "二次开发文档",
+        "url": "https://support.unitree.com/home/en/B2_developer",
+        "scope": "原厂接口和开发环境说明。"
+      }
+    ],
+    "notes": [
+      "B2 文档中心同时覆盖家族入口。轮端消息、示例和模型请选择 b2w 路径。",
+      "实际负载和续航依路况、速度、电池状况而变。"
+    ],
+    "tags": [
+      "宇树 B2-W",
+      "B2W",
+      "重载轮足"
+    ]
+  },
+  {
+    "id": "unitree-as2-w",
+    "name": "Unitree As2-W",
+    "maker": "宇树科技 / Unitree",
+    "category": "wheeled",
+    "summary": "25 kg 级的轮足。标准与 EDU 型号共用基础尺寸，面向轻量工业移动、学习和研究。",
+    "release": {
+      "date": null,
+      "meaning": "已核实原厂产品规格；正式首发日期待核实",
+      "url": null
+    },
+    "official": [
+      {
+        "title": "查看官网",
+        "url": "https://www.unitree.com/mobile/As2-W/"
+      }
+    ],
+    "specs": [
+      {
+        "label": "含电池质量",
+        "value": "约 25 kg",
+        "url": "https://www.unitree.com/mobile/As2-W/"
+      },
+      {
+        "label": "站立尺寸",
+        "value": "721 × 493 × 521 mm",
+        "url": "https://www.unitree.com/mobile/As2-W/"
+      },
+      {
+        "label": "轮径",
+        "value": "7 英寸（约 178 mm）",
+        "url": "https://www.unitree.com/mobile/As2-W/"
+      },
+      {
+        "label": "速度",
+        "value": "0–3.7 m/s，最大约 6 m/s",
+        "url": "https://www.unitree.com/mobile/As2-W/"
+      },
+      {
+        "label": "最大关节扭矩",
+        "value": "约 95 N·m",
+        "url": "https://www.unitree.com/mobile/As2-W/"
+      },
+      {
+        "label": "载荷",
+        "value": "静态约 150 kg；连续行走约 16 kg",
+        "url": "https://www.unitree.com/mobile/As2-W/"
+      },
+      {
+        "label": "续航",
+        "value": "空载约 3 h；16 kg 载荷 >2 h（厂商表）",
+        "url": "https://www.unitree.com/mobile/As2-W/"
+      }
+    ],
+    "variants": [
+      {
+        "name": "As2-W",
+        "detail": "轮足基础版，二次开发权限查产品配置表。",
+        "url": "https://www.unitree.com/mobile/As2-W/"
+      },
+      {
+        "name": "As2-W EDU",
+        "detail": "轮足开发配置。按交付合同确认算力、接口和选件。",
+        "url": "https://www.unitree.com/mobile/As2-W/"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "仿真",
+        "title": "As2-W 原厂 URDF",
+        "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/as2w_description",
+        "scope": "对应轮足模型和网格。"
+      },
+      {
+        "kind": "文档",
+        "title": "宇树开发者中心",
+        "url": "https://support.unitree.com/home/en/developer/",
+        "scope": "原厂开发文档总入口。"
+      }
+    ],
+    "notes": [
+      "原厂 SDK 仓库有 As2 系列入口，尚未核实可单独对应 As2-W 的低层示例。现有 as2 目录不要直接当作轮足示例。",
+      "购买 EDU 前确认能获得计划中的轮端控制接口和对应固件。"
+    ],
+    "tags": [
+      "宇树 As2-W",
+      "AS2W",
+      "AS2-W EDU",
+      "轮足"
+    ]
+  },
+  {
+    "id": "deep-lynx-m20",
+    "name": "DEEP Robotics LYNX M20",
+    "maker": "云深处科技 / DEEP Robotics",
+    "category": "wheeled",
+    "summary": "中型工业轮足，从产品、硬件手册到公开的推理部署工程都有开发入口。M20、M20S 以及其它 Lynx 型号使用不同资产。",
+    "release": {
+      "date": "2025-05-10",
+      "meaning": "云深处美国站发布产品公告",
+      "url": "https://www.deeprobotics.us/news/deep-robotics-introduces-lynx-m20-a-new-benchmark-for-industrial-grade-wheel-legged-robots/"
+    },
+    "official": [
+      {
+        "title": "查看官网",
+        "url": "https://www.deeprobotics.us/products/lynx-m20/"
+      }
+    ],
+    "specs": [
+      {
+        "label": "整机质量",
+        "value": "约 33 kg",
+        "url": "https://www.deeprobotics.us/products/lynx-m20/"
+      },
+      {
+        "label": "常规 / 最大负载",
+        "value": "约 15 / 50 kg（不同工况）",
+        "url": "https://www.deeprobotics.us/products/lynx-m20/"
+      },
+      {
+        "label": "速度",
+        "value": "实验上限 5 m/s；推荐 2 m/s",
+        "url": "https://www.deeprobotics.us/products/lynx-m20/"
+      },
+      {
+        "label": "续航",
+        "value": "空载最多约 3 h / 15 km；满载约 2.5 h / 12 km",
+        "url": "https://www.deeprobotics.us/products/lynx-m20/"
+      },
+      {
+        "label": "越障",
+        "value": "单级障碍最高约 80 cm；楼梯单级约 25 cm",
+        "url": "https://www.deeprobotics.us/products/lynx-m20/"
+      },
+      {
+        "label": "坡度",
+        "value": "最高约 45°",
+        "url": "https://www.deeprobotics.us/products/lynx-m20/"
+      },
+      {
+        "label": "硬件规格",
+        "value": "详见分版本原厂开发手册",
+        "url": "https://www.deeprobotics.us/wp-content/uploads/2025/08/Lynx-M20-Series-Hardware-Development-Manual-V0.0.4-0.pdf"
+      }
+    ],
+    "variants": [
+      {
+        "name": "LYNX M20",
+        "detail": "标准研发及工业轮足构型。原厂公开 M20 策略部署目录。",
+        "url": "https://github.com/DeepRoboticsLab/sdk_deploy/tree/main/src/M20_sdk_deploy"
+      },
+      {
+        "name": "LYNX M20S",
+        "detail": "同系列单列的开发构型，厂商另有 M20S 部署与仿真定义，不能混用 M20 关节及模型参数。",
+        "url": "https://github.com/DeepRoboticsLab/sdk_deploy/tree/main/src/M20S_sdk_deploy"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "SDK",
+        "title": "M20 SDK 与策略部署",
+        "url": "https://github.com/DeepRoboticsLab/sdk_deploy/tree/main/src/M20_sdk_deploy",
+        "scope": "原厂实现，含机器人部署入口和策略推理。"
+      },
+      {
+        "kind": "仿真",
+        "title": "DeepRoboticsLab SDK Deploy",
+        "url": "https://github.com/DeepRoboticsLab/sdk_deploy",
+        "scope": "原厂仿真验证与实机部署仓库，检查各目录和模型版本。"
+      },
+      {
+        "kind": "文档",
+        "title": "M20 系列硬件开发手册",
+        "url": "https://www.deeprobotics.us/wp-content/uploads/2025/08/Lynx-M20-Series-Hardware-Development-Manual-V0.0.4-0.pdf",
+        "scope": "原厂 PDF。含接口、开发注意事项和各配置数据。"
+      },
+      {
+        "kind": "文档",
+        "title": "DEEP Robotics Downloads",
+        "url": "https://www.deeprobotics.us/downloads/",
+        "scope": "原厂资料下载总入口。"
+      }
+    ],
+    "notes": [
+      "产品页对常规负载与最大负载使用不同工况描述。规划运动和载荷时要匹配具体型号及工况。",
+      "执行策略之前校对 M20 与 M20S 配置以及模型、SDK 版本。"
+    ],
+    "tags": [
+      "山猫 M20",
+      "Lynx",
+      "M20S",
+      "工业轮足"
+    ]
+  },
+  {
+    "id": "limx-tron-1",
+    "name": "LimX TRON 1",
+    "maker": "逐际动力 / LimX Dynamics",
+    "category": "wheeled",
+    "summary": "多模态双足科研平台。通过更换点足、面足或轮足，可在同一平台比较步态、平衡、建模与 sim-to-real。",
+    "release": {
+      "date": "2024-10-16",
+      "meaning": "官方同时宣布上市和开放预购",
+      "url": "https://www.limxdynamics.com/zh/news/BK000014"
+    },
+    "official": [
+      {
+        "title": "查看产品页",
+        "url": "https://www.limxdynamics.com/en/products/tron1"
+      }
+    ],
+    "specs": [
+      {
+        "label": "形态",
+        "value": "点足 / 面足 / 轮足",
+        "url": "https://www.limxdynamics.com/en/products/tron1"
+      },
+      {
+        "label": "双腿驱动轴",
+        "value": "双腿共 6 个腿部驱动；轮足另有 2 个轮电机",
+        "url": "https://www.limxdynamics.com/pdf/Tron1_1_b803c2ea26.pdf"
+      },
+      {
+        "label": "本体高度",
+        "value": "超过 0.8 m（标准形态）",
+        "url": "https://www.limxdynamics.com/pdf/Tron1_1_b803c2ea26.pdf"
+      },
+      {
+        "label": "本体质量",
+        "value": "小于 20 kg（原厂手册口径）",
+        "url": "https://www.limxdynamics.com/pdf/Tron1_1_b803c2ea26.pdf"
+      },
+      {
+        "label": "硬件扩展",
+        "value": "机械臂、语音、传感器套件",
+        "url": "https://www.limxdynamics.com/en/products/tron1"
+      },
+      {
+        "label": "SDK 与仿真",
+        "value": "Python、低层运动接口、URDF 和 MJCF",
+        "url": "https://www.limxdynamics.com/en/products/tron1"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Point-Foot 点足",
+        "detail": "用于点接触足式运动和算法验证。",
+        "url": "https://www.limxdynamics.com/en/products/tron1"
+      },
+      {
+        "name": "Sole-Foot 面足",
+        "detail": "具有可建模的足底支撑面，用于平衡与接触控制。",
+        "url": "https://www.limxdynamics.com/en/products/tron1"
+      },
+      {
+        "name": "Wheel-Foot 轮足",
+        "detail": "带独立轮端，使用对应 Wheelfoot 模型、接口和控制策略。",
+        "url": "https://www.limxdynamics.com/en/products/tron1"
+      },
+      {
+        "name": "标准版 / EDU",
+        "detail": "上市公告提供两个市场配置入口，具体硬件和选件向原厂核对。",
+        "url": "https://shop.limxdynamics.com/blogs/news/limx-dynamics-biped-robot-p1-conquers-the-wild-based-on-reinforcement-learning"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "SDK",
+        "title": "TRON 1 低层运动开发接口",
+        "url": "https://support.limxdynamics.com/en/docs/tron-1-sdk/low-level-development",
+        "scope": "原厂 SDK，获取状态和底层运动接口。"
+      },
+      {
+        "kind": "仿真",
+        "title": "TRON 1 原厂 MuJoCo",
+        "url": "https://github.com/limxdynamics/tron1-mujoco-sim",
+        "scope": "点足、面足和轮足均有独立 MJCF。"
+      },
+      {
+        "kind": "仿真",
+        "title": "TRON 1 原厂 URDF",
+        "url": "https://huggingface.co/limxdynamics/tron1-robot-description",
+        "scope": "逐际动力发布的描述和网格。"
+      },
+      {
+        "kind": "硬件",
+        "title": "TRON 1 参数手册",
+        "url": "https://www.limxdynamics.com/pdf/Tron1_1_b803c2ea26.pdf",
+        "scope": "原厂规格与足端构型说明。"
+      },
+      {
+        "kind": "文档",
+        "title": "LimX 开源生态",
+        "url": "https://github.com/limxdynamics/limxdynamics",
+        "scope": "部署、训练、仿真与型号匹配索引。"
+      }
+    ],
+    "notes": [
+      "本条通过可选轮足形态归到轮足。点足、面足和轮足不是相同的接触约束或动作空间。",
+      "扩展机械臂另选，不计入基础 TRON 1 的腿部自由度。"
+    ],
+    "tags": [
+      "TRON1",
+      "逐际动力",
+      "wheel foot",
+      "wheelfoot",
+      "点足",
+      "面足"
+    ]
+  },
+  {
+    "id": "ddt-tita",
+    "name": "DDT TITA",
+    "maker": "直驱科技 / Direct Drive Tech",
+    "category": "wheeled",
+    "summary": "双轮双腿的研究平台，适合用来学习动态平衡、轮足控制、ROS 2 接入和仿真策略迁移。",
+    "release": {
+      "date": null,
+      "meaning": "原厂产品与开源代码可核实；整机首发日期待核实",
+      "url": null
+    },
+    "official": [
+      {
+        "title": "查看官网",
+        "url": "https://robotics.directdrive.com/en/products/tita-robot/1653341764448411"
+      },
+      {
+        "title": "TITA 参数及官方商店",
+        "url": "https://shop.directdrive.com/products/tita"
+      }
+    ],
+    "specs": [
+      {
+        "label": "本体形态与自由度",
+        "value": "8 自由度，双轮双腿",
+        "url": "https://shop.directdrive.com/products/tita"
+      },
+      {
+        "label": "重量",
+        "value": "24.1 kg，不含电池",
+        "url": "https://shop.directdrive.com/products/tita"
+      },
+      {
+        "label": "移动载荷",
+        "value": "10 kg，厂商表列",
+        "url": "https://shop.directdrive.com/products/tita"
+      },
+      {
+        "label": "算力",
+        "value": "NVIDIA Jetson Orin NX 16 GB",
+        "url": "https://shop.directdrive.com/products/tita"
+      },
+      {
+        "label": "最高速度",
+        "value": "3 m/s；特定 API 条件下厂商标称可达 5 m/s",
+        "url": "https://shop.directdrive.com/products/tita"
+      },
+      {
+        "label": "越障参数",
+        "value": "厂商表列爬坡限值 ±30°、垂直跳高 30 cm",
+        "url": "https://shop.directdrive.com/products/tita"
+      },
+      {
+        "label": "电池",
+        "value": "可热插拔",
+        "url": "https://shop.directdrive.com/products/tita"
+      }
+    ],
+    "variants": [
+      {
+        "name": "TITA",
+        "detail": "官网公开系列；附加硬件和软件版本以开发资料为准。",
+        "url": "https://robotics.directdrive.com/en/products/tita-robot/1653341764448411"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "SDK",
+        "title": "TITA ROS 2 Control",
+        "url": "https://github.com/DDTRobot/ddt_ros2_control",
+        "scope": "原厂 ROS 2 控制接口仓库，关注硬件版本和分支。"
+      },
+      {
+        "kind": "仿真",
+        "title": "TITA RL Sim-to-Sim-to-Real",
+        "url": "https://github.com/DDTRobot/tita_rl_sim2sim2real",
+        "scope": "厂商开源仿真和策略部署实例。"
+      },
+      {
+        "kind": "文档",
+        "title": "DDTRobot 开源项目",
+        "url": "https://github.com/DDTRobot",
+        "scope": "厂家原始代码和更新入口。"
+      }
+    ],
+    "notes": [
+      "ROS 2 控制通路和策略推理仓库用途不同。以仓库支持列表核对硬件与固件。",
+      "当前没有可核实的原厂首发日期，未用渠道上架或代码更新时间替代。"
+    ],
+    "tags": [
+      "直驱科技",
+      "TITA",
+      "双轮足",
+      "ROS 2"
+    ]
+  },
+  {
+    "id": "unitree-g1-d",
+    "name": "Unitree G1-A / G1-D",
+    "maker": "宇树科技 / Unitree",
+    "category": "bimanual",
+    "summary": "源自 G1 架构的双臂操作平台，可选固定底座、手动移动升降底盘或主动移动底盘。适合在桌面与移动任务之间对照双臂和升降坐标系。",
+    "release": {
+      "date": null,
+      "meaning": "原厂产品与型号已核实；首次公开日期待核实",
+      "url": null
+    },
+    "official": [
+      {
+        "title": "查看官网",
+        "url": "https://www.unitree.com/G1-D/"
+      }
+    ],
+    "specs": [
+      {
+        "label": "单臂自由度",
+        "value": "7 轴",
+        "url": "https://www.unitree.com/G1-D/"
+      },
+      {
+        "label": "最高单臂载荷",
+        "value": "约 4 kg，厂商标称最大值",
+        "url": "https://www.unitree.com/G1-D/"
+      },
+      {
+        "label": "本体总自由度",
+        "value": "G1-A / G1-D 标准版 19，旗舰版 21，均不含末端",
+        "url": "https://www.unitree.com/G1-D/"
+      },
+      {
+        "label": "末端选件",
+        "value": "两指夹爪、三指或五指灵巧手",
+        "url": "https://www.unitree.com/G1-D/"
+      },
+      {
+        "label": "感知配置",
+        "value": "头部双目、胸部广角单目，旗舰版另有底盘视觉和 LiDAR",
+        "url": "https://www.unitree.com/G1-D/"
+      },
+      {
+        "label": "包含升降柱的工作高度",
+        "value": "官网说明 0–2 m，依机型与动作组合",
+        "url": "https://www.unitree.com/G1-D/"
+      }
+    ],
+    "variants": [
+      {
+        "name": "G1-A 标准版",
+        "detail": "固定底座，19 轴。双臂各 7 轴，腰 3 轴、头 2 轴。",
+        "url": "https://www.unitree.com/G1-D/"
+      },
+      {
+        "name": "G1-D 标准版",
+        "detail": "手动移动底盘，19 轴。双臂各 7 轴，腰 2 轴、头 2 轴、升降柱 1 轴。",
+        "url": "https://www.unitree.com/G1-D/"
+      },
+      {
+        "name": "G1-D 旗舰版",
+        "detail": "主动移动底盘，21 轴。相较标准版增加 2 个底盘自由度、底盘视觉和 LiDAR。",
+        "url": "https://www.unitree.com/G1-D/"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "仿真",
+        "title": "宇树原厂 G1-D URDF",
+        "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/g1_d_description",
+        "scope": "厂商 G1-D 的机器人描述及网格，用于运动学和仿真资产转换。"
+      },
+      {
+        "kind": "数据",
+        "title": "宇树全栈数据采集方案",
+        "url": "https://www.unitree.com/industry/DataCollection/",
+        "scope": "厂商遥操作、实机采集和训练流程。选择与 G1-D 及所配末端相符的方案。"
+      },
+      {
+        "kind": "文档",
+        "title": "宇树开发者文档中心",
+        "url": "https://support.unitree.com/home/en/developer/",
+        "scope": "原厂入口。G1-D 的接口层级与软件交付情况需按型号及配置确认。"
+      }
+    ],
+    "notes": [
+      "目前未核实到公开且单独对应 G1-D 的完整低层 SDK 示例。双足 G1 的公开 SDK 示例不能直接套用。",
+      "整机自由度的口径含有头、腰、升降柱与适用的底盘，不含手部。需要分别建模底盘运动、升降位置与双臂控制。"
+    ],
+    "tags": [
+      "G1-D",
+      "G1-A",
+      "Unitree 双臂",
+      "移动操作",
+      "双臂遥操作"
+    ]
+  }
+]

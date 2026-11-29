@@ -1,0 +1,1114 @@
+[
+  {
+    "id": "so-101",
+    "name": "SO-101",
+    "maker": "The Robot Studio × Hugging Face",
+    "category": "arm",
+    "summary": "可自行 3D 打印并使用 LeRobot 的桌面机械臂。示教时由主臂记录动作，从臂执行，可配合相机采集抓取和摆放数据。",
+    "release": {
+      "date": "2025",
+      "meaning": "SO-101 项目开放。开发团队于 2025 年 5 月 12 日将 SO-101 的 MuJoCo 与 URDF 模型加入公开仓库。",
+      "url": "https://github.com/TheRobotStudio/SO-ARM100/commit/53f2b751a103814e6c11d4168d8782c3060e6cb3"
+    },
+    "official": [
+      {
+        "title": "LeRobot 官方硬件指南",
+        "url": "https://huggingface.co/docs/lerobot/so101"
+      },
+      {
+        "title": "The Robot Studio 硬件仓库",
+        "url": "https://github.com/TheRobotStudio/SO-ARM100"
+      }
+    ],
+    "specs": [
+      {
+        "label": "手臂自由度",
+        "value": "5 个转动关节，另加 1 个夹爪执行器",
+        "url": "https://huggingface.co/docs/lerobot/so101"
+      },
+      {
+        "label": "从臂舵机",
+        "value": "6 × Feetech STS3215，减速比 1:345",
+        "url": "https://huggingface.co/docs/lerobot/so101"
+      },
+      {
+        "label": "主臂舵机",
+        "value": "减速比 1:191、1:345、1:147，按轴分配",
+        "url": "https://huggingface.co/docs/lerobot/so101"
+      },
+      {
+        "label": "从臂可选舵机电压",
+        "value": "7.4 V 或 12 V",
+        "url": "https://github.com/TheRobotStudio/SO-ARM100"
+      },
+      {
+        "label": "通讯",
+        "value": "USB 转 Feetech 串行舵机总线",
+        "url": "https://huggingface.co/docs/lerobot/so101"
+      },
+      {
+        "label": "结构",
+        "value": "3D 打印机身，公开 BOM、STL 和装配指南",
+        "url": "https://github.com/TheRobotStudio/SO-ARM100"
+      }
+    ],
+    "variants": [
+      {
+        "name": "SO-100",
+        "detail": "同系列早期版本，拥有独立的装配指南和模型。",
+        "url": "https://huggingface.co/docs/lerobot/so100"
+      },
+      {
+        "name": "SO-101 Leader",
+        "detail": "手动示教主臂，采用多种减速比的 7.4 V 舵机。",
+        "url": "https://huggingface.co/docs/lerobot/so101"
+      },
+      {
+        "name": "SO-101 Follower",
+        "detail": "执行夹取动作的从臂，官方 BOM 提供 7.4 V 与 12 V 选项。",
+        "url": "https://github.com/TheRobotStudio/SO-ARM100"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "SDK",
+        "title": "LeRobot Python API",
+        "url": "https://github.com/huggingface/lerobot",
+        "scope": "官方 Python 包，包含主从臂、Feetech、采集、策略训练和回放。"
+      },
+      {
+        "kind": "文档",
+        "title": "装配、校准与遥操作",
+        "url": "https://huggingface.co/docs/lerobot/so101",
+        "scope": "官方指南，包含总线端口、舵机 ID、零位和关节校准。"
+      },
+      {
+        "kind": "硬件",
+        "title": "BOM、STL 与可选夹爪",
+        "url": "https://github.com/TheRobotStudio/SO-ARM100",
+        "scope": "项目原始仓库，包含装配与可选部件。"
+      },
+      {
+        "kind": "仿真",
+        "title": "SO-101 MJCF 与 URDF",
+        "url": "https://github.com/TheRobotStudio/SO-ARM100/tree/main/Simulation/SO101",
+        "scope": "项目维护者提供的 MuJoCo 与 URDF 文件。"
+      },
+      {
+        "kind": "仿真",
+        "title": "LeRobot URDF 与网格",
+        "url": "https://huggingface.co/datasets/lerobot/robot-urdfs",
+        "scope": "LeRobot 提供主臂、从臂以及新校准版本的 URDF 与 STL。"
+      },
+      {
+        "kind": "仿真",
+        "title": "MuJoCo Menagerie · SO-101",
+        "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/robotstudio_so101",
+        "scope": "Google DeepMind 汇编的 SO-101 模型与示例场景。"
+      },
+      {
+        "kind": "论文",
+        "title": "SmolVLA 与 SO-101",
+        "url": "https://huggingface.co/docs/lerobot/smolvla",
+        "scope": "LeRobot 提供真机策略训练和推理用例。"
+      }
+    ],
+    "notes": [
+      "官方构建文档未统一标定最大负载、整臂质量和重复定位精度，实际数值受舵机版本、打印件和供电影响。",
+      "使用公开数据或仿真模型时，核对关节命名、零位与动作量纲。LeRobot 的六维关节向量包含夹爪。"
+    ],
+    "tags": [
+      "LeRobot",
+      "Feetech",
+      "3D 打印",
+      "遥操作",
+      "模仿学习"
+    ]
+  },
+  {
+    "id": "piper",
+    "name": "PiPER",
+    "maker": "AgileX Robotics 松灵机器人",
+    "category": "arm",
+    "summary": "六轴轻量桌面机械臂，可接平行夹爪、腕部相机或移动底盘。松灵也用它构建 Cobot Magic 双臂采集系统。",
+    "release": {
+      "date": "2024",
+      "meaning": "松灵官方发展历程将标准 PiPER 列入 2024 年产品。",
+      "url": "https://global.agilex.ai/pages/about-agilex-robotics"
+    },
+    "official": [
+      {
+        "title": "PiPER 官方规格",
+        "url": "https://global.agilex.ai/products/piper-6-dof-robotic-arm"
+      },
+      {
+        "title": "松灵官方开发资源索引",
+        "url": "https://github.com/agilexrobotics/agilexrobotics"
+      },
+      {
+        "title": "PiPER-X 官方规格",
+        "url": "https://global.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist"
+      }
+    ],
+    "specs": [
+      {
+        "label": "手臂自由度",
+        "value": "6 个转动关节",
+        "url": "https://global.agilex.ai/products/piper-6-dof-robotic-arm"
+      },
+      {
+        "label": "末端额定负载",
+        "value": "1.5 kg",
+        "url": "https://global.agilex.ai/products/piper-6-dof-robotic-arm"
+      },
+      {
+        "label": "最大工作半径",
+        "value": "626 mm",
+        "url": "https://global.agilex.ai/products/piper-6-dof-robotic-arm"
+      },
+      {
+        "label": "本体质量",
+        "value": "4.2 kg",
+        "url": "https://global.agilex.ai/products/piper-6-dof-robotic-arm"
+      },
+      {
+        "label": "重复定位精度",
+        "value": "±0.1 mm",
+        "url": "https://global.agilex.ai/products/piper-6-dof-robotic-arm"
+      },
+      {
+        "label": "底座安装面尺寸",
+        "value": "70 × 70 mm",
+        "url": "https://global.agilex.ai/products/piper-6-dof-robotic-arm"
+      },
+      {
+        "label": "外部控制",
+        "value": "CAN，总线配置示例为 1 Mbit/s",
+        "url": "https://github.com/agilexrobotics/piper_ros"
+      }
+    ],
+    "variants": [
+      {
+        "name": "PiPER",
+        "detail": "标准腕部，626 mm 工作半径，4.2 kg 本体。",
+        "url": "https://global.agilex.ai/products/piper-6-dof-robotic-arm"
+      },
+      {
+        "name": "PiPER-X",
+        "detail": "球形腕布局。额定负载同为 1.5 kg，工作半径增至 669 mm，本体为 4.5 kg。",
+        "url": "https://global.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist"
+      },
+      {
+        "name": "PiPER L",
+        "detail": "厂商开发资料单独列出 piper_l 机器人描述和 SDK 支持。公开资料中还未核实完整技术规格。",
+        "url": "https://github.com/agilexrobotics/agx_arm_urdf/tree/main/piper_l"
+      },
+      {
+        "name": "PiPER H",
+        "detail": "厂商开发资料单独列出 piper_h 机器人描述和 SDK 支持。公开资料中还未核实完整技术规格。",
+        "url": "https://github.com/agilexrobotics/agx_arm_urdf/tree/main/piper_h"
+      },
+      {
+        "name": "OPEN PiPER",
+        "detail": "同品牌衍生的双臂协同平台，提供双臂遥操作与算法实验配置。",
+        "url": "https://global.agilex.ai/products/open-piper-bimanual-manipulation"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "SDK",
+        "title": "pyAgxArm · Python",
+        "url": "https://github.com/agilexrobotics/pyAgxArm",
+        "scope": "松灵统一的 Python 机械臂开发包，官方支持表列出 PiPER、PiPER-X、PiPER L 和 PiPER H。"
+      },
+      {
+        "kind": "SDK",
+        "title": "piper_sdk · Python",
+        "url": "https://github.com/agilexrobotics/piper_sdk",
+        "scope": "松灵官方 SocketCAN 控制 API 和版本示例，包含主从配置和数据读取。"
+      },
+      {
+        "kind": "驱动",
+        "title": "agx_arm_ros · ROS 2",
+        "url": "https://github.com/agilexrobotics/agx_arm_ros/tree/ros2",
+        "scope": "松灵官方 ROS 2 驱动及 MoveIt 集成。按软件支持矩阵选臂型。"
+      },
+      {
+        "kind": "驱动",
+        "title": "piper_ros · ROS Noetic",
+        "url": "https://github.com/agilexrobotics/piper_ros",
+        "scope": "松灵官方 ROS 1 工作区，包含关节模型、MoveIt 和仿真包。"
+      },
+      {
+        "kind": "仿真",
+        "title": "PiPER Gazebo",
+        "url": "https://github.com/agilexrobotics/piper_ros/tree/noetic/src/piper_sim",
+        "scope": "厂商工作区中的 ROS 1 仿真配置。"
+      },
+      {
+        "kind": "仿真",
+        "title": "MuJoCo Menagerie · PiPER",
+        "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/agilex_piper",
+        "scope": "标准 PiPER 的 MJCF，包含执行器和示例场景。"
+      },
+      {
+        "kind": "仿真",
+        "title": "agx_arm_urdf · 版本化模型",
+        "url": "https://github.com/agilexrobotics/agx_arm_urdf",
+        "scope": "厂商提供的 URDF、Xacro 和网格，按标准、X、L、H 分目录。"
+      },
+      {
+        "kind": "仿真",
+        "title": "agx_arm_sim · USD 与 ROS 2",
+        "url": "https://github.com/agilexrobotics/agx_arm_sim",
+        "scope": "厂商的 ROS 2 仿真工具、MoveIt 包和 USD。按具体臂型查看对应目录。"
+      },
+      {
+        "kind": "文档",
+        "title": "松灵官方开发资源索引",
+        "url": "https://github.com/agilexrobotics/agilexrobotics",
+        "scope": "厂商汇总的说明书、固件和技术案例，含中文手册入口。"
+      }
+    ],
+    "notes": [
+      "旧版 ROS 1 仓库按固件 S-V1.6-3 区分 URDF。采集或训练前应核对固件、夹爪、关节零位和机器人描述文件。",
+      "标准 PiPER 的 MJCF 对应标准腕部。PiPER-X 的球形腕需使用匹配的厂商描述文件。"
+    ],
+    "tags": [
+      "CAN",
+      "ROS 2",
+      "MoveIt",
+      "MuJoCo",
+      "VLA"
+    ]
+  },
+  {
+    "id": "franka-fr3",
+    "name": "Franka Research 3",
+    "maker": "Franka Robotics",
+    "category": "arm",
+    "summary": "用于研究的七轴力敏机械臂。每个关节都有力矩传感器，可用 1 kHz Franka Control Interface 研究力控、阻抗控制和七轴冗余。",
+    "release": {
+      "date": "2022-08",
+      "meaning": "已查到 2022 年 8 月的官方 FR3 规格书，确切首发日未公开核实。",
+      "url": "https://download.franka.de/Franka-Research-3_Datasheet_v1.1_August2022.pdf"
+    },
+    "official": [
+      {
+        "title": "Franka Research 3 官方产品页",
+        "url": "https://franka.de/franka-research-3-arm"
+      },
+      {
+        "title": "官方硬件和软件文档",
+        "url": "https://franka.de/documents"
+      }
+    ],
+    "specs": [
+      {
+        "label": "手臂自由度",
+        "value": "7 个转动关节",
+        "url": "https://franka.de/hubfs/Datasheet%20Franka%20Research%203_R02212_2.6_EN_July%202026.pdf"
+      },
+      {
+        "label": "额定负载",
+        "value": "3 kg",
+        "url": "https://franka.de/hubfs/Datasheet%20Franka%20Research%203_R02212_2.6_EN_July%202026.pdf"
+      },
+      {
+        "label": "最大臂展",
+        "value": "855 mm",
+        "url": "https://franka.de/hubfs/Datasheet%20Franka%20Research%203_R02212_2.6_EN_July%202026.pdf"
+      },
+      {
+        "label": "本体质量",
+        "value": "约 18.3 kg（Arm v2.1 / v2.2）",
+        "url": "https://franka.de/hubfs/Datasheet%20Franka%20Research%203_R02212_2.6_EN_July%202026.pdf"
+      },
+      {
+        "label": "关节力矩传感",
+        "value": "7 轴均有输出侧力矩传感器",
+        "url": "https://franka.de/hubfs/Datasheet%20Franka%20Research%203_R02212_2.6_EN_July%202026.pdf"
+      },
+      {
+        "label": "重复定位精度",
+        "value": "优于 ±0.1 mm（ISO 9283 测试条件）",
+        "url": "https://franka.de/hubfs/Datasheet%20Franka%20Research%203_R02212_2.6_EN_July%202026.pdf"
+      },
+      {
+        "label": "FCI 实时接口",
+        "value": "1 kHz，C++，以太网",
+        "url": "https://frankarobotics.github.io/docs/overview.html"
+      },
+      {
+        "label": "末端安装接口",
+        "value": "DIN ISO 9409-1-A50",
+        "url": "https://franka.de/hubfs/Datasheet%20Franka%20Research%203_R02212_2.6_EN_July%202026.pdf"
+      }
+    ],
+    "variants": [
+      {
+        "name": "FR3 Arm v1",
+        "detail": "早期 FR3 硬件，使用对应的关节限制和仿真模型。",
+        "url": "https://franka.de/models-and-simulation"
+      },
+      {
+        "name": "FR3 Arm v2",
+        "detail": "升级手臂标识与现场使用体验。官方提供对应的 URDF、MuJoCo 和 Isaac Sim 资产。",
+        "url": "https://franka.de/franka-research-3-arm"
+      },
+      {
+        "name": "Franka Emika Robot / Panda",
+        "detail": "早期七轴科研臂，具有自己的 FCI 限位、手臂模型和软件支持范围。DROID 实机采用 Panda。",
+        "url": "https://frankarobotics.github.io/docs/robot_specifications.html"
+      },
+      {
+        "name": "FR3 Duo / Mobile FR3 Duo",
+        "detail": "由两条 FR3 Arm v2 构成的双臂和移动双臂配置。",
+        "url": "https://franka.de/models-and-simulation"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "SDK",
+        "title": "libfranka · C++",
+        "url": "https://github.com/frankarobotics/libfranka",
+        "scope": "Franka 官方 FCI 库，可读取状态并提供实时位置、速度或力矩接口。"
+      },
+      {
+        "kind": "驱动",
+        "title": "franka_ros2",
+        "url": "https://github.com/frankarobotics/franka_ros2",
+        "scope": "厂商 ROS 2 集成，包含 ros2_control、控制器和 MoveIt 配置。"
+      },
+      {
+        "kind": "仿真",
+        "title": "官方模型资产总览",
+        "url": "https://franka.de/models-and-simulation",
+        "scope": "按 FR3 Arm v1/v2、Duo 与移动版索引 CAD、URDF、Gazebo、MuJoCo 和 USD。"
+      },
+      {
+        "kind": "仿真",
+        "title": "MuJoCo Menagerie · FR3 Arm v1",
+        "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/franka_fr3",
+        "scope": "对应较早 FR3 模型。"
+      },
+      {
+        "kind": "仿真",
+        "title": "MuJoCo Menagerie · FR3 Arm v2",
+        "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/franka_fr3_v2",
+        "scope": "对应 FR3 Arm v2 的 MJCF。"
+      },
+      {
+        "kind": "仿真",
+        "title": "MuJoCo Menagerie · Panda",
+        "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/franka_emika_panda",
+        "scope": "FR3 前代平台 FER/Panda 的独立仿真资产，含夹爪场景。"
+      },
+      {
+        "kind": "文档",
+        "title": "FR3 硬件与软件兼容矩阵",
+        "url": "https://franka.de/fr3-compatibility-matrix",
+        "scope": "按 Arm、Control、System Image 交叉核对 libfranka 与开发环境。"
+      },
+      {
+        "kind": "数据",
+        "title": "DROID · Panda 数据",
+        "url": "https://droid-dataset.github.io/",
+        "scope": "关联的前代 Franka Panda 实机采集项目，包含相机标定和数据处理说明。"
+      }
+    ],
+    "notes": [
+      "文献中常提到的 Franka Panda 与 FR3 属于不同代次。复现 DROID 或 OpenVLA 的 Panda 实验时，应核对末端、相机与关节控制约定。",
+      "本条硬件数值来自 Arm v2.1 / v2.2 规格，使用原版 FR3 时按厂商表核对限制。"
+    ],
+    "tags": [
+      "力控",
+      "1 kHz",
+      "ROS 2",
+      "MoveIt",
+      "MuJoCo",
+      "冗余逆运动学"
+    ]
+  },
+  {
+    "id": "franka-panda",
+    "name": "Franka Panda",
+    "maker": "Franka Emika（现 Franka Robotics）",
+    "category": "arm",
+    "summary": "早期七轴力敏科研臂，厂商后称 Franka Emika Robot（FER）。DROID 和 OpenVLA 使用 Panda 做实机采集和评估。",
+    "release": {
+      "date": "2017-08",
+      "meaning": "Panda 于 2017 年汉诺威工业博览会公开展示，并于同年 8 月开始向科研和工业用户交付。",
+      "url": "https://www.deutscher-zukunftspreis.de/en/team-2-2017"
+    },
+    "official": [
+      {
+        "title": "FER 官方产品手册",
+        "url": "https://download.franka.de/documents/100010_Product%20Manual%20Franka%20Emika%20Robot_10.21_EN.pdf"
+      },
+      {
+        "title": "Franka 官方开发文档",
+        "url": "https://frankarobotics.github.io/docs/"
+      },
+      {
+        "title": "生命周期通知",
+        "url": "https://download.franka.de/End-of-Life-Franka-Emika-Robot_EN.pdf"
+      }
+    ],
+    "specs": [
+      {
+        "label": "手臂自由度",
+        "value": "7 个转动关节",
+        "url": "https://download.franka.de/documents/100010_Product%20Manual%20Franka%20Emika%20Robot_10.21_EN.pdf"
+      },
+      {
+        "label": "额定负载",
+        "value": "3 kg",
+        "url": "https://download.franka.de/documents/100010_Product%20Manual%20Franka%20Emika%20Robot_10.21_EN.pdf"
+      },
+      {
+        "label": "最大臂展",
+        "value": "855 mm",
+        "url": "https://download.franka.de/documents/100010_Product%20Manual%20Franka%20Emika%20Robot_10.21_EN.pdf"
+      },
+      {
+        "label": "本体质量",
+        "value": "约 18 kg，另有约 7 kg 控制箱",
+        "url": "https://download.franka.de/documents/100010_Product%20Manual%20Franka%20Emika%20Robot_10.21_EN.pdf"
+      },
+      {
+        "label": "关节力矩传感",
+        "value": "7 轴均有输出侧力矩传感器",
+        "url": "https://download.franka.de/documents/100010_Product%20Manual%20Franka%20Emika%20Robot_10.21_EN.pdf"
+      },
+      {
+        "label": "位姿重复性",
+        "value": "优于 ±0.1 mm（ISO 9283 测试条件）",
+        "url": "https://download.franka.de/documents/100010_Product%20Manual%20Franka%20Emika%20Robot_10.21_EN.pdf"
+      },
+      {
+        "label": "FCI 实时接口",
+        "value": "1 kHz，以太网",
+        "url": "https://frankarobotics.github.io/docs/overview.html"
+      },
+      {
+        "label": "末端安装接口",
+        "value": "DIN ISO 9409-1-A50",
+        "url": "https://download.franka.de/documents/100010_Product%20Manual%20Franka%20Emika%20Robot_10.21_EN.pdf"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Panda / FER",
+        "detail": "厂商生命周期公告将 Panda、FE Power Tool 和 FER 列作同一前代产品的名称。",
+        "url": "https://download.franka.de/End-of-Life-Franka-Emika-Robot_EN.pdf"
+      },
+      {
+        "name": "Franka Hand",
+        "detail": "可选两指并联夹爪，官方文档与模型均区分有手和无手版本。",
+        "url": "https://frankarobotics.github.io/docs/doc/franka_ros/franka_description/doc/index.html"
+      },
+      {
+        "name": "Franka Research 3",
+        "detail": "后继研发型号，采用独立的硬件版本与控制器兼容矩阵。",
+        "url": "https://franka.de/franka-research-3-arm"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "SDK",
+        "title": "libfranka · C++",
+        "url": "https://github.com/frankarobotics/libfranka",
+        "scope": "Franka 官方 FCI 库。已有 Panda 需要根据控制器系统版本安装对应发行版本。"
+      },
+      {
+        "kind": "驱动",
+        "title": "franka_ros · ROS 1",
+        "url": "https://github.com/frankarobotics/franka_ros",
+        "scope": "厂商维护的历史 ROS 集成体系。代码包含控制器、MoveIt 配置和机器人描述。"
+      },
+      {
+        "kind": "仿真",
+        "title": "Panda ROS 描述",
+        "url": "https://frankarobotics.github.io/docs/doc/franka_ros/franka_description/doc/index.html",
+        "scope": "官方描述包含 URDF / Xacro、机械臂和 Panda Hand。"
+      },
+      {
+        "kind": "仿真",
+        "title": "franka_gazebo",
+        "url": "https://frankarobotics.github.io/docs/doc/franka_ros/franka_gazebo/doc/index.html",
+        "scope": "官方 Gazebo 用法，适合匹配旧版 ROS 1 工程。"
+      },
+      {
+        "kind": "仿真",
+        "title": "MuJoCo Menagerie · Panda",
+        "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/franka_emika_panda",
+        "scope": "Panda MJCF，包含有手和无手模型，以及 MJX 文件。"
+      },
+      {
+        "kind": "文档",
+        "title": "FCI 软件兼容表",
+        "url": "https://frankarobotics.github.io/docs/compatibility.html",
+        "scope": "按控制器系统版本查旧版 libfranka 与 ROS 兼容范围。"
+      },
+      {
+        "kind": "文档",
+        "title": "关节限位与控制条件",
+        "url": "https://frankarobotics.github.io/docs/robot_specifications.html",
+        "scope": "官方 FCI 文档分列 Panda（FER）与 FR3 的限制。"
+      },
+      {
+        "kind": "数据",
+        "title": "DROID",
+        "url": "https://droid-dataset.github.io/",
+        "scope": "真实机器人数据集，项目页给出 Panda、三台 ZED 相机与 Quest 遥操作的配置。"
+      },
+      {
+        "kind": "论文",
+        "title": "OpenVLA · Panda 微调",
+        "url": "https://openvla.github.io/",
+        "scope": "项目展示 Panda 的实机微调与评估。"
+      }
+    ],
+    "notes": [
+      "厂商宣布 FER 及相应旧系统进入生命周期终止阶段，旧版软件支持于 2023 年 12 月 31 日结束。复现旧项目应记录系统版本、libfranka 版本、夹爪和标定方式。",
+      "Panda 与 FR3 的标称负载和臂展相近，关节限位与软件支持范围仍需查各自文档。"
+    ],
+    "tags": [
+      "Panda",
+      "FER",
+      "DROID",
+      "OpenVLA",
+      "力控",
+      "MuJoCo"
+    ]
+  },
+  {
+    "id": "ur5e",
+    "name": "UR5e",
+    "maker": "Universal Robots",
+    "category": "arm",
+    "summary": "面向工作台与轻工业应用的六轴协作臂，带工具端力与力矩传感器。可用 RTDE 读取状态，也能通过厂商 ROS 2 驱动接入规划栈。",
+    "release": {
+      "date": "2018-06",
+      "meaning": "UR5e 随 e-Series 在 Automatica 2018 展出。官方宣布 2018 年 8 月 1 日开始发货。",
+      "url": "https://www.universal-robots.com/blog/e-series-launches-at-automatica-marks-a-decade-of-trailblazing-cobots-at-the-world-s-largest-automation-fair/"
+    },
+    "official": [
+      {
+        "title": "UR5e 官方旧版规格",
+        "url": "https://www.universal-robots.com/manuals/EN/HTML/SW5_26/Content/prod-usr-man/complianceUR5e/H_g5_sections/appendix_g5/tech_spec_sheet.htm"
+      },
+      {
+        "title": "UR7e-920 现行产品页",
+        "url": "https://www.universal-robots.com/products/ur7e-920/"
+      },
+      {
+        "title": "厂商命名和代次说明",
+        "url": "https://www.universal-robots.com/insights/faq/"
+      }
+    ],
+    "specs": [
+      {
+        "label": "手臂自由度",
+        "value": "6 个转动关节",
+        "url": "https://www.universal-robots.com/manuals/EN/HTML/SW5_26/Content/prod-usr-man/complianceUR5e/H_g5_sections/appendix_g5/tech_spec_sheet.htm"
+      },
+      {
+        "label": "最大额定负载",
+        "value": "5 kg（所引 UR5e 旧版手册）",
+        "url": "https://www.universal-robots.com/manuals/EN/HTML/SW5_26/Content/prod-usr-man/complianceUR5e/H_g5_sections/appendix_g5/tech_spec_sheet.htm"
+      },
+      {
+        "label": "工作半径",
+        "value": "850 mm（所引 UR5e 旧版手册）",
+        "url": "https://www.universal-robots.com/manuals/EN/HTML/SW5_26/Content/prod-usr-man/complianceUR5e/H_g5_sections/appendix_g5/tech_spec_sheet.htm"
+      },
+      {
+        "label": "本体质量",
+        "value": "20.6 kg，含线缆",
+        "url": "https://www.universal-robots.com/manuals/EN/HTML/SW5_26/Content/prod-usr-man/complianceUR5e/H_g5_sections/appendix_g5/tech_spec_sheet.htm"
+      },
+      {
+        "label": "重复定位精度",
+        "value": "±0.03 mm（ISO 9283）",
+        "url": "https://www.universal-robots.com/manuals/EN/HTML/SW5_26/Content/prod-usr-man/complianceUR5e/H_g5_sections/appendix_g5/tech_spec_sheet.htm"
+      },
+      {
+        "label": "工具端测力",
+        "value": "内置力／力矩传感器",
+        "url": "https://www.universal-robots.com/manuals/EN/HTML/SW5_26/Content/prod-usr-man/complianceUR5e/H_g5_sections/appendix_g5/tech_spec_sheet.htm"
+      },
+      {
+        "label": "RTDE 输出能力",
+        "value": "e-Series 最快 500 Hz，实际取决于控制器负载",
+        "url": "https://docs.universal-robots.com/tutorials/communication-protocol-tutorials/rtde-guide.html"
+      }
+    ],
+    "variants": [
+      {
+        "name": "UR5（CB3）",
+        "detail": "旧款 UR5，采用 CB 系列控制器。ROS 2 驱动按控制器代次区分启动参数。",
+        "url": "https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver"
+      },
+      {
+        "name": "UR5e",
+        "detail": "e-Series 初始命名。该条目的 5 kg 和 850 mm 来自旧版技术手册。",
+        "url": "https://www.universal-robots.com/manuals/EN/HTML/SW5_26/Content/prod-usr-man/complianceUR5e/H_g5_sections/appendix_g5/tech_spec_sheet.htm"
+      },
+      {
+        "name": "UR7e-920",
+        "detail": "2026 新命名。厂商 FAQ 表示手臂机械设计沿用，工作半径按新版测量口径标为 920 mm，负载标为 7.5 kg。当前商品页搭配 CB7 与 PolyScope X。",
+        "url": "https://www.universal-robots.com/insights/faq/"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "SDK",
+        "title": "UR Client Library · C++",
+        "url": "https://github.com/UniversalRobots/Universal_Robots_Client_Library",
+        "scope": "厂商 C++ 库，封装 RTDE 和其他控制器接口。"
+      },
+      {
+        "kind": "SDK",
+        "title": "UR RTDE Client · Python",
+        "url": "https://github.com/UniversalRobots/RTDE_Python_Client_Library",
+        "scope": "厂商 Python 参考客户端，用于配置输入与读出状态。"
+      },
+      {
+        "kind": "驱动",
+        "title": "Universal Robots ROS 2 Driver",
+        "url": "https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver",
+        "scope": "厂商 ROS 2 驱动，支持 e-Series 与部分 CB3 机型。按 PolyScope 版本配置 External Control。"
+      },
+      {
+        "kind": "仿真",
+        "title": "URSim 与 ROS 2",
+        "url": "https://docs.universal-robots.com/Universal_Robots_ROS2_Documentation/doc/ur_robot_driver/ur_robot_driver/doc/usage/simulation.html",
+        "scope": "厂商控制器仿真集成说明。"
+      },
+      {
+        "kind": "仿真",
+        "title": "UR 机械臂 URDF",
+        "url": "https://github.com/UniversalRobots/Universal_Robots_ROS2_Description",
+        "scope": "官方 ROS 2 机械臂描述包，按 ur5e 配置加载。"
+      },
+      {
+        "kind": "仿真",
+        "title": "MuJoCo Menagerie · UR5e",
+        "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/universal_robots_ur5e",
+        "scope": "UR5e 的物理仿真资产和示例场景。"
+      },
+      {
+        "kind": "文档",
+        "title": "RTDE 协议指南",
+        "url": "https://docs.universal-robots.com/tutorials/communication-protocol-tutorials/rtde-guide.html",
+        "scope": "厂商文档，包含输入输出字段、版本与消息频率。"
+      },
+      {
+        "kind": "论文",
+        "title": "π₀ 实机平台",
+        "url": "https://arxiv.org/html/2410.24164v1",
+        "scope": "Physical Intelligence 的论文图 5 与第五节 C 部分分别列出单臂 UR5e 和双臂 UR5e。"
+      }
+    ],
+    "notes": [
+      "旧手册与新款产品页使用不同版本的额定值和测量口径。安装、负载和控制以对应序列号、控制器和固件的手册为准。",
+      "ROS 2 实机连接可使用厂商校准工具导出本机运动学参数，用于减小模型与实机末端位姿误差。"
+    ],
+    "tags": [
+      "ROS 2",
+      "RTDE",
+      "URSim",
+      "MuJoCo",
+      "协作臂"
+    ]
+  },
+  {
+    "id": "xarm-7",
+    "name": "UFACTORY xArm 7",
+    "maker": "UFACTORY",
+    "category": "arm",
+    "summary": "碳纤维七轴协作臂，可用 Python 或 C++ 进行程序控制，也支持 ROS 2、MoveIt 和 Gazebo。",
+    "release": {
+      "date": "2018",
+      "meaning": "xArm 系列首次推出。官方现行系列页未单独标注 xArm 7 的首发日。",
+      "url": "https://www.ufactory.cc/products/ufactory-xarm-series"
+    },
+    "official": [
+      {
+        "title": "UFACTORY xArm 系列官方规格",
+        "url": "https://www.ufactory.cc/products/ufactory-xarm-series"
+      },
+      {
+        "title": "官方 xArm 7 单品页",
+        "url": "https://www.shop.ufactory.cc/products/xarm-7"
+      }
+    ],
+    "specs": [
+      {
+        "label": "手臂自由度",
+        "value": "7 个转动关节",
+        "url": "https://www.ufactory.cc/products/ufactory-xarm-series"
+      },
+      {
+        "label": "额定负载",
+        "value": "3.5 kg",
+        "url": "https://www.ufactory.cc/products/ufactory-xarm-series"
+      },
+      {
+        "label": "工作半径",
+        "value": "700 mm",
+        "url": "https://www.ufactory.cc/products/ufactory-xarm-series"
+      },
+      {
+        "label": "本体质量",
+        "value": "14.3 kg",
+        "url": "https://www.ufactory.cc/products/ufactory-xarm-series"
+      },
+      {
+        "label": "重复定位精度",
+        "value": "±0.1 mm",
+        "url": "https://www.ufactory.cc/products/ufactory-xarm-series"
+      },
+      {
+        "label": "最大 TCP 速度",
+        "value": "1 m/s",
+        "url": "https://www.ufactory.cc/products/ufactory-xarm-series"
+      },
+      {
+        "label": "安装底面",
+        "value": "直径 126 mm",
+        "url": "https://www.ufactory.cc/products/ufactory-xarm-series"
+      }
+    ],
+    "variants": [
+      {
+        "name": "xArm 5",
+        "detail": "5 轴，3 kg 负载，700 mm 工作半径。",
+        "url": "https://www.ufactory.cc/products/ufactory-xarm-series"
+      },
+      {
+        "name": "xArm 6",
+        "detail": "6 轴，5 kg 负载，700 mm 工作半径。",
+        "url": "https://www.ufactory.cc/products/ufactory-xarm-series"
+      },
+      {
+        "name": "xArm 7",
+        "detail": "7 轴，3.5 kg 负载，700 mm 工作半径。提供适合固定工位的 AC 控制箱与用于移动部署的 DC 选项。",
+        "url": "https://www.ufactory.cc/products/ufactory-xarm-series"
+      },
+      {
+        "name": "xArm 7 Mirror",
+        "detail": "ROS 描述包提供镜像版模型和双臂配置，安装时应使用匹配的模型。",
+        "url": "https://github.com/xArm-Developer/xarm_ros2/blob/humble/ReadMe.md"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "SDK",
+        "title": "xArm-Python-SDK",
+        "url": "https://github.com/xArm-Developer/xArm-Python-SDK",
+        "scope": "UFACTORY 官方 Python API，涵盖 xArm 5/6/7、850 和 Lite 6。"
+      },
+      {
+        "kind": "SDK",
+        "title": "xArm-CPLUS-SDK",
+        "url": "https://github.com/xArm-Developer/xArm-CPLUS-SDK",
+        "scope": "UFACTORY 官方 C++ SDK 与示例。"
+      },
+      {
+        "kind": "驱动",
+        "title": "xarm_ros2",
+        "url": "https://github.com/xArm-Developer/xarm_ros2/blob/humble/ReadMe.md",
+        "scope": "官方 ROS 2 Humble 工作区，含 ros2_control、MoveIt、描述包和仿真启动。"
+      },
+      {
+        "kind": "仿真",
+        "title": "xArm 7 Gazebo",
+        "url": "https://github.com/xArm-Developer/xarm_ros2/tree/humble/xarm_gazebo",
+        "scope": "厂商 ROS 2 仿真包，工作区含单臂、双臂和外设配置。"
+      },
+      {
+        "kind": "仿真",
+        "title": "MuJoCo Menagerie · xArm 7",
+        "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/ufactory_xarm7",
+        "scope": "xArm 7 的 MJCF，含有夹爪和无夹爪模型。"
+      },
+      {
+        "kind": "文档",
+        "title": "UFACTORY 下载中心",
+        "url": "https://www.ufactory.cc/downloads",
+        "scope": "厂商手册、软件与硬件图纸入口。"
+      }
+    ],
+    "notes": [
+      "参数 robot_sn 会影响官方 ROS 2 描述所加载的惯量。做动力学或 sim-to-real 时应按实际序列号及末端附件核对。",
+      "并排安装双臂时，需单独核对左右臂的型号、夹具和碰撞模型。"
+    ],
+    "tags": [
+      "7 轴",
+      "ROS 2",
+      "MoveIt",
+      "Gazebo",
+      "MuJoCo"
+    ]
+  },
+  {
+    "id": "widowx-250s",
+    "name": "WidowX 250S",
+    "maker": "Trossen Robotics / Interbotix",
+    "category": "arm",
+    "summary": "使用 DYNAMIXEL 舵机的桌面六轴机械臂。BridgeData V2 的 WidowX 平台和 OpenVLA 实验为复现提供了任务和数据参考。",
+    "release": {
+      "date": "2020-10-22",
+      "meaning": "官方软件库在这一天提交含 wx250s 模型的 V2 代码。实机首发日尚未核实。",
+      "url": "https://github.com/Interbotix/interbotix_ros_manipulators/commit/5640f829cca04bee644af58eae9e5e2fe3f1872c"
+    },
+    "official": [
+      {
+        "title": "WidowX 250S 官方技术规格",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/wx250s.html"
+      },
+      {
+        "title": "Interbotix X-Series 文档",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/"
+      }
+    ],
+    "specs": [
+      {
+        "label": "手臂自由度",
+        "value": "6 个转动关节，夹爪另计",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/wx250s.html"
+      },
+      {
+        "label": "最大臂展",
+        "value": "650 mm",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/wx250s.html"
+      },
+      {
+        "label": "工作负载",
+        "value": "250 g，厂商建议负载下伸出距离不超过最大臂展的 50%",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/wx250s.html"
+      },
+      {
+        "label": "重复定位精度",
+        "value": "1 mm",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/wx250s.html"
+      },
+      {
+        "label": "定位准确度",
+        "value": "5–8 mm",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/wx250s.html"
+      },
+      {
+        "label": "默认夹爪开口",
+        "value": "30–74 mm",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/wx250s.html"
+      },
+      {
+        "label": "执行器",
+        "value": "9 个 DYNAMIXEL 舵机，XM430-W350 / XL430-W250",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/wx250s.html"
+      }
+    ],
+    "variants": [
+      {
+        "name": "WidowX 250（wx250）",
+        "detail": "五轴版，工作半径同为 650 mm。",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/wx250.html"
+      },
+      {
+        "name": "WidowX 250S（wx250s）",
+        "detail": "六轴版，增加腕部旋转。",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/wx250s.html"
+      },
+      {
+        "name": "ALOHA WidowX 250S",
+        "detail": "为 ALOHA 提供的示教臂配置，整机参数应查 ALOHA 规格。",
+        "url": "https://docs.trossenrobotics.com/aloha_docs/2.0/specifications.html"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "SDK",
+        "title": "Interbotix Python-ROS API",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/python_ros_interface.html",
+        "scope": "厂商 Python 封装，支持关节和末端姿态指令。"
+      },
+      {
+        "kind": "驱动",
+        "title": "Interbotix ROS Manipulators",
+        "url": "https://github.com/Interbotix/interbotix_ros_manipulators",
+        "scope": "厂商 X-Series 驱动、描述文件和控制包。"
+      },
+      {
+        "kind": "仿真",
+        "title": "WidowX 250S URDF / Xacro",
+        "url": "https://github.com/Interbotix/interbotix_ros_manipulators/blob/main/interbotix_ros_xsarms/interbotix_xsarm_descriptions/urdf/wx250s.urdf.xacro",
+        "scope": "官方六轴机器人描述，型号标记为 wx250s。"
+      },
+      {
+        "kind": "仿真",
+        "title": "Interbotix Gazebo Classic",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/ros2_packages/simulation_configuration.html",
+        "scope": "官方 ROS 2 仿真说明。用 wx250s 配置六轴模型。"
+      },
+      {
+        "kind": "仿真",
+        "title": "MuJoCo Menagerie · WidowX 250S",
+        "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/trossen_wx250s",
+        "scope": "Google DeepMind 汇编的 MJCF，基于官方六轴 URDF。"
+      },
+      {
+        "kind": "硬件",
+        "title": "关节限位、PoE、STEP / STL",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/wx250s.html",
+        "scope": "官方技术页，含默认限位、指数积运动学和可下载 CAD。"
+      },
+      {
+        "kind": "数据",
+        "title": "BridgeData V2",
+        "url": "https://rail-berkeley.github.io/bridgedata/",
+        "scope": "UC Berkeley 项目数据与训练代码，实机采集使用 WidowX 250 六轴版。"
+      },
+      {
+        "kind": "论文",
+        "title": "OpenVLA · WidowX 实验",
+        "url": "https://openvla.github.io/",
+        "scope": "项目页记录了 BridgeData V2 的 WidowX 零样本实机实验。"
+      }
+    ],
+    "notes": [
+      "250 g 是厂商建议在部分伸展范围内使用的工作负载。抓取前应综合考虑手臂伸出距离、夹爪和载荷重心。",
+      "复现 BridgeData 或 OpenVLA 时，S 型号、末端、相机外参和动作编码都需要和目标实验一致。"
+    ],
+    "tags": [
+      "DYNAMIXEL",
+      "ROS 2",
+      "BridgeData V2",
+      "OpenVLA",
+      "MuJoCo"
+    ]
+  },
+  {
+    "id": "kinova-gen3",
+    "name": "Kinova Gen3",
+    "maker": "Kinova Robotics",
+    "category": "arm",
+    "summary": "轻量科研机械臂，提供六轴与七轴版本、Kortex API 和可选视觉模块。本条主要列七轴版本规格。",
+    "release": {
+      "date": "2018-09",
+      "meaning": "厂商 2018 年版资料已公开介绍 Gen3 研究平台，未核实确切首发日。",
+      "url": "https://www.kinovarobotics.com/uploads/Kinova-Gen3-brochure-RA-LS-L53k-INT-EN-201809-1.0-1.pdf"
+    },
+    "official": [
+      {
+        "title": "Gen3 官方产品页",
+        "url": "https://www.kinovarobotics.com/product/gen3-robots"
+      },
+      {
+        "title": "官方 Gen3 用户手册",
+        "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf"
+      }
+    ],
+    "specs": [
+      {
+        "label": "手臂自由度",
+        "value": "7 个转动关节（另有 6 轴版）",
+        "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf"
+      },
+      {
+        "label": "最大臂展",
+        "value": "902 mm（7 轴）",
+        "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf"
+      },
+      {
+        "label": "连续负载",
+        "value": "伸展全范围 2 kg，中等伸展 4 kg，均未装夹爪",
+        "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf"
+      },
+      {
+        "label": "本体质量",
+        "value": "8.2 kg（7 轴，含视觉模块，未装夹爪）",
+        "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf"
+      },
+      {
+        "label": "低层实时控制",
+        "value": "1 kHz，经有线以太网",
+        "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf"
+      },
+      {
+        "label": "末端选件",
+        "value": "可选视觉模块及 Robotiq 自适应夹爪",
+        "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Gen3 7 DoF",
+        "detail": "七轴球形腕构型，最大臂展 902 mm，未装夹爪时全范围连续负载 2 kg。",
+        "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf"
+      },
+      {
+        "name": "Gen3 6 DoF",
+        "detail": "六轴球形腕构型，最大臂展 891 mm，含视觉模块且未装夹爪时质量为 7.2 kg。",
+        "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf"
+      },
+      {
+        "name": "Gen3 Lite",
+        "detail": "独立轻量型号，6 轴、最大臂展 760 mm、额定负载 500 g，沿用 Kortex 软件家族。",
+        "url": "https://www.kinovarobotics.com/uploads/Kinova_Onepager_Gen3-Lite_2024_EN_2024-07-11-171759_yykn.pdf"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "SDK",
+        "title": "Kortex API · C++ / Python",
+        "url": "https://github.com/Kinovarobotics/Kinova-kortex2_Gen3_G3L",
+        "scope": "厂商 Gen3 / Gen3 Lite API 文档、示例与发行件说明。"
+      },
+      {
+        "kind": "驱动",
+        "title": "ros2_kortex",
+        "url": "https://github.com/Kinovarobotics/ros2_kortex",
+        "scope": "厂商 ROS 2 驱动与 MoveIt 集成，需核对 ROS 发行版和机器人固件。"
+      },
+      {
+        "kind": "仿真",
+        "title": "Gen3 ROS 2 描述模型",
+        "url": "https://github.com/Kinovarobotics/ros2_kortex/tree/main/kortex_description",
+        "scope": "官方 URDF/Xacro 描述包，含六轴和七轴配置。"
+      },
+      {
+        "kind": "仿真",
+        "title": "Gazebo Harmonic / Classic",
+        "url": "https://github.com/Kinovarobotics/ros2_kortex",
+        "scope": "厂商 README 说明 Jazzy 对应 Harmonic，Classic 只在独立旧分支和配置中保留。"
+      },
+      {
+        "kind": "仿真",
+        "title": "MuJoCo Menagerie · Gen3",
+        "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/kinova_gen3",
+        "scope": "Kinova Gen3 七轴使用的 MJCF 与示例场景。"
+      },
+      {
+        "kind": "文档",
+        "title": "Gen3 用户手册",
+        "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf",
+        "scope": "厂商硬件、关节限制、工作空间、载荷曲线和 Kortex 控制模式参考。"
+      }
+    ],
+    "notes": [
+      "比较负载时需看工作空间范围。厂商规格中的 4 kg 指中等伸展下的连续负载，覆盖全范围的连续值是 2 kg。",
+      "Gen3 6 DoF 和 Gen3 Lite 具有不同的机械尺寸、负载与接口配置。建模时应使用具体型号对应的描述文件。"
+    ],
+    "tags": [
+      "Kortex",
+      "ROS 2",
+      "Gazebo",
+      "MuJoCo",
+      "1 kHz"
+    ]
+  }
+]
