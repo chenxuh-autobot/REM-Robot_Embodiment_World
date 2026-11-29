@@ -1,0 +1,2797 @@
+{
+  "agibot-a2": {
+    "country": "中国",
+    "productUrl": "https://www.agibot.com/products/A2_Ultra",
+    "overview": {
+      "height": {
+        "value": "约 169 cm",
+        "url": "https://www.agibot.com/products/A2_Ultra"
+      },
+      "dof": {
+        "value": "23／40 轴（双足商业版）",
+        "url": "https://www.agibot.com/products/A2_Ultra"
+      },
+      "weight": {
+        "value": "约 64–69 kg",
+        "url": "https://www.agibot.com/products/A2_Ultra"
+      },
+      "use": {
+        "value": "讲解导览、商演、科研",
+        "url": "https://www.agibot.com/products/A2_Ultra"
+      },
+      "production": {
+        "value": "原厂披露 A2 系列已量产并部署",
+        "url": "https://agibot.com/news/newsroom/agibot-makes-its-u-s-market-debut-at-ces-30"
+      },
+      "price": {
+        "value": "A2 Lite、A2 Ultra 官方商城询价",
+        "url": "https://store.agibot.com/products/a2-lite"
+      }
+    },
+    "common": {},
+    "variants": [
+      {
+        "id": "ultra",
+        "name": "A2 Ultra 旗舰版",
+        "fields": {
+          "joint_dof": {
+            "value": "40 轴，双手计入，每臂 7、每腿 6、每手 6",
+            "url": "https://www.agibot.com/products/A2_Ultra"
+          },
+          "arm_payload": {
+            "value": "约 2 kg 额定",
+            "url": "https://open-sg.agibot.com/docs/aimdk/a2/v1_3/dev_guide/01-a2_overview"
+          },
+          "walk_speed": {
+            "value": "最高 1.2 m/s",
+            "url": "https://www.agibot.com/products/A2_Ultra"
+          },
+          "endurance": {
+            "value": "站立加语音约 3 h。平地直腿行走约 1.5 h",
+            "url": "https://open-sg.agibot.com/docs/aimdk/a2/v1_3/dev_guide/01-a2_overview"
+          },
+          "compute": {
+            "value": "Jetson AGX Orin 64 GB 大脑板 + 独立运控板",
+            "url": "https://open-sg.agibot.com/docs/aimdk/a2/v1_3/dev_guide/01-a2_overview"
+          },
+          "sensors": {
+            "value": "3D 激光雷达、RGB-D、RGB 与鱼眼相机",
+            "url": "https://www.agibot.com/products/A2_Ultra"
+          },
+          "bus": {
+            "value": "两块上位计算板之间使用以太网直连",
+            "url": "https://open-sg.agibot.com/docs/aimdk/a2/v1_3/dev_guide/01-a2_overview"
+          },
+          "sdk": {
+            "value": "AimDK 面向大脑开发板开放，原厂运控板保留控制",
+            "url": "https://open.agibot.com/docs/aimdk/a2/v1_2/getting_started/sdk_usage"
+          }
+        }
+      },
+      {
+        "id": "lite",
+        "name": "A2 Lite 青春版",
+        "fields": {
+          "joint_dof": {
+            "value": "23 轴，单臂 5 轴，关节按原厂构型表",
+            "url": "https://www.agibot.com/products/A2_Ultra"
+          },
+          "walk_speed": {
+            "value": "最高 0.8 m/s",
+            "url": "https://www.agibot.com/products/A2_Ultra"
+          },
+          "compute": {
+            "value": "16 核 CPU",
+            "url": "https://www.agibot.com/products/A2_Ultra"
+          },
+          "sdk": {
+            "value": "官方规格表主要列编舞及集群控制。二次开发范围待原厂确认",
+            "url": "https://www.agibot.com/products/A2_Ultra"
+          }
+        }
+      },
+      {
+        "id": "max",
+        "name": "A2 Max 重载研发构型",
+        "fields": {
+          "joint_dof": {
+            "value": "腿部采用直线驱动关节和高扭矩关节模组。总自由度未披露",
+            "url": "https://jp.agibot.com/article/188/detail/27.html"
+          }
+        }
+      },
+      {
+        "id": "a2-w",
+        "name": "A2-W 轮式版",
+        "fields": {
+          "joint_dof": {
+            "value": "双臂各 7 个旋转轴，采用轮式移动底座",
+            "url": "https://agibot.com/products/A2_W"
+          },
+          "walk_speed": {
+            "value": "轮式底盘移动，厂商使用独立型号规格",
+            "url": "https://agibot.com/products/A2_W"
+          },
+          "teleop_data": {
+            "value": "原厂支持拖拽示教及双臂协作",
+            "url": "https://agibot.com/products/A2_W"
+          }
+        }
+      }
+    ]
+  },
+  "agibot-a3": {
+    "country": "中国",
+    "productUrl": "https://www.agibot.com/products/A3",
+    "overview": {
+      "height": {
+        "value": "约 173–174 cm",
+        "url": "https://www.agibot.com/products/A3"
+      },
+      "dof": {
+        "value": "31／51 轴，手部口径见本体参数",
+        "url": "https://www.agibot.com/news/newsroom/post-85"
+      },
+      "weight": {
+        "value": "约 55–60 kg",
+        "url": "https://www.agibot.com/products/A3"
+      },
+      "use": {
+        "value": "商业服务、展演、具身作业",
+        "url": "https://www.agibot.com/products/A3"
+      },
+      "production": {
+        "value": "A3 Ultra 已上架官方商城",
+        "url": "https://store.agibot.com.cn/store"
+      }
+    },
+    "common": {},
+    "variants": [
+      {
+        "id": "a3",
+        "name": "A3",
+        "fields": {
+          "joint_dof": {
+            "value": "31 个机身旋转轴，每臂 7、每腿 6、腰 3、头 2，末端另计",
+            "url": "https://open-eu.agibot.com/docs/en/aimdk/a3/v3_2/dev_guide/01-a3_overview"
+          },
+          "arm_payload": {
+            "value": "单臂额定 5 kg",
+            "url": "https://open-eu.agibot.com/docs/en/aimdk/a3/v3_2/dev_guide/01-a3_overview"
+          },
+          "endurance": {
+            "value": "综合工况最长 10 h，原厂发布口径",
+            "url": "https://www.agibot.com/news/newsroom/agibot-unveils-new-generation-of-embodie-63"
+          },
+          "compute": {
+            "value": "RK3588（主控）+ RK3588S2（交互）",
+            "url": "https://open-eu.agibot.com/docs/en/aimdk/a3/v3_2/dev_guide/01-a3_overview"
+          },
+          "bus": {
+            "value": "Wi-Fi、蓝牙、4G/5G。内网拓扑见 AimDK",
+            "url": "https://open-eu.agibot.com/docs/en/aimdk/a3/v3_2/dev_guide/01-a3_overview"
+          },
+          "sdk": {
+            "value": "官方 AimDK 二次开发部署文档",
+            "url": "https://open.agibot.com/docs/aimdk/a3/v3_3/dev_guide/05-second_develop_program_deployment"
+          },
+          "urdf": {
+            "value": "原厂 URDF，提供 T2.5 和 T3.0 资产",
+            "url": "https://github.com/AgibotTech/A3-A3U-robot-model"
+          },
+          "mujoco": {
+            "value": "原厂 MJCF，按硬件修订选择",
+            "url": "https://github.com/AgibotTech/A3-A3U-robot-model"
+          },
+          "policy_deploy": {
+            "value": "原厂 SONIC 运动策略部署工程",
+            "url": "https://github.com/AgibotTech/sonic_for_a3"
+          },
+          "rl_training": {
+            "value": "原厂 SONIC 公开强化学习示例与部署代码",
+            "url": "https://github.com/AgibotTech/sonic_for_a3"
+          },
+          "walk_speed": {
+            "value": "最高 1.2 m/s",
+            "url": "https://open-eu.agibot.com/docs/en/aimdk/a3/v3_2/dev_guide/01-a3_overview"
+          },
+          "sensors": {
+            "value": "头部双目环境感知与交互相机",
+            "url": "https://open-eu.agibot.com/docs/en/aimdk/a3/v3_2/dev_guide/01-a3_overview"
+          }
+        }
+      },
+      {
+        "id": "ultra",
+        "name": "A3 Ultra",
+        "fields": {
+          "joint_dof": {
+            "value": "机身 31 个旋转轴。含双灵巧手时官方标注 51 主动轴",
+            "url": "https://open-eu.agibot.com/docs/en/aimdk/a3-ultra/v3_3/dev_guide/01-a3_overview"
+          },
+          "arm_payload": {
+            "value": "单臂额定 5 kg",
+            "url": "https://www.agibot.com/news/newsroom/post-85"
+          },
+          "endurance": {
+            "value": "综合续航 8 h，手册测试站立与行走时间比例为 1:1",
+            "url": "https://open-eu.agibot.com/docs/en/aimdk/a3-ultra/v3_3/dev_guide/01-a3_overview"
+          },
+          "sensors": {
+            "value": "3D LiDAR、RGB-D、双目与鱼眼相机，支持 GPS、RTK 与 UWB",
+            "url": "https://www.agibot.com/news/newsroom/post-85"
+          },
+          "bus": {
+            "value": "外部网络及电气接口见 Ultra 开发手册",
+            "url": "https://open-eu.agibot.com/docs/en/aimdk/a3-ultra/v3_3/dev_guide/01-a3_overview"
+          },
+          "sdk": {
+            "value": "官方 AimDK 二次开发部署文档",
+            "url": "https://open.agibot.com/docs/aimdk/a3-ultra/v3_3/dev_guide/05-second_develop_program_deployment"
+          },
+          "urdf": {
+            "value": "原厂 URDF，提供 T2.5 和 T3.0 资产",
+            "url": "https://github.com/AgibotTech/A3-A3U-robot-model"
+          },
+          "mujoco": {
+            "value": "原厂 MJCF，按硬件修订选择",
+            "url": "https://github.com/AgibotTech/A3-A3U-robot-model"
+          },
+          "max_torque": {
+            "value": "膝关节峰值 320 N·m",
+            "url": "https://open-eu.agibot.com/docs/en/aimdk/a3-ultra/v3_3/dev_guide/01-a3_overview"
+          },
+          "walk_speed": {
+            "value": "日常最大 1.8 m/s，常规小于 1.2 m/s，实验室最高 2.5 m/s",
+            "url": "https://open-eu.agibot.com/docs/en/aimdk/a3-ultra/v3_3/dev_guide/01-a3_overview"
+          },
+          "compute": {
+            "value": "RK3588（运控）、RK3588S2（头部）与 NVIDIA Thor（具身计算）",
+            "url": "https://open-eu.agibot.com/docs/en/aimdk/a3-ultra/v3_3/dev_guide/01-a3_overview"
+          }
+        }
+      }
+    ]
+  },
+  "agibot-x2": {
+    "country": "中国",
+    "productUrl": "https://www.agibot.com.cn/products/X2",
+    "overview": {
+      "height": {
+        "value": "130–131 cm",
+        "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
+      },
+      "dof": {
+        "value": "25–31 轴（按版本）",
+        "url": "https://www.agibot.com/products/X2"
+      },
+      "weight": {
+        "value": "约 33–40 kg（按配置和口径）",
+        "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+      },
+      "use": {
+        "value": "互动展示、具身开发、科研实训",
+        "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
+      },
+      "production": {
+        "value": "原厂披露已量产并投入实际部署",
+        "url": "https://agibot.com/news/newsroom/agibot-makes-its-u-s-market-debut-at-ces-30"
+      }
+    },
+    "common": {},
+    "variants": [
+      {
+        "id": "ultra-refresh",
+        "name": "X2 Ultra 旗舰焕新版",
+        "fields": {
+          "joint_dof": {
+            "value": "31 个旋转轴，每臂 7、每腿 6、腰 3、颈 2",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "max_torque": {
+            "value": "120 N·m",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "arm_payload": {
+            "value": "最大 3 kg（特定姿态），全空间 ≤1 kg，不含末端",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "walk_speed": {
+            "value": "产品手册最高 2 m/s。AimDK 建议日常 ≤0.8 m/s",
+            "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
+          },
+          "endurance": {
+            "value": "0.5 m/s 连续步行约 2 h",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "compute": {
+            "value": "RK3588 + RK3588S + Jetson Orin NX 16 GB",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "ai_power": {
+            "value": "157 TOPS（高算力板）",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "sensors": {
+            "value": "交互 RGB、前视双目、RGB-D、后视 RGB、3D 激光雷达、头部触摸与 UWB",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "bus": {
+            "value": "RJ45 × 2，Wi‑Fi、蓝牙、4G/5G。内部总线规格未见公开",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "sdk": {
+            "value": "官方发布 AimDK，开放二次开发",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/get_sdk/index.html"
+          },
+          "urdf": {
+            "value": "原厂对应版 URDF，按机型与硬件版本选",
+            "url": "https://github.com/AgibotTech/agibot_x2_urdf"
+          },
+          "mujoco": {
+            "value": "原厂对应版 MJCF 与网格",
+            "url": "https://github.com/AgibotTech/agibot_x2_urdf"
+          },
+          "teleop_data": {
+            "value": "可选 VR 头显、手柄、体感追踪器",
+            "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
+          },
+          "ros2": {
+            "value": "原厂 ROS 2 接口支持 C++ 与 Python",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/Interface/control_mod/index.html"
+          },
+          "torque_control": {
+            "value": "AimDK 提供底层关节力矩控制，可用关节按型号核对",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/Interface/control_mod/joint_control.html"
+          },
+          "policy_deploy": {
+            "value": "AimDK 提供 ONNX 策略的部署示例，核对支持的本体构型",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/dev/rl_contents.html"
+          }
+        }
+      },
+      {
+        "id": "ultra",
+        "name": "X2 Ultra 旗舰版",
+        "fields": {
+          "joint_dof": {
+            "value": "30 个旋转轴，每臂 7、每腿 6、腰 3、颈 1",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "max_torque": {
+            "value": "120 N·m",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "arm_payload": {
+            "value": "最大 3 kg（特定姿态），全空间 ≤1 kg，不含末端",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "walk_speed": {
+            "value": "最高 1.8 m/s，日常 ≤0.8 m/s",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "endurance": {
+            "value": "0.5 m/s 连续步行约 2 h",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "compute": {
+            "value": "RK3588 + RK3588S + Jetson Orin NX 16 GB",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "ai_power": {
+            "value": "157 TOPS（高算力板）",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "sensors": {
+            "value": "交互 RGB、前视双目、RGB-D、后视 RGB、3D 激光雷达和头部触摸",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "bus": {
+            "value": "RJ45 × 2，Wi‑Fi、蓝牙、4G/5G。内部总线规格未见公开",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "sdk": {
+            "value": "官方发布 AimDK，开放二次开发",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/get_sdk/index.html"
+          },
+          "urdf": {
+            "value": "原厂对应版 URDF，按机型与硬件版本选",
+            "url": "https://github.com/AgibotTech/agibot_x2_urdf"
+          },
+          "mujoco": {
+            "value": "原厂对应版 MJCF 与网格",
+            "url": "https://github.com/AgibotTech/agibot_x2_urdf"
+          },
+          "ros2": {
+            "value": "原厂 ROS 2 接口支持 C++ 与 Python",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/Interface/control_mod/index.html"
+          },
+          "torque_control": {
+            "value": "AimDK 提供底层关节力矩控制，可用关节按型号核对",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/Interface/control_mod/joint_control.html"
+          },
+          "policy_deploy": {
+            "value": "AimDK 提供 ONNX 策略的部署示例，核对支持的本体构型",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/dev/rl_contents.html"
+          }
+        }
+      },
+      {
+        "id": "edu",
+        "name": "X2 EDU",
+        "fields": {
+          "joint_dof": {
+            "value": "29 个旋转轴，每臂 7、每腿 6、腰 3，无驱动颈轴",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "max_torque": {
+            "value": "120 N·m",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "arm_payload": {
+            "value": "最大 3 kg（特定姿态），全空间 ≤1 kg，不含末端",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "walk_speed": {
+            "value": "最高 1.8 m/s，日常 ≤0.8 m/s",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "endurance": {
+            "value": "0.5 m/s 连续步行约 2 h",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "compute": {
+            "value": "RK3588，可加装用户开发板",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "sensors": {
+            "value": "原厂支持自行加装传感器",
+            "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
+          },
+          "bus": {
+            "value": "RJ45 × 1，Wi‑Fi、蓝牙。内部总线规格未见公开",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "sdk": {
+            "value": "官方 AimDK 支持运控二次开发",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/get_sdk/index.html"
+          },
+          "urdf": {
+            "value": "原厂对应版 URDF，按机型与硬件版本选",
+            "url": "https://github.com/AgibotTech/agibot_x2_urdf"
+          },
+          "mujoco": {
+            "value": "原厂对应版 MJCF 与网格",
+            "url": "https://github.com/AgibotTech/agibot_x2_urdf"
+          },
+          "ros2": {
+            "value": "原厂 ROS 2 接口支持 C++ 与 Python",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/Interface/control_mod/index.html"
+          },
+          "torque_control": {
+            "value": "AimDK 提供底层关节力矩控制，可用关节按型号核对",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/Interface/control_mod/joint_control.html"
+          },
+          "policy_deploy": {
+            "value": "AimDK 提供 ONNX 策略的部署示例，核对支持的本体构型",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/dev/rl_contents.html"
+          }
+        }
+      },
+      {
+        "id": "embodied",
+        "name": "X2 具身版",
+        "fields": {
+          "joint_dof": {
+            "value": "31 轴，单臂 7 轴。其余按具身版关节表核对",
+            "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
+          },
+          "arm_payload": {
+            "value": "原厂最大末端负载 3 kg",
+            "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
+          },
+          "walk_speed": {
+            "value": "最高 2 m/s",
+            "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
+          },
+          "endurance": {
+            "value": "约 2 h",
+            "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
+          },
+          "compute": {
+            "value": "Jetson Orin NX 16 GB",
+            "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
+          },
+          "sensors": {
+            "value": "交互 RGB、双目 RGB、头部和腕部 RGB-D、后视相机与激光雷达",
+            "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
+          },
+          "sdk": {
+            "value": "原厂标注支持二次开发，按具身版对接工具包",
+            "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
+          },
+          "teleop_data": {
+            "value": "可选 VR 头显、手柄、体感追踪器",
+            "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
+          }
+        }
+      },
+      {
+        "id": "lite-refresh",
+        "name": "X2 青春焕新版",
+        "fields": {
+          "joint_dof": {
+            "value": "30 轴，单臂 7 轴。其余按青春焕新版关节表核对",
+            "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
+          },
+          "arm_payload": {
+            "value": "原厂最大末端负载 3 kg",
+            "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
+          },
+          "walk_speed": {
+            "value": "最高 2 m/s",
+            "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
+          },
+          "endurance": {
+            "value": "约 2 h",
+            "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
+          },
+          "compute": {
+            "value": "RK3588 运控 + RK3588S 交互",
+            "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
+          },
+          "sensors": {
+            "value": "交互 RGB 相机",
+            "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
+          },
+          "sdk": {
+            "value": "官方手册列为不支持二次开发",
+            "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
+          }
+        }
+      },
+      {
+        "id": "standard",
+        "name": "X2 标准版（早期）",
+        "fields": {
+          "joint_dof": {
+            "value": "25 轴，每腿 6、每臂 5、腰 3，未列驱动颈轴",
+            "url": "https://www.agibot.com/products/X2"
+          },
+          "max_torque": {
+            "value": "120 N·m",
+            "url": "https://www.agibot.com/products/X2"
+          },
+          "compute": {
+            "value": "RK3588 系列基础算力",
+            "url": "https://www.agibot.com/products/X2"
+          },
+          "sensors": {
+            "value": "交互 RGB 相机、头部触摸",
+            "url": "https://www.agibot.com/products/X2"
+          },
+          "sdk": {
+            "value": "早期规格表未开放二次开发",
+            "url": "https://www.agibot.com/products/X2"
+          },
+          "walk_speed": {
+            "value": "最高 1.8 m/s，日常 ≤0.8 m/s",
+            "url": "https://www.agibot.com/products/X2"
+          }
+        }
+      }
+    ]
+  },
+  "apptronik-apollo": {
+    "country": "美国",
+    "productUrl": "https://apptronik.com/apollo/apollo-2",
+    "overview": {
+      "height": {
+        "value": "约 173 cm（首代）",
+        "url": "https://apptronik.com/news-collection/apptronik-unveils-apollo"
+      },
+      "weight": {
+        "value": "约 72.6 kg（首代）",
+        "url": "https://apptronik.com/news-collection/apptronik-unveils-apollo"
+      },
+      "use": {
+        "value": "物流、制造、物料搬运",
+        "url": "https://apptronik.com/apollo/apollo-2"
+      },
+      "production": {
+        "value": "首代已开展客户试点。二代参与 Robot Park 采数车队",
+        "url": "https://apptronik.com/news-collection/welcome-to-robot-park-where-apptroniks-apollo-goes-to-work"
+      }
+    },
+    "common": {},
+    "variants": [
+      {
+        "id": "apollo-1",
+        "name": "Apollo 1",
+        "fields": {
+          "arm_payload": {
+            "value": "原厂整机搬举约 25 kg，未区分单臂",
+            "url": "https://apptronik.com/news-collection/apptronik-unveils-apollo"
+          },
+          "endurance": {
+            "value": "约 4 h／块，电池可更换",
+            "url": "https://apptronik.com/news-collection/apptronik-unveils-apollo"
+          },
+          "mujoco": {
+            "value": "Google DeepMind 发布 Apollo MJCF 与站立场景",
+            "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/apptronik_apollo"
+          }
+        }
+      },
+      {
+        "id": "apollo-2-biped",
+        "name": "Apollo 2 双足版",
+        "fields": {
+          "endurance": {
+            "value": "支持换电、临时补电与系缆。厂商未给时长",
+            "url": "https://apptronik.com/apollo/apollo-2"
+          },
+          "teleop_data": {
+            "value": "Robot Park 公告披露实机数据采集，公共采集工具未披露",
+            "url": "https://apptronik.com/news-collection/welcome-to-robot-park-where-apptroniks-apollo-goes-to-work"
+          }
+        }
+      },
+      {
+        "id": "apollo-2-wheeled",
+        "name": "Apollo 2 轮式版",
+        "fields": {
+          "joint_dof": {
+            "value": "采用轮式底座，可切换到适合高吞吐作业的构型",
+            "url": "https://apptronik.com/apollo/apollo-2"
+          }
+        }
+      }
+    ]
+  },
+  "booster-k1": {
+    "country": "中国",
+    "productUrl": "https://www.booster.tech/cn/booster-k1/",
+    "overview": {
+      "height": {
+        "value": "95 cm（标准构型）",
+        "url": "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications/"
+      },
+      "dof": {
+        "value": "22 轴（标准构型）",
+        "url": "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications/"
+      },
+      "weight": {
+        "value": "约 19.5 kg（标准构型）",
+        "url": "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications/"
+      },
+      "use": {
+        "value": "具身 AI 教育、二次开发、RoboCup",
+        "url": "https://www.booster.tech/cn/booster-k1/"
+      },
+      "production": {
+        "value": "已有教育和 RoboCup 实机应用",
+        "url": "https://www.booster.tech/cn/about-us/"
+      }
+    },
+    "common": {},
+    "variants": [
+      {
+        "id": "geek",
+        "name": "K1 极客版",
+        "fields": {
+          "ai_power": {
+            "value": "48 TOPS（Dense）",
+            "url": "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications/"
+          },
+          "endurance": {
+            "value": "约 20 min，以 1.1 m/s 行走",
+            "url": "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications/"
+          },
+          "joint_dof": {
+            "value": "22 个旋转轴，每腿 6、每臂 4、头 2",
+            "url": "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications/"
+          },
+          "walk_speed": {
+            "value": "1.1 m/s",
+            "url": "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications/"
+          },
+          "sensors": {
+            "value": "深度相机、麦克风阵列",
+            "url": "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications/"
+          },
+          "bus": {
+            "value": "千兆以太网、Wi-Fi 6、蓝牙 5.2",
+            "url": "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications/"
+          },
+          "rl_training": {
+            "value": "原厂 Booster GYM 提供 K1 支持",
+            "url": "https://github.com/BoosterRobotics/booster_gym"
+          },
+          "sdk": {
+            "value": "开源 C++ SDK，另提供应用层 Python SDK",
+            "url": "https://github.com/BoosterRobotics/booster_robotics_sdk"
+          },
+          "ros2": {
+            "value": "原厂提供 ROS 2 消息与服务包，按固件及机型核对",
+            "url": "https://github.com/BoosterRobotics/booster_robotics_sdk_ros2"
+          },
+          "policy_deploy": {
+            "value": "原厂 Booster Deploy 支持仿真和受支持实机的策略部署",
+            "url": "https://github.com/BoosterRobotics/booster_deploy"
+          },
+          "urdf": {
+            "value": "原厂 URDF 与网格",
+            "url": "https://github.com/BoosterRobotics/booster_assets/tree/main/robots/K1"
+          },
+          "mujoco": {
+            "value": "原厂 MuJoCo MJCF 与网格",
+            "url": "https://github.com/BoosterRobotics/booster_assets/tree/main/robots/K1"
+          }
+        }
+      },
+      {
+        "id": "education",
+        "name": "K1 教育版",
+        "fields": {
+          "ai_power": {
+            "value": "117 TOPS",
+            "url": "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications/"
+          },
+          "endurance": {
+            "value": "约 70 min，以 1.1 m/s 行走",
+            "url": "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications/"
+          },
+          "joint_dof": {
+            "value": "22 个旋转轴，每腿 6、每臂 4、头 2",
+            "url": "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications/"
+          },
+          "walk_speed": {
+            "value": "1.1 m/s",
+            "url": "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications/"
+          },
+          "sensors": {
+            "value": "深度相机、麦克风阵列",
+            "url": "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications/"
+          },
+          "bus": {
+            "value": "千兆以太网、Wi-Fi 6、蓝牙 5.2",
+            "url": "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications/"
+          },
+          "rl_training": {
+            "value": "原厂 Booster GYM 提供 K1 支持",
+            "url": "https://github.com/BoosterRobotics/booster_gym"
+          },
+          "sdk": {
+            "value": "开源 C++ SDK，另提供应用层 Python SDK",
+            "url": "https://github.com/BoosterRobotics/booster_robotics_sdk"
+          },
+          "ros2": {
+            "value": "原厂提供 ROS 2 消息与服务包，按固件及机型核对",
+            "url": "https://github.com/BoosterRobotics/booster_robotics_sdk_ros2"
+          },
+          "policy_deploy": {
+            "value": "原厂 Booster Deploy 支持仿真和受支持实机的策略部署",
+            "url": "https://github.com/BoosterRobotics/booster_deploy"
+          },
+          "urdf": {
+            "value": "原厂 URDF 与网格",
+            "url": "https://github.com/BoosterRobotics/booster_assets/tree/main/robots/K1"
+          },
+          "mujoco": {
+            "value": "原厂 MuJoCo MJCF 与网格",
+            "url": "https://github.com/BoosterRobotics/booster_assets/tree/main/robots/K1"
+          }
+        }
+      },
+      {
+        "id": "professional",
+        "name": "K1 专业版",
+        "fields": {
+          "ai_power": {
+            "value": "200 TOPS",
+            "url": "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications/"
+          },
+          "endurance": {
+            "value": "约 70 min，以 1.1 m/s 行走",
+            "url": "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications/"
+          },
+          "joint_dof": {
+            "value": "22 个旋转轴，每腿 6、每臂 4、头 2",
+            "url": "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications/"
+          },
+          "walk_speed": {
+            "value": "1.1 m/s",
+            "url": "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications/"
+          },
+          "sensors": {
+            "value": "深度相机、麦克风阵列",
+            "url": "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications/"
+          },
+          "bus": {
+            "value": "千兆以太网、Wi-Fi 6、蓝牙 5.2",
+            "url": "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications/"
+          },
+          "rl_training": {
+            "value": "原厂 Booster GYM 提供 K1 支持",
+            "url": "https://github.com/BoosterRobotics/booster_gym"
+          },
+          "sdk": {
+            "value": "开源 C++ SDK，另提供应用层 Python SDK",
+            "url": "https://github.com/BoosterRobotics/booster_robotics_sdk"
+          },
+          "ros2": {
+            "value": "原厂提供 ROS 2 消息与服务包，按固件及机型核对",
+            "url": "https://github.com/BoosterRobotics/booster_robotics_sdk_ros2"
+          },
+          "policy_deploy": {
+            "value": "原厂 Booster Deploy 支持仿真和受支持实机的策略部署",
+            "url": "https://github.com/BoosterRobotics/booster_deploy"
+          },
+          "urdf": {
+            "value": "原厂 URDF 与网格",
+            "url": "https://github.com/BoosterRobotics/booster_assets/tree/main/robots/K1"
+          },
+          "mujoco": {
+            "value": "原厂 MuJoCo MJCF 与网格",
+            "url": "https://github.com/BoosterRobotics/booster_assets/tree/main/robots/K1"
+          }
+        }
+      },
+      {
+        "id": "air",
+        "name": "K1 Air 探索版",
+        "fields": {
+          "sdk": {
+            "value": "探索版面向入门开发。原厂 SDK 版本范围按机型确认",
+            "url": "https://www.booster.tech/cn/about-us/"
+          }
+        }
+      }
+    ]
+  },
+  "booster-t1": {
+    "country": "中国",
+    "productUrl": "https://docs.booster.tech/docs/product-manual/t1/getting-started/overview/",
+    "overview": {
+      "height": {
+        "value": "118 cm",
+        "url": "https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/"
+      },
+      "dof": {
+        "value": "23–41 轴（视末端配置）",
+        "url": "https://hsl.robocup.org/wp-content/uploads/2026/03/large_Tech_United-specs-697dddb13c298.pdf"
+      },
+      "weight": {
+        "value": "约 30 kg",
+        "url": "https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/"
+      },
+      "use": {
+        "value": "运动控制研究、RoboCup 和开发教育",
+        "url": "https://docs.booster.tech/docs/product-manual/t1/getting-started/overview/"
+      },
+      "production": {
+        "value": "原厂披露逾 40 支队伍参赛使用 T1（2025）",
+        "url": "https://www.booster.tech/cn/about-us/"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "23 个旋转轴，每腿 6、每臂 4、腰 1、头 2",
+        "url": "https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/"
+      },
+      "walk_speed": {
+        "value": "1 m/s",
+        "url": "https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/"
+      },
+      "endurance": {
+        "value": "约 2 h 行走／4 h 站立",
+        "url": "https://hsl.robocup.org/wp-content/uploads/2026/03/large_Tech_United-specs-697dddb13c298.pdf"
+      },
+      "sensors": {
+        "value": "深度相机、九轴 IMU 与六麦阵列",
+        "url": "https://hsl.robocup.org/wp-content/uploads/2026/03/large_Tech_United-specs-697dddb13c298.pdf"
+      },
+      "bus": {
+        "value": "以太网、Wi-Fi 6、蓝牙 5.2。内部总线以硬件文档为准",
+        "url": "https://hsl.robocup.org/wp-content/uploads/2026/03/large_Tech_United-specs-697dddb13c298.pdf"
+      },
+      "rl_training": {
+        "value": "原厂 Booster Gym 提供 T1 步态训练",
+        "url": "https://github.com/BoosterRobotics/booster_gym"
+      },
+      "sdk": {
+        "value": "开源 C++ SDK，另提供应用层 Python SDK",
+        "url": "https://github.com/BoosterRobotics/booster_robotics_sdk"
+      },
+      "ros2": {
+        "value": "原厂提供 ROS 2 消息与服务包，按固件及机型核对",
+        "url": "https://github.com/BoosterRobotics/booster_robotics_sdk_ros2"
+      },
+      "policy_deploy": {
+        "value": "原厂 Booster Deploy 支持仿真和受支持实机的策略部署",
+        "url": "https://github.com/BoosterRobotics/booster_deploy"
+      },
+      "urdf": {
+        "value": "原厂 URDF 与网格",
+        "url": "https://github.com/BoosterRobotics/booster_assets/tree/main/robots/T1"
+      },
+      "mujoco": {
+        "value": "原厂 MuJoCo MJCF 与网格",
+        "url": "https://github.com/BoosterRobotics/booster_assets/tree/main/robots/T1"
+      },
+      "max_torque": {
+        "value": "最大关节峰值 130 N·m",
+        "url": "https://hsl.robocup.org/wp-content/uploads/2026/03/large_Tech_United-specs-697dddb13c298.pdf"
+      },
+      "ai_power": {
+        "value": "Jetson AGX Orin 200 TOPS",
+        "url": "https://hsl.robocup.org/wp-content/uploads/2026/03/large_Tech_United-specs-697dddb13c298.pdf"
+      }
+    },
+    "variants": [
+      {
+        "id": "basic",
+        "name": "T1 基础版",
+        "fields": {
+          "compute": {
+            "value": "Jetson AGX Orin 32 GB，运控和感知共用",
+            "url": "https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/"
+          }
+        }
+      },
+      {
+        "id": "standard",
+        "name": "T1 标准版",
+        "fields": {
+          "compute": {
+            "value": "Express-i7 运控 + Jetson AGX Orin 32 GB 感知",
+            "url": "https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/"
+          }
+        }
+      },
+      {
+        "id": "custom-gripper",
+        "name": "T1 定制夹爪版",
+        "fields": {
+          "joint_dof": {
+            "value": "29 个机身旋转轴，每臂 7、每腿 6、头 2、腰 1。双夹爪各 1 个自由度，合计 31 轴",
+            "url": "https://hsl.robocup.org/wp-content/uploads/2026/03/large_Tech_United-specs-697dddb13c298.pdf"
+          },
+          "compute": {
+            "value": "Intel Core i7-1370P + Jetson AGX Orin",
+            "url": "https://hsl.robocup.org/wp-content/uploads/2026/03/large_Tech_United-specs-697dddb13c298.pdf"
+          },
+          "urdf": {
+            "value": "原厂 29 轴机身 URDF，末端工具另行匹配",
+            "url": "https://github.com/BoosterRobotics/booster_assets/tree/main/robots/T1"
+          },
+          "mujoco": {
+            "value": "原厂公开 MJCF 对应 23 轴基础版，定制末端需适配",
+            "url": "https://github.com/BoosterRobotics/booster_assets/tree/main/robots/T1"
+          },
+          "policy_deploy": {
+            "value": "Booster Deploy 仓库的 T1 预设对应 23 轴，定制构型需适配",
+            "url": "https://github.com/BoosterRobotics/booster_deploy"
+          },
+          "rl_training": {
+            "value": "Booster Gym 提供 T1 基础机身训练，定制构型按任务调整",
+            "url": "https://github.com/BoosterRobotics/booster_gym"
+          }
+        }
+      },
+      {
+        "id": "custom-dex",
+        "name": "T1 定制灵巧手版",
+        "fields": {
+          "joint_dof": {
+            "value": "29 个机身旋转轴，每臂 7、每腿 6、头 2、腰 1。双灵巧手各 6 个自由度，合计 41 轴",
+            "url": "https://hsl.robocup.org/wp-content/uploads/2026/03/large_Tech_United-specs-697dddb13c298.pdf"
+          },
+          "compute": {
+            "value": "Intel Core i7-1370P + Jetson AGX Orin",
+            "url": "https://hsl.robocup.org/wp-content/uploads/2026/03/large_Tech_United-specs-697dddb13c298.pdf"
+          },
+          "urdf": {
+            "value": "原厂 29 轴机身 URDF，末端工具另行匹配",
+            "url": "https://github.com/BoosterRobotics/booster_assets/tree/main/robots/T1"
+          },
+          "mujoco": {
+            "value": "原厂公开 MJCF 对应 23 轴基础版，定制末端需适配",
+            "url": "https://github.com/BoosterRobotics/booster_assets/tree/main/robots/T1"
+          },
+          "policy_deploy": {
+            "value": "Booster Deploy 仓库的 T1 预设对应 23 轴，定制构型需适配",
+            "url": "https://github.com/BoosterRobotics/booster_deploy"
+          },
+          "rl_training": {
+            "value": "Booster Gym 提供 T1 基础机身训练，定制构型按任务调整",
+            "url": "https://github.com/BoosterRobotics/booster_gym"
+          }
+        }
+      }
+    ]
+  },
+  "booster-t2": {
+    "country": "中国",
+    "productUrl": "https://www.booster.tech/booster-t2/?target=en",
+    "overview": {
+      "height": {
+        "value": "约 140 cm",
+        "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+      },
+      "dof": {
+        "value": "机身 31 轴",
+        "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+      },
+      "weight": {
+        "value": "约 42–43 kg",
+        "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+      },
+      "use": {
+        "value": "具身开发、双臂操作、运动训练",
+        "url": "https://www.booster.tech/booster-t2/?target=en"
+      },
+      "production": {
+        "value": "原厂发布 80 台 T2 实机集体演出",
+        "url": "https://mp.weixin.qq.com/s/B606VEWOByJLeEwJgxAaAA"
+      }
+    },
+    "common": {
+      "max_torque": {
+        "value": "关节峰值 140 N·m",
+        "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+      },
+      "arm_payload": {
+        "value": "官方仅列双臂最大 10 kg，随姿态变化",
+        "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+      },
+      "walk_speed": {
+        "value": "3 m/s",
+        "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+      },
+      "endurance": {
+        "value": "连续步行约 2 h",
+        "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+      },
+      "bus": {
+        "value": "有线以太网、Wi-Fi 6、蓝牙 5.2",
+        "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+      },
+      "rl_training": {
+        "value": "原厂 Booster GYM 提供 T2 训练支持",
+        "url": "https://github.com/BoosterRobotics/booster_gym"
+      },
+      "sdk": {
+        "value": "开源 C++ SDK，另提供应用层 Python SDK",
+        "url": "https://github.com/BoosterRobotics/booster_robotics_sdk"
+      },
+      "ros2": {
+        "value": "原厂提供 ROS 2 消息与服务包，按固件及机型核对",
+        "url": "https://github.com/BoosterRobotics/booster_robotics_sdk_ros2"
+      },
+      "policy_deploy": {
+        "value": "原厂 Booster Deploy 支持仿真和受支持实机的策略部署",
+        "url": "https://github.com/BoosterRobotics/booster_deploy"
+      },
+      "urdf": {
+        "value": "原厂 URDF 与网格",
+        "url": "https://github.com/BoosterRobotics/booster_assets/tree/main/robots/T2"
+      },
+      "mujoco": {
+        "value": "原厂 MuJoCo MJCF 与网格",
+        "url": "https://github.com/BoosterRobotics/booster_assets/tree/main/robots/T2"
+      }
+    },
+    "variants": [
+      {
+        "id": "e1",
+        "name": "T2 E1 教育版 · 无末端工具",
+        "fields": {
+          "joint_dof": {
+            "value": "机身 31 个旋转轴，每臂 7、每腿 6、腰 3、头 2。无末端工具",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          },
+          "compute": {
+            "value": "高性能 ARM 平台",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          },
+          "ai_power": {
+            "value": "375 TOPS",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          },
+          "sensors": {
+            "value": "头部与腹部双目相机、麦克风阵列，可选激光雷达",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          }
+        }
+      },
+      {
+        "id": "e2",
+        "name": "T2 E2 教育版 · 夹爪",
+        "fields": {
+          "joint_dof": {
+            "value": "机身 31 个旋转轴，每臂 7、每腿 6、腰 3、头 2。夹爪",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          },
+          "compute": {
+            "value": "高性能 ARM 平台",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          },
+          "ai_power": {
+            "value": "375 TOPS",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          },
+          "sensors": {
+            "value": "头部与腹部双目相机、麦克风阵列，可选激光雷达。支持臂端相机",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          }
+        }
+      },
+      {
+        "id": "e3",
+        "name": "T2 E3 教育版 · 灵巧手",
+        "fields": {
+          "joint_dof": {
+            "value": "机身 31 个旋转轴，每臂 7、每腿 6、腰 3、头 2。灵巧手",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          },
+          "compute": {
+            "value": "高性能 ARM 平台",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          },
+          "ai_power": {
+            "value": "375 TOPS",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          },
+          "sensors": {
+            "value": "头部与腹部双目相机、麦克风阵列，可选激光雷达。支持臂端相机",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          }
+        }
+      },
+      {
+        "id": "p1",
+        "name": "T2 P1 专业版 · 无末端工具",
+        "fields": {
+          "joint_dof": {
+            "value": "机身 31 个旋转轴，每臂 7、每腿 6、腰 3、头 2。无末端工具",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          },
+          "compute": {
+            "value": "NVIDIA Jetson Thor T5000",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          },
+          "ai_power": {
+            "value": "2070 TFLOPS（厂商口径）",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          },
+          "sensors": {
+            "value": "头部与腹部双目相机、麦克风阵列，可选激光雷达",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          }
+        }
+      },
+      {
+        "id": "p2",
+        "name": "T2 P2 专业版 · 夹爪",
+        "fields": {
+          "joint_dof": {
+            "value": "机身 31 个旋转轴，每臂 7、每腿 6、腰 3、头 2。夹爪",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          },
+          "compute": {
+            "value": "NVIDIA Jetson Thor T5000",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          },
+          "ai_power": {
+            "value": "2070 TFLOPS（厂商口径）",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          },
+          "sensors": {
+            "value": "头部与腹部双目相机、麦克风阵列，可选激光雷达。支持臂端相机",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          }
+        }
+      },
+      {
+        "id": "p3",
+        "name": "T2 P3 专业版 · 灵巧手",
+        "fields": {
+          "joint_dof": {
+            "value": "机身 31 个旋转轴，每臂 7、每腿 6、腰 3、头 2。灵巧手",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          },
+          "compute": {
+            "value": "NVIDIA Jetson Thor T5000",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          },
+          "ai_power": {
+            "value": "2070 TFLOPS（厂商口径）",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          },
+          "sensors": {
+            "value": "头部与腹部双目相机、麦克风阵列，可选激光雷达。支持臂端相机",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          }
+        }
+      }
+    ]
+  },
+  "engineai-pm01": {
+    "country": "中国",
+    "productUrl": "https://www.engineai.com.cn/product-pm01",
+    "overview": {
+      "height": {
+        "value": "140 cm",
+        "url": "https://en.engineai.com.cn/product-pm01.html"
+      },
+      "dof": {
+        "value": "24 轴（2026 版）",
+        "url": "https://en.engineai.com.cn/product-pm01.html"
+      },
+      "weight": {
+        "value": "约 44–44.5 kg（2026 版）",
+        "url": "https://en.engineai.com.cn/product-pm01.html"
+      },
+      "use": {
+        "value": "科研教育、二次开发、导航",
+        "url": "https://en.engineai.com.cn/product-pm01.html"
+      },
+      "price": {
+        "value": "早期商用版原厂公告价 ¥88,000（含税）",
+        "url": "https://www.engineai.com.cn/about-news-media/23.html"
+      },
+      "production": {
+        "value": "原厂开放下单，首批交付计划为 2025 年第二季度",
+        "url": "https://www.engineai.com.cn/about-news-media/23.html"
+      }
+    },
+    "common": {},
+    "variants": [
+      {
+        "id": "education-2026",
+        "name": "PM01 2026 教育版",
+        "fields": {
+          "joint_dof": {
+            "value": "24 个旋转轴，每臂 5、每腿 6、腰 1、颈 1",
+            "url": "https://en.engineai.com.cn/product-pm01.html"
+          },
+          "max_torque": {
+            "value": "164 N·m（2026 产品规格）",
+            "url": "https://en.engineai.com.cn/product-pm01.html"
+          },
+          "walk_speed": {
+            "value": "前进运动速度 >2 m/s（硬件能力）",
+            "url": "https://www.engineai.com.cn/open/docs/pm01/pm01/01?entry=home"
+          },
+          "endurance": {
+            "value": "约 2 h",
+            "url": "https://en.engineai.com.cn/product-pm01.html"
+          },
+          "compute": {
+            "value": "运控 CPU + Jetson Orin NX 16 GB",
+            "url": "https://en.engineai.com.cn/product-pm01.html"
+          },
+          "sensors": {
+            "value": "头部与腰部双目相机",
+            "url": "https://en.engineai.com.cn/product-pm01.html"
+          },
+          "bus": {
+            "value": "有线网络用于 ROS 2 和 SDK 二次开发",
+            "url": "https://www.engineai.com.cn/product-support-pm01"
+          },
+          "urdf": {
+            "value": "原厂模型库，按 PM01 对应版本下载",
+            "url": "https://github.com/engineai-robotics/engineai_robotics_description"
+          },
+          "sdk": {
+            "value": "公开 Native SDK 和 ROS 2 工作区，实机功能以固件和权限为准",
+            "url": "https://github.com/engineai-robotics/engineai_robotics_native_sdk"
+          },
+          "ros2": {
+            "value": "原厂 ROS 2 Humble 工作区",
+            "url": "https://github.com/engineai-robotics/engineai_ros2_workspace"
+          },
+          "torque_control": {
+            "value": "ROS 2 关节命令支持 PD 与扭矩前馈。纯扭矩模式暂未开放",
+            "url": "https://www.engineai.com.cn/open/docs/pm01/ros2-interface/03?entry=home"
+          },
+          "policy_deploy": {
+            "value": "Native SDK 提供自定义 Runner、仿真与实机部署",
+            "url": "https://github.com/engineai-robotics/engineai_robotics_native_sdk"
+          },
+          "mujoco": {
+            "value": "原厂 GMR 收录 MJCF 与网格，核对实机构型",
+            "url": "https://github.com/engineai-robotics/GMR/tree/main/assets/engineai_pm01"
+          }
+        }
+      },
+      {
+        "id": "navigation-2026",
+        "name": "PM01 2026 导航版",
+        "fields": {
+          "joint_dof": {
+            "value": "24 轴，旋转关节布局见 2026 导航版手册",
+            "url": "https://en.engineai.com.cn/product-pm01.html"
+          },
+          "max_torque": {
+            "value": "164 N·m（2026 产品规格）",
+            "url": "https://en.engineai.com.cn/product-pm01.html"
+          },
+          "endurance": {
+            "value": "约 2 h",
+            "url": "https://en.engineai.com.cn/product-pm01.html"
+          },
+          "compute": {
+            "value": "Jetson Orin NX 16 GB",
+            "url": "https://en.engineai.com.cn/product-pm01.html"
+          },
+          "sensors": {
+            "value": "双目相机及导航传感器，具体配置按原厂导航版手册",
+            "url": "https://en.engineai.com.cn/product-pm01.html"
+          },
+          "sdk": {
+            "value": "原厂提供导航版与教育版的独立手册。开发权限按购置配置核对",
+            "url": "https://www.engineai.com.cn/product-support-pm01"
+          }
+        }
+      }
+    ]
+  },
+  "engineai-t800": {
+    "country": "中国",
+    "productUrl": "https://www.engineai.com.cn/product-t800",
+    "overview": {
+      "height": {
+        "value": "173 cm",
+        "url": "https://www.engineai.com.cn/product-t800"
+      },
+      "dof": {
+        "value": "25–46 轴（含可配灵巧手）",
+        "url": "https://www.engineai.com.cn/product-t800"
+      },
+      "weight": {
+        "value": "约 84.5–85.3 kg（开发版／Pro）",
+        "url": "https://www.engineai.com.cn/open/docs/t800/05/02?entry=docs"
+      },
+      "use": {
+        "value": "科研、商用、具身操作",
+        "url": "https://www.engineai.com.cn/product-t800"
+      },
+      "price": {
+        "value": "¥180,000 起（2025 首发价）",
+        "url": "https://www.engineai.com.cn/about-news-media/41.html"
+      },
+      "production": {
+        "value": "厂商于 2026 年 5 月公布首批量产下线",
+        "url": "https://en.engineai.com.cn/about-news-media"
+      }
+    },
+    "common": {},
+    "variants": [
+      {
+        "id": "base",
+        "name": "T800 基础版",
+        "fields": {
+          "joint_dof": {
+            "value": "25 轴，每腿 6、每臂 5、腰 1、颈 2",
+            "url": "https://www.engineai.com.cn/product-t800"
+          },
+          "max_torque": {
+            "value": "腿关节峰值 450 N·m",
+            "url": "https://www.engineai.com.cn/product-t800"
+          },
+          "compute": {
+            "value": "Jetson Orin NX 16 GB",
+            "url": "https://www.engineai.com.cn/product-t800"
+          },
+          "endurance": {
+            "value": "官网标称 3–5 h，实际随工况",
+            "url": "https://www.engineai.com.cn/product-t800"
+          },
+          "sensors": {
+            "value": "头部大视场双目相机",
+            "url": "https://www.engineai.com.cn/product-t800"
+          },
+          "sdk": {
+            "value": "产品规格表未开放二次开发",
+            "url": "https://www.engineai.com.cn/product-t800"
+          }
+        }
+      },
+      {
+        "id": "development",
+        "name": "T800 生态版（开源／开发版）",
+        "fields": {
+          "joint_dof": {
+            "value": "25 个旋转轴，每腿 6、每臂 5、腰 1、颈 2。行星减速",
+            "url": "https://www.engineai.com.cn/open/docs/t800/05/02?entry=docs"
+          },
+          "max_torque": {
+            "value": "腿关节峰值 450 N·m",
+            "url": "https://www.engineai.com.cn/open/docs/t800/05/02?entry=docs"
+          },
+          "walk_speed": {
+            "value": "前进 0–1.5 m/s，后退 0–0.8 m/s",
+            "url": "https://www.engineai.com.cn/open/docs/t800/05/02?entry=docs"
+          },
+          "endurance": {
+            "value": "标配 1.22 kWh 电池约 2 h",
+            "url": "https://www.engineai.com.cn/open/docs/t800/05/02?entry=docs"
+          },
+          "compute": {
+            "value": "NEZHA + Jetson AGX Orin 64 GB",
+            "url": "https://www.engineai.com.cn/open/docs/t800/05/02?entry=docs"
+          },
+          "sensors": {
+            "value": "自研双目相机和激光雷达，位置见开发手册",
+            "url": "https://www.engineai.com.cn/open/docs/t800/05/02?entry=docs"
+          },
+          "bus": {
+            "value": "RJ45 千兆以太网",
+            "url": "https://www.engineai.com.cn/open/docs/t800/05/02?entry=docs"
+          },
+          "urdf": {
+            "value": "原厂 URDF 下载与部署说明",
+            "url": "https://www.engineai.com.cn/open/docs/t800/support/01?entry=home&product=t800"
+          },
+          "sdk": {
+            "value": "公开 Native SDK 和 ROS 2 工作区，实机功能以固件和权限为准",
+            "url": "https://github.com/engineai-robotics/engineai_robotics_native_sdk"
+          },
+          "ros2": {
+            "value": "原厂 ROS 2 Humble 工作区",
+            "url": "https://github.com/engineai-robotics/engineai_ros2_workspace"
+          },
+          "torque_control": {
+            "value": "ROS 2 关节命令支持 PD 与扭矩前馈。纯扭矩模式暂未开放",
+            "url": "https://www.engineai.com.cn/open/docs/t800/ros2-interface/03?entry=home"
+          },
+          "policy_deploy": {
+            "value": "Native SDK 提供自定义 Runner、仿真与实机部署",
+            "url": "https://github.com/engineai-robotics/engineai_robotics_native_sdk"
+          },
+          "mujoco": {
+            "value": "原厂 GMR 收录 MJCF 与网格，核对实机构型",
+            "url": "https://github.com/engineai-robotics/GMR/tree/main/assets/engineai_t800"
+          }
+        }
+      },
+      {
+        "id": "pro",
+        "name": "T800 锐化版（Pro）",
+        "fields": {
+          "joint_dof": {
+            "value": "29 机身轴 + 14 手轴，每臂 7、每腿 6、腰 1、颈 2。行星减速与直线力控执行机构",
+            "url": "https://www.engineai.com.cn/open/docs/t800/05/02?entry=docs"
+          },
+          "max_torque": {
+            "value": "腿关节峰值 450 N·m",
+            "url": "https://www.engineai.com.cn/open/docs/t800/05/02?entry=docs"
+          },
+          "walk_speed": {
+            "value": "前进 0–1.5 m/s，后退 0–0.8 m/s",
+            "url": "https://www.engineai.com.cn/open/docs/t800/05/02?entry=docs"
+          },
+          "endurance": {
+            "value": "标配 1.22 kWh 电池约 2 h",
+            "url": "https://www.engineai.com.cn/open/docs/t800/05/02?entry=docs"
+          },
+          "compute": {
+            "value": "NEZHA + Jetson AGX Orin 64 GB",
+            "url": "https://www.engineai.com.cn/open/docs/t800/05/02?entry=docs"
+          },
+          "sensors": {
+            "value": "自研双目相机与激光雷达",
+            "url": "https://www.engineai.com.cn/open/docs/t800/05/02?entry=docs"
+          },
+          "bus": {
+            "value": "RJ45 千兆以太网",
+            "url": "https://www.engineai.com.cn/open/docs/t800/05/02?entry=docs"
+          },
+          "urdf": {
+            "value": "原厂 URDF 指南。使用前核对 Pro 版和灵巧手",
+            "url": "https://www.engineai.com.cn/open/docs/t800/support/01?entry=home&product=t800"
+          },
+          "sdk": {
+            "value": "公开 Native SDK 和 ROS 2 工作区，实机功能以固件和权限为准",
+            "url": "https://github.com/engineai-robotics/engineai_robotics_native_sdk"
+          },
+          "ros2": {
+            "value": "原厂 ROS 2 Humble 工作区",
+            "url": "https://github.com/engineai-robotics/engineai_ros2_workspace"
+          },
+          "torque_control": {
+            "value": "ROS 2 关节命令支持 PD 与扭矩前馈。纯扭矩模式暂未开放",
+            "url": "https://www.engineai.com.cn/open/docs/t800/ros2-interface/03?entry=home"
+          },
+          "policy_deploy": {
+            "value": "Native SDK 提供自定义 Runner、仿真与实机部署",
+            "url": "https://github.com/engineai-robotics/engineai_robotics_native_sdk"
+          },
+          "mujoco": {
+            "value": "原厂 GMR 收录 MJCF 与网格，核对实机构型",
+            "url": "https://github.com/engineai-robotics/GMR/tree/main/assets/engineai_t800"
+          }
+        }
+      },
+      {
+        "id": "max",
+        "name": "T800 旗舰版（Max）",
+        "fields": {
+          "joint_dof": {
+            "value": "32 机身轴 + 14 手轴，每臂 7、每腿 6，腰部增加至 3 轴",
+            "url": "https://www.engineai.com.cn/product-t800"
+          },
+          "max_torque": {
+            "value": "腿关节峰值 450 N·m",
+            "url": "https://www.engineai.com.cn/product-t800"
+          },
+          "endurance": {
+            "value": "官网标称 3–5 h，实际随工况",
+            "url": "https://www.engineai.com.cn/product-t800"
+          },
+          "sensors": {
+            "value": "大视场双目相机与 3D 激光雷达",
+            "url": "https://www.engineai.com.cn/product-t800"
+          },
+          "bus": {
+            "value": "官方规格表列 5G",
+            "url": "https://www.engineai.com.cn/product-t800"
+          },
+          "sdk": {
+            "value": "原厂规格表列二次开发支持。SDK 构型按出厂版本核对",
+            "url": "https://www.engineai.com.cn/product-t800"
+          }
+        }
+      }
+    ]
+  },
+  "fourier-gr1": {
+    "country": "中国",
+    "productUrl": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR1/GR-1_Introduction/",
+    "overview": {
+      "height": {
+        "value": "165 cm",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR1/GR-1_Introduction/"
+      },
+      "dof": {
+        "value": "34／44 执行器（随配置）",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR1/GR-1_Introduction/"
+      },
+      "weight": {
+        "value": "约 52 kg",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR1/GR-1_Introduction/"
+      },
+      "use": {
+        "value": "科研、双臂人形开发",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR1/GR-1_Introduction/"
+      },
+      "production": {
+        "value": "厂商手册将 GR-1 定位为可商业化量产平台",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR1/GR-1_Introduction/"
+      }
+    },
+    "common": {
+      "max_torque": {
+        "value": "最大 230 N·m",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR1/GR-1_Introduction/"
+      },
+      "arm_payload": {
+        "value": "单手额定约 3 kg",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR1/GR-1_Introduction/"
+      },
+      "walk_speed": {
+        "value": "5 km/h",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR1/GR-1_Introduction/"
+      },
+      "endurance": {
+        "value": "行走约 45 min",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR1/GR-1_Introduction/"
+      },
+      "compute": {
+        "value": "Intel Core i7-13700H（手册配置）",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR1/GR-1_Introduction/"
+      },
+      "sensors": {
+        "value": "RealSense 深度相机与 IMU",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR1/GR-1_Introduction/"
+      },
+      "sdk": {
+        "value": "公开 GRx Python 客户端，需本体端服务",
+        "url": "https://github.com/FFTAI/fourier-grx-client"
+      },
+      "ros2": {
+        "value": "原厂机载环境含 ROS 2，具体接口按硬件修订核对",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR1/GR-1_Introduction/"
+      },
+      "teleop_data": {
+        "value": "原厂 F.A.R.T.S. 支持 GR1T1／T2，按末端和头显配置",
+        "url": "https://github.com/FFTAI/teleoperation/blob/devel/README.md"
+      },
+      "bus": {
+        "value": "线缆接口与机载以太网见原厂电气表",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR1/GR-1_Introduction/"
+      }
+    },
+    "variants": [
+      {
+        "id": "gr-1",
+        "name": "GR-1",
+        "fields": {
+          "joint_dof": {
+            "value": "GR1T1 机身旋转关节，配灵巧手。系列整机 34／44 执行器，按配置单核对",
+            "url": "https://github.com/FFTAI/Wiki-GRx-Models"
+          },
+          "urdf": {
+            "value": "原厂 GR1T1 的灵巧手构型 URDF",
+            "url": "https://github.com/FFTAI/Wiki-GRx-Models"
+          },
+          "teleop_data": {
+            "value": "原厂支持匹配的 GRx 本体与灵巧手进行遥操作",
+            "url": "https://github.com/FFTAI/teleoperation/blob/devel/README.md"
+          }
+        }
+      },
+      {
+        "id": "gr-1l",
+        "name": "GR-1L",
+        "fields": {
+          "joint_dof": {
+            "value": "GR1T1 机身旋转关节，配傅利叶夹爪。系列整机 34／44 执行器，按配置单核对",
+            "url": "https://github.com/FFTAI/Wiki-GRx-Models"
+          },
+          "urdf": {
+            "value": "原厂 GR1T1 的傅利叶夹爪构型 URDF",
+            "url": "https://github.com/FFTAI/Wiki-GRx-Models"
+          }
+        }
+      },
+      {
+        "id": "gr-1-pro",
+        "name": "GR-1 Pro",
+        "fields": {
+          "joint_dof": {
+            "value": "GR1T2 机身旋转关节，配灵巧手。系列整机 34／44 执行器，按配置单核对",
+            "url": "https://github.com/FFTAI/Wiki-GRx-Models"
+          },
+          "urdf": {
+            "value": "原厂 GR1T2 的灵巧手构型 URDF",
+            "url": "https://github.com/FFTAI/Wiki-GRx-Models"
+          },
+          "isaac_lab": {
+            "value": "NVIDIA 评测项目含 GR1-T2 示例，按任务的末端配置选择",
+            "url": "https://github.com/isaac-sim/IsaacLabEvalTasks"
+          },
+          "teleop_data": {
+            "value": "原厂支持匹配的 GRx 本体与灵巧手进行遥操作",
+            "url": "https://github.com/FFTAI/teleoperation/blob/devel/README.md"
+          }
+        }
+      },
+      {
+        "id": "gr-1l-pro",
+        "name": "GR-1L Pro",
+        "fields": {
+          "joint_dof": {
+            "value": "GR1T2 机身旋转关节，配傅利叶夹爪。系列整机 34／44 执行器，按配置单核对",
+            "url": "https://github.com/FFTAI/Wiki-GRx-Models"
+          },
+          "urdf": {
+            "value": "原厂 GR1T2 的傅利叶夹爪构型 URDF",
+            "url": "https://github.com/FFTAI/Wiki-GRx-Models"
+          },
+          "isaac_lab": {
+            "value": "NVIDIA 评测项目含 GR1-T2 示例，按任务的末端配置选择",
+            "url": "https://github.com/isaac-sim/IsaacLabEvalTasks"
+          }
+        }
+      }
+    ]
+  },
+  "fourier-gr2": {
+    "country": "中国",
+    "productUrl": "https://fftai.com/uploads/upload/files/20241112/2597a6c72c87134b7b0567fe2355df80.pdf",
+    "overview": {
+      "height": {
+        "value": "175 cm",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR2/GR-2_Introduction/"
+      },
+      "dof": {
+        "value": "29 轴机身，最多 53 个执行器",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR2/GR-2_Introduction/"
+      },
+      "weight": {
+        "value": "约 63 kg",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR2/GR-2_Introduction/"
+      },
+      "use": {
+        "value": "操作研究、全身控制、遥操作",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR2/GR-2_Introduction/"
+      }
+    },
+    "common": {
+      "max_torque": {
+        "value": "最大峰值 436 N·m",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR2/GR-2_Introduction/"
+      },
+      "arm_payload": {
+        "value": "单手约 3 kg",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR2/GR-2_Introduction/"
+      },
+      "walk_speed": {
+        "value": "5 km/h",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR2/GR-2_Introduction/"
+      },
+      "endurance": {
+        "value": "约 2 h，电池约 950 Wh",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR2/GR-2_Introduction/"
+      },
+      "sensors": {
+        "value": "双目相机与六轴 IMU",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR2/GR-2_Introduction/"
+      },
+      "sdk": {
+        "value": "公开 GRx Python 客户端，需本体端服务",
+        "url": "https://github.com/FFTAI/fourier-grx-client"
+      },
+      "urdf": {
+        "value": "原厂 GR2T2V2 URDF，按末端构型核对",
+        "url": "https://github.com/FFTAI/fourier_lab/blob/main/models/gr2t2v2/urdf/GR2T2V2.urdf"
+      },
+      "isaac_lab": {
+        "value": "原厂 Fourier Lab 收录 GR2T2V2 下肢全身控制任务",
+        "url": "https://github.com/FFTAI/fourier_lab"
+      },
+      "rl_training": {
+        "value": "原厂公开 GR2T2V2 下肢运动强化学习任务",
+        "url": "https://github.com/FFTAI/fourier_lab"
+      },
+      "teleop_data": {
+        "value": "原厂 F.A.R.T.S. 支持 GR2，按末端和头显配置",
+        "url": "https://github.com/FFTAI/teleoperation/blob/devel/README.md"
+      }
+    },
+    "variants": [
+      {
+        "id": "base-hand",
+        "name": "GR-2 基础手",
+        "fields": {
+          "joint_dof": {
+            "value": "29 个机身旋转轴，每腿 6、每臂 7、腰 1、头 2。每手另有 6 自由度",
+            "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR2/GR-2_Introduction/"
+          }
+        }
+      },
+      {
+        "id": "dexterous-hand",
+        "name": "GR-2 12 轴灵巧手",
+        "fields": {
+          "joint_dof": {
+            "value": "29 个机身旋转轴，可选单手 12 自由度，合计最多 53 个执行器",
+            "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR2/GR-2_Introduction/"
+          }
+        }
+      }
+    ]
+  },
+  "fourier-n1": {
+    "country": "中国",
+    "productUrl": "https://fftai.com/open-source/18",
+    "overview": {
+      "height": {
+        "value": "130 cm",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/Fouriern1/N1_Introduction/"
+      },
+      "dof": {
+        "value": "23 轴",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/Fouriern1/N1_Introduction/"
+      },
+      "weight": {
+        "value": "约 39 kg（核心参数表）",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/Fouriern1/N1_Introduction/"
+      },
+      "use": {
+        "value": "开源双足研发、运动控制",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/Fouriern1/N1_Introduction/"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "23 个旋转轴，每腿 6、每臂 5、腰 1，头部无主动轴",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/Fouriern1/N1_Introduction/"
+      },
+      "walk_speed": {
+        "value": "核心参数步行 2.7 km/h。产品介绍最高稳定跑速 3.5 m/s",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/Fouriern1/N1_Introduction/"
+      },
+      "sdk": {
+        "value": "开放 Python SDK，提供 User、Developer 与 PubSub API",
+        "url": "https://github.com/FFTAI/fourier-grx-N1/blob/main/index.md"
+      },
+      "urdf": {
+        "value": "原厂 N1 URDF 与网格",
+        "url": "https://github.com/FFTAI/Wiki-GRx-Models"
+      },
+      "mujoco": {
+        "value": "MuJoCo Menagerie 的 N1 转换模型",
+        "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/fourier_n1"
+      },
+      "max_torque": {
+        "value": "关节模组峰值 144 N·m，关节表最高限值 90 N·m",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/Fouriern1/N1_Introduction/"
+      },
+      "endurance": {
+        "value": "约 2 h，475 Wh",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/Fouriern1/N1_Introduction/"
+      },
+      "compute": {
+        "value": "Intel Core i7-13700H，Ubuntu 22.04",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/Fouriern1/N1_Introduction/"
+      },
+      "sensors": {
+        "value": "六轴 IMU，可选双目相机",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/Fouriern1/N1_Introduction/"
+      },
+      "bus": {
+        "value": "以太网，关节参数表列通信方式为 Ethernet",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/Fouriern1/N1_Introduction/"
+      }
+    },
+    "variants": [
+      {
+        "id": "n1",
+        "name": "N1",
+        "fields": {}
+      }
+    ]
+  },
+  "toddlerbot": {
+    "country": "美国",
+    "productUrl": "https://toddlerbot.github.io/",
+    "overview": {
+      "height": {
+        "value": "56 cm（论文平台）",
+        "url": "https://proceedings.mlr.press/v305/shi25a.html"
+      },
+      "dof": {
+        "value": "30 主动轴",
+        "url": "https://toddlerbot.github.io/"
+      },
+      "weight": {
+        "value": "3.4 kg（论文平台）",
+        "url": "https://proceedings.mlr.press/v305/shi25a.html"
+      },
+      "use": {
+        "value": "低成本科研、行走与操作",
+        "url": "https://toddlerbot.github.io/"
+      },
+      "price": {
+        "value": "论文物料成本低于 US$6,000",
+        "url": "https://proceedings.mlr.press/v305/shi25a.html"
+      },
+      "production": {
+        "value": "开放 CAD 和 BOM，可自行制作",
+        "url": "https://hshi74.github.io/toddlerbot/"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "30 个主动旋转轴，每臂 7、每腿 6、颈 2、腰 2",
+        "url": "https://toddlerbot.github.io/"
+      },
+      "compute": {
+        "value": "Jetson Orin NX",
+        "url": "https://toddlerbot.github.io/"
+      },
+      "sensors": {
+        "value": "双鱼眼相机、IMU 与双麦克风",
+        "url": "https://toddlerbot.github.io/"
+      },
+      "bus": {
+        "value": "Dynamixel 总线。驱动和接口按电机清单核对",
+        "url": "https://github.com/hshi74/toddlerbot"
+      },
+      "rl_training": {
+        "value": "官方开源运动强化学习训练代码",
+        "url": "https://github.com/hshi74/toddlerbot"
+      }
+    },
+    "variants": [
+      {
+        "id": "v1",
+        "name": "ToddlerBot v1.0.0",
+        "fields": {
+          "arm_payload": {
+            "value": "项目展示整机搬举 1.484 kg，未给单臂额定值",
+            "url": "https://toddlerbot.github.io/"
+          },
+          "policy_deploy": {
+            "value": "论文和官方项目提供训练到实机流程",
+            "url": "https://github.com/hshi74/toddlerbot"
+          },
+          "teleop_data": {
+            "value": "论文包含操作示范采集与遥操流程",
+            "url": "https://proceedings.mlr.press/v305/shi25a.html"
+          },
+          "sdk": {
+            "value": "开放 Python API 与 Dynamixel 控制代码",
+            "url": "https://github.com/hshi74/toddlerbot"
+          }
+        }
+      },
+      {
+        "id": "2xc",
+        "name": "ToddlerBot 2.0 · 2XC",
+        "fields": {
+          "walk_speed": {
+            "value": "最高 0.25 m/s（项目测试）",
+            "url": "https://toddlerbot.github.io/"
+          },
+          "sdk": {
+            "value": "开放 Python API 与 Dynamixel 控制代码",
+            "url": "https://github.com/hshi74/toddlerbot"
+          },
+          "policy_deploy": {
+            "value": "公开仿真、策略训练与实机运行入口",
+            "url": "https://github.com/hshi74/toddlerbot"
+          },
+          "teleop_data": {
+            "value": "Meta Quest 遥操作示例",
+            "url": "https://github.com/hshi74/toddlerbot/blob/main/CHANGELOG.md"
+          },
+          "mujoco": {
+            "value": "MuJoCo Menagerie 提供 2XC MJCF",
+            "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/toddlerbot_2xc"
+          }
+        }
+      },
+      {
+        "id": "2xm",
+        "name": "ToddlerBot 2.0 · 2XM",
+        "fields": {
+          "walk_speed": {
+            "value": "最高 0.25 m/s（项目测试）",
+            "url": "https://toddlerbot.github.io/"
+          },
+          "sdk": {
+            "value": "开放 Python API 与 Dynamixel 控制代码",
+            "url": "https://github.com/hshi74/toddlerbot"
+          },
+          "policy_deploy": {
+            "value": "公开仿真、策略训练与实机运行入口",
+            "url": "https://github.com/hshi74/toddlerbot"
+          },
+          "teleop_data": {
+            "value": "Meta Quest 遥操作示例",
+            "url": "https://github.com/hshi74/toddlerbot/blob/main/CHANGELOG.md"
+          },
+          "mujoco": {
+            "value": "MuJoCo Menagerie 提供 2XM MJCF",
+            "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/toddlerbot_2xm"
+          }
+        }
+      }
+    ]
+  },
+  "unitree-g1": {
+    "country": "中国",
+    "productUrl": "https://www.unitree.com/g1/",
+    "overview": {
+      "height": {
+        "value": "132–134 cm（含 G1+）",
+        "url": "https://www.unitree.com/cn/G1plus/"
+      },
+      "dof": {
+        "value": "23–45 轴（含 G1+）",
+        "url": "https://www.unitree.com/cn/G1plus/"
+      },
+      "weight": {
+        "value": "约 35 kg 起",
+        "url": "https://www.unitree.com/g1/"
+      },
+      "use": {
+        "value": "科研、运动控制、具身操作",
+        "url": "https://www.unitree.com/g1/"
+      },
+      "price": {
+        "value": "US$13,500 起（官网海外口径）",
+        "url": "https://shop.unitree.com/collections/humanoid-robot"
+      },
+      "production": {
+        "value": "标准版已商业交付，EDU 按选配采购",
+        "url": "https://shop.unitree.com/products/unitree-g1"
+      }
+    },
+    "common": {
+      "compute": {
+        "value": "8 核 CPU",
+        "url": "https://www.unitree.com/g1/"
+      },
+      "sensors": {
+        "value": "深度相机、3D 激光雷达与 4 麦阵列",
+        "url": "https://www.unitree.com/g1/"
+      },
+      "endurance": {
+        "value": "约 2 h，9000 mAh 快拆电池",
+        "url": "https://www.unitree.com/g1/"
+      },
+      "bus": {
+        "value": "千兆以太网，控制数据通过 Cyclone DDS",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2"
+      }
+    },
+    "variants": [
+      {
+        "id": "standard",
+        "name": "G1 标准版",
+        "fields": {
+          "joint_dof": {
+            "value": "23 个旋转轴，每腿 6、每臂 5、腰 1",
+            "url": "https://www.unitree.com/g1/"
+          },
+          "max_torque": {
+            "value": "膝关节峰值 90 N·m",
+            "url": "https://www.unitree.com/g1/"
+          },
+          "arm_payload": {
+            "value": "约 2 kg，随姿态变化",
+            "url": "https://www.unitree.com/g1/"
+          },
+          "sdk": {
+            "value": "原厂规格表未开放二次开发",
+            "url": "https://www.unitree.com/g1/"
+          },
+          "urdf": {
+            "value": "原厂 URDF 与网格",
+            "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/g1_description"
+          },
+          "mujoco": {
+            "value": "原厂 MJCF 与网格",
+            "url": "https://github.com/unitreerobotics/unitree_mujoco/tree/main/unitree_robots/g1"
+          }
+        }
+      },
+      {
+        "id": "edu",
+        "name": "G1 EDU",
+        "fields": {
+          "joint_dof": {
+            "value": "23–43 轴，基础机身为旋转轴，可选腰轴、腕轴与灵巧手",
+            "url": "https://www.unitree.com/g1/"
+          },
+          "max_torque": {
+            "value": "膝关节峰值 120 N·m",
+            "url": "https://www.unitree.com/g1/"
+          },
+          "arm_payload": {
+            "value": "约 3 kg，随姿态变化",
+            "url": "https://www.unitree.com/g1/"
+          },
+          "compute": {
+            "value": "8 核 CPU，可选 NVIDIA Jetson Orin 模组",
+            "url": "https://www.unitree.com/g1/"
+          },
+          "urdf": {
+            "value": "原厂 URDF 与网格",
+            "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/g1_description"
+          },
+          "mujoco": {
+            "value": "原厂 MJCF 与网格",
+            "url": "https://github.com/unitreerobotics/unitree_mujoco/tree/main/unitree_robots/g1"
+          },
+          "sdk": {
+            "value": "公开 C++／Python SDK2，实机功能依固件与权限",
+            "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/g1"
+          },
+          "ros2": {
+            "value": "原厂 ROS 2 示例，使用 DDS 消息与实机通信",
+            "url": "https://github.com/unitreerobotics/unitree_ros2"
+          },
+          "torque_control": {
+            "value": "SDK2 LowCmd 提供关节扭矩前馈与 PD 参数",
+            "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/g1"
+          },
+          "policy_deploy": {
+            "value": "原厂 RL Lab 提供 29 轴实机部署示例",
+            "url": "https://github.com/unitreerobotics/unitree_rl_lab"
+          },
+          "isaac_lab": {
+            "value": "原厂 Isaac Lab 仿真，RL Lab 提供 29 轴训练任务",
+            "url": "https://github.com/unitreerobotics/unitree_rl_lab"
+          },
+          "rl_training": {
+            "value": "原厂 MJLab 步态训练，含 23 轴任务",
+            "url": "https://github.com/unitreerobotics/unitree_rl_mjlab"
+          },
+          "teleop_data": {
+            "value": "原厂 XR 遥操和记录，支持 23／29 轴构型",
+            "url": "https://github.com/unitreerobotics/xr_teleoperate"
+          }
+        }
+      },
+      {
+        "id": "edu-flagship-a-b",
+        "name": "G1 EDU 旗舰 A／B",
+        "fields": {
+          "joint_dof": {
+            "value": "原厂提供 29 轴机身资产，灵巧手构型需与订单核对",
+            "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/g1_description"
+          },
+          "max_torque": {
+            "value": "EDU 膝关节峰值 120 N·m",
+            "url": "https://www.unitree.com/g1/"
+          },
+          "arm_payload": {
+            "value": "EDU 约 3 kg，随姿态变化",
+            "url": "https://www.unitree.com/g1/"
+          },
+          "compute": {
+            "value": "8 核 CPU，高算力模组选配",
+            "url": "https://www.unitree.com/g1/"
+          },
+          "urdf": {
+            "value": "29 轴和三指手构型，另有 A／B 装配手册",
+            "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/g1_description"
+          },
+          "mujoco": {
+            "value": "原厂 MJCF 与网格",
+            "url": "https://github.com/unitreerobotics/unitree_mujoco/tree/main/unitree_robots/g1"
+          },
+          "sdk": {
+            "value": "公开 C++／Python SDK2，实机功能依固件与权限",
+            "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/g1"
+          },
+          "ros2": {
+            "value": "原厂 ROS 2 示例，使用 DDS 消息与实机通信",
+            "url": "https://github.com/unitreerobotics/unitree_ros2"
+          },
+          "torque_control": {
+            "value": "SDK2 LowCmd 提供关节扭矩前馈与 PD 参数",
+            "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/g1"
+          },
+          "policy_deploy": {
+            "value": "原厂 RL Lab 提供 29 轴实机部署示例",
+            "url": "https://github.com/unitreerobotics/unitree_rl_lab"
+          },
+          "isaac_lab": {
+            "value": "原厂 Isaac Lab 仿真，RL Lab 提供 29 轴训练任务",
+            "url": "https://github.com/unitreerobotics/unitree_rl_lab"
+          },
+          "rl_training": {
+            "value": "原厂 MJLab 步态训练，含 23 轴任务",
+            "url": "https://github.com/unitreerobotics/unitree_rl_mjlab"
+          },
+          "teleop_data": {
+            "value": "原厂 XR 遥操和记录，支持 23／29 轴构型",
+            "url": "https://github.com/unitreerobotics/xr_teleoperate"
+          }
+        }
+      },
+      {
+        "id": "edu-flagship-c",
+        "name": "G1 EDU 旗舰 C",
+        "fields": {
+          "joint_dof": {
+            "value": "旗舰 C 提供独立末端装配指南，整机关节数按订单核对",
+            "url": "https://www.unitree.com/images/G1-Flagship%20Version%20C%20End%20Dexterous%20Hand%20Disassembly%20and%20Assembly%20Guide%20Manual.pdf"
+          },
+          "max_torque": {
+            "value": "EDU 膝关节峰值 120 N·m",
+            "url": "https://www.unitree.com/g1/"
+          },
+          "arm_payload": {
+            "value": "EDU 约 3 kg，随姿态变化",
+            "url": "https://www.unitree.com/g1/"
+          },
+          "compute": {
+            "value": "8 核 CPU，高算力模组选配",
+            "url": "https://www.unitree.com/g1/"
+          },
+          "sdk": {
+            "value": "公开 C++／Python SDK2，实机功能依固件与权限",
+            "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/g1"
+          },
+          "ros2": {
+            "value": "原厂 ROS 2 示例，使用 DDS 消息与实机通信",
+            "url": "https://github.com/unitreerobotics/unitree_ros2"
+          },
+          "torque_control": {
+            "value": "SDK2 LowCmd 提供关节扭矩前馈与 PD 参数",
+            "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/g1"
+          },
+          "urdf": {
+            "value": "原厂 G1 机身资产，按订单核对 C 版末端",
+            "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/g1_description"
+          }
+        }
+      },
+      {
+        "id": "plus",
+        "name": "G1+",
+        "fields": {
+          "joint_dof": {
+            "value": "25 个旋转轴，每腿 6、每臂 5、腰 1、头 2",
+            "url": "https://www.unitree.com/cn/G1plus/"
+          },
+          "arm_payload": {
+            "value": "约 3 kg",
+            "url": "https://www.unitree.com/cn/G1plus/"
+          },
+          "sdk": {
+            "value": "原厂规格表未开放二次开发",
+            "url": "https://www.unitree.com/cn/G1plus/"
+          },
+          "sensors": {
+            "value": "双目相机、胸部广角相机、3D 激光雷达、头部触摸和六麦阵列",
+            "url": "https://www.unitree.com/cn/G1plus/"
+          },
+          "bus": {
+            "value": "官方规格列 Wi-Fi、蓝牙及可持续外接供电。内部通信规格见机型文档",
+            "url": "https://www.unitree.com/cn/G1plus/"
+          },
+          "max_torque": {
+            "value": "厂商公布肩／腰扭矩较 G1 提升 110%，臂部提升 43%",
+            "url": "https://www.unitree.com/cn/G1plus/"
+          }
+        }
+      },
+      {
+        "id": "plus-edu",
+        "name": "G1+ EDU",
+        "fields": {
+          "joint_dof": {
+            "value": "25–45 轴，机身为旋转轴，可选腰、腕与灵巧手",
+            "url": "https://www.unitree.com/cn/G1plus/"
+          },
+          "arm_payload": {
+            "value": "约 4 kg",
+            "url": "https://www.unitree.com/cn/G1plus/"
+          },
+          "sdk": {
+            "value": "官网标明支持二次开发，接口细节见 G1+ 手册",
+            "url": "https://www.unitree.com/cn/G1plus/"
+          },
+          "sensors": {
+            "value": "双目相机、胸部广角相机、3D 激光雷达、头部触摸和六麦阵列",
+            "url": "https://www.unitree.com/cn/G1plus/"
+          },
+          "bus": {
+            "value": "官方规格列 Wi-Fi、蓝牙及可持续外接供电。内部通信规格见机型文档",
+            "url": "https://www.unitree.com/cn/G1plus/"
+          },
+          "max_torque": {
+            "value": "厂商公布肩／腰扭矩较 G1 提升 110%，臂部提升 43%",
+            "url": "https://www.unitree.com/cn/G1plus/"
+          }
+        }
+      }
+    ]
+  },
+  "unitree-h1": {
+    "country": "中国",
+    "productUrl": "https://www.unitree.com/h1/",
+    "overview": {
+      "height": {
+        "value": "178–180 cm",
+        "url": "https://www.unitree.com/h1/"
+      },
+      "dof": {
+        "value": "19／27 轴",
+        "url": "https://www.unitree.com/h1/"
+      },
+      "weight": {
+        "value": "约 47／70 kg",
+        "url": "https://www.unitree.com/h1/"
+      },
+      "use": {
+        "value": "全尺寸运动控制和科研",
+        "url": "https://www.unitree.com/h1/"
+      },
+      "price": {
+        "value": "US$90,000（官方商城展示，实际报价询厂商）",
+        "url": "https://shop.unitree.com/collections/humanoid-robot"
+      }
+    },
+    "common": {
+      "max_torque": {
+        "value": "膝关节峰值约 360 N·m",
+        "url": "https://www.unitree.com/h1/"
+      },
+      "endurance": {
+        "value": "电池 864 Wh，原厂规格表未给运行时长",
+        "url": "https://www.unitree.com/h1/"
+      },
+      "sensors": {
+        "value": "3D 激光雷达、深度相机",
+        "url": "https://www.unitree.com/h1/"
+      },
+      "bus": {
+        "value": "开发侧使用 Cyclone DDS",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2"
+      }
+    },
+    "variants": [
+      {
+        "id": "h1",
+        "name": "H1",
+        "fields": {
+          "joint_dof": {
+            "value": "19 个旋转轴，每腿 5、每臂 4、腰 1",
+            "url": "https://www.unitree.com/h1/"
+          },
+          "walk_speed": {
+            "value": "3.3 m/s（原厂公布的移动速度）",
+            "url": "https://www.unitree.com/h1/"
+          },
+          "urdf": {
+            "value": "原厂 URDF 与网格",
+            "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/h1_description"
+          },
+          "mujoco": {
+            "value": "原厂 MJCF 与网格",
+            "url": "https://github.com/unitreerobotics/unitree_mujoco/tree/main/unitree_robots/h1"
+          },
+          "sdk": {
+            "value": "公开 C++／Python SDK2，实机功能依固件与权限",
+            "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/h1"
+          },
+          "ros2": {
+            "value": "原厂 ROS 2 示例，使用 DDS 消息与实机通信",
+            "url": "https://github.com/unitreerobotics/unitree_ros2"
+          },
+          "torque_control": {
+            "value": "SDK2 LowCmd 提供关节扭矩前馈与 PD 参数",
+            "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/h1"
+          },
+          "policy_deploy": {
+            "value": "原厂 RL Lab 有 H1 部署配置",
+            "url": "https://github.com/unitreerobotics/unitree_rl_lab"
+          },
+          "isaac_lab": {
+            "value": "原厂 RL Lab 收录 H1",
+            "url": "https://github.com/unitreerobotics/unitree_rl_lab"
+          },
+          "rl_training": {
+            "value": "原厂 Isaac Lab 强化学习任务",
+            "url": "https://github.com/unitreerobotics/unitree_rl_lab"
+          },
+          "teleop_data": {
+            "value": "原厂 XR 提供 4 轴臂遥操作与采集",
+            "url": "https://github.com/unitreerobotics/xr_teleoperate"
+          }
+        }
+      },
+      {
+        "id": "h1-2",
+        "name": "H1-2",
+        "fields": {
+          "joint_dof": {
+            "value": "27 个旋转轴，每腿 6、每臂 7、腰 1",
+            "url": "https://www.unitree.com/h1/"
+          },
+          "walk_speed": {
+            "value": "小于 2 m/s（厂商规格）",
+            "url": "https://www.unitree.com/h1/"
+          },
+          "urdf": {
+            "value": "原厂 URDF 与网格",
+            "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/h1_2_description"
+          },
+          "mujoco": {
+            "value": "原厂 MJCF 与网格",
+            "url": "https://github.com/unitreerobotics/unitree_mujoco/tree/main/unitree_robots/h1_2"
+          },
+          "sdk": {
+            "value": "公开 C++／Python SDK2，实机功能依固件与权限",
+            "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/h1_2"
+          },
+          "ros2": {
+            "value": "原厂 ROS 2 示例，使用 DDS 消息与实机通信",
+            "url": "https://github.com/unitreerobotics/unitree_ros2"
+          },
+          "torque_control": {
+            "value": "SDK2 LowCmd 提供关节扭矩前馈与 PD 参数",
+            "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/h1_2"
+          },
+          "policy_deploy": {
+            "value": "原厂 MJLab 提供 H1-2 部署支持",
+            "url": "https://github.com/unitreerobotics/unitree_rl_mjlab"
+          },
+          "isaac_lab": {
+            "value": "原厂 Isaac Lab 交互仿真",
+            "url": "https://github.com/unitreerobotics/unitree_sim_isaaclab"
+          },
+          "rl_training": {
+            "value": "原厂 MJLab 提供 H1-2 训练任务",
+            "url": "https://github.com/unitreerobotics/unitree_rl_mjlab"
+          },
+          "teleop_data": {
+            "value": "原厂 XR 提供 7 轴臂遥操作与采集",
+            "url": "https://github.com/unitreerobotics/xr_teleoperate"
+          }
+        }
+      }
+    ]
+  },
+  "unitree-h2": {
+    "country": "中国",
+    "productUrl": "https://www.unitree.com/H2/",
+    "overview": {
+      "height": {
+        "value": "182 cm",
+        "url": "https://www.unitree.com/H2/"
+      },
+      "dof": {
+        "value": "31 轴机身，Plus 可选至 75 轴",
+        "url": "https://www.unitree.com/H2plus/"
+      },
+      "weight": {
+        "value": "约 70 kg",
+        "url": "https://www.unitree.com/H2/"
+      },
+      "use": {
+        "value": "演示、全身运动、具身操作",
+        "url": "https://www.unitree.com/H2/"
+      },
+      "price": {
+        "value": "标准版商城展示 US$29,900，Plus 展示 US$100,000",
+        "url": "https://shop.unitree.com/collections/humanoid-robot"
+      },
+      "production": {
+        "value": "H2 和 H2 Plus 已列于官方商城，定制版走询价",
+        "url": "https://shop.unitree.com/collections/humanoid-robot"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "31 个机身旋转轴，每腿 6、每臂 7、腰 3、头 2，灵巧手另计",
+        "url": "https://www.unitree.com/H2/"
+      },
+      "max_torque": {
+        "value": "腿部 360 N·m，臂部 120 N·m",
+        "url": "https://www.unitree.com/H2/"
+      },
+      "arm_payload": {
+        "value": "单臂额定约 7 kg，峰值约 15 kg，随姿态变化",
+        "url": "https://www.unitree.com/H2/"
+      },
+      "walk_speed": {
+        "value": "最高 ≥2 m/s（厂商标称）",
+        "url": "https://www.unitree.com/H2/"
+      },
+      "endurance": {
+        "value": "约 3 h，972 Wh",
+        "url": "https://www.unitree.com/H2/"
+      },
+      "sensors": {
+        "value": "广角双目相机、阵列麦克风",
+        "url": "https://www.unitree.com/H2/"
+      },
+      "bus": {
+        "value": "开发侧使用 Cyclone DDS",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2"
+      }
+    },
+    "variants": [
+      {
+        "id": "standard",
+        "name": "H2 标准版",
+        "fields": {
+          "compute": {
+            "value": "Intel Core i5",
+            "url": "https://www.unitree.com/H2/"
+          },
+          "sdk": {
+            "value": "原厂规格表未开放二次开发",
+            "url": "https://www.unitree.com/H2/"
+          },
+          "urdf": {
+            "value": "原厂 URDF 与网格",
+            "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/h2_description"
+          },
+          "mujoco": {
+            "value": "原厂 MJCF 与网格",
+            "url": "https://github.com/unitreerobotics/unitree_mujoco/tree/main/unitree_robots/h2"
+          }
+        }
+      },
+      {
+        "id": "edu",
+        "name": "H2 EDU",
+        "fields": {
+          "compute": {
+            "value": "Intel Core i5 + i7，可选 NVIDIA Jetson AGX Thor",
+            "url": "https://www.unitree.com/H2/"
+          },
+          "urdf": {
+            "value": "原厂 URDF 与网格",
+            "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/h2_description"
+          },
+          "mujoco": {
+            "value": "原厂 MJCF 与网格",
+            "url": "https://github.com/unitreerobotics/unitree_mujoco/tree/main/unitree_robots/h2"
+          },
+          "sdk": {
+            "value": "公开 C++／Python SDK2，实机功能依固件与权限",
+            "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/h2"
+          },
+          "ros2": {
+            "value": "原厂 ROS 2 示例，使用 DDS 消息与实机通信",
+            "url": "https://github.com/unitreerobotics/unitree_ros2"
+          },
+          "torque_control": {
+            "value": "SDK2 LowCmd 提供关节扭矩前馈与 PD 参数",
+            "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/h2"
+          },
+          "policy_deploy": {
+            "value": "原厂 MJLab 提供 H2 部署配置",
+            "url": "https://github.com/unitreerobotics/unitree_rl_mjlab"
+          },
+          "rl_training": {
+            "value": "原厂 MJLab 收录 H2 训练环境",
+            "url": "https://github.com/unitreerobotics/unitree_rl_mjlab"
+          },
+          "teleop_data": {
+            "value": "原厂 XR 支持 H2 七轴臂与记录",
+            "url": "https://github.com/unitreerobotics/xr_teleoperate"
+          }
+        }
+      },
+      {
+        "id": "plus",
+        "name": "H2 Plus",
+        "fields": {
+          "joint_dof": {
+            "value": "31 个机身旋转轴，选配双 SharpaWave 后可达 75 轴",
+            "url": "https://www.unitree.com/H2plus/"
+          },
+          "walk_speed": {
+            "value": "Plus 规格表未列最高行走速度",
+            "url": "https://www.unitree.com/H2plus/"
+          },
+          "compute": {
+            "value": "Intel Core i5 + i7 + Jetson Thor T5000",
+            "url": "https://www.unitree.com/H2plus/"
+          },
+          "ai_power": {
+            "value": "2070 TFLOPS（FP4 稀疏）",
+            "url": "https://www.unitree.com/H2plus/"
+          },
+          "sensors": {
+            "value": "大视场双目相机、IMU，腕部相机选配",
+            "url": "https://www.unitree.com/H2plus/"
+          },
+          "bus": {
+            "value": "千兆以太网 × 4、RS-485 × 4、CAN × 2，另有 GMSL",
+            "url": "https://www.unitree.com/H2plus/"
+          },
+          "sdk": {
+            "value": "原厂支持二次开发，接口见机型手册",
+            "url": "https://www.unitree.com/H2plus/"
+          },
+          "ros2": {
+            "value": "产品工作流包含 Isaac ROS 中间件",
+            "url": "https://www.unitree.com/H2plus/"
+          },
+          "policy_deploy": {
+            "value": "原厂提供基于 Isaac GR00T 的数据到实机参考工作流",
+            "url": "https://www.unitree.com/H2plus/"
+          },
+          "isaac_lab": {
+            "value": "原厂列出 Isaac Sim 与 Isaac Lab 工作流",
+            "url": "https://www.unitree.com/H2plus/"
+          },
+          "teleop_data": {
+            "value": "原厂列出 Isaac TeleOp 示范数据采集工作流",
+            "url": "https://www.unitree.com/H2plus/"
+          }
+        }
+      }
+    ]
+  },
+  "unitree-r1": {
+    "country": "中国",
+    "productUrl": "https://www.unitree.com/R1/",
+    "overview": {
+      "height": {
+        "value": "123 cm",
+        "url": "https://www.unitree.com/R1/"
+      },
+      "dof": {
+        "value": "20–40 轴",
+        "url": "https://www.unitree.com/R1/"
+      },
+      "weight": {
+        "value": "约 27–29 kg",
+        "url": "https://www.unitree.com/R1/"
+      },
+      "use": {
+        "value": "入门、运动控制、科研",
+        "url": "https://www.unitree.com/R1/"
+      },
+      "price": {
+        "value": "US$4,900 起（海外官网 AIR）",
+        "url": "https://shop.unitree.com/collections/humanoid-robot"
+      },
+      "production": {
+        "value": "R1 AIR、R1 与 R1 EDU 已上架官方商城",
+        "url": "https://shop.unitree.com/collections/humanoid-robot"
+      }
+    },
+    "common": {
+      "endurance": {
+        "value": "约 1 h，快拆电池",
+        "url": "https://www.unitree.com/R1/"
+      },
+      "bus": {
+        "value": "低层 SDK2 使用 Cyclone DDS，实机权限依版本",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2"
+      }
+    },
+    "variants": [
+      {
+        "id": "air",
+        "name": "R1 AIR",
+        "fields": {
+          "joint_dof": {
+            "value": "20 个旋转轴，每腿 6、每臂 4",
+            "url": "https://www.unitree.com/R1/"
+          },
+          "sensors": {
+            "value": "单目相机、麦克风阵列",
+            "url": "https://www.unitree.com/R1/"
+          },
+          "sdk": {
+            "value": "原厂规格表未开放二次开发",
+            "url": "https://www.unitree.com/R1/"
+          },
+          "urdf": {
+            "value": "原厂 R1 AIR URDF 与网格",
+            "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/r1_air_description"
+          }
+        }
+      },
+      {
+        "id": "standard",
+        "name": "R1 标准版",
+        "fields": {
+          "joint_dof": {
+            "value": "26 个旋转轴，每腿 6、每臂 5、腰和头各 2",
+            "url": "https://www.unitree.com/R1/"
+          },
+          "sensors": {
+            "value": "双目相机、麦克风阵列",
+            "url": "https://www.unitree.com/R1/"
+          },
+          "sdk": {
+            "value": "原厂规格表未开放二次开发",
+            "url": "https://www.unitree.com/R1/"
+          },
+          "urdf": {
+            "value": "原厂 URDF 与网格",
+            "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/r1_description"
+          },
+          "mujoco": {
+            "value": "原厂 MJCF 与网格",
+            "url": "https://github.com/unitreerobotics/unitree_mujoco/tree/main/unitree_robots/r1"
+          }
+        }
+      },
+      {
+        "id": "edu",
+        "name": "R1 EDU",
+        "fields": {
+          "joint_dof": {
+            "value": "26–40 轴，机身为旋转轴，手部按选配变化",
+            "url": "https://www.unitree.com/R1/"
+          },
+          "sensors": {
+            "value": "双目相机、麦克风阵列",
+            "url": "https://www.unitree.com/R1/"
+          },
+          "compute": {
+            "value": "基础机载 CPU，可选 NVIDIA Jetson Orin",
+            "url": "https://www.unitree.com/R1/"
+          },
+          "ai_power": {
+            "value": "选配 Orin 约 40–100 TOPS，以模组为准",
+            "url": "https://www.unitree.com/R1/"
+          },
+          "urdf": {
+            "value": "原厂 URDF 与网格",
+            "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/r1_description"
+          },
+          "mujoco": {
+            "value": "原厂 MJCF 与网格",
+            "url": "https://github.com/unitreerobotics/unitree_mujoco/tree/main/unitree_robots/r1"
+          },
+          "sdk": {
+            "value": "公开 C++／Python SDK2，实机功能依固件与权限",
+            "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/r1"
+          },
+          "ros2": {
+            "value": "原厂 ROS 2 示例，使用 DDS 消息与实机通信",
+            "url": "https://github.com/unitreerobotics/unitree_ros2"
+          },
+          "torque_control": {
+            "value": "SDK2 LowCmd 提供关节扭矩前馈与 PD 参数",
+            "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/r1"
+          },
+          "policy_deploy": {
+            "value": "原厂 MJLab 收录 R1 策略部署",
+            "url": "https://github.com/unitreerobotics/unitree_rl_mjlab"
+          },
+          "rl_training": {
+            "value": "原厂 MJLab 提供 R1 步态任务",
+            "url": "https://github.com/unitreerobotics/unitree_rl_mjlab"
+          },
+          "teleop_data": {
+            "value": "原厂 XR 遥操作与记录，支持 5／7 轴臂",
+            "url": "https://github.com/unitreerobotics/xr_teleoperate"
+          }
+        }
+      }
+    ]
+  },
+  "xhumanoid-tienkung3": {
+    "country": "中国",
+    "productUrl": "https://www.x-humanoid.com/detail/jstg.html",
+    "overview": {
+      "height": {
+        "value": "169 cm（发布版）",
+        "url": "https://kfqgw.beijing.gov.cn/cxyzkfq/yzal/202602/t20260212_4511409.html"
+      },
+      "dof": {
+        "value": "43 轴（发布口径）",
+        "url": "https://kfqgw.beijing.gov.cn/cxyzkfq/yzal/202602/t20260212_4511409.html"
+      },
+      "weight": {
+        "value": "62 kg（发布版）",
+        "url": "https://kfqgw.beijing.gov.cn/cxyzkfq/yzal/202602/t20260212_4511409.html"
+      },
+      "use": {
+        "value": "全身操作、工业场景、开发研究",
+        "url": "https://www.x-humanoid.com/m/news-view-251.html"
+      }
+    },
+    "common": {},
+    "variants": [
+      {
+        "id": "tien-kung-3",
+        "name": "具身天工 3.0",
+        "fields": {
+          "joint_dof": {
+            "value": "43 个自由度，采用高扭矩一体化关节",
+            "url": "https://kfqgw.beijing.gov.cn/cxyzkfq/yzal/202602/t20260212_4511409.html"
+          },
+          "sensors": {
+            "value": "机身集成感知传感器和雷达，具体接口见 SDK 示例",
+            "url": "https://www.x-humanoid.com/m/news-view-269.html"
+          },
+          "sdk": {
+            "value": "原厂公开 ROS 2 Jazzy SDK 示例集，包含本体感知和配置",
+            "url": "https://github.com/Open-X-Humanoid/xhumanoid_sdk"
+          },
+          "ros2": {
+            "value": "原厂 ROS 2 Jazzy 示例，按机型及传感器配置运行",
+            "url": "https://github.com/Open-X-Humanoid/xhumanoid_sdk"
+          },
+          "bus": {
+            "value": "SDK 本体通信使用 ROS 2 DDS，按说明选择网络接口",
+            "url": "https://github.com/Open-X-Humanoid/xhumanoid_sdk"
+          },
+          "urdf": {
+            "value": "原厂三代 URDF、网格和关节描述",
+            "url": "https://github.com/Open-X-Humanoid/xSIM_MUJOCO/tree/main/resources/tiangong3"
+          },
+          "mujoco": {
+            "value": "原厂三代 MuJoCo 模型",
+            "url": "https://github.com/Open-X-Humanoid/xSIM_MUJOCO/tree/main/resources/tiangong3"
+          }
+        }
+      }
+    ]
+  }
+}

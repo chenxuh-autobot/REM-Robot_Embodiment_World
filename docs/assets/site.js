@@ -120,3 +120,35 @@ if (form) {
   readUrl();
   render();
 }
+
+const modelSection = document.querySelector('[data-model-specs]');
+const modelSelect = modelSection?.querySelector('[data-model-select]');
+
+if (modelSelect) {
+  const panels = new Map([...modelSection.querySelectorAll('[data-model-panel]')]
+    .map(panel => [panel.dataset.modelPanel, panel]));
+  const firstModel = modelSelect.options[0].value;
+
+  function showModel(value) {
+    const current = panels.has(value) ? value : firstModel;
+    modelSelect.value = current;
+    for (const [key, panel] of panels) {
+      panel.hidden = key !== current;
+    }
+  }
+
+  function showModelFromUrl() {
+    showModel(new URL(location.href).searchParams.get('model'));
+  }
+
+  modelSelect.addEventListener('change', () => {
+    const url = new URL(location.href);
+    if (modelSelect.value === firstModel) url.searchParams.delete('model');
+    else url.searchParams.set('model', modelSelect.value);
+    history.replaceState(history.state, '', url);
+    showModel(modelSelect.value);
+  });
+  addEventListener('popstate', showModelFromUrl);
+  showModelFromUrl();
+  modelSection.querySelector('[data-model-controls]').hidden = false;
+}

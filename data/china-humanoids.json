@@ -83,11 +83,29 @@
         "title": "AimDK X2 · 末端执行器控制",
         "url": "https://x2-aimdk.agibot.com/zh-cn/latest/Interface/control_mod/endeffector.html",
         "scope": "原厂文档，按夹爪或手部型号选择接口。"
+      },
+      {
+        "kind": "文档",
+        "title": "AimDK X2 · 旗舰、旗舰焕新与 EDU 本体规格",
+        "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html",
+        "scope": "列出不同 SKU 的关节、感知、计算及接口。"
+      },
+      {
+        "kind": "SDK",
+        "title": "AimDK X2 · ROS 2 关节控制",
+        "url": "https://x2-aimdk.agibot.com/zh-cn/latest/Interface/control_mod/joint_control.html",
+        "scope": "提供各型号适用的关节映射、控制模式和接口。"
+      },
+      {
+        "kind": "SDK",
+        "title": "AimDK X2 · ONNX 策略部署示例",
+        "url": "https://x2-aimdk.agibot.com/zh-cn/dev/rl_contents.html",
+        "scope": "官方示例覆盖 ROS 2、策略运行和 MuJoCo 仿真。核对指定机身构型。"
       }
     ],
     "notes": [
-      "本页规格采用 X2 Ultra 的开发文档口径。具体硬件、末端与 SDK 版本以实机为准。",
-      "配图采用 v1.4.0 原厂仿真模型。"
+      "配图为 X2 Ultra 旗舰焕新版。旗舰版、旗舰焕新版与 EDU 使用对应的关节映射，末端和 SDK 版本按实机核对。",
+      "资料手册和 AimDK 的最大步速、重量及电池数值采用不同测试口径。行走性能看相同的测试工况。"
     ],
     "tags": [
       "灵犀X2",
@@ -198,7 +216,7 @@
       }
     ],
     "notes": [
-      "首发日期和当前 2026 两款配置的规格分别核对。原厂 GMR 模型图用于识别 PM01 本体。",
+      "配图为众擎 PM01 官方产品图。规格采用原厂公开的 2026 款配置。",
       "将仿真策略迁移到实机时，按当前固件核对关节顺序和开发接口。"
     ],
     "tags": [

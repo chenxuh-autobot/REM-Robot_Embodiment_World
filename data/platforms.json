@@ -22,6 +22,14 @@
       {
         "title": "G1-A / G1-D 官方页面",
         "url": "https://www.unitree.com/G1-D/"
+      },
+      {
+        "title": "G1+ 规格对照",
+        "url": "https://www.unitree.com/cn/G1plus/"
+      },
+      {
+        "title": "G1-Comp 赛事机型",
+        "url": "https://www.unitree.com/robocup/"
       }
     ],
     "specs": [
@@ -197,9 +205,9 @@
       }
     ],
     "notes": [
-      "Lite／Pro 命名待核实：宇树 G1 官网参数表目前列 G1 与 G1 EDU，未把 Lite、Pro 列作正式型号。渠道使用这两个名称时，需按书面 SKU、关节数、末端和 SDK 权限逐项对应。",
+      "宇树双足 G1 正式规格区分标准版、EDU 与后续 G1+ 系列。渠道使用 Lite 或 Pro 等名称时，需按书面 SKU、关节数、末端和 SDK 权限逐项核对。",
       "23、29 等机身关节数与附加灵巧手的总自由度统计不同。选模型和发布关节指令前须核对关节顺序、腰腕轴、夹爪、固件和低层权限。",
-      "G1-A/G1-D 的 19 或 21 轴按末端不计口径，与双足 G1 的 23–43 轴不可直接比较。"
+      "G1-A／G1-D 是双臂衍生平台。固定底座与移动底座的机身规格见该产品页。"
     ],
     "tags": [
       "宇树 G1",
@@ -334,6 +342,18 @@
         "title": "R1 双臂 R1-D URDF",
         "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/r1d_description",
         "scope": "原厂衍生双臂构型的 URDF。"
+      },
+      {
+        "kind": "仿真",
+        "title": "Unitree RL MJLab · R1",
+        "url": "https://github.com/unitreerobotics/unitree_rl_mjlab",
+        "scope": "原厂 R1 运动训练任务与部署参考。"
+      },
+      {
+        "kind": "数据",
+        "title": "Unitree XR Teleoperate · R1",
+        "url": "https://github.com/unitreerobotics/xr_teleoperate",
+        "scope": "原厂遥操和记录流程，支持 5／7 轴臂构型。"
       }
     ],
     "notes": [
@@ -473,6 +493,24 @@
         "title": "MuJoCo Menagerie · H1",
         "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/unitree_h1",
         "scope": "Google DeepMind 的 19-DoF 基础 H1 模型。"
+      },
+      {
+        "kind": "仿真",
+        "title": "Unitree RL Lab · H1",
+        "url": "https://github.com/unitreerobotics/unitree_rl_lab",
+        "scope": "原厂 Isaac Lab 步态任务，使用相符的 H1 构型。"
+      },
+      {
+        "kind": "仿真",
+        "title": "Unitree RL MJLab · H1-2",
+        "url": "https://github.com/unitreerobotics/unitree_rl_mjlab",
+        "scope": "原厂 H1-2 训练与部署参考。"
+      },
+      {
+        "kind": "数据",
+        "title": "Unitree XR Teleoperate · H1 / H1-2",
+        "url": "https://github.com/unitreerobotics/xr_teleoperate",
+        "scope": "原厂 XR 遥操作与记录，分别支持 4 和 7 轴臂。"
       }
     ],
     "notes": [
@@ -608,6 +646,24 @@
         "title": "H2-X 原厂 URDF",
         "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/h2x_description",
         "scope": "H2-X 的独立描述，关节表与 H2 分开。"
+      },
+      {
+        "kind": "仿真",
+        "title": "Unitree RL MJLab · H2",
+        "url": "https://github.com/unitreerobotics/unitree_rl_mjlab",
+        "scope": "原厂 H2 训练环境与实机部署参考。"
+      },
+      {
+        "kind": "数据",
+        "title": "Unitree XR Teleoperate · H2",
+        "url": "https://github.com/unitreerobotics/xr_teleoperate",
+        "scope": "原厂 H2 七轴臂遥操作与记录。"
+      },
+      {
+        "kind": "文档",
+        "title": "H2 Plus · 原厂开发生态",
+        "url": "https://www.unitree.com/H2plus/",
+        "scope": "官方介绍 Isaac TeleOp、Isaac Lab、Isaac ROS 与 GR00T 工作流。"
       }
     ],
     "notes": [

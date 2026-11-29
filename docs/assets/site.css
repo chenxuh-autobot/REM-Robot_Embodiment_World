@@ -274,3 +274,72 @@ img { display: block; max-width: 100%; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+
+/* Humanoid detail pages share one product header and parameter layout. */
+.humanoid-hero .detail-hero__grid { padding-bottom: clamp(18px, 3vw, 40px); }
+.humanoid-hero .detail-hero__art { background: radial-gradient(ellipse at 53% 43%, #f8f7f4, #e1dfd8); }
+.humanoid-hero .detail-hero__img { padding: clamp(10px, 1.6vw, 22px); }
+.detail-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 7px 20px; margin: 19px 0 25px; }
+.detail-meta > div { display: flex; align-items: baseline; gap: 6px; }
+.detail-meta .detail-meta__maker { width: 100%; margin-bottom: 2px; color: #36332d; font-size: 1.13rem; font-weight: 740; }
+.detail-meta dt { color: var(--muted); font-size: .86rem; }
+.detail-meta dd { color: var(--ink); font-weight: 650; }
+.detail-meta time { font-variant-numeric: tabular-nums; }
+
+.humanoid-overview { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); background: #faf9f5; border: 1px solid var(--rule); border-radius: 6px; }
+.overview-item { min-width: 0; padding: 14px clamp(11px, 1.35vw, 20px) 16px; }
+.overview-item:not(:first-child) { border-left: 1px solid var(--rule); }
+.overview-item dt { margin-bottom: 6px; color: var(--muted); font-size: .85rem; }
+.overview-item dd { color: var(--ink); font-weight: 700; overflow-wrap: anywhere; }
+.overview-item .dim { font-size: .87rem; font-weight: 500; }
+.overview-value { display: inline; }
+.overview-value:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+.parameter-head { align-items: end; }
+.model-picker { display: flex; align-items: center; gap: 9px; max-width: 100%; }
+.model-picker label { flex: 0 0 auto; color: var(--muted); font-weight: 650; }
+.model-picker select {
+  min-width: 0;
+  max-width: min(100%, 28rem);
+  min-height: 48px;
+  padding: 6px 35px 6px 12px;
+  color: var(--ink);
+  border: 1px solid #c6c2b8;
+  border-radius: 5px;
+  background: #faf9f5;
+  font: inherit;
+  font-weight: 650;
+}
+.model-panel:not([hidden]) ~ .model-panel:not([hidden]) { margin-top: 35px; }
+.model-panel__name { margin: 0 0 12px; font-size: 1.05rem; font-weight: 730; overflow-wrap: anywhere; }
+.parameter-group { background: #faf9f5; border: 1px solid var(--rule); border-radius: 6px; }
+.parameter-group + .parameter-group { margin-top: 14px; }
+.parameter-group h4 { margin: 0; padding: 13px 18px; color: var(--ink); font-size: 1.04rem; font-weight: 760; }
+.parameter-group .spec-list { padding: 0 18px; }
+.parameter-group .spec-row { grid-template-columns: minmax(125px, 1fr) minmax(0, 3.1fr) 42px; align-items: center; padding-block: 4px; min-height: 49px; }
+.parameter-group .spec-row:last-child { border-bottom: none; }
+.parameter-group .spec-row dd:nth-child(2) { font-weight: 550; }
+.parameter-group .spec-ref { text-align: right; }
+
+@media (max-width: 950px) {
+  .humanoid-overview { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .overview-item:nth-child(4) { border-left: 0; }
+  .overview-item:nth-child(n + 4) { border-top: 1px solid var(--rule); }
+}
+@media (max-width: 650px) {
+  .humanoid-hero { padding-top: 8px; padding-bottom: 20px; }
+  .humanoid-hero .detail-hero__grid { gap: 16px; padding-block: 8px 16px; }
+  .detail-meta { gap: 6px 14px; margin: 12px 0 18px; }
+  .detail-meta .detail-meta__maker { font-size: 1rem; }
+  .humanoid-hero .detail-hero__art { height: clamp(180px, 53vw, 282px); }
+  .humanoid-overview { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .overview-item:nth-child(odd) { border-left: 0; }
+  .overview-item:nth-child(even) { border-left: 1px solid var(--rule); }
+  .overview-item:nth-child(n + 3) { border-top: 1px solid var(--rule); }
+  .overview-item { padding: 8px 12px; }
+  .model-picker { width: 100%; margin-top: 12px; }
+  .model-picker select { width: 100%; max-width: calc(100% - 2.5rem); }
+  .parameter-group h4 { padding: 11px 12px; }
+  .parameter-group .spec-list { padding-inline: 12px; }
+  .parameter-group .spec-row { grid-template-columns: minmax(90px, 1fr) minmax(0, 1.45fr) 26px; gap: 7px; }
+}

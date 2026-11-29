@@ -28,6 +28,30 @@ HERO_IMAGE = "embodiment-lab.webp"
 HERO_IMAGE_SMALL = "embodiment-lab-704.webp"
 HERO_LEAD = "追求小而精，涵盖具身智能业界和学界常见本体硬件，包含发布时间、本体参数、型号、开发接口、仿真资产和实机数据。"
 STYLE_VERSION = sha256((DOCS / "assets/site.css").read_bytes()).hexdigest()[:10]
+SCRIPT_VERSION = sha256((DOCS / "assets/site.js").read_bytes()).hexdigest()[:10]
+HUMANOID_CATEGORIES = {"compact", "humanoid"}
+HUMANOID_PROFILES = "humanoid-profiles.json"
+OVERVIEW_FIELDS = (
+    ("height", "整机高度"), ("dof", "整机自由度"), ("weight", "整机重量"),
+    ("use", "应用场景"), ("price", "本体售价"), ("production", "量产情况"),
+)
+SPEC_GROUPS = (
+    ("机械性能", (
+        ("joint_dof", "关节自由度"), ("max_torque", "最大关节扭矩"),
+        ("arm_payload", "单臂负载"), ("walk_speed", "行走速度"), ("endurance", "续航时间"),
+    )),
+    ("硬件配置", (
+        ("compute", "计算平台"), ("ai_power", "AI 算力"),
+        ("sensors", "传感器配置"), ("bus", "通信总线"),
+    )),
+    ("开发能力", (
+        ("sdk", "SDK 开放程度"), ("ros2", "ROS 2 支持"), ("torque_control", "底层力矩控制"),
+        ("policy_deploy", "自定义 Policy 部署"), ("urdf", "URDF 模型"),
+        ("isaac_lab", "Isaac Lab 支持"), ("mujoco", "MuJoCo 支持"),
+        ("rl_training", "RL 训练代码"), ("teleop_data", "遥操作及数据采集"),
+    )),
+)
+UNKNOWN_SPEC = "暂无可核实的公开资料"
 KINDS = ("SDK", "仿真", "驱动", "文档", "数据", "论文", "硬件")
 KIND_DESCRIPTIONS = {
     "SDK": "控制、状态读取与策略部署",
@@ -51,7 +75,7 @@ def url_ok(url):
 
 
 def read_catalog():
-    records = [row for path in sorted(DATA.glob("*.json")) if path.name != "media.json"
+    records = [row for path in sorted(DATA.glob("*.json")) if path.name not in {"media.json", HUMANOID_PROFILES}
                for row in json.loads(path.read_text())]
     ids = set()
     for row in records:
@@ -69,6 +93,34 @@ def read_catalog():
         assert all(res["kind"] in KINDS and res["scope"] for res in row["resources"]), slug
         assert len(row["specs"]) == len({spec["label"] for spec in row["specs"]}), slug
     return sorted(records, key=lambda row: (CATEGORY_ORDER[row["category"]], row["name"].casefold()))
+
+
+def read_humanoid_profiles(rows):
+    profiles = json.loads((DATA / HUMANOID_PROFILES).read_text())
+    humanoids = {row["id"] for row in rows if row["category"] in HUMANOID_CATEGORIES}
+    assert set(profiles) == humanoids, (humanoids - profiles.keys(), profiles.keys() - humanoids)
+    overview_keys = dict(OVERVIEW_FIELDS).keys()
+    spec_keys = {key for _, fields in SPEC_GROUPS for key, _ in fields}
+
+    def verify_fields(fields, keys, context):
+        assert fields.keys() <= keys, (context, fields.keys() - keys)
+        for key, item in fields.items():
+            assert isinstance(item["value"], str) and item["value"].strip() and url_ok(item["url"]), (context, key)
+
+    for slug, profile in profiles.items():
+        assert profile["country"].strip() and profile["variants"], slug
+        if profile.get("productUrl"):
+            assert url_ok(profile["productUrl"]), slug
+        verify_fields(profile["overview"], overview_keys, slug)
+        verify_fields(profile["common"], spec_keys, slug)
+        model_ids = set()
+        for model in profile["variants"]:
+            key = model["id"]
+            assert key not in model_ids and re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", key), (slug, key)
+            assert model["name"].strip(), (slug, key)
+            model_ids.add(key)
+            verify_fields(model["fields"], spec_keys, (slug, key))
+    return profiles
 
 
 def write(path, contents, check):
@@ -169,7 +221,7 @@ def page(title, description, path, base, active, body, *, social=None, moment=Fa
 {body}
 {footer(base)}
 <script type="module" src="{base}assets/taste/motion.js"></script>
-<script type="module" src="{base}assets/site.js"></script>
+<script type="module" src="{base}assets/site.js?v={SCRIPT_VERSION}"></script>
 {module}
 </body>
 </html>
@@ -182,8 +234,9 @@ def card(row, base):
     release = row["release"]["date"] or ""
     year = release[:4] if release else "日期待核实"
     kinds = set(res["kind"] for res in row["resources"])
+    models = row.get("profile", {}).get("variants", ())
     tokens = " ".join([slug, row["name"], row["maker"], *CATEGORIES[category][:2], row["summary"],
-                       *row["tags"], *(item["name"] for item in row["variants"])])
+                       *row["tags"], *(item["name"] for item in row["variants"] + list(models))])
     card_img = picture(slug, base, css="robot-card__image")
     return f'''
   <article class="robot-card card" data-robot data-id="{slug}" data-category="{category}" data-date="{release}" data-name="{esc(row["name"])}" data-kinds="{esc(" ".join(kind for kind in ("SDK", "仿真") if kind in kinds))}" data-search="{esc(tokens)}">
@@ -295,6 +348,48 @@ def versions_markup(row):
                    f'{external(item["url"], "来源", "version-source")}</li>' for item in row["variants"])
 
 
+def humanoid_overview(profile):
+    stats = []
+    for key, label in OVERVIEW_FIELDS:
+        fact = profile["overview"].get(key)
+        value = (external(fact["url"], fact["value"], "overview-value") if fact
+                 else f'<span class="dim">{UNKNOWN_SPEC}</span>')
+        stats.append(f'<div class="overview-item"><dt>{label}</dt><dd>{value}</dd></div>')
+    return f'<dl class="humanoid-overview" aria-label="整机概览">{"".join(stats)}</dl>'
+
+
+def humanoid_parameter_groups(fields):
+    groups = []
+    for title, metrics in SPEC_GROUPS:
+        items = []
+        for key, label in metrics:
+            fact = fields.get(key)
+            value = esc(fact["value"]) if fact else f'<span class="dim">{UNKNOWN_SPEC}</span>'
+            source = external(fact["url"], "来源") if fact else ""
+            items.append(f'<div class="spec-row"><dt>{label}</dt><dd>{value}</dd><dd class="spec-ref">{source}</dd></div>')
+        groups.append(f'<div class="parameter-group"><h4>{title}</h4><dl class="spec-list">{"".join(items)}</dl></div>')
+    return "".join(groups)
+
+
+def humanoid_parameters(profile):
+    models = profile["variants"]
+    options = "".join(f'<option value="{model["id"]}">{esc(model["name"])}</option>' for model in models)
+    controls = (f'<div class="model-picker" data-model-controls hidden><label for="model-select">型号</label>'
+                f'<select id="model-select" data-model-select>{options}</select></div>' if len(models) > 1 else "")
+    panels = "".join(f'<section class="model-panel" data-model-panel="{model["id"]}" aria-label="{esc(model["name"])}">'
+                     f'<h3 class="model-panel__name">{esc(model["name"])}</h3>'
+                     f'{humanoid_parameter_groups(profile["common"] | model["fields"])}</section>' for model in models)
+    return f'''
+  <section id="specifications" class="detail-section" data-model-specs>
+    <div class="wrap">
+      <div class="section-head parameter-head">
+        <div><p class="kicker">SPECIFICATIONS</p><h2>本体参数</h2></div>{controls}
+      </div>
+      {panels}
+    </div>
+  </section>'''
+
+
 def resource_group(row, kind):
     entries = [res for res in row["resources"] if res["kind"] == kind]
     if not entries and kind not in ("SDK", "仿真"):
@@ -304,37 +399,39 @@ def resource_group(row, kind):
     return f'<section class="resource-group"><h3>{kind}</h3><p>{KIND_DESCRIPTIONS[kind]}</p><ul>{links}</ul></section>'
 
 
-def robot_detail(row, rows):
+def robot_detail(row, rows, profile=None):
     base = "../../"
     slug = row["id"]
     category = row["category"]
     label, english, *_ = CATEGORIES[category]
     release = row["release"]
     date = f'<time datetime="{release["date"]}">{release["date"]}</time>' if release["date"] else "待核实"
-    date_ref = f' · {external(release["url"], "来源")}' if release["url"] else ""
     detail_img = picture(slug, base, css="detail-hero__img", eager=True)
-    lead_specs = "".join(f'<div><dt>{esc(spec["label"])}</dt><dd>{esc(spec["value"])}</dd></div>' for spec in row["specs"][:2])
-
-    related = [item for item in rows if item["category"] == category and item["id"] != slug][:3]
-    return f'''
-<main id="main">
-  <section class="hero detail-hero" data-enter>
-    <div class="wrap">
-      <nav class="breadcrumb" aria-label="面包屑"><a href="{base}catalog/">本体目录</a><span aria-hidden="true">/</span><a href="{category_url(base, category)}">{label}</a></nav>
-      <div class="detail-hero__grid">
-        <div class="detail-hero__copy">
-          <p class="kicker">{english}</p><h1>{esc(row["name"])}</h1>
+    first_official = row["official"][0]
+    if profile:
+        hero_details = f'''
+          <dl class="detail-meta">
+            <div class="detail-meta__maker"><dt class="sr-only">生产公司</dt><dd>{esc(row["maker"])}</dd></div>
+            <div><dt>所属国家</dt><dd>{esc(profile["country"])}</dd></div>
+            <div><dt>发布时间</dt><dd>{date}</dd></div>
+          </dl>
+          <div class="btn-row">{external(profile.get("productUrl") or first_official["url"], "访问产品官网", "btn btn--primary")}{button("#resources", "查看开发资源", False)}</div>'''
+        overview = humanoid_overview(profile)
+        parameters = humanoid_parameters(profile)
+        variants_nav = ""
+        release_source = f'<li>{external(release["url"], "发布资料")}</li>' if release["url"] else ""
+    else:
+        date_ref = f' · {external(release["url"], "来源")}' if release["url"] else ""
+        hero_details = f'''
           <p class="detail-maker">{esc(row["maker"])}</p>
           <p class="detail-summary">{esc(row["summary"])}</p>
           <p class="detail-release"><span>公开时间</span> {date} <span class="dim">· {esc(release["meaning"])}</span>{date_ref}</p>
-          <div class="btn-row">{external(row["official"][0]["url"], row["official"][0]["title"], "btn btn--primary")}{button("#resources", "找开发资源", False)}</div>
-        </div>
-        <div class="detail-hero__art detail-hero__art--{category}" data-visual>{detail_img}</div>
-      </div>
-      <dl class="detail-key-specs">{lead_specs}</dl>
-    </div>
-  </section>
-  <nav class="section-nav" aria-label="机型详情导航"><div class="wrap"><a href="#specifications">本体参数</a><a href="#variants">型号差异</a><a href="#resources">开发资源</a><a href="#notes">开发笔记</a></div></nav>
+          <div class="btn-row">{external(first_official["url"], first_official["title"], "btn btn--primary")}{button("#resources", "找开发资源", False)}</div>'''
+        lead_specs = "".join(f'<div><dt>{esc(spec["label"])}</dt><dd>{esc(spec["value"])}</dd></div>' for spec in row["specs"][:2])
+        overview = f'<dl class="detail-key-specs">{lead_specs}</dl>'
+        variants_nav = '<a href="#variants">型号差异</a>'
+        release_source = ""
+        parameters = f'''
   <section id="specifications" class="detail-section">
     <div class="wrap detail-layout">
       <div><p class="kicker">SPECIFICATIONS</p><h2>本体参数</h2></div>
@@ -346,7 +443,26 @@ def robot_detail(row, rows):
       <div><p class="kicker">CONFIGURATIONS</p><h2>型号和配置</h2></div>
       <ul class="version-list">{versions_markup(row)}</ul>
     </div>
+  </section>'''
+
+    related = [item for item in rows if item["category"] == category and item["id"] != slug][:3]
+    return f'''
+<main id="main">
+  <section class="hero detail-hero{' humanoid-hero' if profile else ''}" data-enter>
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="面包屑"><a href="{base}catalog/">本体目录</a><span aria-hidden="true">/</span><a href="{category_url(base, category)}">{label}</a></nav>
+      <div class="detail-hero__grid">
+        <div class="detail-hero__copy">
+          <p class="kicker">{english}</p><h1>{esc(row["name"])}</h1>
+          {hero_details}
+        </div>
+        <div class="detail-hero__art detail-hero__art--{category}" data-visual>{detail_img}</div>
+      </div>
+      {overview}
+    </div>
   </section>
+  <nav class="section-nav" aria-label="机型详情导航"><div class="wrap"><a href="#specifications">本体参数</a>{variants_nav}<a href="#resources">开发资源</a><a href="#notes">开发笔记</a></div></nav>
+  {parameters}
   <section id="resources" class="detail-section resources">
     <div class="wrap">
       <div class="section-head"><div><p class="kicker">DEVELOPER RESOURCES</p><h2>开发资源</h2></div></div>
@@ -358,7 +474,7 @@ def robot_detail(row, rows):
       <div><p class="kicker">INTEGRATION NOTES</p><h2>开发笔记</h2></div>
       <div class="detail-notes">
         <ul>{''.join(f'<li>{esc(note)}</li>' for note in row["notes"])}</ul>
-        <h3>官方资料</h3><ul class="official-list">{''.join(f'<li>{external(item["url"], item["title"])}</li>' for item in row["official"])}</ul>
+        <h3>官方资料</h3><ul class="official-list">{release_source}{''.join(f'<li>{external(item["url"], item["title"])}</li>' for item in row["official"])}</ul>
       </div>
     </div>
   </section>
@@ -396,7 +512,7 @@ def about():
       <div><p class="kicker">EDITORIAL POLICY</p><h2>如何读条目</h2></div>
       <div class="about-copy">
         <h3>收录范围</h3><p>根据科研论文、开放数据、开发生态和公开产品资料选择代表平台。半尺寸人形指紧凑型双足。固定或装在轮式底座的双臂系统归入双臂。轮足组要求轮子是腿端或多模态腿部配置的一部分。</p>
-        <h3>时间与版本</h3><p>公开时间可能对应首次官宣、论文发布或商售，条目单列事件类型。规格按官方版本或学术平台记录。对渠道配置名称和用户自组构型，标明其对应关系的证据情况。</p>
+        <h3>时间与版本</h3><p>发布时间可能对应首次官宣、论文发布或商售，具体事件见条目发布资料。人形条目的首屏概览汇总同家族本体，选择型号后可查看适用的参数与开发接口。价格和量产进展按公开来源标注。</p>
         <h3>参数口径</h3><p>自由度、单臂载荷、整机载荷分别依来源定义。关节与夹爪、手指是否计入，以及峰值与额定值，在来源能区分时分别标注。</p>
         <h3>实机与仿真</h3><p>开发资源列出适用的型号、格式及项目维护方。同一家族不同硬件版的模型、固件和接口可能有差异。资源链接存在表示找到了可核实入口，具体权限、控制模式、授权和仿真效果以来源为准。</p>
         <h3>资料入口</h3><p>{external("https://robotic-transformer-x.github.io/", "Open X-Embodiment")} · {external("https://huggingface.co/docs/lerobot/main/api/robots", "LeRobot")} · {external("https://github.com/google-deepmind/mujoco_menagerie", "MuJoCo Menagerie")}</p>
@@ -407,7 +523,7 @@ def about():
   <section class="detail-section" id="media">
     <div class="wrap detail-layout">
       <div><p class="kicker">VISUAL SOURCES</p><h2>图像来源</h2></div>
-      <div class="about-copy"><p>首页配图由 ImageGen 创作，展示虚构的机器人实验室。机型条目使用项目或厂商公开的图片，或依据原厂模型渲染。具体来源和许可标注列在下方。</p><ul class="credits">{attribution}</ul></div>
+      <div class="about-copy"><p>首页配图由 ImageGen 创作，展示虚构的机器人实验室。人形条目配图来自厂商产品素材或研究团队公开的实机画面。其他机型也使用公开图片或依据原厂模型制作的渲染。各图的来源及权利信息见下方。</p><ul class="credits">{attribution}</ul></div>
     </div>
   </section>
 </main>'''
@@ -425,9 +541,15 @@ def build(check=False):
         else:
             assert asset.get("rights"), key
     rows = read_catalog()
+    profiles = read_humanoid_profiles(rows)
     assert set(CATEGORIES) == {row["category"] for row in rows}, "All six categories need records"
     missing_images = {row["id"] for row in rows} - ART.keys()
     assert not missing_images, f"Robot images missing: {', '.join(sorted(missing_images))}"
+    for slug in profiles:
+        assert ART[slug].get("kind") in {"product-render", "official-photo", "reference-render"}, slug
+    for row in rows:
+        if row["id"] in profiles:
+            row["profile"] = profiles[row["id"]]
     assert all((DOCS / "assets/media" / file).is_file() for file in (HERO_IMAGE, HERO_IMAGE_SMALL)), "The homepage illustration is missing"
     write("index.html", page(TITLE, HERO_LEAD, "", "./", "home", home(rows), moment=True), check)
     write("catalog/index.html", page(f"本体目录 | {TITLE}", "按形态、关键词、SDK 和仿真资源筛选机器人平台。", "catalog/", "../", "catalog", catalog(rows)), check)
@@ -436,7 +558,7 @@ def build(check=False):
         slug = row["id"]
         path = f"robots/{slug}/"
         write(path + "index.html", page(f'{row["name"]} | {TITLE}', row["summary"], path, "../../", "detail",
-                                       robot_detail(row, rows), social=slug), check)
+                                       robot_detail(row, rows, row.get("profile")), social=slug), check)
     old = set(DOCS.glob("robots/*/index.html")) - {DOCS / "robots" / row["id"] / "index.html" for row in rows}
     if old:
         raise RuntimeError(f"Remove obsolete generated routes: {', '.join(str(path.relative_to(ROOT)) for path in sorted(old))}")

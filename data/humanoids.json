@@ -729,6 +729,12 @@
         "title": "GR-1 硬件与电气说明",
         "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR1/GR-1_Introduction/",
         "scope": "含关节限位、通信、机载硬件和供电参数。"
+      },
+      {
+        "kind": "数据",
+        "title": "Fourier F.A.R.T.S. · GR1T1 / GR1T2",
+        "url": "https://github.com/FFTAI/teleoperation/blob/devel/README.md",
+        "scope": "原厂遥操作说明，核对机型、末端及头显。"
       }
     ],
     "notes": [
