@@ -26,6 +26,9 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Verify category parameter standards
+        run: python3 -m unittest discover -s scripts -p 'test_*.py'
+
       - name: Build static catalog
         run: python3 scripts/build.py
 

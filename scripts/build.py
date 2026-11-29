@@ -56,6 +56,65 @@ EXTRA_MECHANICAL_FIELDS = (
     ("reach", "工作半径"), ("repeatability", "重复定位精度"),
     ("body_payload", "整机负载"),
 )
+# Seven categories share five parameter standards. Existing sourced extension
+# fields remain visible, but absent fields from other standards are not requested.
+HUMANOID_MECHANICS = (
+    ("dimensions", "本体尺寸"), ("weight", "本体重量"),
+    ("joint_dof", "关节自由度"), ("max_torque", "最大关节扭矩"),
+    ("arm_payload", "单臂负载"), ("walk_speed", "行走速度"),
+    ("endurance", "续航时间"),
+)
+ARM_MECHANICS = (
+    ("dimensions", "本体尺寸"), ("weight", "本体重量"),
+    ("joint_dof", "机械臂自由度"), ("arm_payload", "单臂负载"),
+    ("reach", "工作半径"), ("repeatability", "重复定位精度"),
+    ("walk_speed", "运动速度"), ("max_torque", "最大关节扭矩"),
+)
+WHEELED_HUMANOID_MECHANICS = (
+    ("dimensions", "本体尺寸"), ("weight", "本体重量"),
+    ("joint_dof", "关节自由度"), ("arm_payload", "单臂负载"),
+    ("reach", "机械臂工作半径"), ("repeatability", "重复定位精度"),
+    ("body_payload", "整机负载"), ("walk_speed", "底盘移动速度"),
+    ("endurance", "续航时间"), ("turning_radius", "底盘转弯半径"),
+)
+QUADRUPED_MECHANICS = (
+    ("dimensions", "本体尺寸"), ("weight", "本体重量"),
+    ("joint_dof", "腿部关节自由度"), ("max_torque", "最大关节扭矩"),
+    ("body_payload", "整机负载"), ("walk_speed", "行走速度"),
+    ("endurance", "续航时间"), ("step_height", "越障高度"),
+    ("max_slope", "最大爬坡角度"), ("protection", "防护等级"),
+)
+WHEEL_LEGGED_MECHANICS = (
+    ("dimensions", "本体尺寸"), ("weight", "本体重量"),
+    ("joint_dof", "关节自由度（含轮驱口径见来源）"),
+    ("max_torque", "最大关节扭矩"), ("body_payload", "整机负载"),
+    ("walk_speed", "轮足移动速度"), ("endurance", "续航时间"),
+    ("wheel_diameter", "轮径"), ("ground_clearance", "离地间隙"),
+    ("step_height", "越障高度"), ("max_slope", "最大爬坡角度"),
+    ("protection", "防护等级"),
+)
+MECHANICS_BY_CATEGORY = {
+    "compact": HUMANOID_MECHANICS, "humanoid": HUMANOID_MECHANICS,
+    "arm": ARM_MECHANICS, "bimanual": ARM_MECHANICS,
+    "wheeled-humanoid": WHEELED_HUMANOID_MECHANICS,
+    "quadruped": QUADRUPED_MECHANICS, "wheeled": WHEEL_LEGGED_MECHANICS,
+}
+OVERVIEW_BY_CATEGORY = {
+    category: (
+        (("reach", "工作半径"), ("joint_dof", "机械臂自由度"), ("arm_payload", "单臂负载"))
+        if category in {"arm", "bimanual"} else
+        (("weight", "整机重量"), ("body_payload", "整机负载"), ("walk_speed", "移动速度"))
+        if category in {"quadruped", "wheeled"} else
+        (("height", "整机高度"), ("arm_payload", "单臂负载"), ("walk_speed", "底盘移动速度"))
+        if category == "wheeled-humanoid" else OVERVIEW_FIELDS[:3]
+    ) + OVERVIEW_FIELDS[3:]
+    for category in CATEGORIES
+}
+ALL_SPEC_FIELDS = dict(
+    [field for _, fields in SPEC_GROUPS for field in fields]
+    + list(EXTRA_MECHANICAL_FIELDS)
+    + [field for fields in MECHANICS_BY_CATEGORY.values() for field in fields]
+)
 UNKNOWN_SPEC = "暂无可核实的公开资料"
 KINDS = ("SDK", "仿真", "驱动", "文档", "数据", "论文", "硬件")
 KIND_DESCRIPTIONS = {
@@ -109,7 +168,7 @@ def read_profiles(rows):
     platform_ids = {row["id"] for row in rows}
     assert set(profiles) == platform_ids, (platform_ids - profiles.keys(), profiles.keys() - platform_ids)
     overview_keys = dict(OVERVIEW_FIELDS).keys()
-    spec_keys = {key for _, fields in SPEC_GROUPS for key, _ in fields} | dict(EXTRA_MECHANICAL_FIELDS).keys()
+    spec_keys = ALL_SPEC_FIELDS.keys()
 
     def verify_fields(fields, keys, context):
         assert fields.keys() <= keys, (context, fields.keys() - keys)
@@ -354,25 +413,26 @@ def catalog(rows):
 </main>'''
 
 
-def product_overview(profile):
+def product_overview(profile, category):
     stats = []
-    for key, label in OVERVIEW_FIELDS:
-        fact = profile["overview"].get(key)
+    for key, label in OVERVIEW_BY_CATEGORY[category]:
+        fact = profile["overview"].get(key) or profile["common"].get(key)
         value = (external(fact["url"], fact["value"], "overview-value") if fact
                  else f'<span class="dim">{UNKNOWN_SPEC}</span>')
         stats.append(f'<div class="overview-item"><dt>{label}</dt><dd>{value}</dd></div>')
     return f'<dl class="product-overview" aria-label="整机概览">{"".join(stats)}</dl>'
 
 
-def parameter_groups(fields, speed_label):
+def parameter_groups(fields, category):
     groups = []
-    for title, metrics in SPEC_GROUPS:
+    standard = (("机械性能", MECHANICS_BY_CATEGORY[category]),) + SPEC_GROUPS[1:]
+    standard_keys = {key for _, metrics in standard for key, _ in metrics}
+    extensions = tuple((key, ALL_SPEC_FIELDS[key]) for key in fields if key not in standard_keys)
+    if extensions:
+        standard += (("扩展配置参数", extensions),)
+    for title, metrics in standard:
         items = []
-        if title == "机械性能":
-            metrics += tuple((key, label) for key, label in EXTRA_MECHANICAL_FIELDS if key in fields)
         for key, label in metrics:
-            if key == "walk_speed":
-                label = speed_label
             fact = fields.get(key)
             value = esc(fact["value"]) if fact else f'<span class="dim">{UNKNOWN_SPEC}</span>'
             source = external(fact["url"], "来源") if fact else ""
@@ -383,16 +443,12 @@ def parameter_groups(fields, speed_label):
 
 def product_parameters(profile, category):
     models = profile["variants"]
-    speed_label = {
-        "arm": "运动速度", "bimanual": "运动速度",
-        "wheeled": "移动速度", "wheeled-humanoid": "移动速度",
-    }.get(category, "行走速度")
     options = "".join(f'<option value="{model["id"]}">{esc(model["name"])}</option>' for model in models)
     controls = (f'<div class="model-picker" data-model-controls hidden><label for="model-select">型号</label>'
                 f'<select id="model-select" data-model-select>{options}</select></div>' if len(models) > 1 else "")
     panels = "".join(f'<section class="model-panel" data-model-panel="{model["id"]}" aria-label="{esc(model["name"])}">'
                      f'<h3 class="model-panel__name">{esc(model["name"])}</h3>'
-                     f'{parameter_groups(profile["common"] | model["fields"], speed_label)}</section>' for model in models)
+                     f'{parameter_groups(profile["common"] | model["fields"], category)}</section>' for model in models)
     return f'''
   <section id="specifications" class="detail-section" data-model-specs>
     <div class="wrap">
@@ -429,7 +485,7 @@ def robot_detail(row, rows, profile):
             <div><dt>发布时间</dt><dd>{date}</dd></div>
           </dl>
           <div class="btn-row">{external(profile.get("productUrl") or first_official["url"], "访问产品官网", "btn btn--primary")}{button("#resources", "查看开发资源", False)}</div>'''
-    overview = product_overview(profile)
+    overview = product_overview(profile, category)
     parameters = product_parameters(profile, category)
     release_source = f'<li>{external(release["url"], "发布资料")}</li>' if release["url"] else ""
 
