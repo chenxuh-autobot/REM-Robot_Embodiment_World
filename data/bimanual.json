@@ -346,7 +346,7 @@
     "id": "reachy-2",
     "name": "Reachy 2",
     "maker": "Pollen Robotics · Hugging Face",
-    "category": "bimanual",
+    "category": "wheeled-humanoid",
     "summary": "可选单臂、双臂及全向底座的上半身平台，提供 Python、ROS 2 和 VR 遥操作，用于视觉反馈、双臂技能及人机交互。",
     "release": {
       "date": "2024-10",
@@ -453,18 +453,25 @@
         "title": "底座 GoTo、Translation 与 Rotation",
         "url": "https://docs.pollen-robotics.com/developing-with-reachy-2/basics/6-use-mobile-base/",
         "scope": "仅用于有移动底座的版本。"
+      },
+      {
+        "kind": "数据",
+        "title": "Pollen Robotics · Reachy Doing Things",
+        "url": "https://huggingface.co/datasets/pollen-robotics/reachy-doing-things",
+        "scope": "项目作者公开的真实机器人视角图像集。"
       }
     ],
     "notes": [
-      "站内按双臂上半身归类，产品家族也有单臂配置。",
-      "下发末端位姿前，核对 SDK 坐标系、末端执行器配置以及固定版与移动版的基座变换。"
+      "保留单臂、双臂与固定、移动四种构型。页面配图为双臂移动版。",
+      "下发末端位姿前核对 SDK 坐标系、夹爪与固定／移动版基座变换。"
     ],
     "tags": [
       "上半身",
       "全向底座",
       "ROS 2",
       "Gazebo",
-      "MuJoCo"
+      "MuJoCo",
+      "轮式人形机器人"
     ]
   },
   {
@@ -586,7 +593,7 @@
     "id": "agibot-genie-g1",
     "name": "AGIBOT Genie G1",
     "maker": "AGIBOT · 智元机器人",
-    "category": "bimanual",
+    "category": "wheeled-humanoid",
     "summary": "AgiBot World 采集体系使用的轮式双臂平台，具备可调腰部与模块化手部，用于规模化采集双臂、移动与视触觉任务。",
     "release": {
       "date": "2024-12-30",
@@ -680,14 +687,15 @@
       }
     ],
     "notes": [
-      "公开资源以数据、模型和仿真为主，尚未核验普遍可下载的 Genie G1 真机低层 SDK。",
-      "Genie G1 与宇树 G1 是两种平台。对接策略时应检查数据集的机器人配置及末端形态。"
+      "Genie G1 是 AgiBot World 的移动双臂采集平台。对照数据与模型时核对 G1／G1_120s 构型、末端和底盘接口。",
+      "公开资源覆盖数据、机器人描述与仿真。实机低层 SDK 下载及权限需向原厂确认。"
     ],
     "tags": [
       "移动双臂",
       "AgiBot World",
       "Isaac Sim",
-      "视触觉"
+      "视触觉",
+      "轮式人形机器人"
     ]
   }
 ]

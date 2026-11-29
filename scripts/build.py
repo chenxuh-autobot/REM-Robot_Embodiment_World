@@ -18,6 +18,7 @@ ORIGIN = "https://chenxuh-autobot.github.io/REM-Robot_Embodiment_World/"
 CATEGORIES = {
     "compact": ("半尺寸人形", "COMPACT HUMANOIDS", "紧凑双足、教学与全身控制", "agibot-x2"),
     "humanoid": ("全尺寸人形", "FULL-SIZE HUMANOIDS", "成人尺度的全身动力学与操作", "unitree-h1"),
+    "wheeled-humanoid": ("轮式人形机器人", "WHEELED HUMANOIDS", "轮式底盘上的人形操作与数据采集", "unitree-g1-d"),
     "arm": ("单臂机械臂", "SINGLE ARMS", "桌面采数、冗余逆解与力控", "franka-fr3"),
     "bimanual": ("双臂机械臂", "BIMANUAL SYSTEMS", "主从遥操作、双手协作与移动操作", "aloha-2"),
     "quadruped": ("四足机器人", "QUADRUPEDS", "多足接触、步态与巡检", "unitree-go2"),
@@ -29,7 +30,7 @@ HERO_IMAGE_SMALL = "embodiment-lab-704.webp"
 HERO_LEAD = "追求小而精，涵盖具身智能业界和学界常见本体硬件，包含发布时间、本体参数、型号、开发接口、仿真资产和实机数据。"
 STYLE_VERSION = sha256((DOCS / "assets/site.css").read_bytes()).hexdigest()[:10]
 SCRIPT_VERSION = sha256((DOCS / "assets/site.js").read_bytes()).hexdigest()[:10]
-HUMANOID_CATEGORIES = {"compact", "humanoid"}
+HUMANOID_CATEGORIES = {"compact", "humanoid", "wheeled-humanoid"}
 HUMANOID_PROFILES = "humanoid-profiles.json"
 OVERVIEW_FIELDS = (
     ("height", "整机高度"), ("dof", "整机自由度"), ("weight", "整机重量"),
@@ -358,11 +359,13 @@ def humanoid_overview(profile):
     return f'<dl class="humanoid-overview" aria-label="整机概览">{"".join(stats)}</dl>'
 
 
-def humanoid_parameter_groups(fields):
+def humanoid_parameter_groups(fields, speed_label):
     groups = []
     for title, metrics in SPEC_GROUPS:
         items = []
         for key, label in metrics:
+            if key == "walk_speed":
+                label = speed_label
             fact = fields.get(key)
             value = esc(fact["value"]) if fact else f'<span class="dim">{UNKNOWN_SPEC}</span>'
             source = external(fact["url"], "来源") if fact else ""
@@ -371,14 +374,15 @@ def humanoid_parameter_groups(fields):
     return "".join(groups)
 
 
-def humanoid_parameters(profile):
+def humanoid_parameters(profile, category):
     models = profile["variants"]
+    speed_label = "移动速度" if category == "wheeled-humanoid" else "行走速度"
     options = "".join(f'<option value="{model["id"]}">{esc(model["name"])}</option>' for model in models)
     controls = (f'<div class="model-picker" data-model-controls hidden><label for="model-select">型号</label>'
                 f'<select id="model-select" data-model-select>{options}</select></div>' if len(models) > 1 else "")
     panels = "".join(f'<section class="model-panel" data-model-panel="{model["id"]}" aria-label="{esc(model["name"])}">'
                      f'<h3 class="model-panel__name">{esc(model["name"])}</h3>'
-                     f'{humanoid_parameter_groups(profile["common"] | model["fields"])}</section>' for model in models)
+                     f'{humanoid_parameter_groups(profile["common"] | model["fields"], speed_label)}</section>' for model in models)
     return f'''
   <section id="specifications" class="detail-section" data-model-specs>
     <div class="wrap">
@@ -417,7 +421,7 @@ def robot_detail(row, rows, profile=None):
           </dl>
           <div class="btn-row">{external(profile.get("productUrl") or first_official["url"], "访问产品官网", "btn btn--primary")}{button("#resources", "查看开发资源", False)}</div>'''
         overview = humanoid_overview(profile)
-        parameters = humanoid_parameters(profile)
+        parameters = humanoid_parameters(profile, category)
         variants_nav = ""
         release_source = f'<li>{external(release["url"], "发布资料")}</li>' if release["url"] else ""
     else:
@@ -511,7 +515,7 @@ def about():
     <div class="wrap detail-layout">
       <div><p class="kicker">EDITORIAL POLICY</p><h2>如何读条目</h2></div>
       <div class="about-copy">
-        <h3>收录范围</h3><p>根据科研论文、开放数据、开发生态和公开产品资料选择代表平台。半尺寸人形指紧凑型双足。固定或装在轮式底座的双臂系统归入双臂。轮足组要求轮子是腿端或多模态腿部配置的一部分。</p>
+        <h3>收录范围</h3><p>根据科研论文、开放数据、开发生态和公开产品资料选择代表平台。半尺寸人形指紧凑型双足。采用轮式底盘的人形上半身平台归入轮式人形，同一产品家族的固定底座配置一并列出。双臂组收录桌面、固定式与移动双臂操作系统。轮足组的轮子是腿部结构的一部分。</p>
         <h3>时间与版本</h3><p>发布时间可能对应首次官宣、论文发布或商售，具体事件见条目发布资料。人形条目的首屏概览汇总同家族本体，选择型号后可查看适用的参数与开发接口。价格和量产进展按公开来源标注。</p>
         <h3>参数口径</h3><p>自由度、单臂载荷、整机载荷分别依来源定义。关节与夹爪、手指是否计入，以及峰值与额定值，在来源能区分时分别标注。</p>
         <h3>实机与仿真</h3><p>开发资源列出适用的型号、格式及项目维护方。同一家族不同硬件版的模型、固件和接口可能有差异。资源链接存在表示找到了可核实入口，具体权限、控制模式、授权和仿真效果以来源为准。</p>
@@ -542,7 +546,7 @@ def build(check=False):
             assert asset.get("rights"), key
     rows = read_catalog()
     profiles = read_humanoid_profiles(rows)
-    assert set(CATEGORIES) == {row["category"] for row in rows}, "All six categories need records"
+    assert set(CATEGORIES) == {row["category"] for row in rows}, "All categories need records"
     missing_images = {row["id"] for row in rows} - ART.keys()
     assert not missing_images, f"Robot images missing: {', '.join(sorted(missing_images))}"
     for slug in profiles:

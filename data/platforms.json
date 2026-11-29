@@ -1952,17 +1952,21 @@
     "id": "unitree-g1-d",
     "name": "Unitree G1-A / G1-D",
     "maker": "宇树科技 / Unitree",
-    "category": "bimanual",
+    "category": "wheeled-humanoid",
     "summary": "源自 G1 架构的双臂操作平台，可选固定底座、手动移动升降底盘或主动移动底盘。适合在桌面与移动任务之间对照双臂和升降坐标系。",
     "release": {
-      "date": null,
-      "meaning": "原厂产品与型号已核实；首次公开日期待核实",
-      "url": null
+      "date": "2025-12-01",
+      "meaning": "授权渠道公开启动 G1-D 日本预售的日期。",
+      "url": "https://techshare.co.jp/g1-g1d-press-release/"
     },
     "official": [
       {
         "title": "查看官网",
         "url": "https://www.unitree.com/G1-D/"
+      },
+      {
+        "title": "G1-D 日本预售公告",
+        "url": "https://techshare.co.jp/g1-g1d-press-release/"
       }
     ],
     "specs": [
@@ -2032,18 +2036,26 @@
         "title": "宇树开发者文档中心",
         "url": "https://support.unitree.com/home/en/developer/",
         "scope": "原厂入口。G1-D 的接口层级与软件交付情况需按型号及配置确认。"
+      },
+      {
+        "kind": "仿真",
+        "title": "Unitree Isaac Lab · G1-D",
+        "url": "https://github.com/unitreerobotics/unitree_sim_isaaclab",
+        "scope": "原厂主动底盘构型仿真，含 DDS 主题、升降、底盘和可选末端。"
       }
     ],
     "notes": [
-      "目前未核实到公开且单独对应 G1-D 的完整低层 SDK 示例。双足 G1 的公开 SDK 示例不能直接套用。",
-      "整机自由度的口径含有头、腰、升降柱与适用的底盘，不含手部。需要分别建模底盘运动、升降位置与双臂控制。"
+      "现行产品页公布的 19／21 轴属于当前 G1-A／G1-D 家族。旧版 G1-D 的厂商规格与部分 URDF 采用 17／19 轴，选用兼容交付批次的配置。",
+      "G1-A 为固定底座，G1-D 标准版为手动移动，旗舰版为主动移动。分别核对升降、底盘、末端以及实机 SDK 权限。",
+      "发布时间采用 G1-D 首次核实的日本渠道预售日期。"
     ],
     "tags": [
       "G1-D",
       "G1-A",
       "Unitree 双臂",
       "移动操作",
-      "双臂遥操作"
+      "双臂遥操作",
+      "轮式人形机器人"
     ]
   }
 ]

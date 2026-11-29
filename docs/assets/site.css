@@ -224,6 +224,13 @@ img { display: block; max-width: 100%; }
 @media (min-width: 1100px) and (min-height: 820px) {
   .home-categories { min-height: 100svh; display: grid; align-items: center; padding-block: 54px; }
 }
+@media (min-width: 1100px) {
+  .category-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .category-tile__art { left: 58%; right: 9px; }
+  .category-tile--wheeled-humanoid .category-tile__art { left: 64%; }
+  .category-tile__body { padding-inline: 18px; }
+  .category-tile h3 { font-size: clamp(1.2rem, 1.75vw, 1.56rem); }
+}
 @media (max-width: 900px) {
   .hero__wrap { padding-top: calc(var(--nav-h) + 42px); padding-bottom: 42px; }
   .resource-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }

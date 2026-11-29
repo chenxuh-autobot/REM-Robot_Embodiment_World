@@ -3,7 +3,7 @@
     "id": "agibot-genie-g1-max",
     "name": "智元精灵 G1 MAX",
     "maker": "智元机器人 AGIBOT",
-    "category": "bimanual",
+    "category": "wheeled-humanoid",
     "summary": "面向柔性制造的轮式双臂本体，支持升降俯仰、四轮四驱和热插拔换电。适合上下料、搬运和插接等移动操作任务。",
     "release": {
       "date": "2024-08-18",
@@ -90,6 +90,12 @@
     ],
     "resources": [
       {
+        "kind": "SDK",
+        "title": "AimDK · 远征 A2W 二次开发",
+        "url": "https://open.agibot.com/docs/aimdk/a2w",
+        "scope": "厂商文档含 SDK 依赖、运动、导航、传感器与 HAL 入口。"
+      },
+      {
         "kind": "文档",
         "title": "G1 MAX 产品说明与官方咨询",
         "url": "https://www.agibot.com.cn/products/G1_Max",
@@ -103,8 +109,8 @@
       }
     ],
     "notes": [
-      "厂商确认提供二次开发接口和工具，尚未核实公开的 G1 MAX 专用 SDK 下载或精确型号的原厂仿真模型。",
-      "远征 A2-Max 有独立本体构型和发布记录。搜索 G1 MAX 或 A2-W 可以找到这款轮式双臂平台。"
+      "中文产品页使用「精灵 G1 MAX」，二次开发文档使用「远征 A2W」。选包时核对交付版本与固件。",
+      "G1 MAX 与精灵 G1 采用各自的本体参数。远征 A2-Max 也有独立构型。"
     ],
     "tags": [
       "智元",
@@ -116,14 +122,15 @@
       "A2-W",
       "A2_W",
       "轮式双臂",
-      "柔性制造"
+      "柔性制造",
+      "轮式人形机器人"
     ]
   },
   {
     "id": "agibot-genie-g2",
     "name": "智元精灵 G2",
     "maker": "智元机器人 AGIBOT",
-    "category": "bimanual",
+    "category": "wheeled-humanoid",
     "summary": "新一代轮式双臂作业平台，配备全关节力矩传感的七轴双臂和四舵轮底盘，可用于移动操作和精密装配。",
     "release": {
       "date": "2025-10-16",
@@ -233,11 +240,24 @@
         "title": "AGIBOT WORLD 2026",
         "url": "https://www.agibot.com/news/newsroom/agibot-unveils-new-generation-of-embodie-63",
         "scope": "原厂公布的实机操作数据项目，按任务批次核对所用构型和使用条款。"
+      },
+      {
+        "kind": "文档",
+        "title": "G2 Air 官方发布",
+        "url": "https://agibot.com/news/newsroom/agibot-unveils-new-generation-of-embodie-63",
+        "scope": "首发资料含轻量化构型和数采方向。"
+      },
+      {
+        "kind": "文档",
+        "title": "G2 Max 产品规格与询价",
+        "url": "https://store.agibot.com/products/g2-max",
+        "scope": "原厂重载版规格、算力、部署和询价入口。"
       }
     ],
     "notes": [
-      "条目参数沿用标准版 G2。核对 Air、Max 与末端配置时请查各自的官方资料。",
-      "原厂 G2 仿真模型公开，可按 crs 或 crsB 臂型选择。独立公开下载的 G2 实机低层 SDK 尚未核实。"
+      "G2 用户手册分别列低算力和高算力交付配置。Air 与 Max 使用各自的规格和开发入口。",
+      "Air 首发说明与后续产品手册展示不同配置，采购或建模时以交付的臂型、数量和传感器为准。",
+      "26 自由度采用产品手册的整机口径。仿真需选择匹配的 G2 臂型和末端。"
     ],
     "tags": [
       "智元",
@@ -247,7 +267,8 @@
       "轮式双臂",
       "力控",
       "GenieSim",
-      "亚毫米"
+      "亚毫米",
+      "轮式人形机器人"
     ]
   }
 ]

@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&amp;family=Martian+Mono:wght@400;500&amp;display=swap">
 <link rel="stylesheet" href="../assets/taste/motion.css">
-<link rel="stylesheet" href="../assets/site.css?v=6c3398c2c5">
+<link rel="stylesheet" href="../assets/site.css?v=ea8abc7c0c">
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 </head>
 <body class="page--catalog">
@@ -55,12 +55,12 @@
         </div>
         <div class="filter-options">
           <fieldset><legend>本体形态</legend><div class="filter-chips">
-            <button type="button" class="filter-chip" data-category-filter="" aria-pressed="true">全部</button><button type="button" class="filter-chip" data-category-filter="compact" aria-pressed="false">半尺寸人形</button><button type="button" class="filter-chip" data-category-filter="humanoid" aria-pressed="false">全尺寸人形</button><button type="button" class="filter-chip" data-category-filter="arm" aria-pressed="false">单臂机械臂</button><button type="button" class="filter-chip" data-category-filter="bimanual" aria-pressed="false">双臂机械臂</button><button type="button" class="filter-chip" data-category-filter="quadruped" aria-pressed="false">四足机器人</button><button type="button" class="filter-chip" data-category-filter="wheeled" aria-pressed="false">轮足机器人</button>
+            <button type="button" class="filter-chip" data-category-filter="" aria-pressed="true">全部</button><button type="button" class="filter-chip" data-category-filter="compact" aria-pressed="false">半尺寸人形</button><button type="button" class="filter-chip" data-category-filter="humanoid" aria-pressed="false">全尺寸人形</button><button type="button" class="filter-chip" data-category-filter="wheeled-humanoid" aria-pressed="false">轮式人形机器人</button><button type="button" class="filter-chip" data-category-filter="arm" aria-pressed="false">单臂机械臂</button><button type="button" class="filter-chip" data-category-filter="bimanual" aria-pressed="false">双臂机械臂</button><button type="button" class="filter-chip" data-category-filter="quadruped" aria-pressed="false">四足机器人</button><button type="button" class="filter-chip" data-category-filter="wheeled" aria-pressed="false">轮足机器人</button>
           </div></fieldset>
           <fieldset class="filter-resources"><legend>开发资源</legend><div><label><input type="checkbox" name="sdk"> 有 SDK</label><label><input type="checkbox" name="sim"> 有仿真</label></div></fieldset>
         </div>
       </form>
-      <div class="result-line"><p role="status" id="catalog-status" aria-live="polite">共 47 个平台</p><button type="button" class="text-button" data-reset hidden>清除筛选</button></div>
+      <div class="result-line"><p role="status" id="catalog-status" aria-live="polite">共 46 个平台</p><button type="button" class="text-button" data-reset hidden>清除筛选</button></div>
       <noscript><p>开启 JavaScript 可使用即时筛选。下方仍可浏览所有条目。</p></noscript>
       <div class="robot-grid grid" data-grid>
   <article class="robot-card card" data-robot data-id="agibot-x2" data-category="compact" data-date="2025-03-11" data-name="AGIBOT 灵犀 X2" data-kinds="SDK 仿真" data-search="agibot-x2 AGIBOT 灵犀 X2 智元机器人 / AGIBOT 半尺寸人形 COMPACT HUMANOIDS 面向交互和开发的紧凑双足人形系列。原厂已提供 X2 Ultra 的 AimDK，也发布了 EDU 与 Ultra 对应的 URDF 和 MuJoCo 模型。 灵犀X2 智元X2 X2 Ultra X2 EDU AimDK X2 Ultra X2 EDU X2 Ultra 旗舰焕新版 X2 Ultra 旗舰版 X2 EDU X2 具身版 X2 青春焕新版 X2 标准版（早期）">
@@ -180,19 +180,6 @@
       </div>
     </a>
   </article>
-  <article class="robot-card card" data-robot data-id="apptronik-apollo" data-category="humanoid" data-date="2023-08-23" data-name="Apptronik Apollo" data-kinds="仿真" data-search="apptronik-apollo Apptronik Apollo Apptronik 全尺寸人形 FULL-SIZE HUMANOIDS 面向仓储和制造的全尺寸人形平台。初代有公开 MJCF，Apollo 2 新增可切换的双足与轮式构型。 工业物流 全身控制 MJCF Apollo Apollo 2 双足 Apollo 2 轮式 Apollo 1 Apollo 2 双足版 Apollo 2 轮式版">
-    <a class="robot-card__link" href="../robots/apptronik-apollo/">
-      <div class="robot-card__visual robot-card__visual--humanoid">
-        <span class="robot-card__category">全尺寸人形</span>
-        <img class="robot-card__image" src="../assets/media/apptronik-apollo-product.webp" alt="Apptronik Apollo 1 · 官方产品图" width="489" height="850" loading="lazy" decoding="async">
-      </div>
-      <div class="robot-card__body">
-        <div class="robot-card__eyebrow"><span>Apptronik</span><span>2023</span></div>
-        <h3>Apptronik Apollo</h3>
-        <div class="robot-card__flags"><span>仿真</span></div>
-      </div>
-    </a>
-  </article>
   <article class="robot-card card" data-robot data-id="engineai-t800" data-category="humanoid" data-date="2025-12-02" data-name="ENGINEAI T800 系列" data-kinds="SDK 仿真" data-search="engineai-t800 ENGINEAI T800 系列 众擎机器人 / ENGINEAI 全尺寸人形 FULL-SIZE HUMANOIDS 众擎的全尺寸双足人形平台，覆盖基础版、开源版、Pro 和 Max，公开了 Native SDK、ROS 2 接口及动作重定向资产。 众擎 T800 EngineAI T800 开源版 开发版 Pro Max Native SDK ROS 2 GMR 基础版 生态版（开源版，官网亦称开发版） 锐化版（Pro） 旗舰版（Max） T800 基础版 T800 生态版（开源／开发版） T800 锐化版（Pro） T800 旗舰版（Max）">
     <a class="robot-card__link" href="../robots/engineai-t800/">
       <div class="robot-card__visual robot-card__visual--humanoid">
@@ -294,6 +281,71 @@
         <div class="robot-card__eyebrow"><span>智元机器人 · AGIBOT</span><span>2026</span></div>
         <h3>智元远征 A3</h3>
         <div class="robot-card__flags"><span>SDK</span><span>仿真</span></div>
+      </div>
+    </a>
+  </article>
+  <article class="robot-card card" data-robot data-id="agibot-genie-g1" data-category="wheeled-humanoid" data-date="2024-12-30" data-name="AGIBOT Genie G1" data-kinds="仿真" data-search="agibot-genie-g1 AGIBOT Genie G1 AGIBOT · 智元机器人 轮式人形机器人 WHEELED HUMANOIDS AgiBot World 采集体系使用的轮式双臂平台，具备可调腰部与模块化手部，用于规模化采集双臂、移动与视触觉任务。 移动双臂 AgiBot World Isaac Sim 视触觉 轮式人形机器人 Genie G1 精灵 G1 MAX Genie G2 后续平台 精灵 G1">
+    <a class="robot-card__link" href="../robots/agibot-genie-g1/">
+      <div class="robot-card__visual robot-card__visual--wheeled-humanoid">
+        <span class="robot-card__category">轮式人形机器人</span>
+        <img class="robot-card__image" src="../assets/media/agibot-genie-g1.webp" alt="智元精灵 G1 整机 · 官网产品图" width="471" height="740" loading="lazy" decoding="async">
+      </div>
+      <div class="robot-card__body">
+        <div class="robot-card__eyebrow"><span>AGIBOT · 智元机器人</span><span>2024</span></div>
+        <h3>AGIBOT Genie G1</h3>
+        <div class="robot-card__flags"><span>仿真</span></div>
+      </div>
+    </a>
+  </article>
+  <article class="robot-card card" data-robot data-id="reachy-2" data-category="wheeled-humanoid" data-date="2024-10" data-name="Reachy 2" data-kinds="SDK 仿真" data-search="reachy-2 Reachy 2 Pollen Robotics · Hugging Face 轮式人形机器人 WHEELED HUMANOIDS 可选单臂、双臂及全向底座的上半身平台，提供 Python、ROS 2 和 VR 遥操作，用于视觉反馈、双臂技能及人机交互。 上半身 全向底座 ROS 2 Gazebo MuJoCo 轮式人形机器人 Single Arm · Fixed Single Arm · Mobile Dual Arms · Fixed Dual Arms · Mobile 双臂移动版 单臂移动版 双臂固定版 单臂固定版">
+    <a class="robot-card__link" href="../robots/reachy-2/">
+      <div class="robot-card__visual robot-card__visual--wheeled-humanoid">
+        <span class="robot-card__category">轮式人形机器人</span>
+        <img class="robot-card__image" src="../assets/media/reachy-2-product.webp" alt="Reachy 2 双臂移动版 · 官方产品图" width="556" height="910" loading="lazy" decoding="async">
+      </div>
+      <div class="robot-card__body">
+        <div class="robot-card__eyebrow"><span>Pollen Robotics · Hugging Face</span><span>2024</span></div>
+        <h3>Reachy 2</h3>
+        <div class="robot-card__flags"><span>SDK</span><span>仿真</span></div>
+      </div>
+    </a>
+  </article>
+  <article class="robot-card card" data-robot data-id="unitree-g1-d" data-category="wheeled-humanoid" data-date="2025-12-01" data-name="Unitree G1-A / G1-D" data-kinds="仿真" data-search="unitree-g1-d Unitree G1-A / G1-D 宇树科技 / Unitree 轮式人形机器人 WHEELED HUMANOIDS 源自 G1 架构的双臂操作平台，可选固定底座、手动移动升降底盘或主动移动底盘。适合在桌面与移动任务之间对照双臂和升降坐标系。 G1-D G1-A Unitree 双臂 移动操作 双臂遥操作 轮式人形机器人 G1-A 标准版 G1-D 标准版 G1-D 旗舰版 G1-D 旗舰版 · 主动底盘 G1-D 标准版 · 手动移动 G1-A 标准版 · 固定底座">
+    <a class="robot-card__link" href="../robots/unitree-g1-d/">
+      <div class="robot-card__visual robot-card__visual--wheeled-humanoid">
+        <span class="robot-card__category">轮式人形机器人</span>
+        <img class="robot-card__image" src="../assets/media/unitree-g1-d-product.webp" alt="Unitree G1-D 旗舰版 · 官方产品图" width="412" height="910" loading="lazy" decoding="async">
+      </div>
+      <div class="robot-card__body">
+        <div class="robot-card__eyebrow"><span>宇树科技 / Unitree</span><span>2025</span></div>
+        <h3>Unitree G1-A / G1-D</h3>
+        <div class="robot-card__flags"><span>仿真</span></div>
+      </div>
+    </a>
+  </article>
+  <article class="robot-card card" data-robot data-id="agibot-genie-g1-max" data-category="wheeled-humanoid" data-date="2024-08-18" data-name="智元精灵 G1 MAX" data-kinds="SDK" data-search="agibot-genie-g1-max 智元精灵 G1 MAX 智元机器人 AGIBOT 轮式人形机器人 WHEELED HUMANOIDS 面向柔性制造的轮式双臂本体，支持升降俯仰、四轮四驱和热插拔换电。适合上下料、搬运和插接等移动操作任务。 智元 精灵 Genie Agibot G1 MAX G1Max A2-W A2_W 轮式双臂 柔性制造 轮式人形机器人 G1 MAX／远征 A2-W 精灵 G1 精灵 G1 MAX／远征 A2-W">
+    <a class="robot-card__link" href="../robots/agibot-genie-g1-max/">
+      <div class="robot-card__visual robot-card__visual--wheeled-humanoid">
+        <span class="robot-card__category">轮式人形机器人</span>
+        <img class="robot-card__image" src="../assets/media/agibot-genie-g1-max.webp" alt="智元精灵 G1 MAX 整机 · 官网产品图" width="444" height="705" loading="lazy" decoding="async">
+      </div>
+      <div class="robot-card__body">
+        <div class="robot-card__eyebrow"><span>智元机器人 AGIBOT</span><span>2024</span></div>
+        <h3>智元精灵 G1 MAX</h3>
+        <div class="robot-card__flags"><span>SDK</span></div>
+      </div>
+    </a>
+  </article>
+  <article class="robot-card card" data-robot data-id="agibot-genie-g2" data-category="wheeled-humanoid" data-date="2025-10-16" data-name="智元精灵 G2" data-kinds="仿真" data-search="agibot-genie-g2 智元精灵 G2 智元机器人 AGIBOT 轮式人形机器人 WHEELED HUMANOIDS 新一代轮式双臂作业平台，配备全关节力矩传感的七轴双臂和四舵轮底盘，可用于移动操作和精密装配。 智元 Agibot 精灵 G2 Genie G2 轮式双臂 力控 GenieSim 亚毫米 轮式人形机器人 精灵 G2 精灵 G2 Air／G2 Max G2 高算力版 G2 低算力版 G2 Air G2 Max">
+    <a class="robot-card__link" href="../robots/agibot-genie-g2/">
+      <div class="robot-card__visual robot-card__visual--wheeled-humanoid">
+        <span class="robot-card__category">轮式人形机器人</span>
+        <img class="robot-card__image" src="../assets/media/agibot-genie-g2-product.webp" alt="智元精灵 G2 · 官方产品图" width="545" height="910" loading="lazy" decoding="async">
+      </div>
+      <div class="robot-card__body">
+        <div class="robot-card__eyebrow"><span>智元机器人 AGIBOT</span><span>2025</span></div>
+        <h3>智元精灵 G2</h3>
+        <div class="robot-card__flags"><span>仿真</span></div>
       </div>
     </a>
   </article>
@@ -401,19 +453,6 @@
       </div>
     </a>
   </article>
-  <article class="robot-card card" data-robot data-id="agibot-genie-g1" data-category="bimanual" data-date="2024-12-30" data-name="AGIBOT Genie G1" data-kinds="仿真" data-search="agibot-genie-g1 AGIBOT Genie G1 AGIBOT · 智元机器人 双臂机械臂 BIMANUAL SYSTEMS AgiBot World 采集体系使用的轮式双臂平台，具备可调腰部与模块化手部，用于规模化采集双臂、移动与视触觉任务。 移动双臂 AgiBot World Isaac Sim 视触觉 Genie G1 精灵 G1 MAX Genie G2 后续平台">
-    <a class="robot-card__link" href="../robots/agibot-genie-g1/">
-      <div class="robot-card__visual robot-card__visual--bimanual">
-        <span class="robot-card__category">双臂机械臂</span>
-        <img class="robot-card__image" src="../assets/media/agibot-genie-g1.webp" alt="智元精灵 G1 整机 · 官网产品图" width="471" height="740" loading="lazy" decoding="async">
-      </div>
-      <div class="robot-card__body">
-        <div class="robot-card__eyebrow"><span>AGIBOT · 智元机器人</span><span>2024</span></div>
-        <h3>AGIBOT Genie G1</h3>
-        <div class="robot-card__flags"><span>仿真</span></div>
-      </div>
-    </a>
-  </article>
   <article class="robot-card card" data-robot data-id="aloha-2" data-category="bimanual" data-date="2024-02-07" data-name="ALOHA 2" data-kinds="SDK 仿真" data-search="aloha-2 ALOHA 2 Google DeepMind · Stanford · Trossen Robotics 双臂机械臂 BIMANUAL SYSTEMS 面向规模化双臂示教的开源桌面系统。操作者移动两条主臂，实体从臂同步复现动作。第二代着重改进夹爪、重力补偿和维护。 桌面双臂 ACT 主从遥操作 MuJoCo ALOHA 原版 ALOHA 2 Stationary Trossen Aloha Solo">
     <a class="robot-card__link" href="../robots/aloha-2/">
       <div class="robot-card__visual robot-card__visual--bimanual">
@@ -463,58 +502,6 @@
         <div class="robot-card__eyebrow"><span>Enactic</span><span>2025</span></div>
         <h3>OpenArm</h3>
         <div class="robot-card__flags"><span>SDK</span><span>仿真</span></div>
-      </div>
-    </a>
-  </article>
-  <article class="robot-card card" data-robot data-id="reachy-2" data-category="bimanual" data-date="2024-10" data-name="Reachy 2" data-kinds="SDK 仿真" data-search="reachy-2 Reachy 2 Pollen Robotics · Hugging Face 双臂机械臂 BIMANUAL SYSTEMS 可选单臂、双臂及全向底座的上半身平台，提供 Python、ROS 2 和 VR 遥操作，用于视觉反馈、双臂技能及人机交互。 上半身 全向底座 ROS 2 Gazebo MuJoCo Single Arm · Fixed Single Arm · Mobile Dual Arms · Fixed Dual Arms · Mobile">
-    <a class="robot-card__link" href="../robots/reachy-2/">
-      <div class="robot-card__visual robot-card__visual--bimanual">
-        <span class="robot-card__category">双臂机械臂</span>
-        <img class="robot-card__image" src="../assets/media/reachy-2.webp" alt="Reachy 2 · 原厂文档配图" width="684" height="690" loading="lazy" decoding="async">
-      </div>
-      <div class="robot-card__body">
-        <div class="robot-card__eyebrow"><span>Pollen Robotics · Hugging Face</span><span>2024</span></div>
-        <h3>Reachy 2</h3>
-        <div class="robot-card__flags"><span>SDK</span><span>仿真</span></div>
-      </div>
-    </a>
-  </article>
-  <article class="robot-card card" data-robot data-id="unitree-g1-d" data-category="bimanual" data-date="" data-name="Unitree G1-A / G1-D" data-kinds="仿真" data-search="unitree-g1-d Unitree G1-A / G1-D 宇树科技 / Unitree 双臂机械臂 BIMANUAL SYSTEMS 源自 G1 架构的双臂操作平台，可选固定底座、手动移动升降底盘或主动移动底盘。适合在桌面与移动任务之间对照双臂和升降坐标系。 G1-D G1-A Unitree 双臂 移动操作 双臂遥操作 G1-A 标准版 G1-D 标准版 G1-D 旗舰版">
-    <a class="robot-card__link" href="../robots/unitree-g1-d/">
-      <div class="robot-card__visual robot-card__visual--bimanual">
-        <span class="robot-card__category">双臂机械臂</span>
-        <img class="robot-card__image" src="../assets/media/unitree-g1-d.webp" alt="Unitree G1-D 双臂机器人 · 仿真模型图" width="620" height="620" loading="lazy" decoding="async">
-      </div>
-      <div class="robot-card__body">
-        <div class="robot-card__eyebrow"><span>宇树科技 / Unitree</span><span>日期待核实</span></div>
-        <h3>Unitree G1-A / G1-D</h3>
-        <div class="robot-card__flags"><span>仿真</span></div>
-      </div>
-    </a>
-  </article>
-  <article class="robot-card card" data-robot data-id="agibot-genie-g1-max" data-category="bimanual" data-date="2024-08-18" data-name="智元精灵 G1 MAX" data-kinds="" data-search="agibot-genie-g1-max 智元精灵 G1 MAX 智元机器人 AGIBOT 双臂机械臂 BIMANUAL SYSTEMS 面向柔性制造的轮式双臂本体，支持升降俯仰、四轮四驱和热插拔换电。适合上下料、搬运和插接等移动操作任务。 智元 精灵 Genie Agibot G1 MAX G1Max A2-W A2_W 轮式双臂 柔性制造 G1 MAX／远征 A2-W 精灵 G1">
-    <a class="robot-card__link" href="../robots/agibot-genie-g1-max/">
-      <div class="robot-card__visual robot-card__visual--bimanual">
-        <span class="robot-card__category">双臂机械臂</span>
-        <img class="robot-card__image" src="../assets/media/agibot-genie-g1-max.webp" alt="智元精灵 G1 MAX 整机 · 官网产品图" width="444" height="705" loading="lazy" decoding="async">
-      </div>
-      <div class="robot-card__body">
-        <div class="robot-card__eyebrow"><span>智元机器人 AGIBOT</span><span>2024</span></div>
-        <h3>智元精灵 G1 MAX</h3>
-        <div class="robot-card__flags"></div>
-      </div>
-    </a>
-  </article>
-  <article class="robot-card card" data-robot data-id="agibot-genie-g2" data-category="bimanual" data-date="2025-10-16" data-name="智元精灵 G2" data-kinds="仿真" data-search="agibot-genie-g2 智元精灵 G2 智元机器人 AGIBOT 双臂机械臂 BIMANUAL SYSTEMS 新一代轮式双臂作业平台，配备全关节力矩传感的七轴双臂和四舵轮底盘，可用于移动操作和精密装配。 智元 Agibot 精灵 G2 Genie G2 轮式双臂 力控 GenieSim 亚毫米 精灵 G2 精灵 G2 Air／G2 Max">
-    <a class="robot-card__link" href="../robots/agibot-genie-g2/">
-      <div class="robot-card__visual robot-card__visual--bimanual">
-        <span class="robot-card__category">双臂机械臂</span>
-        <img class="robot-card__image" src="../assets/media/agibot-genie-g2.webp" alt="智元精灵 G2 整机 · 官网产品图" width="760" height="570" loading="lazy" decoding="async">
-      </div>
-      <div class="robot-card__body">
-        <div class="robot-card__eyebrow"><span>智元机器人 AGIBOT</span><span>2025</span></div>
-        <h3>智元精灵 G2</h3>
-        <div class="robot-card__flags"><span>仿真</span></div>
       </div>
     </a>
   </article>

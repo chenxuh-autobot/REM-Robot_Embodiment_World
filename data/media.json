@@ -79,16 +79,6 @@
     "rights": "官方发布的产品素材，图像权利归原权利人",
     "url": "https://www.fftai.com/pdf/en/n1.pdf"
   },
-  "apptronik-apollo": {
-    "file": "apptronik-apollo-product.webp",
-    "width": 489,
-    "height": 850,
-    "alt": "Apptronik Apollo 1 · 官方产品图",
-    "credit": "Apptronik",
-    "kind": "product-render",
-    "rights": "官方发布的产品素材，图像权利归原权利人",
-    "url": "https://cdn.prod.website-files.com/6a0dd86942776facbc2f6baa/6a31e67d18d3415ce27283d7_Apollo1.jpeg"
-  },
   "aloha-2": {
     "file": "aloha-2.png",
     "width": 500,
@@ -377,13 +367,14 @@
     "rights": "原厂公开产品图片"
   },
   "reachy-2": {
-    "file": "reachy-2.webp",
-    "width": 684,
-    "height": 690,
-    "alt": "Reachy 2 · 原厂文档配图",
+    "file": "reachy-2-product.webp",
+    "width": 556,
+    "height": 910,
+    "alt": "Reachy 2 双臂移动版 · 官方产品图",
     "credit": "Pollen Robotics",
-    "url": "https://docs.pollen-robotics.com/hello_reachy2.png",
-    "rights": "原厂文档首页配图"
+    "url": "https://pollen-robotics.com/assets/reachy2/datasheets/reachy2-dual-arm-mobile-base.pdf",
+    "rights": "官方产品素材，图像权利归原权利人",
+    "kind": "product-render"
   },
   "ddt-tita": {
     "file": "ddt-tita.webp",
@@ -395,14 +386,14 @@
     "rights": "原厂公开产品图片"
   },
   "unitree-g1-d": {
-    "file": "unitree-g1-d.webp",
-    "width": 620,
-    "height": 620,
-    "alt": "Unitree G1-D 双臂机器人 · 仿真模型图",
-    "credit": "Unitree Robotics 原厂模型 / REM 渲染",
-    "url": "https://github.com/unitreerobotics/unitree_ros/blob/ed3803887b2690d445b534084df0c50d7507d76a/robots/g1_d_description/g1_d_with_dex1_1.urdf",
-    "license": "BSD-3-Clause",
-    "licenseUrl": "https://github.com/unitreerobotics/unitree_ros/blob/ed3803887b2690d445b534084df0c50d7507d76a/LICENSE"
+    "file": "unitree-g1-d-product.webp",
+    "width": 412,
+    "height": 910,
+    "alt": "Unitree G1-D 旗舰版 · 官方产品图",
+    "credit": "宇树科技",
+    "url": "https://www.unitree.com/images/91ebf8c507db4ae1b0072d7f2fd7f438_494x1146.png?x-oss-process=image/format,webp",
+    "rights": "官方产品素材，图像权利归原权利人",
+    "kind": "product-render"
   },
   "engineai-t800": {
     "file": "engineai-t800-product.webp",
@@ -421,7 +412,8 @@
     "alt": "智元精灵 G1 整机 · 官网产品图",
     "credit": "智元机器人 AGIBOT",
     "url": "https://cms-tos.agibot.com/legacy/cn/public/static/index/images/pro-A2D/proA2DOne-img.png",
-    "rights": "厂商官网公开产品图，版权归原权利人"
+    "rights": "厂商官网公开产品图，版权归原权利人",
+    "kind": "product-render"
   },
   "agibot-genie-g1-max": {
     "file": "agibot-genie-g1-max.webp",
@@ -430,16 +422,18 @@
     "alt": "智元精灵 G1 MAX 整机 · 官网产品图",
     "credit": "智元机器人 AGIBOT",
     "url": "https://cms-tos.agibot.com/legacy/cn/public/static/index/images/proA2WTwo-img.png",
-    "rights": "厂商官网公开产品图，版权归原权利人"
+    "rights": "厂商官网公开产品图，版权归原权利人",
+    "kind": "product-render"
   },
   "agibot-genie-g2": {
-    "file": "agibot-genie-g2.webp",
-    "width": 760,
-    "height": 570,
-    "alt": "智元精灵 G2 整机 · 官网产品图",
+    "file": "agibot-genie-g2-product.webp",
+    "width": 545,
+    "height": 910,
+    "alt": "智元精灵 G2 · 官方产品图",
     "credit": "智元机器人 AGIBOT",
-    "url": "https://cms-tos.agibot.com/legacy/cn/public/static/index/images/G2/G2One-img1.jpg",
-    "rights": "厂商官网公开产品图，版权归原权利人"
+    "url": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/uploads/images/20251031/afa47f3a6d43c28b95a1534ed8310ad7.png",
+    "rights": "官方产品素材，图像权利归原权利人",
+    "kind": "product-render"
   },
   "agibot-a2": {
     "file": "agibot-a2-product.webp",

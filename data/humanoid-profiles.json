@@ -253,6 +253,357 @@
       }
     ]
   },
+  "agibot-genie-g1": {
+    "country": "中国",
+    "productUrl": "https://www.agibot.com.cn/products/G1",
+    "overview": {
+      "height": {
+        "value": "130–180 cm（可升降）",
+        "url": "https://www.agibot.com.cn/products/G1"
+      },
+      "dof": {
+        "value": "20 个主动自由度（不含末端）",
+        "url": "https://www.agibot.com.cn/products/G1"
+      },
+      "weight": {
+        "value": "150 kg",
+        "url": "https://www.agibot.com.cn/products/G1"
+      },
+      "use": {
+        "value": "多模态数据采集、双臂移动操作",
+        "url": "https://www.agibot.com.cn/products/G1"
+      },
+      "production": {
+        "value": "G 系列已量产，精灵 G1 单型号出货量待核实",
+        "url": "https://www.agibot.com/news/newsroom/agibot-announces-the-rollout-of-its-5-00-31"
+      }
+    },
+    "common": {},
+    "variants": [
+      {
+        "id": "g1",
+        "name": "精灵 G1",
+        "fields": {
+          "joint_dof": {
+            "value": "机身 20 个主动自由度（不含末端）。双臂各 7 个旋转轴，腰部支持俯仰与平移升降，另配轮式底盘",
+            "url": "https://www.agibot.com.cn/products/G1"
+          },
+          "arm_payload": {
+            "value": "单手可持续操作约 3 kg",
+            "url": "https://www.agibot.com.cn/products/G1"
+          },
+          "endurance": {
+            "value": "超过 4 h",
+            "url": "https://www.agibot.com.cn/products/G1"
+          },
+          "compute": {
+            "value": "NVIDIA Jetson AGX Orin 64 GB",
+            "url": "https://www.agibot.com.cn/products/G1"
+          },
+          "ai_power": {
+            "value": "AGX Orin 64 GB 模组标称最高 275 TOPS",
+            "url": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/"
+          },
+          "sensors": {
+            "value": "3 个 RGB-D、5 个鱼眼相机，臂末端设六维力传感器",
+            "url": "https://www.agibot.com.cn/products/G1"
+          },
+          "sdk": {
+            "value": "厂商提供二次开发能力与接口。公开的实机低层 SDK 下载待核实",
+            "url": "https://www.agibot.com.cn/products/G1"
+          },
+          "policy_deploy": {
+            "value": "项目公开 AgiBot World 策略训练与评估流程。实机部署按所用 G1 构型适配",
+            "url": "https://github.com/OpenDriveLab/AgiBot-World"
+          },
+          "urdf": {
+            "value": "Genie Sim 提供 G1_120s URDF，按硬件版本匹配",
+            "url": "https://github.com/AgibotTech/genie_sim/blob/main/source/geniesim_benchmark/src/geniesim_benchmark/robot/isaac_sim/robot_urdf/G1_120s.urdf"
+          },
+          "teleop_data": {
+            "value": "原厂支持 VR／动捕与全身数据记录。AgiBot World 开放实机数据",
+            "url": "https://github.com/OpenDriveLab/AgiBot-World"
+          }
+        }
+      }
+    ]
+  },
+  "agibot-genie-g1-max": {
+    "country": "中国",
+    "productUrl": "https://www.agibot.com.cn/products/G1_Max",
+    "overview": {
+      "height": {
+        "value": "163 cm（作业范围 0–200 cm）",
+        "url": "https://www.agibot.com/products/G1_MAX"
+      },
+      "dof": {
+        "value": "22 轴（官方产品页口径）",
+        "url": "https://www.agibot.com/products/G1_MAX"
+      },
+      "weight": {
+        "value": "230 kg",
+        "url": "https://www.agibot.com/products/G1_MAX"
+      },
+      "use": {
+        "value": "柔性制造、移动上下料、插接作业",
+        "url": "https://www.agibot.com/products/G1_MAX"
+      },
+      "production": {
+        "value": "G 系列已量产，G1 MAX 单型号产量待核实",
+        "url": "https://www.agibot.com/news/newsroom/agibot-announces-the-rollout-of-its-5-00-31"
+      }
+    },
+    "common": {},
+    "variants": [
+      {
+        "id": "g1-max",
+        "name": "精灵 G1 MAX／远征 A2-W",
+        "fields": {
+          "joint_dof": {
+            "value": "整机 22 轴，双臂各 7 个旋转轴，腰部支持升降与俯仰。四轮四驱底盘可原地转向和蟹行",
+            "url": "https://www.agibot.com/products/G1_MAX"
+          },
+          "arm_payload": {
+            "value": "单臂额定 5 kg",
+            "url": "https://www.agibot.com/products/G1_MAX"
+          },
+          "endurance": {
+            "value": "约 5 h，2 kWh 电池支持热插拔",
+            "url": "https://www.agibot.com/products/G1_MAX"
+          },
+          "ai_power": {
+            "value": "原厂标注 275 T 算力",
+            "url": "https://www.agibot.com/products/G1_MAX"
+          },
+          "sensors": {
+            "value": "360° 激光雷达、4 个视觉传感器及 2 个六维力传感器",
+            "url": "https://www.agibot.com/products/G1_MAX"
+          },
+          "sdk": {
+            "value": "原厂 A2W AimDK 文档提供 SDK 依赖、运动、导航与 HAL 接口。实机版本按交付确认",
+            "url": "https://open.agibot.com/docs/aimdk/a2w"
+          },
+          "torque_control": {
+            "value": "官方产品页列出精密力控作业。低层关节力矩命令权限待核实",
+            "url": "https://www.agibot.com/products/G1_MAX"
+          },
+          "teleop_data": {
+            "value": "原厂 A2-W 页面提供拖拽示教与双臂操作说明",
+            "url": "https://agibot.com/products/A2_W"
+          }
+        }
+      }
+    ]
+  },
+  "agibot-genie-g2": {
+    "country": "中国",
+    "productUrl": "https://www.agibot.com.cn/products/G2",
+    "overview": {
+      "height": {
+        "value": "122.5–179.5 cm（G2）",
+        "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+      },
+      "dof": {
+        "value": "26（G2）／21（G2 Max），均不含末端",
+        "url": "https://www.agibot.com/file/ueditor/php/upload/file/20260918/1789725798615894.pdf"
+      },
+      "weight": {
+        "value": "185 kg（G2）",
+        "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+      },
+      "use": {
+        "value": "精密装配、分拣、搬运及零售服务",
+        "url": "https://www.agibot.com/file/ueditor/php/upload/file/20260918/1789725798615894.pdf"
+      },
+      "price": {
+        "value": "G2 Max 官方商城询价",
+        "url": "https://store.agibot.com/products/g2-max"
+      },
+      "production": {
+        "value": "原厂已公布 G2 量产下线与工厂交付",
+        "url": "https://www.agibot.com/news/newsroom/agibot-s-15-000th-robot-rolls-off-the-pr-82"
+      }
+    },
+    "common": {},
+    "variants": [
+      {
+        "id": "g2-high-compute",
+        "name": "G2 高算力版",
+        "fields": {
+          "joint_dof": {
+            "value": "含底盘时官方产品手册列 26 自由度，不含末端。单臂 7 个旋转轴、头 3 轴、躯干 5 轴，采用折叠式升降和全向四舵轮",
+            "url": "https://www.agibot.com/file/ueditor/php/upload/file/20260918/1789725798615894.pdf"
+          },
+          "arm_payload": {
+            "value": "单臂额定 5 kg，双臂额定 10 kg、峰值 15 kg",
+            "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+          },
+          "walk_speed": {
+            "value": "全向移动，最高 1.5 m/s",
+            "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+          },
+          "endurance": {
+            "value": "约 4 h，双电池合计 1652 Wh，支持热插拔与自主回充",
+            "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+          },
+          "sensors": {
+            "value": "鱼眼相机 ×3、3D 激光雷达 ×2、头部与腕部 RGB-D、广角双目、超声波 ×8、底盘 IMU",
+            "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+          },
+          "bus": {
+            "value": "千兆以太网及 10 GbE 局域网接口。内部实时总线规格未见公开",
+            "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+          },
+          "sdk": {
+            "value": "原厂提供二次开发接口。独立下载与实机权限以交付版本为准",
+            "url": "https://www.agibot.com/file/ueditor/php/upload/file/20260918/1789725798615894.pdf"
+          },
+          "torque_control": {
+            "value": "机载手臂具备全关节力矩传感，用户可用的关节力矩命令接口待核实",
+            "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+          },
+          "urdf": {
+            "value": "原厂 G2 xacro／URDF 与网格，按 CRS／CRSB 臂及末端选择",
+            "url": "https://github.com/AgibotTech/genie_sim_robot_model/tree/main/robots/genie/g2"
+          },
+          "teleop_data": {
+            "value": "原厂手册包含 VR 遥操作、动作记录及回放",
+            "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+          },
+          "compute": {
+            "value": "NVIDIA Jetson T5000，128 GB 内存",
+            "url": "https://www.agibot.com/file/ueditor/php/upload/file/20260918/1789725798615894.pdf"
+          },
+          "ai_power": {
+            "value": "2070 TFLOPS（FP4）",
+            "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+          }
+        }
+      },
+      {
+        "id": "g2-low-compute",
+        "name": "G2 低算力版",
+        "fields": {
+          "joint_dof": {
+            "value": "含底盘时官方产品手册列 26 自由度，不含末端。单臂 7 个旋转轴、头 3 轴、躯干 5 轴，采用折叠式升降和全向四舵轮",
+            "url": "https://www.agibot.com/file/ueditor/php/upload/file/20260918/1789725798615894.pdf"
+          },
+          "arm_payload": {
+            "value": "单臂额定 5 kg，双臂额定 10 kg、峰值 15 kg",
+            "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+          },
+          "walk_speed": {
+            "value": "全向移动，最高 1.5 m/s",
+            "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+          },
+          "endurance": {
+            "value": "约 4 h，双电池合计 1652 Wh，支持热插拔与自主回充",
+            "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+          },
+          "sensors": {
+            "value": "鱼眼相机 ×3、3D 激光雷达 ×2、头部与腕部 RGB-D、广角双目、超声波 ×8、底盘 IMU",
+            "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+          },
+          "bus": {
+            "value": "千兆以太网及 10 GbE 局域网接口。内部实时总线规格未见公开",
+            "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+          },
+          "sdk": {
+            "value": "原厂提供二次开发接口。独立下载与实机权限以交付版本为准",
+            "url": "https://www.agibot.com/file/ueditor/php/upload/file/20260918/1789725798615894.pdf"
+          },
+          "torque_control": {
+            "value": "机载手臂具备全关节力矩传感，用户可用的关节力矩命令接口待核实",
+            "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+          },
+          "urdf": {
+            "value": "原厂 G2 xacro／URDF 与网格，按 CRS／CRSB 臂及末端选择",
+            "url": "https://github.com/AgibotTech/genie_sim_robot_model/tree/main/robots/genie/g2"
+          },
+          "teleop_data": {
+            "value": "原厂手册包含 VR 遥操作、动作记录及回放",
+            "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+          },
+          "compute": {
+            "value": "24 核 Arm Cortex-A78，64 GB 内存",
+            "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+          },
+          "ai_power": {
+            "value": "500 TOPS（INT8）",
+            "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+          }
+        }
+      },
+      {
+        "id": "g2-air",
+        "name": "G2 Air",
+        "fields": {
+          "joint_dof": {
+            "value": "首发配置为 7 轴单臂。后续产品手册展示双臂版，整机轴数待核实",
+            "url": "https://www.agibot.com/file/ueditor/php/upload/file/20260918/1789725798615894.pdf"
+          },
+          "arm_payload": {
+            "value": "单臂额定 3 kg",
+            "url": "https://www.agibot.com/file/ueditor/php/upload/file/20260918/1789725798615894.pdf"
+          },
+          "walk_speed": {
+            "value": "全向移动，最高 1.5 m/s",
+            "url": "https://www.agibot.com/file/ueditor/php/upload/file/20260918/1789725798615894.pdf"
+          },
+          "sensors": {
+            "value": "鱼眼相机、3D 激光雷达、超声波传感器",
+            "url": "https://www.agibot.com/file/ueditor/php/upload/file/20260918/1789725798615894.pdf"
+          },
+          "policy_deploy": {
+            "value": "原厂提供与 MEgo 数采构型对应的训练到实机部署流程",
+            "url": "https://www.agibot.com/file/ueditor/php/upload/file/20260918/1789725798615894.pdf"
+          },
+          "teleop_data": {
+            "value": "原厂发布资料介绍采集与作业一体的流程",
+            "url": "https://agibot.com/news/newsroom/agibot-unveils-new-generation-of-embodie-63"
+          }
+        }
+      },
+      {
+        "id": "g2-max",
+        "name": "G2 Max",
+        "fields": {
+          "joint_dof": {
+            "value": "21 轴（不含末端），每臂 7 个旋转轴。腰部含俯仰关节，支持任意方向侧移和原地转向",
+            "url": "https://store.agibot.com/products/g2-max"
+          },
+          "arm_payload": {
+            "value": "单臂额定 20 kg，双臂标称 40 kg、峰值 50 kg",
+            "url": "https://store.agibot.com/products/g2-max"
+          },
+          "walk_speed": {
+            "value": "最高 1.5 m/s",
+            "url": "https://store.agibot.com/products/g2-max"
+          },
+          "endurance": {
+            "value": "约 8 h，支持自动回充与换电",
+            "url": "https://store.agibot.com/products/g2-max"
+          },
+          "compute": {
+            "value": "NVIDIA Jetson T5000",
+            "url": "https://store.agibot.com/products/g2-max"
+          },
+          "ai_power": {
+            "value": "2070 TFLOPS（FP4）",
+            "url": "https://store.agibot.com/products/g2-max"
+          },
+          "sensors": {
+            "value": "360° 感知，底盘配安全触边",
+            "url": "https://store.agibot.com/products/g2-max"
+          },
+          "policy_deploy": {
+            "value": "原厂提供 Genie Studio 2.0 部署流程。SDK 下载及接口范围按配置确认",
+            "url": "https://store.agibot.com/products/g2-max"
+          }
+        }
+      }
+    ]
+  },
   "agibot-x2": {
     "country": "中国",
     "productUrl": "https://www.agibot.com.cn/products/X2",
@@ -577,73 +928,6 @@
           "walk_speed": {
             "value": "最高 1.8 m/s，日常 ≤0.8 m/s",
             "url": "https://www.agibot.com/products/X2"
-          }
-        }
-      }
-    ]
-  },
-  "apptronik-apollo": {
-    "country": "美国",
-    "productUrl": "https://apptronik.com/apollo/apollo-2",
-    "overview": {
-      "height": {
-        "value": "约 173 cm（首代）",
-        "url": "https://apptronik.com/news-collection/apptronik-unveils-apollo"
-      },
-      "weight": {
-        "value": "约 72.6 kg（首代）",
-        "url": "https://apptronik.com/news-collection/apptronik-unveils-apollo"
-      },
-      "use": {
-        "value": "物流、制造、物料搬运",
-        "url": "https://apptronik.com/apollo/apollo-2"
-      },
-      "production": {
-        "value": "首代已开展客户试点。二代参与 Robot Park 采数车队",
-        "url": "https://apptronik.com/news-collection/welcome-to-robot-park-where-apptroniks-apollo-goes-to-work"
-      }
-    },
-    "common": {},
-    "variants": [
-      {
-        "id": "apollo-1",
-        "name": "Apollo 1",
-        "fields": {
-          "arm_payload": {
-            "value": "原厂整机搬举约 25 kg，未区分单臂",
-            "url": "https://apptronik.com/news-collection/apptronik-unveils-apollo"
-          },
-          "endurance": {
-            "value": "约 4 h／块，电池可更换",
-            "url": "https://apptronik.com/news-collection/apptronik-unveils-apollo"
-          },
-          "mujoco": {
-            "value": "Google DeepMind 发布 Apollo MJCF 与站立场景",
-            "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/apptronik_apollo"
-          }
-        }
-      },
-      {
-        "id": "apollo-2-biped",
-        "name": "Apollo 2 双足版",
-        "fields": {
-          "endurance": {
-            "value": "支持换电、临时补电与系缆。厂商未给时长",
-            "url": "https://apptronik.com/apollo/apollo-2"
-          },
-          "teleop_data": {
-            "value": "Robot Park 公告披露实机数据采集，公共采集工具未披露",
-            "url": "https://apptronik.com/news-collection/welcome-to-robot-park-where-apptroniks-apollo-goes-to-work"
-          }
-        }
-      },
-      {
-        "id": "apollo-2-wheeled",
-        "name": "Apollo 2 轮式版",
-        "fields": {
-          "joint_dof": {
-            "value": "采用轮式底座，可切换到适合高吞吐作业的构型",
-            "url": "https://apptronik.com/apollo/apollo-2"
           }
         }
       }
@@ -1847,6 +2131,192 @@
       }
     ]
   },
+  "reachy-2": {
+    "country": "法国",
+    "productUrl": "https://pollen-robotics.com/reachy-2/",
+    "overview": {
+      "height": {
+        "value": "136–166 cm（轮式版）",
+        "url": "https://pollen-robotics.com/assets/reachy2/datasheets/dual-arm-mobile-base.pdf"
+      },
+      "dof": {
+        "value": "上身 10／17 轴，底座与夹爪另计",
+        "url": "https://docs.pollen-robotics.com/hardware-guide/specifications/general/"
+      },
+      "weight": {
+        "value": "45 kg（单臂轮式）／50 kg（双臂轮式）",
+        "url": "https://pollen-robotics.com/assets/reachy2/datasheets/dual-arm-mobile-base.pdf"
+      },
+      "use": {
+        "value": "研究教学、遥操作、具身策略验证",
+        "url": "https://pollen-robotics.com/reachy-2/"
+      },
+      "price": {
+        "value": "2025 年官方公开报价 US$70,000，实际配置向厂商确认",
+        "url": "https://huggingface.co/blog/hugging-face-pollen-robotics-acquisition"
+      },
+      "production": {
+        "value": "已开放订购，并投入多所高校实验室",
+        "url": "https://huggingface.co/blog/hugging-face-pollen-robotics-acquisition"
+      }
+    },
+    "common": {
+      "arm_payload": {
+        "value": "单臂约 3 kg",
+        "url": "https://pollen-robotics.com/assets/reachy2/datasheets/dual-arm-mobile-base.pdf"
+      },
+      "compute": {
+        "value": "SolidRun Bedrock V3000 工业电脑，可使用外部 AI 计算机",
+        "url": "https://docs.pollen-robotics.com/hardware-guide/specifications/general/"
+      },
+      "bus": {
+        "value": "关节 EtherCAT，规格表标注底层控制环 500 Hz",
+        "url": "https://pollen-robotics.com/assets/reachy2/datasheets/dual-arm-mobile-base.pdf"
+      },
+      "sdk": {
+        "value": "开源 Python SDK，含关节、末端、相机和移动底座接口",
+        "url": "https://github.com/pollen-robotics/reachy2-sdk"
+      },
+      "ros2": {
+        "value": "原厂 ROS 2 Humble 核心工作区与控制节点",
+        "url": "https://github.com/pollen-robotics/reachy2_core"
+      },
+      "torque_control": {
+        "value": "Python SDK 在执行器层提供状态与控制，单关节直接力矩命令未开放",
+        "url": "https://docs.pollen-robotics.com/developing-with-reachy-2/basics/3-basic-arm-control/"
+      },
+      "policy_deploy": {
+        "value": "LeRobot 提供 Reachy 2 数据录制与策略实机运行示例",
+        "url": "https://huggingface.co/docs/lerobot/reachy2"
+      },
+      "urdf": {
+        "value": "官方 ROS 2 仓库提供 URDF、xacro 与网格",
+        "url": "https://github.com/pollen-robotics/reachy2_core"
+      },
+      "mujoco": {
+        "value": "原厂开源 MuJoCo 资产与仿真入口",
+        "url": "https://github.com/pollen-robotics/reachy2_mujoco_assets"
+      }
+    },
+    "variants": [
+      {
+        "id": "dual-mobile",
+        "name": "双臂移动版",
+        "fields": {
+          "joint_dof": {
+            "value": "17 个上身旋转轴（2 条 7 轴臂、3 轴颈），底座与夹爪另计。配三轮全向底座",
+            "url": "https://pollen-robotics.com/assets/reachy2/datasheets/dual-arm-mobile-base.pdf"
+          },
+          "walk_speed": {
+            "value": "厂商安全指南列移动速度上限 2.5 m/s",
+            "url": "https://docs.pollen-robotics.com/getting-started/safety-first/safety-guidelines/"
+          },
+          "endurance": {
+            "value": "底座手册标称约 8 h，为移动底座口径",
+            "url": "https://docs.pollen-robotics.com/hardware-guide/specifications/mobile-base/"
+          },
+          "sensors": {
+            "value": "头部双目 RGB、ToF 与躯干 RGB-D，底座配激光雷达",
+            "url": "https://pollen-robotics.com/assets/reachy2/datasheets/dual-arm-mobile-base.pdf"
+          },
+          "teleop_data": {
+            "value": "原厂 VR 遥操与 LeRobot 录制示例，可选择是否启用底座",
+            "url": "https://huggingface.co/docs/lerobot/reachy2"
+          }
+        }
+      },
+      {
+        "id": "single-mobile",
+        "name": "单臂移动版",
+        "fields": {
+          "joint_dof": {
+            "value": "10 个上身旋转轴（1 条 7 轴臂、3 轴颈），底座与夹爪另计。配三轮全向底座",
+            "url": "https://pollen-robotics.com/assets/reachy2/datasheets/single-arm-mobile-base.pdf"
+          },
+          "walk_speed": {
+            "value": "厂商安全指南列移动速度上限 2.5 m/s",
+            "url": "https://docs.pollen-robotics.com/getting-started/safety-first/safety-guidelines/"
+          },
+          "endurance": {
+            "value": "底座手册标称约 8 h，为移动底座口径",
+            "url": "https://docs.pollen-robotics.com/hardware-guide/specifications/mobile-base/"
+          },
+          "sensors": {
+            "value": "头部双目 RGB、ToF 与躯干 RGB-D，底座配激光雷达",
+            "url": "https://pollen-robotics.com/assets/reachy2/datasheets/single-arm-mobile-base.pdf"
+          },
+          "teleop_data": {
+            "value": "原厂 VR 遥操与 LeRobot 录制示例，可选择是否启用底座",
+            "url": "https://huggingface.co/docs/lerobot/reachy2"
+          },
+          "arm_payload": {
+            "value": "单臂约 3 kg",
+            "url": "https://pollen-robotics.com/assets/reachy2/datasheets/reachy2-single-arm-mobile-base.pdf"
+          }
+        }
+      },
+      {
+        "id": "dual-fixed",
+        "name": "双臂固定版",
+        "fields": {
+          "joint_dof": {
+            "value": "17 个上身旋转轴（2 条 7 轴臂、3 轴颈），底座与夹爪另计。配固定支架，手动调高",
+            "url": "https://pollen-robotics.com/assets/reachy2/datasheets/dual-arm.pdf"
+          },
+          "walk_speed": {
+            "value": "固定支架，无移动底座",
+            "url": "https://pollen-robotics.com/assets/reachy2/datasheets/dual-arm.pdf"
+          },
+          "endurance": {
+            "value": "固定供电配置",
+            "url": "https://pollen-robotics.com/assets/reachy2/datasheets/dual-arm.pdf"
+          },
+          "sensors": {
+            "value": "头部双目 RGB、ToF 与躯干 RGB-D",
+            "url": "https://pollen-robotics.com/assets/reachy2/datasheets/dual-arm.pdf"
+          },
+          "teleop_data": {
+            "value": "原厂 VR 遥操与 LeRobot 录制示例，可选择是否启用底座",
+            "url": "https://huggingface.co/docs/lerobot/reachy2"
+          },
+          "arm_payload": {
+            "value": "每臂约 3 kg",
+            "url": "https://pollen-robotics.com/assets/reachy2/datasheets/reachy2-dual-arm.pdf"
+          }
+        }
+      },
+      {
+        "id": "single-fixed",
+        "name": "单臂固定版",
+        "fields": {
+          "joint_dof": {
+            "value": "10 个上身旋转轴（1 条 7 轴臂、3 轴颈），底座与夹爪另计。配固定支架，手动调高",
+            "url": "https://pollen-robotics.com/assets/reachy2/datasheets/single-arm.pdf"
+          },
+          "walk_speed": {
+            "value": "固定支架，无移动底座",
+            "url": "https://pollen-robotics.com/assets/reachy2/datasheets/single-arm.pdf"
+          },
+          "endurance": {
+            "value": "固定供电配置",
+            "url": "https://pollen-robotics.com/assets/reachy2/datasheets/single-arm.pdf"
+          },
+          "sensors": {
+            "value": "头部双目 RGB、ToF 与躯干 RGB-D",
+            "url": "https://pollen-robotics.com/assets/reachy2/datasheets/single-arm.pdf"
+          },
+          "teleop_data": {
+            "value": "原厂 VR 遥操与 LeRobot 录制示例，可选择是否启用底座",
+            "url": "https://huggingface.co/docs/lerobot/reachy2"
+          },
+          "arm_payload": {
+            "value": "单臂约 3 kg",
+            "url": "https://pollen-robotics.com/assets/reachy2/datasheets/reachy2-single-arm.pdf"
+          }
+        }
+      }
+    ]
+  },
   "toddlerbot": {
     "country": "美国",
     "productUrl": "https://toddlerbot.github.io/",
@@ -2264,6 +2734,146 @@
           "max_torque": {
             "value": "厂商公布肩／腰扭矩较 G1 提升 110%，臂部提升 43%",
             "url": "https://www.unitree.com/cn/G1plus/"
+          }
+        }
+      }
+    ]
+  },
+  "unitree-g1-d": {
+    "country": "中国",
+    "productUrl": "https://www.unitree.com/G1-D/",
+    "overview": {
+      "height": {
+        "value": "126–168 cm（G1-D），约 63.5 cm（G1-A 本体）",
+        "url": "https://www.unitree.com/G1-D/"
+      },
+      "dof": {
+        "value": "19／21 轴（不含末端）",
+        "url": "https://www.unitree.com/G1-D/"
+      },
+      "weight": {
+        "value": "约 90 kg（G1-D），约 22 kg（G1-A）",
+        "url": "https://www.unitree.com/G1-D/"
+      },
+      "use": {
+        "value": "双臂遥操作、科研采数、工业搬运与商服",
+        "url": "https://www.unitree.com/G1-D/"
+      },
+      "production": {
+        "value": "G1-D 已开放渠道订购。各版交付及量产规模待核实",
+        "url": "https://techshare.co.jp/g1-g1d-press-release/"
+      }
+    },
+    "common": {
+      "arm_payload": {
+        "value": "单臂最大约 4 kg，厂商标称，随姿态变化",
+        "url": "https://www.unitree.com/G1-D/"
+      },
+      "compute": {
+        "value": "8 核高性能 CPU，可选 Orin 等计算模块",
+        "url": "https://www.unitree.com/G1-D/"
+      },
+      "sensors": {
+        "value": "头部双目相机与胸部广角相机",
+        "url": "https://www.unitree.com/G1-D/"
+      }
+    },
+    "variants": [
+      {
+        "id": "g1-d-flagship",
+        "name": "G1-D 旗舰版 · 主动底盘",
+        "fields": {
+          "joint_dof": {
+            "value": "21 轴，含双臂旋转轴、1 个平移升降轴与 2 个底盘运动自由度",
+            "url": "https://www.unitree.com/G1-D/"
+          },
+          "walk_speed": {
+            "value": "最高 1.5 m/s，差速驱动，可原地旋转",
+            "url": "https://www.unitree.com/G1-D/"
+          },
+          "endurance": {
+            "value": "约 6 h，内置 30 Ah 底盘电池",
+            "url": "https://www.unitree.com/G1-D/"
+          },
+          "sensors": {
+            "value": "头部双目和胸部广角相机。底盘另有 LiDAR、深度相机与碰撞／低障碍传感器",
+            "url": "https://www.unitree.com/G1-D/"
+          },
+          "bus": {
+            "value": "官方 G1-D 仿真工作流使用与实机兼容的 DDS 主题",
+            "url": "https://github.com/unitreerobotics/unitree_sim_isaaclab"
+          },
+          "sdk": {
+            "value": "原厂提供开发文档与采集平台。单独实机 SDK 权限按配置核对",
+            "url": "https://support.unitree.com/home/en/developer/"
+          },
+          "urdf": {
+            "value": "官方 G1-D URDF 库，按末端及底盘选取",
+            "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/g1_d_description"
+          },
+          "isaac_lab": {
+            "value": "原厂 Isaac Lab 提供 G1-D 主动底盘及可选手部仿真",
+            "url": "https://github.com/unitreerobotics/unitree_sim_isaaclab"
+          },
+          "teleop_data": {
+            "value": "原厂支持遥操作与录制回放，另有 Isaac Lab 环境验证工作流",
+            "url": "https://www.unitree.com/cn/industry/DataCollection/"
+          }
+        }
+      },
+      {
+        "id": "g1-d-standard",
+        "name": "G1-D 标准版 · 手动移动",
+        "fields": {
+          "joint_dof": {
+            "value": "19 轴，双臂各 7 个旋转轴、腰 2、头 2，另有 1 个平移升降轴",
+            "url": "https://www.unitree.com/G1-D/"
+          },
+          "walk_speed": {
+            "value": "手动推行底盘，厂商未列驱动速度",
+            "url": "https://www.unitree.com/G1-D/"
+          },
+          "endurance": {
+            "value": "约 2 h，也可外接电源持续工作",
+            "url": "https://www.unitree.com/G1-D/"
+          },
+          "bus": {
+            "value": "官方 G1-D 仿真工作流兼容实机 DDS，底盘和升降接口按版本核对",
+            "url": "https://github.com/unitreerobotics/unitree_sim_isaaclab"
+          },
+          "urdf": {
+            "value": "官方 G1-D URDF 库，按底座、末端及交付版本配套",
+            "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/g1_d_description"
+          },
+          "sdk": {
+            "value": "原厂提供开发文档与采集平台。单独实机 SDK 权限按配置核对",
+            "url": "https://support.unitree.com/home/en/developer/"
+          },
+          "teleop_data": {
+            "value": "原厂提供遥操作与数据采集方案，选用匹配本体的配套",
+            "url": "https://www.unitree.com/cn/industry/DataCollection/"
+          }
+        }
+      },
+      {
+        "id": "g1-a-standard",
+        "name": "G1-A 标准版 · 固定底座",
+        "fields": {
+          "joint_dof": {
+            "value": "19 个旋转轴，每臂 7、腰 3、头 2",
+            "url": "https://www.unitree.com/G1-D/"
+          },
+          "walk_speed": {
+            "value": "固定底座，无行驶功能",
+            "url": "https://www.unitree.com/G1-D/"
+          },
+          "endurance": {
+            "value": "约 2 h，也可外接电源持续工作",
+            "url": "https://www.unitree.com/G1-D/"
+          },
+          "sdk": {
+            "value": "原厂提供二次开发入口。固定版实机 SDK 及接口权限按交付核对",
+            "url": "https://support.unitree.com/home/en/developer/"
           }
         }
       }
