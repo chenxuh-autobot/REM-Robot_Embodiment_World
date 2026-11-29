@@ -3,6 +3,7 @@
     "id": "so-101",
     "name": "SO-101",
     "maker": "The Robot Studio × Hugging Face",
+    "maker_zh": "机器人工作室 × 抱抱脸",
     "category": "arm",
     "summary": "可自行 3D 打印并使用 LeRobot 的桌面机械臂。示教时由主臂记录动作，从臂执行，可配合相机采集抓取和摆放数据。",
     "release": {
@@ -129,6 +130,7 @@
     "id": "piper",
     "name": "PiPER",
     "maker": "AgileX Robotics 松灵机器人",
+    "maker_zh": "松灵机器人",
     "category": "arm",
     "summary": "六轴轻量桌面机械臂，可接平行夹爪、腕部相机或移动底盘。松灵也用它构建 Cobot Magic 双臂采集系统。",
     "release": {
@@ -287,6 +289,7 @@
     "name": "Franka Research 3",
     "short_name": "FR3",
     "maker": "Franka Robotics",
+    "maker_zh": "弗兰卡机器人",
     "category": "arm",
     "summary": "用于研究的七轴力敏机械臂。每个关节都有力矩传感器，可用 1 kHz Franka Control Interface 研究力控、阻抗控制和七轴冗余。",
     "release": {
@@ -436,6 +439,7 @@
     "name": "Franka Panda",
     "short_name": "Panda",
     "maker": "Franka Emika（现 Franka Robotics）",
+    "maker_zh": "弗兰卡机器人",
     "category": "arm",
     "summary": "早期七轴力敏科研臂，厂商后称 Franka Emika Robot（FER）。DROID 和 OpenVLA 使用 Panda 做实机采集和评估。",
     "release": {
@@ -589,6 +593,7 @@
     "id": "ur5e",
     "name": "UR5e",
     "maker": "Universal Robots",
+    "maker_zh": "优傲机器人",
     "category": "arm",
     "summary": "面向工作台与轻工业应用的六轴协作臂，带工具端力与力矩传感器。可用 RTDE 读取状态，也能通过厂商 ROS 2 驱动接入规划栈。",
     "release": {
@@ -731,6 +736,7 @@
     "name": "UFACTORY xArm 7",
     "short_name": "xArm 7",
     "maker": "UFACTORY",
+    "maker_zh": "众为创造",
     "category": "arm",
     "summary": "碳纤维七轴协作臂，可用 Python 或 C++ 进行程序控制，也支持 ROS 2、MoveIt 和 Gazebo。",
     "release": {
@@ -861,6 +867,7 @@
     "id": "widowx-250s",
     "name": "WidowX 250S",
     "maker": "Trossen Robotics / Interbotix",
+    "maker_zh": "特洛森机器人",
     "category": "arm",
     "summary": "使用 DYNAMIXEL 舵机的桌面六轴机械臂。BridgeData V2 的 WidowX 平台和 OpenVLA 实验为复现提供了任务和数据参考。",
     "release": {
@@ -999,6 +1006,7 @@
     "name": "Kinova Gen3",
     "short_name": "Gen3",
     "maker": "Kinova Robotics",
+    "maker_zh": "奇诺瓦机器人",
     "category": "arm",
     "summary": "轻量科研机械臂，提供六轴与七轴版本、Kortex API 和可选视觉模块。本条主要列七轴版本规格。",
     "release": {

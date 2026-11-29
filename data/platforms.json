@@ -4,6 +4,7 @@
     "name": "Unitree G1",
     "short_name": "G1",
     "maker": "宇树科技 / Unitree",
+    "maker_zh": "宇树科技",
     "category": "compact",
     "summary": "1.32 米小型双足平台。23 轴基础机身与可加装腰、腕、手部的 EDU 配置覆盖步态、全身控制、遥操作和灵巧手研究。",
     "release": {
@@ -226,6 +227,7 @@
     "name": "Unitree R1",
     "short_name": "R1",
     "maker": "宇树科技 / Unitree",
+    "maker_zh": "宇树科技",
     "category": "compact",
     "summary": "1.23 米轻量人形。AIR、标准与 EDU 的驱动轴、相机和二次开发权限不同，适合按活动关节与接口需求选型。",
     "release": {
@@ -375,6 +377,7 @@
     "name": "Unitree H1 / H1-2",
     "short_name": "H1 / H1-2",
     "maker": "宇树科技 / Unitree",
+    "maker_zh": "宇树科技",
     "category": "humanoid",
     "summary": "全尺寸人形 H1 系列。H1 较轻并侧重运动，H1-2 增加踝和腕轴，适合对照全身控制与上肢任务。",
     "release": {
@@ -532,6 +535,7 @@
     "name": "Unitree H2",
     "short_name": "H2",
     "maker": "宇树科技 / Unitree",
+    "maker_zh": "宇树科技",
     "category": "humanoid",
     "summary": "1.82 米、31 自由度的人形平台。每臂 7 轴、每腿 6 轴、腰 3 轴，EDU 提供实验接口和末端选项。",
     "release": {
@@ -687,6 +691,7 @@
     "name": "Unitree Go2",
     "short_name": "Go2",
     "maker": "宇树科技 / Unitree",
+    "maker_zh": "宇树科技",
     "category": "quadruped",
     "summary": "约 15 kg 的小型四足平台，具有 12 个腿部关节，常用于强化学习步态、地形适应和轻量移动感知。",
     "release": {
@@ -831,6 +836,7 @@
     "name": "Unitree B2",
     "short_name": "B2",
     "maker": "宇树科技 / Unitree",
+    "maker_zh": "宇树科技",
     "category": "quadruped",
     "summary": "重载工业四足。厂家公布的承载与续航适合对照重型巡检需求，也提供可转换的同系轮足形态。",
     "release": {
@@ -945,6 +951,7 @@
     "name": "Boston Dynamics Spot",
     "short_name": "Spot",
     "maker": "Boston Dynamics",
+    "maker_zh": "波士顿动力",
     "category": "quadruped",
     "summary": "有公开 API 与 GraphNav、任务、感知等服务的工业四足。可装配 Spot Arm 形成四足移动操作系统。",
     "release": {
@@ -1048,6 +1055,7 @@
     "id": "anymal",
     "name": "ANYmal",
     "maker": "ANYbotics",
+    "maker_zh": "安尼博蒂克斯",
     "category": "quadruped",
     "summary": "面向工业巡检的电动四足。公开研究和仿真常用 ANYmal B/C，采购资料还应区分现行 ANYmal 与防爆 ANYmal X。",
     "release": {
@@ -1147,6 +1155,7 @@
     "name": "DEEP Robotics X30",
     "short_name": "X30",
     "maker": "云深处科技 / DEEP Robotics",
+    "maker_zh": "云深处科技",
     "category": "quadruped",
     "summary": "面向室外与工业巡检的绝影 X30。X30 Pro 和 Max 对应不同算力、感知和整机质量。",
     "release": {
@@ -1245,6 +1254,7 @@
     "name": "DEEP Robotics Lite3",
     "short_name": "Lite3",
     "maker": "云深处科技 / DEEP Robotics",
+    "maker_zh": "云深处科技",
     "category": "quadruped",
     "summary": "约 12 kg 的小型四足。有公开原厂 SDK 文档、关节状态接口与策略部署工程。",
     "release": {
@@ -1328,6 +1338,7 @@
     "name": "Unitree Go2-W",
     "short_name": "Go2-W",
     "maker": "宇树科技 / Unitree",
+    "maker_zh": "宇树科技",
     "category": "wheeled",
     "summary": "Go2 家族的轮足平台，四腿各增加动力轮。适合对照纯四足和轮足的接触建模、速度控制与策略部署。",
     "release": {
@@ -1448,6 +1459,7 @@
     "name": "Unitree B2-W",
     "short_name": "B2-W",
     "maker": "宇树科技 / Unitree",
+    "maker_zh": "宇树科技",
     "category": "wheeled",
     "summary": "B2 的重型工业轮足配置，公开资料分别标注标准站姿、越障与带载续航，并提供单独轮足模型。",
     "release": {
@@ -1552,6 +1564,7 @@
     "name": "Unitree As2-W",
     "short_name": "As2-W",
     "maker": "宇树科技 / Unitree",
+    "maker_zh": "宇树科技",
     "category": "wheeled",
     "summary": "25 kg 级的轮足。标准与 EDU 型号共用基础尺寸，面向轻量工业移动、学习和研究。",
     "release": {
@@ -1644,6 +1657,7 @@
     "name": "DEEP Robotics LYNX M20",
     "short_name": "LYNX M20",
     "maker": "云深处科技 / DEEP Robotics",
+    "maker_zh": "云深处科技",
     "category": "wheeled",
     "summary": "中型工业轮足，从产品、硬件手册到公开的推理部署工程都有开发入口。M20、M20S 以及其它 Lynx 型号使用不同资产。",
     "release": {
@@ -1748,6 +1762,7 @@
     "name": "LimX TRON 1",
     "short_name": "TRON 1",
     "maker": "逐际动力 / LimX Dynamics",
+    "maker_zh": "逐际动力",
     "category": "wheeled",
     "summary": "多模态双足科研平台。通过更换点足、面足或轮足，可在同一平台比较步态、平衡、建模与 sim-to-real。",
     "release": {
@@ -1865,6 +1880,7 @@
     "name": "DDT TITA",
     "short_name": "TITA",
     "maker": "直驱科技 / Direct Drive Tech",
+    "maker_zh": "直驱科技",
     "category": "wheeled",
     "summary": "双轮双腿的研究平台，适合用来学习动态平衡、轮足控制、ROS 2 接入和仿真策略迁移。",
     "release": {
@@ -1968,6 +1984,7 @@
     "name": "Unitree G1-A / G1-D",
     "short_name": "G1-A / G1-D",
     "maker": "宇树科技 / Unitree",
+    "maker_zh": "宇树科技",
     "category": "wheeled-humanoid",
     "summary": "源自 G1 架构的双臂操作平台，可选固定底座、手动移动升降底盘或主动移动底盘。适合在桌面与移动任务之间对照双臂和升降坐标系。",
     "release": {

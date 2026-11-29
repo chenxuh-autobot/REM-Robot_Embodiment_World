@@ -3,6 +3,7 @@
     "id": "aloha-2",
     "name": "ALOHA 2",
     "maker": "Google DeepMind · Stanford · Trossen Robotics",
+    "maker_zh": "谷歌深度思维 · 斯坦福大学 · 特洛森机器人",
     "category": "bimanual",
     "summary": "面向规模化双臂示教的开源桌面系统。操作者移动两条主臂，实体从臂同步复现动作。第二代着重改进夹爪、重力补偿和维护。",
     "release": {
@@ -117,6 +118,7 @@
     "id": "mobile-aloha",
     "name": "Mobile ALOHA",
     "maker": "Stanford · Trossen Robotics",
+    "maker_zh": "斯坦福大学 · 特洛森机器人",
     "category": "bimanual",
     "summary": "在双臂 ALOHA 上加入差速轮式底盘。示教者可同时控制两条操作臂与底盘，用于移动抓取、开柜和厨房等长程任务。",
     "release": {
@@ -236,6 +238,7 @@
     "id": "cobot-magic",
     "name": "COBOT MAGIC",
     "maker": "AgileX Robotics · 松灵机器人",
+    "maker_zh": "松灵机器人",
     "category": "bimanual",
     "summary": "松灵基于 Mobile ALOHA 架构集成的主从双臂移动平台，使用 PiPER 机械臂和 TRACER 2.0 差速底盘，面向实机遥操作与数据采集。",
     "release": {
@@ -346,6 +349,7 @@
     "id": "reachy-2",
     "name": "Reachy 2",
     "maker": "Pollen Robotics · Hugging Face",
+    "maker_zh": "花粉机器人 · 抱抱脸",
     "category": "wheeled-humanoid",
     "summary": "可选单臂、双臂及全向底座的上半身平台，提供 Python、ROS 2 和 VR 遥操作，用于视觉反馈、双臂技能及人机交互。",
     "release": {
@@ -478,6 +482,7 @@
     "id": "openarm",
     "name": "OpenArm",
     "maker": "Enactic",
+    "maker_zh": "伊纳克",
     "category": "bimanual",
     "summary": "人形比例的开源 7 轴模块化机械臂，可配置为单臂或双臂。二代将新夹爪、同构示教设备与标准评测工作站纳入同一体系。",
     "release": {
@@ -594,6 +599,7 @@
     "name": "AGIBOT Genie G1",
     "short_name": "精灵G1",
     "maker": "AGIBOT · 智元机器人",
+    "maker_zh": "智元机器人",
     "category": "wheeled-humanoid",
     "summary": "AgiBot World 采集体系使用的轮式双臂平台，具备可调腰部与模块化手部，用于规模化采集双臂、移动与视触觉任务。",
     "release": {

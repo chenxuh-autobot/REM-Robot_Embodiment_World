@@ -18,7 +18,7 @@ ORIGIN = "https://chenxuh-autobot.github.io/REM-Robot_Embodiment_World/"
 CATEGORIES = {
     "compact": ("半尺寸人形", "COMPACT HUMANOIDS", "紧凑双足、教学与全身控制", "agibot-x2"),
     "humanoid": ("全尺寸人形", "FULL-SIZE HUMANOIDS", "成人尺度的全身动力学与操作", "unitree-h1"),
-    "wheeled-humanoid": ("轮式人形机器人", "WHEELED HUMANOIDS", "轮式底盘上的人形操作与数据采集", "unitree-g1-d"),
+    "wheeled-humanoid": ("轮式人形", "WHEELED HUMANOIDS", "轮式底盘上的人形操作与数据采集", "unitree-g1-d"),
     "arm": ("单臂机械臂", "SINGLE ARMS", "桌面采数、冗余逆解与力控", "franka-fr3"),
     "bimanual": ("双臂机械臂", "BIMANUAL SYSTEMS", "主从遥操作、双手协作与移动操作", "aloha-2"),
     "quadruped": ("四足机器人", "QUADRUPEDS", "多足接触、步态与巡检", "unitree-go2"),
@@ -151,6 +151,10 @@ def display_name(row):
     return row.get("short_name", row["name"])
 
 
+def display_maker(row):
+    return row.get("maker_zh", row["maker"])
+
+
 def icon(name):
     # CSS draws the small functional icons, keeping content images separate.
     return f'<span class="icon icon--{name}" aria-hidden="true"></span>'
@@ -242,7 +246,7 @@ def card(row, base):
     kinds = set(res["kind"] for res in row["resources"])
     models = row.get("profile", {}).get("variants", ())
     names = dict.fromkeys((name, row["name"]))
-    tokens = " ".join([slug, *names, row["maker"], *CATEGORIES[category][:2], row["summary"],
+    tokens = " ".join([slug, *names, display_maker(row), row["maker"], *CATEGORIES[category][:2], row["summary"],
                        *row["tags"], *(item["name"] for item in row["variants"] + list(models))])
     card_img = picture(slug, base, css="robot-card__image")
     return f'''
@@ -253,7 +257,7 @@ def card(row, base):
         {card_img}
       </div>
       <div class="robot-card__body">
-        <div class="robot-card__eyebrow"><span>{esc(row["maker"])}</span><span>{year}</span></div>
+        <div class="robot-card__eyebrow"><span>{esc(display_maker(row))}</span><span>{year}</span></div>
         <h3>{esc(name)}</h3>
         <div class="robot-card__flags">{''.join(f'<span>{kind}</span>' for kind in ("SDK", "仿真") if kind in kinds)}</div>
       </div>
@@ -421,7 +425,7 @@ def robot_detail(row, rows, profile=None):
     if profile:
         hero_details = f'''
           <dl class="detail-meta">
-            <div class="detail-meta__maker"><dt class="sr-only">生产公司</dt><dd>{esc(row["maker"])}</dd></div>
+            <div class="detail-meta__maker"><dt class="sr-only">生产公司</dt><dd>{esc(display_maker(row))}</dd></div>
             <div><dt>所属国家</dt><dd>{esc(profile["country"])}</dd></div>
             <div><dt>发布时间</dt><dd>{date}</dd></div>
           </dl>
@@ -433,7 +437,7 @@ def robot_detail(row, rows, profile=None):
     else:
         date_ref = f' · {external(release["url"], "来源")}' if release["url"] else ""
         hero_details = f'''
-          <p class="detail-maker">{esc(row["maker"])}</p>
+          <p class="detail-maker">{esc(display_maker(row))}</p>
           <p class="detail-summary">{esc(row["summary"])}</p>
           <p class="detail-release"><span>公开时间</span> {date} <span class="dim">· {esc(release["meaning"])}</span>{date_ref}</p>
           <div class="btn-row">{external(first_official["url"], first_official["title"], "btn btn--primary")}{button("#resources", "找开发资源", False)}</div>'''

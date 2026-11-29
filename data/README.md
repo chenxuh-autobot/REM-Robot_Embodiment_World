@@ -6,6 +6,7 @@
 |---|---|
 | id | URL 使用的稳定标识，小写短横线 |
 | short_name | 可选显示名，用于目录和详情标题。搜索同时匹配原始名称与显示名 |
+| maker_zh | 厂商或研究机构的中文显示名。搜索同时匹配原始名称。海外机构采用中文译名，缺少通行译名时使用音译 |
 | category | compact、humanoid、wheeled-humanoid、arm、bimanual、quadruped、wheeled |
 | release | 事件日期、类型和来源链接。无法确认时日期为空 |
 | official | 厂商产品页、官方项目页或官方资料 |
