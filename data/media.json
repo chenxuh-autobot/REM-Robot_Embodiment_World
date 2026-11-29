@@ -20,34 +20,34 @@
     "url": "https://oss-global-cdn.unitree.com/static/fdc82982682a47b697ab99eabd52d5a0_1459x2592.png"
   },
   "unitree-go2": {
-    "file": "unitree-go2.png",
-    "width": 500,
-    "height": 500,
-    "alt": "Unitree Go2 · 仿真模型图",
-    "credit": "MuJoCo Menagerie / 模型贡献者",
-    "license": "BSD-3-Clause",
-    "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/unitree_go2/LICENSE",
-    "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/assets/unitree_go2-go2.png"
+    "file": "unitree-go2-product.webp",
+    "width": 1800,
+    "height": 1531,
+    "alt": "Go2 · 宇树官方产品渲染",
+    "credit": "宇树科技",
+    "url": "https://www.unitree.com/images/1c36f0b03cfd445fbcad12b4b1eb3a29_3840x3266.jpg?x-oss-process=image/format,webp",
+    "rights": "厂商公开产品素材，版权归原权利人；用于学习参考与来源说明",
+    "kind": "product-render"
   },
   "spot": {
-    "file": "spot.png",
-    "width": 500,
-    "height": 500,
-    "alt": "Boston Dynamics Spot + Arm · 仿真模型图",
-    "credit": "MuJoCo Menagerie / 模型贡献者",
-    "license": "BSD-3-Clause",
-    "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/boston_dynamics_spot/LICENSE",
-    "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/assets/boston_dynamics_spot-spot_arm.png"
+    "file": "spot-product.webp",
+    "width": 1200,
+    "height": 630,
+    "alt": "Spot + Arm · 波士顿动力官方实机照片",
+    "credit": "波士顿动力",
+    "url": "https://bostondynamics.com/wp-content/uploads/2023/07/spot-firetruck1-min.jpg",
+    "rights": "厂商公开产品素材，版权归原权利人；用于学习参考与来源说明",
+    "kind": "official-photo"
   },
   "anymal": {
-    "file": "anymal.png",
-    "width": 500,
-    "height": 500,
-    "alt": "ANYmal C · 仿真模型图",
-    "credit": "MuJoCo Menagerie / 模型贡献者",
-    "license": "BSD-3-Clause",
-    "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/anybotics_anymal_c/LICENSE",
-    "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/assets/anybotics_anymal_c-anymal_c.png"
+    "file": "anymal-product.webp",
+    "width": 1200,
+    "height": 800,
+    "alt": "ANYmal X · 原厂产品手册实机照片",
+    "credit": "ANYbotics · 原厂产品手册",
+    "url": "https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf",
+    "rights": "厂商公开产品素材，版权归原权利人；用于学习参考与来源说明",
+    "kind": "official-photo"
   },
   "booster-t1": {
     "file": "booster-t1-product.webp",
@@ -80,114 +80,114 @@
     "url": "https://www.fftai.com/pdf/en/n1.pdf"
   },
   "aloha-2": {
-    "file": "aloha-2.png",
-    "width": 500,
-    "height": 500,
-    "alt": "ALOHA 2 · 仿真模型图",
-    "credit": "MuJoCo Menagerie / 模型贡献者",
-    "license": "BSD-3-Clause",
-    "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/aloha/LICENSE",
-    "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/assets/aloha-aloha.png"
+    "file": "aloha-2-product.webp",
+    "width": 900,
+    "height": 805,
+    "alt": "ALOHA 2 固定工作站 · 作者产品渲染图",
+    "credit": "ALOHA 2 作者团队",
+    "url": "https://aloha-2.github.io/assets/workcell_render.png",
+    "rights": "作者／厂商公开发布的产品素材，图像权利归原权利人",
+    "kind": "product-render"
   },
   "so-101": {
-    "file": "so-101.png",
-    "width": 500,
-    "height": 500,
-    "alt": "SO-101 · 仿真模型图",
-    "credit": "MuJoCo Menagerie / 模型贡献者",
-    "license": "Apache-2.0",
-    "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/robotstudio_so101/LICENSE",
-    "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/assets/robotstudio_so101-so101.png"
+    "file": "so-101-product.webp",
+    "width": 900,
+    "height": 675,
+    "alt": "SO-101 Follower · 项目实机照片",
+    "credit": "The Robot Studio",
+    "url": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/main/media/SO101_Follower.webp",
+    "kind": "official-photo",
+    "rights": "原厂或项目团队公开的产品素材，图像权利归原权利人"
   },
   "piper": {
-    "file": "piper.png",
-    "width": 500,
-    "height": 500,
-    "alt": "PiPER · 仿真模型图",
-    "credit": "MuJoCo Menagerie / 模型贡献者",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/agilex_piper/LICENSE",
-    "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/assets/agilex_piper-piper.png"
+    "file": "piper-product.webp",
+    "width": 878,
+    "height": 803,
+    "alt": "PiPER · 官方产品图",
+    "credit": "松灵机器人",
+    "rights": "厂商公开产品素材，图像权利归原权利人",
+    "kind": "product-render",
+    "url": "https://www.agilex.ai/raw/images/1761018632153-832061485.png"
   },
   "franka-fr3": {
-    "file": "franka-fr3.png",
-    "width": 500,
-    "height": 500,
-    "alt": "Franka Research 3 · 仿真模型图",
-    "credit": "MuJoCo Menagerie / 模型贡献者",
-    "license": "Apache-2.0",
-    "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/franka_fr3/LICENSE",
-    "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/assets/franka_fr3-fr3.png"
+    "file": "franka-fr3-product.webp",
+    "width": 900,
+    "height": 657,
+    "alt": "FR3 · 厂商双臂演示实拍",
+    "credit": "Franka Robotics",
+    "url": "https://franka.de/hs-fs/hubfs/_Frank%20Robotics4381_cropped_resized.jpg?width=999&name=_Frank%20Robotics4381_cropped_resized.jpg",
+    "kind": "official-photo",
+    "rights": "原厂或项目团队公开的产品素材，图像权利归原权利人"
   },
   "franka-panda": {
-    "file": "franka-panda.png",
-    "width": 500,
-    "height": 500,
-    "alt": "Franka Emika Panda · 仿真模型图",
-    "credit": "MuJoCo Menagerie / 模型贡献者",
-    "license": "Apache-2.0",
-    "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/franka_emika_panda/LICENSE",
-    "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/assets/franka_emika_panda-panda.png"
+    "file": "franka-panda-product.webp",
+    "width": 614,
+    "height": 900,
+    "alt": "Franka Panda · 原厂手册产品图",
+    "credit": "Franka Robotics",
+    "url": "https://download.franka.de/documents/100010_Product%20Manual%20Franka%20Emika%20Robot_10.21_EN.pdf",
+    "kind": "product-render",
+    "rights": "原厂或项目团队公开的产品素材，图像权利归原权利人"
   },
   "ur5e": {
-    "file": "ur5e.png",
-    "width": 500,
-    "height": 500,
-    "alt": "UR5e · 仿真模型图",
-    "credit": "MuJoCo Menagerie / 模型贡献者",
-    "license": "BSD-3-Clause",
-    "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/universal_robots_ur5e/LICENSE",
-    "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/assets/universal_robots_ur5e-ur5e.png"
+    "file": "ur5e-product.webp",
+    "width": 574,
+    "height": 878,
+    "alt": "UR5e · 官方产品图",
+    "credit": "优傲机器人",
+    "rights": "厂商公开产品素材，图像权利归原权利人",
+    "kind": "product-render",
+    "url": "https://www.universal-robots.com/manuals/EN/PDF/SW5_20/user-manual-UR5e-PDF_online/710-965-00_UR5e_User_Manual_en_Global.pdf"
   },
   "xarm-7": {
-    "file": "xarm-7.png",
-    "width": 500,
-    "height": 500,
-    "alt": "UFACTORY xArm 7 · 仿真模型图",
-    "credit": "MuJoCo Menagerie / 模型贡献者",
-    "license": "BSD-3-Clause",
-    "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/ufactory_xarm7/LICENSE",
-    "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/assets/ufactory_xarm7-xarm7.png"
+    "file": "xarm-7-product.webp",
+    "width": 170,
+    "height": 291,
+    "alt": "xArm 7 · 官方产品图",
+    "credit": "众为创造",
+    "rights": "厂商公开产品素材，图像权利归原权利人",
+    "kind": "product-render",
+    "url": "https://www.ufactory.cc/upfiles/onepage/aa10a2e1419a5a9b.webp"
   },
   "widowx-250s": {
-    "file": "widowx-250s.png",
-    "width": 500,
-    "height": 500,
-    "alt": "WidowX 250S · 仿真模型图",
-    "credit": "MuJoCo Menagerie / 模型贡献者",
-    "license": "BSD-3-Clause",
-    "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/trossen_wx250s/LICENSE",
-    "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/assets/trossen_wx250s-wx250s.png"
+    "file": "widowx-250s-product.webp",
+    "width": 806,
+    "height": 900,
+    "alt": "WidowX 250S · 原厂产品图",
+    "credit": "Trossen Robotics",
+    "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/_images/wx250s.png",
+    "kind": "product-render",
+    "rights": "原厂或项目团队公开的产品素材，图像权利归原权利人"
   },
   "kinova-gen3": {
-    "file": "kinova-gen3.png",
-    "width": 500,
-    "height": 500,
-    "alt": "Kinova Gen3 · 仿真模型图",
-    "credit": "MuJoCo Menagerie / 模型贡献者",
-    "license": "BSD-3-Clause",
-    "licenseUrl": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/kinova_gen3/LICENSE",
-    "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/79a68d43c43bf2a2b281495be4c0fe7759506db2/assets/kinova_gen3-gen3.png"
+    "file": "kinova-gen3-product.webp",
+    "width": 687,
+    "height": 900,
+    "alt": "Kinova Gen3 七轴版 · 原厂产品图",
+    "credit": "Kinova Robotics",
+    "url": "https://raw.githubusercontent.com/Kinovarobotics/ros2_kortex/main/doc/resources/kinova-gen3-7dof-robotiq-2f-85.jpg",
+    "kind": "product-render",
+    "rights": "原厂或项目团队公开的产品素材，图像权利归原权利人"
   },
   "limx-tron-1": {
-    "file": "limx-tron-1.png",
-    "width": 800,
-    "height": 800,
-    "alt": "LimX TRON 1 轮足 · 仿真模型图",
-    "credit": "LimX Dynamics",
-    "license": "Apache-2.0",
-    "licenseUrl": "https://github.com/limxdynamics/tron1-mujoco-sim/blob/988123a60bd27a32332529a916266b258c38f6ea/LICENSE",
-    "url": "https://github.com/limxdynamics/tron1-mujoco-sim/blob/988123a60bd27a32332529a916266b258c38f6ea/doc/model-wheelfoot.png"
+    "file": "limx-tron-1-product.webp",
+    "width": 390,
+    "height": 850,
+    "alt": "TRON 1 轮足构型 · 官方产品图",
+    "credit": "逐际动力",
+    "kind": "product-render",
+    "url": "https://www.limxdynamics.com/pdf/Tron1_1_b803c2ea26.pdf",
+    "rights": "厂商官网产品素材，图像权利归原权利人"
   },
   "openarm": {
-    "file": "openarm.png",
-    "width": 1256,
-    "height": 1824,
-    "alt": "OpenArm 2.0 · 仿真模型图",
-    "credit": "Enactic",
-    "license": "Apache-2.0",
-    "licenseUrl": "https://github.com/enactic/openarm_mujoco/blob/6acd187a5f4176688476ad65ac33ca13b72a1502/LICENSE",
-    "url": "https://github.com/enactic/openarm_mujoco/blob/6acd187a5f4176688476ad65ac33ca13b72a1502/media/v2.png"
+    "file": "openarm-product.webp",
+    "width": 700,
+    "height": 850,
+    "alt": "OpenArm 2.0 双臂 · 作者产品渲染图",
+    "credit": "伊纳克",
+    "url": "https://docs.openarm.dev/assets/images/openarm-2.0-204d2c840e8094cb2a8152d065040902.png",
+    "rights": "作者／厂商公开发布的产品素材，图像权利归原权利人",
+    "kind": "product-render"
   },
   "unitree-h2": {
     "file": "unitree-h2-product.webp",
@@ -210,34 +210,34 @@
     "url": "https://www.unitree.com/images/eec8d82f279b440ea170982ffa80b3fa_3840x2160.jpg?x-oss-process=image/quality,q_60/format,webp"
   },
   "unitree-b2": {
-    "file": "unitree-b2.webp",
-    "width": 620,
-    "height": 620,
-    "alt": "Unitree B2 · 仿真模型图",
-    "credit": "Unitree Robotics 原厂模型 / REM 渲染",
-    "license": "BSD-3-Clause",
-    "licenseUrl": "https://github.com/unitreerobotics/unitree_mujoco/blob/1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d/LICENSE",
-    "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d/unitree_robots/b2/b2.xml"
+    "file": "unitree-b2-product.webp",
+    "width": 1200,
+    "height": 608,
+    "alt": "B2 · 宇树官方产品渲染",
+    "credit": "宇树科技",
+    "url": "https://www.unitree.com/images/0f744c68717d4b21a874f0983f0e40db_1708x866.png",
+    "rights": "厂商公开产品素材，版权归原权利人；用于学习参考与来源说明",
+    "kind": "product-render"
   },
   "unitree-go2-w": {
-    "file": "unitree-go2-w.webp",
-    "width": 620,
-    "height": 620,
-    "alt": "Unitree Go2-W · 仿真模型图",
-    "credit": "Unitree Robotics 原厂模型 / REM 渲染",
-    "license": "BSD-3-Clause",
-    "licenseUrl": "https://github.com/unitreerobotics/unitree_mujoco/blob/1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d/LICENSE",
-    "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d/unitree_robots/go2w/go2w.xml"
+    "file": "unitree-go2-w-product.webp",
+    "width": 1478,
+    "height": 788,
+    "alt": "Go2-W · 宇树官方产品渲染",
+    "credit": "宇树科技",
+    "url": "https://www.unitree.com/images/038fa156aa884270afeb255789da44b2_1478x788.png",
+    "rights": "厂商公开产品素材，版权归原权利人；用于学习参考与来源说明",
+    "kind": "product-render"
   },
   "unitree-b2-w": {
-    "file": "unitree-b2-w.webp",
-    "width": 620,
-    "height": 620,
-    "alt": "Unitree B2-W · 仿真模型图",
-    "credit": "Unitree Robotics 原厂模型 / REM 渲染",
-    "license": "BSD-3-Clause",
-    "licenseUrl": "https://github.com/unitreerobotics/unitree_mujoco/blob/1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d/LICENSE",
-    "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d/unitree_robots/b2w/b2w.xml"
+    "file": "unitree-b2-w-product.webp",
+    "width": 1200,
+    "height": 619,
+    "alt": "B2-W · 宇树官方产品渲染",
+    "credit": "宇树科技",
+    "url": "https://oss-global-cdn.unitree.com/static/34677cb849b349f4bb44edbab089ab5d_1917x989.png",
+    "rights": "厂商公开产品素材，版权归原权利人；用于学习参考与来源说明",
+    "kind": "product-render"
   },
   "booster-k1": {
     "file": "booster-k1-product.webp",
@@ -280,43 +280,44 @@
     "url": "https://mma.prnewswire.com/media/2518296/GR_2.jpg?p=publish"
   },
   "deep-lite3": {
-    "file": "deep-lite3.webp",
-    "width": 680,
-    "height": 500,
-    "alt": "DEEP Robotics Lite3 · 仿真模型图",
-    "credit": "DEEPRoboticsLab 原厂模型 / REM 渲染",
-    "license": "BSD-3-Clause",
-    "licenseUrl": "https://github.com/DeepRoboticsLab/sdk_deploy/blob/aebe93a7db39ecfec01af40ba269b8456b733d94/LICENSE",
-    "url": "https://github.com/DeepRoboticsLab/sdk_deploy/blob/aebe93a7db39ecfec01af40ba269b8456b733d94/src/Lite3_sdk_deploy/Lite3_description/lite3_mjcf/mjcf/Lite3.xml"
+    "file": "deep-lite3-product.webp",
+    "width": 1270,
+    "height": 560,
+    "alt": "Lite3 探索版 · 云深处官方产品渲染",
+    "credit": "云深处科技",
+    "url": "https://www.deeprobotics.cn/bocupload/2026/10/14/179195780276661rs9w.webp",
+    "rights": "厂商公开产品素材，版权归原权利人；用于学习参考与来源说明",
+    "kind": "product-render"
   },
   "deep-lynx-m20": {
-    "file": "deep-lynx-m20.webp",
-    "width": 680,
-    "height": 500,
-    "alt": "DEEP Robotics LYNX M20 · 仿真模型图",
-    "credit": "DEEPRoboticsLab 原厂模型 / REM 渲染",
-    "license": "BSD-3-Clause",
-    "licenseUrl": "https://github.com/DeepRoboticsLab/sdk_deploy/blob/aebe93a7db39ecfec01af40ba269b8456b733d94/LICENSE",
-    "url": "https://github.com/DeepRoboticsLab/sdk_deploy/blob/aebe93a7db39ecfec01af40ba269b8456b733d94/src/M20_sdk_deploy/M20_description/m20_mjcf/mjcf/M20.xml"
+    "file": "deep-lynx-m20-product.webp",
+    "width": 800,
+    "height": 600,
+    "alt": "LYNX M20 · 云深处官方产品图",
+    "credit": "云深处科技",
+    "url": "https://www.deeprobotics.us/wp-content/uploads/2025/08/deep-robotics-lynx-m20-quadruped-robot-product-specifications.jpg",
+    "rights": "厂商公开产品素材，版权归原权利人；用于学习参考与来源说明",
+    "kind": "product-render"
   },
   "deep-x30": {
-    "file": "deep-x30.webp",
-    "width": 700,
-    "height": 700,
-    "alt": "DEEP Robotics X30 · 原厂产品图",
-    "credit": "云深处科技 / DEEP Robotics",
+    "file": "deep-x30-product.webp",
+    "width": 1000,
+    "height": 1000,
+    "alt": "X30 · 云深处官方产品渲染",
+    "credit": "云深处科技",
     "url": "https://www.deeprobotics.us/wp-content/uploads/2025/07/deep-robotics-x30-quadruped-robot.png",
-    "rights": "原厂公开产品图片"
+    "rights": "厂商公开产品素材，版权归原权利人；用于学习参考与来源说明",
+    "kind": "product-render"
   },
   "unitree-as2-w": {
-    "file": "unitree-as2-w.webp",
-    "width": 680,
-    "height": 500,
-    "alt": "Unitree As2-W · 仿真模型图",
-    "credit": "Unitree Robotics 原厂模型 / REM 渲染",
-    "license": "BSD-3-Clause",
-    "licenseUrl": "https://github.com/unitreerobotics/unitree_ros/blob/ed3803887b2690d445b534084df0c50d7507d76a/LICENSE",
-    "url": "https://github.com/unitreerobotics/unitree_ros/blob/ed3803887b2690d445b534084df0c50d7507d76a/robots/as2w_description/as2w.urdf"
+    "file": "unitree-as2-w-product.webp",
+    "width": 1200,
+    "height": 853,
+    "alt": "As2-W · 宇树官方轮足产品图",
+    "credit": "宇树科技",
+    "url": "https://www.unitree.com/images/ebcde78977d4411aa71235e6d46db1ff_1920x1365.png",
+    "rights": "厂商公开产品素材，版权归原权利人；用于学习参考与来源说明",
+    "kind": "product-render"
   },
   "engineai-pm01": {
     "file": "engineai-pm01-product.webp",
@@ -355,7 +356,8 @@
     "alt": "Mobile ALOHA · 论文整机图",
     "credit": "Zipeng Fu、Tony Z. Zhao、Chelsea Finn",
     "url": "https://mobile-aloha.github.io/resources/mobile-aloha.pdf#page=3",
-    "rights": "原论文图 2 的整机视图节选"
+    "rights": "原论文图 2 的整机视图节选",
+    "kind": "official-photo"
   },
   "cobot-magic": {
     "file": "cobot-magic.webp",
@@ -364,7 +366,8 @@
     "alt": "COBOT MAGIC · 原厂产品图",
     "credit": "松灵机器人 / AgileX Robotics",
     "url": "https://www.agilex.ai/raw/images/page-manage_690aef2d5e78cfa260412cb5_1762324391141-521590441.png",
-    "rights": "原厂公开产品图片"
+    "rights": "原厂公开产品图片",
+    "kind": "product-render"
   },
   "reachy-2": {
     "file": "reachy-2-product.webp",

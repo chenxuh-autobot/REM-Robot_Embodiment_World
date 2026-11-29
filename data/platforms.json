@@ -968,8 +968,8 @@
     "specs": [
       {
         "label": "整机质量",
-        "value": "32.5 kg（基础 Spot）",
-        "url": "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf"
+        "value": "33.8 kg（当前基础 Spot，含电池）",
+        "url": "https://bostondynamics.com/products/spot/"
       },
       {
         "label": "载荷",
@@ -1236,6 +1236,12 @@
         "title": "X30 原厂 URDF / MJCF / USD",
         "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/tree/main/X30",
         "scope": "云深处公开的 X30 三种资产格式，按目录和具体配置选择。"
+      },
+      {
+        "kind": "SDK",
+        "title": "云深处 RobotServer SDK",
+        "url": "https://github.com/DeepRoboticsLab/robotserver_sdk",
+        "scope": "原厂导航任务、设备状态与巡检业务接口。具体支持机型及权限按交付固件核对。"
       }
     ],
     "notes": [
@@ -1643,7 +1649,7 @@
     ],
     "notes": [
       "原厂 SDK 仓库有 As2 系列入口，尚未核实可单独对应 As2-W 的低层示例。现有 as2 目录不要直接当作轮足示例。",
-      "购买 EDU 前确认能获得计划中的轮端控制接口和对应固件。"
+      "购买前确认能获得计划中的轮端控制接口和对应固件。"
     ],
     "tags": [
       "宇树 As2-W",
@@ -1674,38 +1680,23 @@
     "specs": [
       {
         "label": "整机质量",
-        "value": "约 33 kg",
-        "url": "https://www.deeprobotics.us/products/lynx-m20/"
+        "value": "M20／Pro 35 kg，M20S 36 kg",
+        "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
       },
       {
-        "label": "常规 / 最大负载",
-        "value": "约 15 / 50 kg（不同工况）",
-        "url": "https://www.deeprobotics.us/products/lynx-m20/"
+        "label": "持续负载",
+        "value": "M20／Pro 15 kg，M20S 35 kg",
+        "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
       },
       {
-        "label": "速度",
-        "value": "实验上限 5 m/s；推荐 2 m/s",
-        "url": "https://www.deeprobotics.us/products/lynx-m20/"
+        "label": "最大速度",
+        "value": "M20／Pro 5 m/s，M20S 9 m/s",
+        "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
       },
       {
-        "label": "续航",
-        "value": "空载最多约 3 h / 15 km；满载约 2.5 h / 12 km",
-        "url": "https://www.deeprobotics.us/products/lynx-m20/"
-      },
-      {
-        "label": "越障",
-        "value": "单级障碍最高约 80 cm；楼梯单级约 25 cm",
-        "url": "https://www.deeprobotics.us/products/lynx-m20/"
-      },
-      {
-        "label": "坡度",
-        "value": "最高约 45°",
-        "url": "https://www.deeprobotics.us/products/lynx-m20/"
-      },
-      {
-        "label": "硬件规格",
-        "value": "详见分版本原厂开发手册",
-        "url": "https://www.deeprobotics.us/wp-content/uploads/2025/08/Lynx-M20-Series-Hardware-Development-Manual-V0.0.4-0.pdf"
+        "label": "空载续航",
+        "value": "M20／Pro 3 h，M20S 3.5–5 h",
+        "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
       }
     ],
     "variants": [
@@ -1747,8 +1738,8 @@
       }
     ],
     "notes": [
-      "产品页对常规负载与最大负载使用不同工况描述。规划运动和载荷时要匹配具体型号及工况。",
-      "执行策略之前校对 M20 与 M20S 配置以及模型、SDK 版本。"
+      "已按 M20、M20 Pro、M20S 分别列出当前官网规格，旧英文资料中的 33 kg 为另一口径。",
+      "执行策略之前校对具体型号、模型、SDK 版本与激活权限。"
     ],
     "tags": [
       "山猫 M20",

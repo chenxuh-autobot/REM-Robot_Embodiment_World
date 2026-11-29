@@ -1,0 +1,940 @@
+{
+  "so-101": {
+    "country": "法国／美国",
+    "productUrl": "https://huggingface.co/docs/lerobot/so101",
+    "overview": {
+      "dof": {
+        "value": "5 个旋转轴，另有 1 个夹爪执行器",
+        "url": "https://huggingface.co/docs/lerobot/so101"
+      },
+      "use": {
+        "value": "桌面遥操作、模仿学习、视觉抓取",
+        "url": "https://huggingface.co/docs/lerobot/so101"
+      },
+      "production": {
+        "value": "开源 BOM、结构件与装配指南，可自行制作或购买套件",
+        "url": "https://github.com/TheRobotStudio/SO-ARM100"
+      },
+      "height": {
+        "value": "固定安装，工作高度随姿态变化",
+        "url": "https://huggingface.co/docs/lerobot/so101"
+      }
+    },
+    "common": {
+      "endurance": {
+        "value": "固定安装，使用外部供电",
+        "url": "https://huggingface.co/docs/lerobot/so101"
+      },
+      "walk_speed": {
+        "value": "固定底座，无行走机构",
+        "url": "https://huggingface.co/docs/lerobot/so101"
+      },
+      "compute": {
+        "value": "通过 USB 连接用户计算机，策略推理算力由外部计算机提供",
+        "url": "https://huggingface.co/docs/lerobot/so101"
+      },
+      "bus": {
+        "value": "USB 转 Feetech 串行舵机总线",
+        "url": "https://huggingface.co/docs/lerobot/so101"
+      },
+      "sdk": {
+        "value": "LeRobot 开源 Python SDK，包含校准、控制和录制",
+        "url": "https://github.com/huggingface/lerobot"
+      },
+      "torque_control": {
+        "value": "原厂 LeRobot 适配以舵机位置控制为主，关节纯力矩控制入口未核实",
+        "url": "https://huggingface.co/docs/lerobot/so101"
+      },
+      "policy_deploy": {
+        "value": "LeRobot 提供 SO-101 策略训练、录制与实机推理",
+        "url": "https://github.com/huggingface/lerobot"
+      },
+      "urdf": {
+        "value": "官方 SO101 仿真目录含 URDF、网格",
+        "url": "https://github.com/TheRobotStudio/SO-ARM100/tree/main/Simulation/SO101"
+      },
+      "mujoco": {
+        "value": "官方 SO101 仿真目录含 MJCF",
+        "url": "https://github.com/TheRobotStudio/SO-ARM100/tree/main/Simulation/SO101"
+      },
+      "teleop_data": {
+        "value": "LeRobot 支持主从臂遥操作、图像采集和数据集录制",
+        "url": "https://huggingface.co/docs/lerobot/so101"
+      }
+    },
+    "variants": [
+      {
+        "id": "follower-12v",
+        "name": "SO-101 Follower · 12 V",
+        "fields": {
+          "joint_dof": {
+            "value": "5 个旋转轴 + 1 个夹爪执行器",
+            "url": "https://github.com/TheRobotStudio/SO-ARM100"
+          },
+          "sensors": {
+            "value": "6 个 STS3215 舵机位置反馈，可外接工作区及腕部相机",
+            "url": "https://github.com/TheRobotStudio/SO-ARM100"
+          },
+          "max_torque": {
+            "value": "12 V STS3215 舵机标称堵转扭矩 30 kg·cm，约 2.94 N·m。非连续工作扭矩",
+            "url": "https://github.com/TheRobotStudio/SO-ARM100"
+          }
+        }
+      },
+      {
+        "id": "follower-7v4",
+        "name": "SO-101 Follower · 7.4 V",
+        "fields": {
+          "joint_dof": {
+            "value": "5 个旋转轴 + 1 个夹爪执行器",
+            "url": "https://github.com/TheRobotStudio/SO-ARM100"
+          },
+          "sensors": {
+            "value": "STS3215 位置反馈，相机选配",
+            "url": "https://github.com/TheRobotStudio/SO-ARM100"
+          },
+          "max_torque": {
+            "value": "7.4 V 舵机在 6 V 下标称堵转扭矩 16.5 kg·cm，约 1.62 N·m。非连续工作扭矩",
+            "url": "https://github.com/TheRobotStudio/SO-ARM100"
+          }
+        }
+      },
+      {
+        "id": "leader",
+        "name": "SO-101 Leader · 示教主臂",
+        "fields": {
+          "joint_dof": {
+            "value": "5 个旋转轴 + 1 个夹爪示教轴",
+            "url": "https://huggingface.co/docs/lerobot/so101"
+          },
+          "sensors": {
+            "value": "关节编码器。主臂减速比按轴采用 1:191、1:345、1:147",
+            "url": "https://huggingface.co/docs/lerobot/so101"
+          }
+        }
+      }
+    ]
+  },
+  "piper": {
+    "country": "中国",
+    "productUrl": "https://global.agilex.ai/products/piper",
+    "overview": {
+      "dof": {
+        "value": "标准版／X 为 6 个旋转轴，夹爪另计",
+        "url": "https://global.agilex.ai/products/piper-6-dof-robotic-arm"
+      },
+      "weight": {
+        "value": "4.2 kg（标准版）／4.5 kg（X）",
+        "url": "https://global.agilex.ai/products/piper-6-dof-robotic-arm"
+      },
+      "use": {
+        "value": "桌面操作、遥操作采数、移动机器人集成",
+        "url": "https://global.agilex.ai/products/piper-6-dof-robotic-arm"
+      },
+      "production": {
+        "value": "标准版及 X 已有厂商产品与开发资料",
+        "url": "https://global.agilex.ai/products/piper-6-dof-robotic-arm"
+      },
+      "height": {
+        "value": "固定安装，工作高度随姿态变化",
+        "url": "https://global.agilex.ai/products/piper-6-dof-robotic-arm"
+      },
+      "price": {
+        "value": "US$1,999（官网展示价，实际随配置）",
+        "url": "https://global.agilex.ai/products/piper"
+      }
+    },
+    "common": {
+      "endurance": {
+        "value": "固定安装，使用外部供电",
+        "url": "https://global.agilex.ai/products/piper-6-dof-robotic-arm"
+      },
+      "walk_speed": {
+        "value": "关节最高速度：J1／J3 180°/s、J2 195°/s、J4–J6 225°/s",
+        "url": "https://www.agilex.ai/page/690abe7b5e78cfa260412c92"
+      },
+      "sdk": {
+        "value": "原厂开源 Python SDK，支持 PiPER、X、L、H，按支持矩阵与固件选取",
+        "url": "https://github.com/agilexrobotics/pyAgxArm"
+      },
+      "ros2": {
+        "value": "原厂 ROS 2 驱动与 MoveIt 支持",
+        "url": "https://github.com/agilexrobotics/agx_arm_ros/tree/ros2"
+      },
+      "bus": {
+        "value": "CAN，按 SDK 示例设置接口和通信参数",
+        "url": "https://github.com/agilexrobotics/pyAgxArm"
+      },
+      "policy_deploy": {
+        "value": "可通过 SDK 发送策略输出的关节／末端命令，用户负责映射、限位与推理频率",
+        "url": "https://github.com/agilexrobotics/pyAgxArm"
+      },
+      "urdf": {
+        "value": "原厂按标准、X、L、H 提供 URDF／xacro",
+        "url": "https://github.com/agilexrobotics/agx_arm_urdf"
+      },
+      "torque_control": {
+        "value": "原厂 MIT 模式提供 PD 与力矩前馈命令，系数及正负方向随固件版本变化",
+        "url": "https://github.com/agilexrobotics/pyAgxArm/blob/master/docs/piper/firmware_reference.md"
+      },
+      "teleop_data": {
+        "value": "SDK 提供主从模式、示教与关节反馈读取，可用于用户采数流程",
+        "url": "https://github.com/agilexrobotics/pyAgxArm"
+      },
+      "compute": {
+        "value": "外部 Linux 主机运行 SDK，本体控制器具体型号未公开",
+        "url": "https://github.com/agilexrobotics/piper_sdk"
+      }
+    },
+    "variants": [
+      {
+        "id": "piper",
+        "name": "PiPER",
+        "fields": {
+          "joint_dof": {
+            "value": "6 个旋转轴，平行夹爪另计",
+            "url": "https://global.agilex.ai/products/piper-6-dof-robotic-arm"
+          },
+          "arm_payload": {
+            "value": "额定 1.5 kg",
+            "url": "https://global.agilex.ai/products/piper-6-dof-robotic-arm"
+          },
+          "reach": {
+            "value": "626 mm",
+            "url": "https://global.agilex.ai/products/piper-6-dof-robotic-arm"
+          },
+          "weight": {
+            "value": "4.2 kg",
+            "url": "https://global.agilex.ai/products/piper-6-dof-robotic-arm"
+          },
+          "repeatability": {
+            "value": "±0.1 mm",
+            "url": "https://global.agilex.ai/products/piper-6-dof-robotic-arm"
+          },
+          "mujoco": {
+            "value": "MuJoCo Menagerie 提供标准 PiPER MJCF",
+            "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/agilex_piper"
+          }
+        }
+      },
+      {
+        "id": "piper-x",
+        "name": "PiPER-X",
+        "fields": {
+          "joint_dof": {
+            "value": "6 个旋转轴，球形腕，夹爪另计",
+            "url": "https://global.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist"
+          },
+          "arm_payload": {
+            "value": "额定 1.5 kg",
+            "url": "https://global.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist"
+          },
+          "reach": {
+            "value": "669 mm",
+            "url": "https://global.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist"
+          },
+          "weight": {
+            "value": "4.5 kg",
+            "url": "https://global.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist"
+          },
+          "repeatability": {
+            "value": "±0.1 mm",
+            "url": "https://global.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist"
+          }
+        }
+      },
+      {
+        "id": "piper-l",
+        "name": "PiPER L",
+        "fields": {
+          "urdf": {
+            "value": "原厂 piper_l 模型目录，按交付关节配置核对",
+            "url": "https://github.com/agilexrobotics/agx_arm_urdf/tree/main/piper_l"
+          }
+        }
+      },
+      {
+        "id": "piper-h",
+        "name": "PiPER H",
+        "fields": {
+          "urdf": {
+            "value": "原厂 piper_h 模型目录，按交付关节配置核对",
+            "url": "https://github.com/agilexrobotics/agx_arm_urdf/tree/main/piper_h"
+          }
+        }
+      }
+    ]
+  },
+  "franka-fr3": {
+    "country": "德国",
+    "productUrl": "https://franka.de/franka-research-3-arm",
+    "overview": {
+      "dof": {
+        "value": "7 个旋转轴，夹爪另计",
+        "url": "https://franka.de/franka-research-3-arm"
+      },
+      "weight": {
+        "value": "约 18.3 kg（Arm v2.1／v2.2）",
+        "url": "https://franka.de/franka-research-3-arm"
+      },
+      "use": {
+        "value": "力控、阻抗控制、七轴运动学与策略学习",
+        "url": "https://franka.de/franka-research-3-arm"
+      },
+      "production": {
+        "value": "厂商持续提供 FR3 及其开发软件",
+        "url": "https://franka.de/franka-research-3-arm"
+      },
+      "height": {
+        "value": "固定安装，工作高度随姿态变化",
+        "url": "https://franka.de/franka-research-3-arm"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "7 个旋转轴，夹爪另计",
+        "url": "https://frankarobotics.github.io/docs/robot_specifications.html"
+      },
+      "arm_payload": {
+        "value": "额定 3 kg",
+        "url": "https://frankarobotics.github.io/docs/robot_specifications.html"
+      },
+      "reach": {
+        "value": "855 mm",
+        "url": "https://frankarobotics.github.io/docs/robot_specifications.html"
+      },
+      "endurance": {
+        "value": "固定安装，使用外部供电",
+        "url": "https://frankarobotics.github.io/docs/robot_specifications.html"
+      },
+      "walk_speed": {
+        "value": "平移速度接口上限 3.0 m/s，实际受姿态和控制模式限制",
+        "url": "https://frankarobotics.github.io/docs/robot_specifications.html"
+      },
+      "compute": {
+        "value": "配套控制器负责实时控制，用户主机运行 FCI 客户端与策略",
+        "url": "https://frankarobotics.github.io/docs/robot_specifications.html"
+      },
+      "sensors": {
+        "value": "7 个输出侧关节力矩传感器、关节位置反馈",
+        "url": "https://frankarobotics.github.io/docs/robot_specifications.html"
+      },
+      "bus": {
+        "value": "有线以太网 FCI，实时控制频率 1 kHz",
+        "url": "https://frankarobotics.github.io/docs/robot_specifications.html"
+      },
+      "sdk": {
+        "value": "原厂 libfranka C++ SDK，按系统镜像核对版本",
+        "url": "https://github.com/frankarobotics/libfranka"
+      },
+      "ros2": {
+        "value": "原厂 franka_ros2，包含 ros2_control 与 MoveIt",
+        "url": "https://github.com/frankarobotics/franka_ros2"
+      },
+      "torque_control": {
+        "value": "FCI 提供 1 kHz 关节力矩与运动生成器接口",
+        "url": "https://github.com/frankarobotics/libfranka"
+      },
+      "policy_deploy": {
+        "value": "用户策略可通过 FCI 控制回调部署，需实时主机与限位处理",
+        "url": "https://github.com/frankarobotics/libfranka"
+      },
+      "urdf": {
+        "value": "原厂提供 URDF、网格与不同代次模型",
+        "url": "https://franka.de/models-and-simulation"
+      },
+      "max_torque": {
+        "value": "控制接口力矩上限：关节 1–4 为 87 N·m，关节 5–7 为 12 N·m",
+        "url": "https://frankarobotics.github.io/docs/robot_specifications.html"
+      }
+    },
+    "variants": [
+      {
+        "id": "v2",
+        "name": "FR3 Arm v2",
+        "fields": {
+          "weight": {
+            "value": "约 18.3 kg（v2.1／v2.2）",
+            "url": "https://franka.de/franka-research-3-arm"
+          },
+          "repeatability": {
+            "value": "优于 ±0.1 mm（ISO 9283）",
+            "url": "https://franka.de/franka-research-3-arm"
+          },
+          "mujoco": {
+            "value": "MuJoCo Menagerie 提供 FR3 v2 MJCF",
+            "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/franka_fr3_v2"
+          }
+        }
+      },
+      {
+        "id": "v1",
+        "name": "FR3 Arm v1",
+        "fields": {
+          "mujoco": {
+            "value": "MuJoCo Menagerie 提供早期 FR3 MJCF",
+            "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/franka_fr3"
+          }
+        }
+      }
+    ]
+  },
+  "franka-panda": {
+    "country": "德国",
+    "productUrl": "https://download.franka.de/documents/100010_Product%20Manual%20Franka%20Emika%20Robot_10.21_EN.pdf",
+    "overview": {
+      "dof": {
+        "value": "7 个旋转轴，夹爪另计",
+        "url": "https://download.franka.de/documents/100010_Product%20Manual%20Franka%20Emika%20Robot_10.21_EN.pdf"
+      },
+      "weight": {
+        "value": "机械臂约 18 kg，控制箱约 7 kg",
+        "url": "https://download.franka.de/documents/100010_Product%20Manual%20Franka%20Emika%20Robot_10.21_EN.pdf"
+      },
+      "use": {
+        "value": "操作学习、力控、遥操作与实机数据采集",
+        "url": "https://download.franka.de/documents/100010_Product%20Manual%20Franka%20Emika%20Robot_10.21_EN.pdf"
+      },
+      "production": {
+        "value": "原厂已发布 FER 生命周期结束通知",
+        "url": "https://download.franka.de/End-of-Life-Franka-Emika-Robot_EN.pdf"
+      },
+      "height": {
+        "value": "固定安装，工作高度随姿态变化",
+        "url": "https://download.franka.de/documents/100010_Product%20Manual%20Franka%20Emika%20Robot_10.21_EN.pdf"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "7 个旋转轴，夹爪另计",
+        "url": "https://frankarobotics.github.io/docs/robot_specifications.html"
+      },
+      "arm_payload": {
+        "value": "额定 3 kg",
+        "url": "https://frankarobotics.github.io/docs/robot_specifications.html"
+      },
+      "reach": {
+        "value": "855 mm",
+        "url": "https://frankarobotics.github.io/docs/robot_specifications.html"
+      },
+      "endurance": {
+        "value": "固定安装，使用外部供电",
+        "url": "https://frankarobotics.github.io/docs/robot_specifications.html"
+      },
+      "walk_speed": {
+        "value": "平移速度接口上限 1.7 m/s，实际受姿态和控制模式限制",
+        "url": "https://frankarobotics.github.io/docs/robot_specifications.html"
+      },
+      "compute": {
+        "value": "配套控制器负责实时控制，用户主机运行 FCI 客户端与策略",
+        "url": "https://frankarobotics.github.io/docs/robot_specifications.html"
+      },
+      "sensors": {
+        "value": "7 个输出侧关节力矩传感器、关节位置反馈",
+        "url": "https://frankarobotics.github.io/docs/robot_specifications.html"
+      },
+      "bus": {
+        "value": "有线以太网 FCI，实时控制频率 1 kHz",
+        "url": "https://frankarobotics.github.io/docs/robot_specifications.html"
+      },
+      "sdk": {
+        "value": "原厂 libfranka C++ SDK，按系统镜像核对版本",
+        "url": "https://github.com/frankarobotics/libfranka"
+      },
+      "ros2": {
+        "value": "原厂 franka_ros2，包含 ros2_control 与 MoveIt",
+        "url": "https://github.com/frankarobotics/franka_ros2"
+      },
+      "torque_control": {
+        "value": "FCI 提供 1 kHz 关节力矩与运动生成器接口",
+        "url": "https://github.com/frankarobotics/libfranka"
+      },
+      "policy_deploy": {
+        "value": "用户策略可通过 FCI 控制回调部署，需实时主机与限位处理",
+        "url": "https://github.com/frankarobotics/libfranka"
+      },
+      "urdf": {
+        "value": "原厂提供 URDF、网格与不同代次模型",
+        "url": "https://franka.de/models-and-simulation"
+      },
+      "mujoco": {
+        "value": "MuJoCo Menagerie 提供 Panda MJCF 和夹爪场景",
+        "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/franka_emika_panda"
+      },
+      "teleop_data": {
+        "value": "DROID 公开 Panda 实机数据、采集与标定流程",
+        "url": "https://droid-dataset.github.io/"
+      },
+      "isaac_lab": {
+        "value": "NVIDIA Isaac Lab 提供 Franka Panda 任务与资产",
+        "url": "https://github.com/isaac-sim/IsaacLab"
+      },
+      "rl_training": {
+        "value": "NVIDIA Isaac Lab 提供 Franka 操作任务和强化学习训练入口",
+        "url": "https://github.com/isaac-sim/IsaacLab"
+      },
+      "max_torque": {
+        "value": "控制接口力矩上限：关节 1–4 为 87 N·m，关节 5–7 为 12 N·m",
+        "url": "https://frankarobotics.github.io/docs/robot_specifications.html"
+      }
+    },
+    "variants": [
+      {
+        "id": "fer",
+        "name": "Panda／Franka Emika Robot",
+        "fields": {
+          "weight": {
+            "value": "机械臂约 18 kg，控制箱约 7 kg",
+            "url": "https://download.franka.de/documents/100010_Product%20Manual%20Franka%20Emika%20Robot_10.21_EN.pdf"
+          }
+        }
+      }
+    ]
+  },
+  "ur5e": {
+    "country": "丹麦",
+    "productUrl": "https://www.universal-robots.com/products/ur5e/",
+    "overview": {
+      "dof": {
+        "value": "6 个旋转轴",
+        "url": "https://www.universal-robots.com/products/ur5e/"
+      },
+      "weight": {
+        "value": "约 20.7 kg",
+        "url": "https://www.universal-robots.com/products/ur5e/"
+      },
+      "use": {
+        "value": "工业协作、抓取装配、科研与自动化",
+        "url": "https://www.universal-robots.com/products/ur5e/"
+      },
+      "production": {
+        "value": "e-Series 商售机型，现行在售配置向厂商确认",
+        "url": "https://www.universal-robots.com/products/ur5e/"
+      },
+      "height": {
+        "value": "固定安装，工作高度随姿态变化",
+        "url": "https://www.universal-robots.com/products/ur5e/"
+      }
+    },
+    "common": {
+      "endurance": {
+        "value": "固定安装，使用外部供电",
+        "url": "https://www.universal-robots.com/products/ur5e/"
+      },
+      "walk_speed": {
+        "value": "末端典型速度 1 m/s，固定底座",
+        "url": "https://www.universal-robots.com/products/ur5e/"
+      },
+      "compute": {
+        "value": "原厂控制箱与 PolyScope，算法可运行于外部用户计算机",
+        "url": "https://www.universal-robots.com/products/ur5e/"
+      },
+      "sensors": {
+        "value": "关节位置／电流反馈、末端力矩传感器",
+        "url": "https://www.universal-robots.com/products/ur5e/"
+      },
+      "bus": {
+        "value": "以太网，提供 RTDE、脚本及工业通信接口",
+        "url": "https://www.universal-robots.com/products/ur5e/"
+      },
+      "sdk": {
+        "value": "原厂提供客户端库、RTDE 与控制脚本接口",
+        "url": "https://github.com/UniversalRobots/Universal_Robots_Client_Library"
+      },
+      "ros2": {
+        "value": "原厂 ROS 2 Driver 与 MoveIt 集成",
+        "url": "https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver"
+      },
+      "policy_deploy": {
+        "value": "可将策略输出经 ROS 2 或 RTDE 发送到控制器，按对应控制模式部署",
+        "url": "https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver"
+      },
+      "urdf": {
+        "value": "原厂 ROS 2 描述包包含 UR5e URDF／xacro",
+        "url": "https://github.com/UniversalRobots/Universal_Robots_ROS2_Description"
+      },
+      "mujoco": {
+        "value": "MuJoCo Menagerie 提供 UR5e MJCF",
+        "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/universal_robots_ur5e"
+      },
+      "torque_control": {
+        "value": "PolyScope 5.23 起提供 direct_torque，现行版本支持 500 Hz 目标关节力矩，需兼容固件",
+        "url": "https://www.universal-robots.com/manuals/EN/HTML/SW5_26/Content/prod-scriptmanual/all_scripts/direct_torque.htm"
+      }
+    },
+    "variants": [
+      {
+        "id": "ur5e",
+        "name": "UR5e",
+        "fields": {
+          "joint_dof": {
+            "value": "6 个旋转轴，工具末端另计",
+            "url": "https://www.universal-robots.com/products/ur5e/"
+          },
+          "arm_payload": {
+            "value": "5 kg",
+            "url": "https://www.universal-robots.com/products/ur5e/"
+          },
+          "reach": {
+            "value": "850 mm",
+            "url": "https://www.universal-robots.com/products/ur5e/"
+          },
+          "weight": {
+            "value": "20.7 kg",
+            "url": "https://www.universal-robots.com/products/ur5e/"
+          },
+          "repeatability": {
+            "value": "±0.03 mm",
+            "url": "https://www.universal-robots.com/products/ur5e/"
+          }
+        }
+      }
+    ]
+  },
+  "xarm-7": {
+    "country": "中国",
+    "productUrl": "https://www.ufactory.cc/products/ufactory-xarm-series",
+    "overview": {
+      "dof": {
+        "value": "7 个旋转轴，夹爪另计",
+        "url": "https://www.ufactory.cc/products/ufactory-xarm-series"
+      },
+      "weight": {
+        "value": "14.3 kg",
+        "url": "https://www.ufactory.cc/products/ufactory-xarm-series"
+      },
+      "use": {
+        "value": "协作操作、桌面科研、双臂集成",
+        "url": "https://www.ufactory.cc/products/ufactory-xarm-series"
+      },
+      "production": {
+        "value": "官方商城提供 xArm 7 商售配置",
+        "url": "https://www.ufactory.cc/products/ufactory-xarm-series"
+      },
+      "height": {
+        "value": "固定安装，工作高度随姿态变化",
+        "url": "https://www.ufactory.cc/products/ufactory-xarm-series"
+      }
+    },
+    "common": {
+      "endurance": {
+        "value": "固定安装，使用外部供电",
+        "url": "https://www.ufactory.cc/products/ufactory-xarm-series"
+      },
+      "walk_speed": {
+        "value": "最高 TCP 速度 1 m/s，固定安装",
+        "url": "https://www.ufactory.cc/products/ufactory-xarm-series"
+      },
+      "compute": {
+        "value": "原厂 AC／DC 控制箱，用户电脑运行应用与策略",
+        "url": "https://www.ufactory.cc/products/ufactory-xarm-series"
+      },
+      "bus": {
+        "value": "以太网通信，另有控制箱 IO",
+        "url": "https://www.ufactory.cc/products/ufactory-xarm-series"
+      },
+      "sdk": {
+        "value": "开源 Python／C++ SDK，按控制器固件选择版本",
+        "url": "https://github.com/xArm-Developer/xArm-Python-SDK"
+      },
+      "ros2": {
+        "value": "原厂 ROS 2 驱动、MoveIt 和 ros2_control",
+        "url": "https://github.com/xArm-Developer/xarm_ros2/blob/humble/ReadMe.md"
+      },
+      "policy_deploy": {
+        "value": "通过 SDK 的关节／笛卡尔控制接口接收用户策略输出",
+        "url": "https://github.com/xArm-Developer/xArm-Python-SDK"
+      },
+      "urdf": {
+        "value": "原厂 ROS 2 描述包提供 URDF／xacro",
+        "url": "https://github.com/xArm-Developer/xarm_ros2/blob/humble/ReadMe.md"
+      }
+    },
+    "variants": [
+      {
+        "id": "standard",
+        "name": "xArm 7",
+        "fields": {
+          "joint_dof": {
+            "value": "7 个旋转轴，夹爪另计",
+            "url": "https://www.ufactory.cc/products/ufactory-xarm-series"
+          },
+          "weight": {
+            "value": "14.3 kg",
+            "url": "https://www.ufactory.cc/products/ufactory-xarm-series"
+          },
+          "arm_payload": {
+            "value": "3.5 kg",
+            "url": "https://www.ufactory.cc/products/ufactory-xarm-series"
+          },
+          "reach": {
+            "value": "700 mm",
+            "url": "https://www.ufactory.cc/products/ufactory-xarm-series"
+          },
+          "repeatability": {
+            "value": "±0.1 mm",
+            "url": "https://www.ufactory.cc/products/ufactory-xarm-series"
+          },
+          "mujoco": {
+            "value": "MuJoCo Menagerie 提供 xArm 7 与夹爪模型",
+            "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/ufactory_xarm7"
+          }
+        }
+      },
+      {
+        "id": "mirror",
+        "name": "xArm 7 Mirror",
+        "fields": {
+          "joint_dof": {
+            "value": "7 个旋转轴，镜像安装构型。需加载对应描述",
+            "url": "https://github.com/xArm-Developer/xarm_ros2/blob/humble/ReadMe.md"
+          },
+          "urdf": {
+            "value": "原厂 ROS 2 描述支持镜像机械臂和双臂配置",
+            "url": "https://github.com/xArm-Developer/xarm_ros2/blob/humble/ReadMe.md"
+          }
+        }
+      }
+    ]
+  },
+  "widowx-250s": {
+    "country": "美国",
+    "productUrl": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/wx250s.html",
+    "overview": {
+      "dof": {
+        "value": "6 个旋转轴，夹爪另计",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/wx250s.html"
+      },
+      "use": {
+        "value": "桌面操作、示教、视觉策略和数据采集",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/wx250s.html"
+      },
+      "production": {
+        "value": "厂商提供技术、硬件与维护资料，商售库存向厂商询价",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/wx250s.html"
+      },
+      "height": {
+        "value": "固定安装，工作高度随姿态变化",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/wx250s.html"
+      }
+    },
+    "common": {
+      "endurance": {
+        "value": "固定安装，使用外部供电",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/wx250s.html"
+      },
+      "walk_speed": {
+        "value": "固定安装，无行走机构",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/wx250s.html"
+      },
+      "compute": {
+        "value": "外部用户电脑运行 ROS、控制节点与策略",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/wx250s.html"
+      },
+      "sensors": {
+        "value": "DYNAMIXEL 舵机位置、速度、电流反馈，相机另配",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/wx250s.html"
+      },
+      "bus": {
+        "value": "DYNAMIXEL TTL 串行总线，经 U2D2 连接用户主机",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/wx250s.html"
+      },
+      "sdk": {
+        "value": "原厂 Interbotix Python-ROS API",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/python_ros_interface.html"
+      },
+      "ros2": {
+        "value": "原厂 X-Series 工作区提供 ROS 2 版本",
+        "url": "https://github.com/Interbotix/interbotix_ros_manipulators"
+      },
+      "policy_deploy": {
+        "value": "通过 Python-ROS API 发送关节／末端命令，用户策略需匹配动作空间",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/python_ros_interface.html"
+      },
+      "urdf": {
+        "value": "原厂 wx250s URDF／xacro 与网格",
+        "url": "https://github.com/Interbotix/interbotix_ros_manipulators/blob/main/interbotix_ros_xsarms/interbotix_xsarm_descriptions/urdf/wx250s.urdf.xacro"
+      },
+      "teleop_data": {
+        "value": "BridgeData V2 开放 WidowX 平台数据和采集流程，核对实验的型号与相机",
+        "url": "https://rail-berkeley.github.io/bridgedata/"
+      }
+    },
+    "variants": [
+      {
+        "id": "wx250s",
+        "name": "WidowX 250S",
+        "fields": {
+          "joint_dof": {
+            "value": "6 个旋转轴 + 平行夹爪",
+            "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/wx250s.html"
+          },
+          "arm_payload": {
+            "value": "建议工作负载 250 g，负载下伸展不超过最大臂展的 50%",
+            "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/wx250s.html"
+          },
+          "reach": {
+            "value": "650 mm",
+            "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/wx250s.html"
+          },
+          "repeatability": {
+            "value": "1 mm",
+            "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/wx250s.html"
+          },
+          "mujoco": {
+            "value": "MuJoCo Menagerie 提供六轴 wx250s MJCF",
+            "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/trossen_wx250s"
+          }
+        }
+      }
+    ]
+  },
+  "kinova-gen3": {
+    "country": "加拿大",
+    "productUrl": "https://www.kinovarobotics.com/product/gen3-robots",
+    "overview": {
+      "dof": {
+        "value": "Gen3 有 6／7 轴，Lite 为 6 轴",
+        "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf"
+      },
+      "weight": {
+        "value": "7.2–8.2 kg（Gen3，含视觉未装夹爪）",
+        "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf"
+      },
+      "use": {
+        "value": "科研操作、遥操作、人机协作与策略部署",
+        "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf"
+      },
+      "production": {
+        "value": "Gen3 与 Gen3 Lite 为厂商商售产品",
+        "url": "https://www.kinovarobotics.com/product/gen3-robots"
+      },
+      "height": {
+        "value": "固定安装，工作高度随姿态变化",
+        "url": "https://www.kinovarobotics.com/product/gen3-robots"
+      }
+    },
+    "common": {
+      "endurance": {
+        "value": "固定安装，使用外部供电",
+        "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf"
+      },
+      "walk_speed": {
+        "value": "固定安装，无行走机构",
+        "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf"
+      },
+      "compute": {
+        "value": "原厂基座内控制器，用户主机运行 Kortex 应用与策略",
+        "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf"
+      },
+      "sensors": {
+        "value": "关节位置／电流反馈，Gen3 可选视觉模块",
+        "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf"
+      },
+      "bus": {
+        "value": "有线以太网 Kortex，Gen3 低层控制可达 1 kHz",
+        "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf"
+      },
+      "sdk": {
+        "value": "原厂 Kortex C++／Python API、示例和发行包",
+        "url": "https://github.com/Kinovarobotics/Kinova-kortex2_Gen3_G3L"
+      },
+      "ros2": {
+        "value": "原厂 ros2_kortex 与 MoveIt 集成",
+        "url": "https://github.com/Kinovarobotics/ros2_kortex"
+      },
+      "policy_deploy": {
+        "value": "用户策略可通过 Kortex API／ROS 2 发布命令，按型号配置控制模式",
+        "url": "https://github.com/Kinovarobotics/Kinova-kortex2_Gen3_G3L"
+      },
+      "urdf": {
+        "value": "原厂描述包提供六轴／七轴机器人模型",
+        "url": "https://github.com/Kinovarobotics/ros2_kortex/tree/main/kortex_description"
+      }
+    },
+    "variants": [
+      {
+        "id": "gen3-7dof",
+        "name": "Gen3 · 7 DoF",
+        "fields": {
+          "joint_dof": {
+            "value": "7 个旋转轴，夹爪另计",
+            "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf"
+          },
+          "arm_payload": {
+            "value": "全工作范围连续 2 kg，中等伸展连续 4 kg，均未装夹爪",
+            "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf"
+          },
+          "reach": {
+            "value": "902 mm",
+            "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf"
+          },
+          "weight": {
+            "value": "8.2 kg（含视觉模块，未装夹爪）",
+            "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf"
+          },
+          "torque_control": {
+            "value": "原厂提供 Gen3 关节力矩低层示例，需相应伺服模式",
+            "url": "https://github.com/Kinovarobotics/Kinova-kortex2_Gen3_G3L"
+          },
+          "mujoco": {
+            "value": "MuJoCo Menagerie 提供 Gen3 七轴模型",
+            "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/kinova_gen3"
+          }
+        }
+      },
+      {
+        "id": "gen3-6dof",
+        "name": "Gen3 · 6 DoF",
+        "fields": {
+          "joint_dof": {
+            "value": "6 个旋转轴，夹爪另计",
+            "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf"
+          },
+          "arm_payload": {
+            "value": "全范围连续 2 kg，中等伸展连续 4 kg，未装夹爪",
+            "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf"
+          },
+          "reach": {
+            "value": "891 mm",
+            "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf"
+          },
+          "weight": {
+            "value": "7.2 kg（含视觉模块，未装夹爪）",
+            "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf"
+          },
+          "torque_control": {
+            "value": "原厂 Gen3 低层接口，使用与六轴对应的执行器数量和增益",
+            "url": "https://github.com/Kinovarobotics/Kinova-kortex2_Gen3_G3L"
+          }
+        }
+      },
+      {
+        "id": "gen3-lite",
+        "name": "Gen3 Lite",
+        "fields": {
+          "joint_dof": {
+            "value": "6 个旋转轴，夹爪另计",
+            "url": "https://www.kinovarobotics.com/uploads/Kinova_Onepager_Gen3-Lite_2024_EN_2024-07-11-171759_yykn.pdf"
+          },
+          "arm_payload": {
+            "value": "500 g",
+            "url": "https://www.kinovarobotics.com/uploads/Kinova_Onepager_Gen3-Lite_2024_EN_2024-07-11-171759_yykn.pdf"
+          },
+          "reach": {
+            "value": "760 mm",
+            "url": "https://www.kinovarobotics.com/uploads/Kinova_Onepager_Gen3-Lite_2024_EN_2024-07-11-171759_yykn.pdf"
+          },
+          "bus": {
+            "value": "Kortex 以太网，控制模式与 Gen3 完整版分别核对",
+            "url": "https://www.kinovarobotics.com/uploads/Kinova_Onepager_Gen3-Lite_2024_EN_2024-07-11-171759_yykn.pdf"
+          },
+          "torque_control": {
+            "value": "Lite 的公开低层纯力矩接口支持待核实",
+            "url": "https://www.kinovarobotics.com/uploads/Kinova_Onepager_Gen3-Lite_2024_EN_2024-07-11-171759_yykn.pdf"
+          }
+        }
+      }
+    ]
+  }
+}

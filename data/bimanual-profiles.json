@@ -1,0 +1,554 @@
+{
+  "aloha-2": {
+    "country": "美国",
+    "productUrl": "https://aloha-2.github.io/",
+    "overview": {
+      "height": {
+        "value": "106.6 cm（固定工作站框架）",
+        "url": "https://docs.trossenrobotics.com/aloha_docs/2.0/specifications.html"
+      },
+      "dof": {
+        "value": "双从臂 12 个旋转轴，主臂及夹爪另计",
+        "url": "https://docs.trossenrobotics.com/aloha_docs/2.0/specifications.html"
+      },
+      "use": {
+        "value": "双臂遥操作、示教采集、模仿学习",
+        "url": "https://docs.trossenrobotics.com/aloha_docs/2.0/specifications.html"
+      },
+      "production": {
+        "value": "作者公开硬件设计，厂商提供 ALOHA 2 套件",
+        "url": "https://aloha-2.github.io/"
+      }
+    },
+    "common": {
+      "walk_speed": {
+        "value": "固定台面工作站，无底盘行驶",
+        "url": "https://docs.trossenrobotics.com/aloha_docs/2.0/specifications.html"
+      },
+      "endurance": {
+        "value": "外接电源供电，电池续航不适用",
+        "url": "https://docs.trossenrobotics.com/aloha_docs/2.0/specifications.html"
+      },
+      "arm_payload": {
+        "value": "每条从臂工作载荷 0.75 kg，建议臂展不超过 50%",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/avx300s.html"
+      },
+      "reach": {
+        "value": "从臂工作半径 750 mm",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/avx300s.html"
+      },
+      "repeatability": {
+        "value": "从臂约 1 mm",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/avx300s.html"
+      },
+      "bus": {
+        "value": "Dynamixel 串行总线 1 Mbps，经 USB 接入",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/avx300s.html"
+      },
+      "sdk": {
+        "value": "厂商公开 Interbotix ALOHA 控制与录制代码",
+        "url": "https://github.com/Interbotix/aloha"
+      },
+      "ros2": {
+        "value": "厂商整机控制栈支持 ROS 2 Humble、Ubuntu 22.04",
+        "url": "https://docs.trossenrobotics.com/aloha_docs/2.0/getting_started/stationary/software_setup.html"
+      },
+      "torque_control": {
+        "value": "Dynamixel 支持电流类模式，整机 ALOHA 默认位置控制。关节输出力矩标定待核实",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/ros_interface.html"
+      },
+      "policy_deploy": {
+        "value": "支持用示教数据训练并运行 ACT 策略，按 ALOHA 2 关节映射与相机修改配置",
+        "url": "https://github.com/tonyzhaozh/act"
+      },
+      "urdf": {
+        "value": "X-Series 官方描述包含 ViperX／WidowX 和夹爪",
+        "url": "https://github.com/Interbotix/interbotix_ros_manipulators"
+      },
+      "rl_training": {
+        "value": "作者代码以模仿学习为主，尚未核实 ALOHA 2 原厂 RL 训练工程",
+        "url": "https://aloha-2.github.io/"
+      }
+    },
+    "variants": [
+      {
+        "id": "stationary",
+        "name": "ALOHA 2 Stationary",
+        "fields": {
+          "joint_dof": {
+            "value": "两条从臂各 6 个旋转轴，另有两条 6 轴主臂，四夹爪另计",
+            "url": "https://docs.trossenrobotics.com/aloha_docs/2.0/specifications.html"
+          },
+          "sensors": {
+            "value": "4 路 Intel RealSense D405，两腕、顶部与低视角",
+            "url": "https://docs.trossenrobotics.com/aloha_docs/2.0/specifications.html"
+          },
+          "compute": {
+            "value": "可选 System76 Serval WS（i9-14900HX、RTX 4060）或 Meerkat 工控机",
+            "url": "https://docs.trossenrobotics.com/aloha_docs/2.0/specifications.html"
+          },
+          "dimensions": {
+            "value": "1019（深）×1066（高）×1225（宽）mm",
+            "url": "https://docs.trossenrobotics.com/aloha_docs/2.0/specifications.html"
+          },
+          "mujoco": {
+            "value": "作者发布系统辨识后的双从臂 MJCF",
+            "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/aloha"
+          },
+          "teleop_data": {
+            "value": "主从遥操作与数据录制，原厂 ALOHA 应用栈",
+            "url": "https://github.com/Interbotix/aloha"
+          }
+        }
+      },
+      {
+        "id": "solo",
+        "name": "Aloha Solo",
+        "fields": {
+          "joint_dof": {
+            "value": "1 条 6 轴从臂与 1 条 6 轴主臂，夹爪另计",
+            "url": "https://docs.trossenrobotics.com/aloha_docs/2.0/specifications.html"
+          },
+          "sensors": {
+            "value": "2 路 RealSense D405",
+            "url": "https://docs.trossenrobotics.com/aloha_docs/2.0/specifications.html"
+          },
+          "dimensions": {
+            "value": "1019（深）×1066（高）×1225（宽）mm",
+            "url": "https://docs.trossenrobotics.com/aloha_docs/2.0/specifications.html"
+          },
+          "compute": {
+            "value": "由外接控制计算机运行，原厂可选预配置电脑",
+            "url": "https://docs.trossenrobotics.com/aloha_docs/2.0/specifications.html"
+          },
+          "mujoco": {
+            "value": "双从臂模型可作组件参考，Solo 工作站需重新匹配场景",
+            "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/aloha"
+          },
+          "teleop_data": {
+            "value": "原厂提供 Solo 遥操作和采数工作流",
+            "url": "https://github.com/Interbotix/aloha"
+          }
+        }
+      }
+    ]
+  },
+  "mobile-aloha": {
+    "country": "美国",
+    "productUrl": "https://mobile-aloha.github.io/",
+    "overview": {
+      "height": {
+        "value": "工作范围离地约 65–200 cm（论文原型）",
+        "url": "https://arxiv.org/html/2401.02117"
+      },
+      "dof": {
+        "value": "双操作臂 12 轴，夹爪、主臂及底盘另计",
+        "url": "https://arxiv.org/html/2401.02117"
+      },
+      "weight": {
+        "value": "122 kg（Trossen 套件）",
+        "url": "https://docs.trossenrobotics.com/aloha_docs/2.0/specifications.html"
+      },
+      "use": {
+        "value": "移动双臂操作、全身遥操作与示教学习",
+        "url": "https://arxiv.org/html/2401.02117"
+      },
+      "price": {
+        "value": "论文原型整套物料约 US$32,000（论文口径）",
+        "url": "https://arxiv.org/html/2401.02117"
+      },
+      "production": {
+        "value": "研究原型已开源，厂商另供商业套件",
+        "url": "https://docs.trossenrobotics.com/aloha_docs/2.0/specifications.html"
+      }
+    },
+    "common": {},
+    "variants": [
+      {
+        "id": "stanford",
+        "name": "Stanford 论文原型",
+        "fields": {
+          "joint_dof": {
+            "value": "双臂各 6 个旋转轴与平行夹爪，另配两条示教主臂。差速底盘动作包含线速度与角速度",
+            "url": "https://arxiv.org/html/2401.02117"
+          },
+          "arm_payload": {
+            "value": "每臂约 0.75 kg（论文任务条件）",
+            "url": "https://arxiv.org/html/2401.02117"
+          },
+          "walk_speed": {
+            "value": "整机约 1.42 m/s",
+            "url": "https://arxiv.org/html/2401.02117"
+          },
+          "endurance": {
+            "value": "论文配置 1.26 kWh 移动电源，未统一给出整机续航",
+            "url": "https://arxiv.org/html/2401.02117"
+          },
+          "sensors": {
+            "value": "3 路 Logitech C922x RGB 相机",
+            "url": "https://arxiv.org/html/2401.02117"
+          },
+          "compute": {
+            "value": "外接机载笔记本运行控制与策略，配置随研究版本",
+            "url": "https://arxiv.org/html/2401.02117"
+          },
+          "bus": {
+            "value": "机械臂采用 Dynamixel，TRACER 底盘通过 CAN 控制",
+            "url": "https://arxiv.org/html/2401.02117"
+          },
+          "sdk": {
+            "value": "作者开放硬件控制、遥操作与录制代码",
+            "url": "https://github.com/MarkFzp/mobile-aloha"
+          },
+          "ros2": {
+            "value": "作者原型使用 ROS 1 Noetic。ROS 2 需移植并匹配臂与底盘驱动",
+            "url": "https://github.com/MarkFzp/mobile-aloha"
+          },
+          "policy_deploy": {
+            "value": "作者公开 ACT 联合训练与实机推理流程",
+            "url": "https://github.com/MarkFzp/act-plus-plus"
+          },
+          "urdf": {
+            "value": "臂的官方 URDF 可作为组件，需结合底盘与外参装配",
+            "url": "https://github.com/Interbotix/interbotix_ros_manipulators"
+          },
+          "mujoco": {
+            "value": "桌面 ALOHA MJCF 仅作臂组件参考，未核实原型整机 MuJoCo",
+            "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/aloha"
+          },
+          "rl_training": {
+            "value": "原论文提供行为克隆流程，独立整机强化学习代码待核实",
+            "url": "https://github.com/MarkFzp/act-plus-plus"
+          },
+          "teleop_data": {
+            "value": "作者开放整机遥操、示教数据与训练入口",
+            "url": "https://mobile-aloha.github.io/"
+          }
+        }
+      },
+      {
+        "id": "trossen-mobile",
+        "name": "Trossen Aloha Mobile",
+        "fields": {
+          "joint_dof": {
+            "value": "双从臂各 6 个旋转轴，两条主臂各 6 轴，夹爪与 SLATE 底盘另计",
+            "url": "https://docs.trossenrobotics.com/aloha_docs/2.0/specifications.html"
+          },
+          "weight": {
+            "value": "122 kg",
+            "url": "https://docs.trossenrobotics.com/aloha_docs/2.0/specifications.html"
+          },
+          "walk_speed": {
+            "value": "最高 1 m/s",
+            "url": "https://docs.trossenrobotics.com/aloha_docs/2.0/specifications.html"
+          },
+          "endurance": {
+            "value": "1.4 kWh 移动电源，工作时长依负载与任务",
+            "url": "https://docs.trossenrobotics.com/aloha_docs/2.0/specifications.html"
+          },
+          "sensors": {
+            "value": "3 路相机，物料表列 Intel RealSense D405",
+            "url": "https://docs.trossenrobotics.com/aloha_docs/2.0/specifications.html"
+          },
+          "compute": {
+            "value": "System76 Serval WS，i9-14900HX、RTX 4060 8 GB（可选交付配置）",
+            "url": "https://docs.trossenrobotics.com/aloha_docs/2.0/specifications.html"
+          },
+          "sdk": {
+            "value": "厂商 ALOHA 软件栈与移动版安装说明",
+            "url": "https://github.com/Interbotix/aloha"
+          },
+          "ros2": {
+            "value": "臂的 ROS 2 驱动可用。整机采用厂商对应分支，按套件软件说明配置",
+            "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/ros2_packages.html"
+          },
+          "policy_deploy": {
+            "value": "原厂提供数据录制与策略运行入口，核对移动套件坐标与动作格式",
+            "url": "https://github.com/Interbotix/aloha"
+          },
+          "urdf": {
+            "value": "原厂机械臂描述可用，底盘与安装外参按整机配置补齐",
+            "url": "https://github.com/Interbotix/interbotix_ros_manipulators"
+          },
+          "teleop_data": {
+            "value": "原厂移动版支持主从臂、底盘与多相机采集",
+            "url": "https://github.com/Interbotix/aloha"
+          }
+        }
+      }
+    ]
+  },
+  "cobot-magic": {
+    "country": "中国",
+    "productUrl": "https://global.agilex.ai/products/cobot-magic-bimanual-teleoperation-platform-mobile-aloha",
+    "overview": {
+      "dof": {
+        "value": "双从臂 12 个旋转轴，主臂、夹爪与底盘另计",
+        "url": "https://global.agilex.ai/products/cobot-magic-bimanual-teleoperation-platform-mobile-aloha"
+      },
+      "use": {
+        "value": "移动操作、VLA 示教采集、策略实机验证",
+        "url": "https://global.agilex.ai/products/cobot-magic-bimanual-teleoperation-platform-mobile-aloha"
+      },
+      "production": {
+        "value": "厂商提供标准化集成与采购咨询",
+        "url": "https://global.agilex.ai/products/cobot-magic-bimanual-teleoperation-platform-mobile-aloha"
+      }
+    },
+    "common": {},
+    "variants": [
+      {
+        "id": "integrated",
+        "name": "COBOT MAGIC 集成式",
+        "fields": {
+          "joint_dof": {
+            "value": "4 条 PiPER 六轴臂，主从各 2 条。另有夹爪与 TRACER 2.0 差速底盘",
+            "url": "https://global.agilex.ai/products/cobot-magic-bimanual-teleoperation-platform-mobile-aloha"
+          },
+          "compute": {
+            "value": "厂商交付示例为 RTX 4060 工控机，按交付配置确认",
+            "url": "https://www.agilex.ai/news/6accaf530e51cea781bd7ed0"
+          },
+          "sensors": {
+            "value": "俯视与腕部深度相机，交付示例采用奥比中光 Dabai",
+            "url": "https://www.agilex.ai/news/6accaf530e51cea781bd7ed0"
+          },
+          "bus": {
+            "value": "PiPER 与底盘使用各自 CAN 接口，多臂按映射隔离",
+            "url": "https://github.com/agilexrobotics/aloha-agilex"
+          },
+          "sdk": {
+            "value": "原厂开放 aloha-agilex 与 PiPER Python CAN SDK",
+            "url": "https://github.com/agilexrobotics/aloha-agilex"
+          },
+          "ros2": {
+            "value": "原厂 PiPER 提供 ROS 2 驱动。整机多臂和底盘配置见 aloha-agilex",
+            "url": "https://github.com/agilexrobotics/piper_ros"
+          },
+          "torque_control": {
+            "value": "PiPER SDK 提供 MIT 模式的 PD 与力矩前馈，需匹配固件和接口权限",
+            "url": "https://github.com/agilexrobotics/piper_sdk"
+          },
+          "policy_deploy": {
+            "value": "原厂工程提供数据采集、模型训练及策略推理流程",
+            "url": "https://github.com/agilexrobotics/aloha-agilex"
+          },
+          "urdf": {
+            "value": "原厂 PiPER ROS 工作区含 URDF，整机安装按交付版本配套",
+            "url": "https://github.com/agilexrobotics/piper_ros"
+          },
+          "mujoco": {
+            "value": "第三方双臂定义可用于组件仿真，移动底盘动力学需另行配置",
+            "url": "https://dexforce.github.io/EmbodiChain/main/resources/robot/agilex/cobotmagic.html"
+          },
+          "isaac_lab": {
+            "value": "原厂介绍支持仿真生态，未核实公开的整机 Isaac Lab 训练任务",
+            "url": "https://global.agilex.ai/products/cobot-magic-bimanual-teleoperation-platform-mobile-aloha"
+          },
+          "rl_training": {
+            "value": "原厂提供模仿学习与模型推理，整机 RL 代码待核实",
+            "url": "https://global.agilex.ai/products/cobot-magic-bimanual-teleoperation-platform-mobile-aloha"
+          },
+          "teleop_data": {
+            "value": "四臂主从同步示教，原厂 data_tools 提供数据转换",
+            "url": "https://github.com/agilexrobotics/data_tools"
+          }
+        }
+      }
+    ]
+  },
+  "openarm": {
+    "country": "日本",
+    "productUrl": "https://openarm.dev/",
+    "overview": {
+      "dof": {
+        "value": "每臂 7 个旋转轴，双臂 14 轴，夹爪另计",
+        "url": "https://docs.openarm.dev/overview/whats-new-in-2.0/"
+      },
+      "use": {
+        "value": "柔顺双臂、接触操作、遥操作与策略研究",
+        "url": "https://docs.openarm.dev/overview/whats-new-in-2.0/"
+      },
+      "production": {
+        "value": "开放 CAD／BOM，支持自行制造，原厂提供成品采购入口",
+        "url": "https://openarm.dev/"
+      },
+      "weight": {
+        "value": "约 5.5 kg／臂（2.0 原厂标称）",
+        "url": "https://docs.openarm.dev/hardware/openarm-2.0/general/"
+      },
+      "price": {
+        "value": "2.0 双臂整机 US$6,500 起（原厂标价）",
+        "url": "https://docs.openarm.dev/hardware/openarm-2.0/general/"
+      }
+    },
+    "common": {
+      "walk_speed": {
+        "value": "固定安装，无底盘行驶",
+        "url": "https://docs.openarm.dev/hardware/openarm-2.0/general/"
+      },
+      "endurance": {
+        "value": "外接电源，电池续航不适用",
+        "url": "https://docs.openarm.dev/hardware/openarm-2.0/general/"
+      },
+      "compute": {
+        "value": "由用户外接计算机运行 ROS 2、仿真和策略",
+        "url": "https://docs.openarm.dev/software/"
+      },
+      "bus": {
+        "value": "CAN 总线。二代按电机类型与固件选协议",
+        "url": "https://docs.openarm.dev/hardware/openarm-2.0/motor/"
+      },
+      "sdk": {
+        "value": "开源 CAN 控制库，提供语言绑定与电机控制示例",
+        "url": "https://github.com/enactic/openarm_can"
+      },
+      "ros2": {
+        "value": "官方 ROS 2 控制工作区与 MoveIt 2 集成",
+        "url": "https://github.com/enactic/openarm_ros2"
+      },
+      "torque_control": {
+        "value": "官方 CAN 控制库支持 MIT 模式，传入位置、速度、PD 增益和前馈力矩",
+        "url": "https://github.com/enactic/openarm_can"
+      },
+      "policy_deploy": {
+        "value": "原厂开源 dora 策略评测与推理流程",
+        "url": "https://github.com/enactic/dora-openarm-evaluation"
+      },
+      "teleop_data": {
+        "value": "原厂 dora 数据采集工程支持示教端、VR 与仿真",
+        "url": "https://github.com/enactic/dora-openarm-data-collection"
+      }
+    },
+    "variants": [
+      {
+        "id": "v2",
+        "name": "OpenArm 2.0",
+        "fields": {
+          "joint_dof": {
+            "value": "每臂 7 个旋转轴，双臂共 14 轴。电动夹爪另计",
+            "url": "https://docs.openarm.dev/hardware/openarm-2.0/general/"
+          },
+          "arm_payload": {
+            "value": "单臂标称 4.1 kg／峰值 6.0 kg，均含末端执行器，按原厂测试姿态",
+            "url": "https://docs.openarm.dev/hardware/openarm-2.0/general/"
+          },
+          "max_torque": {
+            "value": "最大电机模组峰值 40 N·m，额定 20 N·m。其他模组峰值 7／27 N·m",
+            "url": "https://docs.openarm.dev/hardware/openarm-2.0/motor/"
+          },
+          "sensors": {
+            "value": "夹爪内置相机，可选外部工作区相机",
+            "url": "https://docs.openarm.dev/hardware/openarm-2.0/general/"
+          },
+          "urdf": {
+            "value": "原厂提供 v2 URDF／xacro 与视觉网格",
+            "url": "https://github.com/enactic/openarm_description"
+          },
+          "mujoco": {
+            "value": "原厂 v2 MJCF 与场景",
+            "url": "https://github.com/enactic/openarm_mujoco"
+          },
+          "isaac_lab": {
+            "value": "原厂 Isaac Lab 仿真与任务工程",
+            "url": "https://github.com/enactic/openarm_isaac_lab"
+          },
+          "rl_training": {
+            "value": "原厂 Isaac Lab 工程提供强化学习任务，按硬件版本选择",
+            "url": "https://github.com/enactic/openarm_isaac_lab"
+          },
+          "reach": {
+            "value": "单臂臂展 606 mm（原厂产品图）",
+            "url": "https://docs.openarm.dev/hardware/openarm-2.0/general/"
+          }
+        }
+      },
+      {
+        "id": "v1",
+        "name": "OpenArm 1.0",
+        "fields": {
+          "joint_dof": {
+            "value": "每臂 7 个旋转轴，支持单臂与双臂，夹爪另计",
+            "url": "https://docs.openarm.dev/overview/whats-new-in-2.0/"
+          },
+          "sensors": {
+            "value": "初代夹爪不带二代内置相机，可扩展外置视觉",
+            "url": "https://docs.openarm.dev/overview/whats-new-in-2.0/"
+          },
+          "urdf": {
+            "value": "原厂 v1 URDF／xacro，使用对应硬件版本",
+            "url": "https://github.com/enactic/openarm_description"
+          },
+          "mujoco": {
+            "value": "原厂维护 v1 的 MJCF 场景",
+            "url": "https://github.com/enactic/openarm_mujoco"
+          }
+        }
+      },
+      {
+        "id": "cell",
+        "name": "OpenArm Cell",
+        "fields": {
+          "joint_dof": {
+            "value": "基于 2.0 双臂的固定评测工作站，双臂共 14 个旋转轴，夹爪另计",
+            "url": "https://docs.openarm.dev/overview/whats-new-in-2.0/"
+          },
+          "arm_payload": {
+            "value": "每臂标称 4.1 kg、峰值 6 kg，含夹具",
+            "url": "https://docs.openarm.dev/hardware/openarm-2.0/general/"
+          },
+          "sensors": {
+            "value": "固定照明与标准相机位置，按 Cell 配置",
+            "url": "https://docs.openarm.dev/overview/whats-new-in-2.0/"
+          },
+          "urdf": {
+            "value": "原厂描述含 Cell 机架和双臂配置",
+            "url": "https://github.com/enactic/openarm_description"
+          },
+          "mujoco": {
+            "value": "原厂维护 Cell 评测场景",
+            "url": "https://github.com/enactic/openarm_mujoco"
+          },
+          "reach": {
+            "value": "单臂臂展 606 mm（原厂产品图）",
+            "url": "https://docs.openarm.dev/hardware/openarm-2.0/general/"
+          }
+        }
+      },
+      {
+        "id": "ker",
+        "name": "OpenArm KER 示教主臂",
+        "fields": {
+          "joint_dof": {
+            "value": "同构无电机示教机构，作为主臂采集姿态",
+            "url": "https://docs.openarm.dev/overview/whats-new-in-2.0/"
+          },
+          "sdk": {
+            "value": "需配套 KER 感知与采集接口，文档仍标为未发布",
+            "url": "https://docs.openarm.dev/overview/whats-new-in-2.0/"
+          },
+          "torque_control": {
+            "value": "无动力示教主臂，主动关节力矩控制不适用",
+            "url": "https://docs.openarm.dev/overview/whats-new-in-2.0/"
+          },
+          "policy_deploy": {
+            "value": "用于示教输入，不执行从臂策略",
+            "url": "https://docs.openarm.dev/overview/whats-new-in-2.0/"
+          },
+          "teleop_data": {
+            "value": "作为同构采集主臂，公开进度以 KER 文档为准",
+            "url": "https://docs.openarm.dev/overview/whats-new-in-2.0/"
+          },
+          "bus": {
+            "value": "无动力示教机构，感知通信接口以正式发布资料为准",
+            "url": "https://docs.openarm.dev/overview/whats-new-in-2.0/"
+          },
+          "compute": {
+            "value": "示教主臂由外部采集机处理，配套方案待正式发布",
+            "url": "https://docs.openarm.dev/overview/whats-new-in-2.0/"
+          }
+        }
+      }
+    ]
+  }
+}

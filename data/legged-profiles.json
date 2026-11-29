@@ -1,0 +1,1540 @@
+{
+  "unitree-go2": {
+    "country": "中国",
+    "productUrl": "https://www.unitree.com/go2/",
+    "overview": {
+      "height": {
+        "value": "40 cm（标准站姿）",
+        "url": "https://www.unitree.com/go2/"
+      },
+      "dof": {
+        "value": "12 轴",
+        "url": "https://www.unitree.com/go2/"
+      },
+      "weight": {
+        "value": "约 15 kg",
+        "url": "https://www.unitree.com/go2/"
+      },
+      "use": {
+        "value": "教学、运动控制、感知和轻型巡检",
+        "url": "https://www.unitree.com/go2/"
+      },
+      "production": {
+        "value": "原厂提供产品采购／商务咨询，具体产量未公开",
+        "url": "https://www.unitree.com/go2/"
+      },
+      "price": {
+        "value": "US$1,600 起（海外官网）",
+        "url": "https://www.unitree.com/go2/"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "四腿各 3 个旋转关节，共 12 轴",
+        "url": "https://www.unitree.com/go2/"
+      },
+      "arm_payload": {
+        "value": "基础本体未安装机械臂，单臂负载不适用",
+        "url": "https://www.unitree.com/go2/"
+      },
+      "compute": {
+        "value": "8 核高性能 CPU，开发版可选外部高算力模组",
+        "url": "https://www.unitree.com/go2/"
+      },
+      "sensors": {
+        "value": "4D LiDAR、广角相机及 IMU",
+        "url": "https://www.unitree.com/go2/"
+      },
+      "dimensions": {
+        "value": "约 700 × 310 × 400 mm",
+        "url": "https://www.unitree.com/go2/"
+      },
+      "urdf": {
+        "value": "原厂 URDF 与网格",
+        "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/go2_description"
+      },
+      "mujoco": {
+        "value": "原厂 MuJoCo 模型与场景",
+        "url": "https://github.com/unitreerobotics/unitree_mujoco/tree/main/unitree_robots/go2"
+      }
+    },
+    "variants": [
+      {
+        "id": "air",
+        "name": "Go2 AIR",
+        "fields": {
+          "walk_speed": {
+            "value": "0–2.5 m/s",
+            "url": "https://www.unitree.com/go2/"
+          },
+          "body_payload": {
+            "value": "常规约 7 kg",
+            "url": "https://www.unitree.com/go2/"
+          },
+          "sdk": {
+            "value": "原厂产品表未开放二次开发",
+            "url": "https://www.unitree.com/go2/"
+          },
+          "endurance": {
+            "value": "约 1–2 h",
+            "url": "https://www.unitree.com/go2/"
+          },
+          "compute": {
+            "value": "8 核高性能 CPU",
+            "url": "https://www.unitree.com/go2/"
+          }
+        }
+      },
+      {
+        "id": "pro",
+        "name": "Go2 PRO",
+        "fields": {
+          "walk_speed": {
+            "value": "0–3.5 m/s",
+            "url": "https://www.unitree.com/go2/"
+          },
+          "body_payload": {
+            "value": "常规约 8 kg",
+            "url": "https://www.unitree.com/go2/"
+          },
+          "max_torque": {
+            "value": "峰值约 45 N·m",
+            "url": "https://www.unitree.com/go2/"
+          },
+          "sdk": {
+            "value": "原厂产品表未开放二次开发",
+            "url": "https://www.unitree.com/go2/"
+          },
+          "endurance": {
+            "value": "约 1–2 h",
+            "url": "https://www.unitree.com/go2/"
+          },
+          "compute": {
+            "value": "8 核高性能 CPU",
+            "url": "https://www.unitree.com/go2/"
+          }
+        }
+      },
+      {
+        "id": "x",
+        "name": "Go2 X",
+        "fields": {
+          "walk_speed": {
+            "value": "0–3.7 m/s",
+            "url": "https://www.unitree.com/go2/"
+          },
+          "body_payload": {
+            "value": "常规约 8 kg",
+            "url": "https://www.unitree.com/go2/"
+          },
+          "max_torque": {
+            "value": "峰值约 45 N·m",
+            "url": "https://www.unitree.com/go2/"
+          },
+          "sdk": {
+            "value": "产品表列部分二次开发能力，具体接口按交付权限",
+            "url": "https://www.unitree.com/go2/"
+          },
+          "endurance": {
+            "value": "约 1–2 h（标准电池）",
+            "url": "https://www.unitree.com/go2/"
+          },
+          "compute": {
+            "value": "8 核高性能 CPU",
+            "url": "https://www.unitree.com/go2/"
+          }
+        }
+      },
+      {
+        "id": "edu",
+        "name": "Go2 EDU",
+        "fields": {
+          "walk_speed": {
+            "value": "0–3.7 m/s",
+            "url": "https://www.unitree.com/go2/"
+          },
+          "body_payload": {
+            "value": "常规约 8 kg",
+            "url": "https://www.unitree.com/go2/"
+          },
+          "max_torque": {
+            "value": "峰值约 45 N·m",
+            "url": "https://www.unitree.com/go2/"
+          },
+          "endurance": {
+            "value": "约 2–4 h，随电池和工况",
+            "url": "https://www.unitree.com/go2/"
+          },
+          "sensors": {
+            "value": "4D LiDAR、广角相机、IMU，配置含足端力与深度相机",
+            "url": "https://www.unitree.com/go2/"
+          },
+          "sdk": {
+            "value": "原厂公开 C++／Python SDK2，实机权限依交付型号",
+            "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/go2"
+          },
+          "ros2": {
+            "value": "原厂 ROS 2 示例与 DDS 消息接口",
+            "url": "https://github.com/unitreerobotics/unitree_ros2"
+          },
+          "torque_control": {
+            "value": "SDK2 低层接口包含关节 PD 与扭矩前馈，按机型及权限使用",
+            "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/go2"
+          },
+          "bus": {
+            "value": "开发侧采用 Cyclone DDS 以太网通信，内部电机总线按硬件核对",
+            "url": "https://github.com/unitreerobotics/unitree_sdk2"
+          },
+          "policy_deploy": {
+            "value": "原厂 RL Lab 和 MJLab 提供策略部署",
+            "url": "https://github.com/unitreerobotics/unitree_rl_lab"
+          },
+          "isaac_lab": {
+            "value": "原厂 Isaac Lab 运动训练项目支持 Go2",
+            "url": "https://github.com/unitreerobotics/unitree_rl_lab"
+          },
+          "rl_training": {
+            "value": "原厂 MJLab 提供 Go2 步态训练任务",
+            "url": "https://github.com/unitreerobotics/unitree_rl_mjlab"
+          },
+          "compute": {
+            "value": "8 核高性能 CPU，可选 NVIDIA Jetson Orin",
+            "url": "https://www.unitree.com/go2/"
+          },
+          "ai_power": {
+            "value": "选配模组 40–100 TOPS，按交付配置",
+            "url": "https://www.unitree.com/go2/"
+          }
+        }
+      }
+    ]
+  },
+  "unitree-b2": {
+    "country": "中国",
+    "productUrl": "https://www.unitree.com/b2/",
+    "overview": {
+      "height": {
+        "value": "64.5 cm（标准站姿）",
+        "url": "https://www.unitree.com/b2/"
+      },
+      "dof": {
+        "value": "12 轴",
+        "url": "https://www.unitree.com/b2/"
+      },
+      "weight": {
+        "value": "约 60 kg（含电池）",
+        "url": "https://www.unitree.com/b2/"
+      },
+      "use": {
+        "value": "工业巡检、重载运输、复杂地形作业",
+        "url": "https://www.unitree.com/b2/"
+      },
+      "production": {
+        "value": "原厂提供产品采购／商务咨询，具体产量未公开",
+        "url": "https://www.unitree.com/b2/"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "四腿各 3 个旋转轴，共 12 轴",
+        "url": "https://www.unitree.com/b2/"
+      },
+      "max_torque": {
+        "value": "关节峰值约 360 N·m",
+        "url": "https://www.unitree.com/b2/"
+      },
+      "arm_payload": {
+        "value": "基础本体未安装机械臂，单臂负载不适用",
+        "url": "https://www.unitree.com/b2/"
+      },
+      "walk_speed": {
+        "value": "最高超过 6 m/s（厂商标称）",
+        "url": "https://www.unitree.com/b2/"
+      },
+      "endurance": {
+        "value": "空载持续行走超过 5 h；20 kg 负载超过 4 h",
+        "url": "https://www.unitree.com/b2/"
+      },
+      "body_payload": {
+        "value": "持续行走超过 40 kg；静态站立 ≥120 kg",
+        "url": "https://www.unitree.com/b2/"
+      },
+      "compute": {
+        "value": "Intel Core i5（平台）+ Core i7（用户开发），可选额外 i7 或 Orin NX，最多 3 台设备",
+        "url": "https://www.unitree.com/b2/"
+      },
+      "sensors": {
+        "value": "3D LiDAR ×1、深度相机 ×2、光学相机 ×2，按具体配置",
+        "url": "https://www.unitree.com/b2/"
+      },
+      "dimensions": {
+        "value": "约 1098 × 450 × 645 mm",
+        "url": "https://www.unitree.com/b2/"
+      },
+      "urdf": {
+        "value": "原厂 URDF 与网格",
+        "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/b2_description"
+      },
+      "mujoco": {
+        "value": "原厂 MuJoCo 模型与场景",
+        "url": "https://github.com/unitreerobotics/unitree_mujoco/tree/main/unitree_robots/b2"
+      },
+      "sdk": {
+        "value": "原厂公开 C++／Python SDK2，实机权限依交付型号",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/b2"
+      },
+      "ros2": {
+        "value": "原厂 ROS 2 示例与 DDS 消息接口",
+        "url": "https://github.com/unitreerobotics/unitree_ros2"
+      },
+      "torque_control": {
+        "value": "SDK2 低层接口包含关节 PD 与扭矩前馈，按机型及权限使用",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/b2"
+      },
+      "bus": {
+        "value": "开发侧采用 Cyclone DDS 以太网通信，内部电机总线按硬件核对",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2"
+      }
+    },
+    "variants": [
+      {
+        "id": "b2",
+        "name": "B2 足式",
+        "fields": {}
+      }
+    ]
+  },
+  "unitree-go2-w": {
+    "country": "中国",
+    "productUrl": "https://www.unitree.com/go2-w/",
+    "overview": {
+      "height": {
+        "value": "50 cm（站姿）",
+        "url": "https://www.unitree.com/go2-w/"
+      },
+      "dof": {
+        "value": "16 轴",
+        "url": "https://www.unitree.com/go2-w/"
+      },
+      "weight": {
+        "value": "约 18 kg（含电池）",
+        "url": "https://www.unitree.com/go2-w/"
+      },
+      "use": {
+        "value": "轮足运动、教育科研、移动感知",
+        "url": "https://www.unitree.com/go2-w/"
+      },
+      "production": {
+        "value": "原厂提供产品采购／商务咨询，具体产量未公开",
+        "url": "https://www.unitree.com/go2-w/"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "12 个腿部旋转关节 + 4 个连续旋转轮轴",
+        "url": "https://www.unitree.com/go2-w/"
+      },
+      "max_torque": {
+        "value": "最大关节扭矩约 45 N·m",
+        "url": "https://www.unitree.com/go2-w/"
+      },
+      "arm_payload": {
+        "value": "基础本体未安装机械臂，单臂负载不适用",
+        "url": "https://www.unitree.com/go2-w/"
+      },
+      "walk_speed": {
+        "value": "官网规格表 0–2.5 m/s",
+        "url": "https://www.unitree.com/go2-w/"
+      },
+      "endurance": {
+        "value": "约 1.5–3 h（15000 mAh 电池）",
+        "url": "https://www.unitree.com/go2-w/"
+      },
+      "compute": {
+        "value": "8 核高性能 CPU，可选外部高算力模组",
+        "url": "https://www.unitree.com/go2-w/"
+      },
+      "sensors": {
+        "value": "4D LiDAR、广角相机与 IMU，传感器按配置",
+        "url": "https://www.unitree.com/go2-w/"
+      },
+      "body_payload": {
+        "value": "常规约 8 kg，最大约 12 kg",
+        "url": "https://www.unitree.com/go2-w/"
+      },
+      "dimensions": {
+        "value": "700 × 430 × 500 mm",
+        "url": "https://www.unitree.com/go2-w/"
+      },
+      "urdf": {
+        "value": "原厂 URDF 与网格",
+        "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/go2w_description"
+      },
+      "mujoco": {
+        "value": "原厂 MuJoCo 模型与场景",
+        "url": "https://github.com/unitreerobotics/unitree_mujoco/tree/main/unitree_robots/go2w"
+      },
+      "sdk": {
+        "value": "原厂公开 C++／Python SDK2，实机权限依交付型号",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/go2w"
+      },
+      "ros2": {
+        "value": "原厂 ROS 2 示例与 DDS 消息接口",
+        "url": "https://github.com/unitreerobotics/unitree_ros2"
+      },
+      "torque_control": {
+        "value": "SDK2 低层接口包含关节 PD 与扭矩前馈，按机型及权限使用",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/go2w"
+      },
+      "bus": {
+        "value": "开发侧采用 Cyclone DDS 以太网通信，内部电机总线按硬件核对",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2"
+      }
+    },
+    "variants": [
+      {
+        "id": "go2w",
+        "name": "Go2-W",
+        "fields": {}
+      }
+    ]
+  },
+  "unitree-b2-w": {
+    "country": "中国",
+    "productUrl": "https://www.unitree.com/cn/b2-w/",
+    "overview": {
+      "height": {
+        "value": "75.8 cm（站姿）",
+        "url": "https://www.unitree.com/cn/b2-w/"
+      },
+      "dof": {
+        "value": "16 轴（不含扩展）",
+        "url": "https://www.unitree.com/cn/b2-w/"
+      },
+      "weight": {
+        "value": "约 85 kg（含电池）",
+        "url": "https://www.unitree.com/cn/b2-w/"
+      },
+      "use": {
+        "value": "重载轮足运输、工业巡检",
+        "url": "https://www.unitree.com/cn/b2-w/"
+      },
+      "production": {
+        "value": "原厂提供产品采购／商务咨询，具体产量未公开",
+        "url": "https://www.unitree.com/cn/b2-w/"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "12 个腿部旋转关节 + 4 个连续旋转轮轴",
+        "url": "https://www.unitree.com/cn/b2-w/"
+      },
+      "max_torque": {
+        "value": "轮端峰值 40 N·m，腿关节规格按本体配置",
+        "url": "https://www.unitree.com/cn/b2-w/"
+      },
+      "arm_payload": {
+        "value": "基础本体未安装机械臂，单臂负载不适用",
+        "url": "https://www.unitree.com/cn/b2-w/"
+      },
+      "walk_speed": {
+        "value": "最高 15 km/h，特殊配置测试值",
+        "url": "https://www.unitree.com/cn/b2-w/"
+      },
+      "endurance": {
+        "value": "原厂给定里程，空载约 30 km；40 kg 负载约 25 km",
+        "url": "https://www.unitree.com/cn/b2-w/"
+      },
+      "compute": {
+        "value": "Intel Core i5（平台）+ Core i7（用户开发），可选额外 i7 或 Orin NX",
+        "url": "https://www.unitree.com/cn/b2-w/"
+      },
+      "sensors": {
+        "value": "多视角深度感知与 IMU，实际载荷传感器按配置",
+        "url": "https://www.unitree.com/cn/b2-w/"
+      },
+      "body_payload": {
+        "value": "持续行走超过 40 kg，静态 120 kg",
+        "url": "https://www.unitree.com/cn/b2-w/"
+      },
+      "dimensions": {
+        "value": "约 1098 × 550 × 758 mm",
+        "url": "https://www.unitree.com/cn/b2-w/"
+      },
+      "urdf": {
+        "value": "原厂 URDF 与网格",
+        "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/b2w_description"
+      },
+      "mujoco": {
+        "value": "原厂 MuJoCo 模型与场景",
+        "url": "https://github.com/unitreerobotics/unitree_mujoco/tree/main/unitree_robots/b2w"
+      },
+      "sdk": {
+        "value": "原厂公开 C++／Python SDK2，实机权限依交付型号",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/b2w"
+      },
+      "ros2": {
+        "value": "原厂 ROS 2 示例与 DDS 消息接口",
+        "url": "https://github.com/unitreerobotics/unitree_ros2"
+      },
+      "torque_control": {
+        "value": "SDK2 低层接口包含关节 PD 与扭矩前馈，按机型及权限使用",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/b2w"
+      },
+      "bus": {
+        "value": "开发侧采用 Cyclone DDS 以太网通信，内部电机总线按硬件核对",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2"
+      }
+    },
+    "variants": [
+      {
+        "id": "b2w",
+        "name": "B2-W",
+        "fields": {}
+      }
+    ]
+  },
+  "unitree-as2-w": {
+    "country": "中国",
+    "productUrl": "https://www.unitree.com/mobile/As2-W/",
+    "overview": {
+      "height": {
+        "value": "52.1 cm（站姿）",
+        "url": "https://www.unitree.com/mobile/As2-W/"
+      },
+      "dof": {
+        "value": "16 轴",
+        "url": "https://www.unitree.com/mobile/As2-W/"
+      },
+      "weight": {
+        "value": "约 25 kg",
+        "url": "https://www.unitree.com/mobile/As2-W/"
+      },
+      "use": {
+        "value": "轻型工业轮足、移动感知、科研开发",
+        "url": "https://www.unitree.com/mobile/As2-W/"
+      },
+      "production": {
+        "value": "原厂提供产品采购／商务咨询，具体产量未公开",
+        "url": "https://www.unitree.com/mobile/As2-W/"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "12 个腿部旋转关节 + 4 个连续旋转轮轴",
+        "url": "https://www.unitree.com/mobile/As2-W/"
+      },
+      "max_torque": {
+        "value": "最大关节扭矩约 95 N·m",
+        "url": "https://www.unitree.com/mobile/As2-W/"
+      },
+      "arm_payload": {
+        "value": "基础本体未安装机械臂，单臂负载不适用",
+        "url": "https://www.unitree.com/mobile/As2-W/"
+      },
+      "walk_speed": {
+        "value": "常规 0–3.7 m/s，最高约 6 m/s",
+        "url": "https://www.unitree.com/mobile/As2-W/"
+      },
+      "endurance": {
+        "value": "空载约 3 h；16 kg 负载超过 2 h",
+        "url": "https://www.unitree.com/mobile/As2-W/"
+      },
+      "body_payload": {
+        "value": "持续行走约 16 kg；静态约 150 kg",
+        "url": "https://www.unitree.com/mobile/As2-W/"
+      },
+      "dimensions": {
+        "value": "721 × 493 × 521 mm",
+        "url": "https://www.unitree.com/mobile/As2-W/"
+      },
+      "compute": {
+        "value": "8 核高性能 CPU",
+        "url": "https://www.unitree.com/mobile/As2-W/"
+      },
+      "sensors": {
+        "value": "64–128 线激光雷达、高清相机、IMU",
+        "url": "https://www.unitree.com/mobile/As2-W/"
+      },
+      "bus": {
+        "value": "外部 1 路千兆以太网、1 路 SBUS，Wi-Fi 6／蓝牙 5.2",
+        "url": "https://www.unitree.com/mobile/As2-W/"
+      },
+      "sdk": {
+        "value": "标准版与 EDU 均支持二次开发；公开入口见原厂开发文档，轮端底层权限按交付确认",
+        "url": "https://www.unitree.com/mobile/As2-W/"
+      },
+      "urdf": {
+        "value": "原厂 As2-W URDF 与网格",
+        "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/as2w_description"
+      }
+    },
+    "variants": [
+      {
+        "id": "standard",
+        "name": "As2-W 标准版",
+        "fields": {}
+      },
+      {
+        "id": "edu",
+        "name": "As2-W EDU",
+        "fields": {
+          "compute": {
+            "value": "8 核高性能 CPU，EDU 可选 NVIDIA Jetson Orin NX",
+            "url": "https://www.unitree.com/mobile/As2-W/"
+          },
+          "ai_power": {
+            "value": "可选 150 TOPS 高性能模组，以实际选配为准",
+            "url": "https://www.unitree.com/mobile/As2-W/"
+          }
+        }
+      }
+    ]
+  },
+  "spot": {
+    "country": "美国",
+    "productUrl": "https://bostondynamics.com/products/spot/",
+    "overview": {
+      "height": {
+        "value": "61 cm（默认步行），最高 70 cm",
+        "url": "https://bostondynamics.com/products/spot/"
+      },
+      "dof": {
+        "value": "12 轴，手臂配置另计",
+        "url": "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf"
+      },
+      "weight": {
+        "value": "33.8 kg（当前基础款，含电池）",
+        "url": "https://bostondynamics.com/products/spot/"
+      },
+      "use": {
+        "value": "巡检、导航、四足移动操作",
+        "url": "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf"
+      },
+      "production": {
+        "value": "原厂提供产品采购／商务咨询，具体产量未公开",
+        "url": "https://bostondynamics.com/products/spot/"
+      }
+    },
+    "common": {
+      "walk_speed": {
+        "value": "最高 1.6 m/s",
+        "url": "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf"
+      },
+      "endurance": {
+        "value": "平均约 90 min，待机约 180 min，取决于载荷与环境",
+        "url": "https://bostondynamics.com/products/spot/"
+      },
+      "body_payload": {
+        "value": "基础本体最大载荷 14 kg，臂及其他载荷共享预算",
+        "url": "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf"
+      },
+      "dimensions": {
+        "value": "约 1100 × 500 mm，默认步行高 610 mm",
+        "url": "https://bostondynamics.com/products/spot/"
+      },
+      "sensors": {
+        "value": "环绕立体视觉、IMU，巡检载荷可选 RGB／热成像／声学模块",
+        "url": "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf"
+      },
+      "sdk": {
+        "value": "原厂公开 Python／C++ SDK、Protobuf 与服务示例",
+        "url": "https://github.com/boston-dynamics/spot-sdk"
+      },
+      "bus": {
+        "value": "以太网／Wi-Fi，控制服务使用 gRPC",
+        "url": "https://dev.bostondynamics.com/"
+      },
+      "ros2": {
+        "value": "Robotics and AI Institute 提供 ROS 2 封装，核对 SDK 版本",
+        "url": "https://github.com/bdaiinstitute/spot_ros2"
+      },
+      "torque_control": {
+        "value": "Joint Control API Beta 支持 PD 前馈与纯力矩控制，需要单独的特殊权限许可",
+        "url": "https://dev.bostondynamics.com/docs/concepts/joint_control/readme"
+      },
+      "policy_deploy": {
+        "value": "授权 Joint Control API 支持 100–333 Hz 关节控制及学习策略接口",
+        "url": "https://dev.bostondynamics.com/docs/concepts/joint_control/readme"
+      },
+      "mujoco": {
+        "value": "MuJoCo Menagerie 提供 Spot 与 Arm 模型",
+        "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/boston_dynamics_spot"
+      },
+      "teleop_data": {
+        "value": "原厂 SDK 支持遥操作、图像及状态记录，移动操作按载荷选例程",
+        "url": "https://github.com/boston-dynamics/spot-sdk"
+      },
+      "weight": {
+        "value": "33.8 kg（当前基础款，含电池）",
+        "url": "https://bostondynamics.com/products/spot/"
+      }
+    },
+    "variants": [
+      {
+        "id": "spot",
+        "name": "Spot 基础版",
+        "fields": {
+          "joint_dof": {
+            "value": "四腿各 3 个旋转轴，共 12 轴",
+            "url": "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf"
+          },
+          "arm_payload": {
+            "value": "基础本体未安装机械臂，单臂负载不适用",
+            "url": "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf"
+          },
+          "weight": {
+            "value": "33.8 kg（当前基础款，含电池）",
+            "url": "https://bostondynamics.com/products/spot/"
+          }
+        }
+      },
+      {
+        "id": "arm",
+        "name": "Spot + Arm",
+        "fields": {
+          "joint_dof": {
+            "value": "四足 12 个旋转轴 + 6 轴机械臂，夹爪另计",
+            "url": "https://bostondynamics.com/products/spot/arm/"
+          },
+          "arm_payload": {
+            "value": "最大举升 11 kg；0.5 m 伸展时连续举升 5 kg（22°C）",
+            "url": "https://support.bostondynamics.com/s/article/spot-arm-specifications"
+          },
+          "sdk": {
+            "value": "原厂 SDK 提供 Arm、夹爪与移动操作服务",
+            "url": "https://github.com/boston-dynamics/spot-sdk"
+          },
+          "weight": {
+            "value": "40.5 kg（带 Arm 的原厂规格口径，含电池）",
+            "url": "https://support.bostondynamics.com/s/article/spot-arm-specifications"
+          },
+          "reach": {
+            "value": "机械臂与夹爪总长 984 mm",
+            "url": "https://support.bostondynamics.com/s/article/spot-arm-specifications"
+          }
+        }
+      },
+      {
+        "id": "enterprise",
+        "name": "Spot Enterprise／Dock",
+        "fields": {
+          "joint_dof": {
+            "value": "基础四足 12 轴，按所选载荷扩展",
+            "url": "https://bostondynamics.com/products/spot/"
+          },
+          "arm_payload": {
+            "value": "基础本体未安装机械臂，单臂负载不适用",
+            "url": "https://bostondynamics.com/products/spot/"
+          },
+          "endurance": {
+            "value": "典型任务约 90 min，Dock 支持自主对接与充电",
+            "url": "https://bostondynamics.com/products/spot/"
+          },
+          "weight": {
+            "value": "33.8 kg（基础本体，扩展载荷另计）",
+            "url": "https://bostondynamics.com/products/spot/"
+          }
+        }
+      }
+    ]
+  },
+  "anymal": {
+    "country": "瑞士",
+    "productUrl": "https://www.anybotics.com/robotics/anymal/",
+    "overview": {
+      "height": {
+        "value": "89 cm（现行规格标准步行高度）",
+        "url": "https://www.anybotics.com/anymal-technical-specifications.pdf"
+      },
+      "dof": {
+        "value": "12 轴",
+        "url": "https://www.anybotics.com/anymal-technical-specifications.pdf"
+      },
+      "weight": {
+        "value": "50 kg，含巡检载荷约 55.7 kg",
+        "url": "https://www.anybotics.com/anymal-technical-specifications.pdf"
+      },
+      "use": {
+        "value": "工业巡检、危险环境、足式运动研究",
+        "url": "https://www.anybotics.com/anymal-technical-specifications.pdf"
+      },
+      "production": {
+        "value": "原厂提供产品采购／商务咨询，具体产量未公开",
+        "url": "https://www.anybotics.com/robotics/anymal/"
+      }
+    },
+    "common": {
+      "arm_payload": {
+        "value": "基础本体未安装机械臂，单臂负载不适用",
+        "url": "https://www.anybotics.com/robotics/anymal/"
+      },
+      "sdk": {
+        "value": "原厂客户支持入口，完整实机 SDK 和低层权限按授权确认",
+        "url": "https://support.anybotics.com/"
+      }
+    },
+    "variants": [
+      {
+        "id": "current",
+        "name": "ANYmal 现行巡检配置",
+        "fields": {
+          "joint_dof": {
+            "value": "四腿各 3 个旋转关节，共 12 轴",
+            "url": "https://www.anybotics.com/anymal-technical-specifications.pdf"
+          },
+          "walk_speed": {
+            "value": "最高 1.3 m/s，建议 0.75 m/s",
+            "url": "https://www.anybotics.com/anymal-technical-specifications.pdf"
+          },
+          "compute": {
+            "value": "两块第 8 代 Intel Core i7，Ubuntu 20.04",
+            "url": "https://www.anybotics.com/anymal-technical-specifications.pdf"
+          },
+          "sensors": {
+            "value": "360° LiDAR、6 个深度相机、2 个遥操作相机，巡检载荷含 RGB／热成像／超声",
+            "url": "https://www.anybotics.com/robotics/anymal/"
+          },
+          "bus": {
+            "value": "以太网／Wi-Fi，4G LTE 可选",
+            "url": "https://www.anybotics.com/anymal-technical-specifications.pdf"
+          },
+          "endurance": {
+            "value": "约 90–120 min／约 2 km（巡检任务）",
+            "url": "https://www.anybotics.com/robotics/anymal/"
+          },
+          "body_payload": {
+            "value": "可额外集成约 10 kg 传感载荷",
+            "url": "https://www.anybotics.com/robotics/anymal/"
+          }
+        }
+      },
+      {
+        "id": "b",
+        "name": "ANYmal B 研究构型",
+        "fields": {
+          "joint_dof": {
+            "value": "四腿各 3 个旋转轴，共 12 轴",
+            "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/anybotics_anymal_b"
+          },
+          "mujoco": {
+            "value": "Google DeepMind 提供 B 构型 MJCF",
+            "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/anybotics_anymal_b"
+          },
+          "urdf": {
+            "value": "原厂开源 B 构型机器人描述",
+            "url": "https://github.com/ANYbotics/anymal_b_simple_description"
+          },
+          "isaac_lab": {
+            "value": "Isaac Lab 提供 ANYmal B 运动任务",
+            "url": "https://github.com/isaac-sim/IsaacLab"
+          },
+          "rl_training": {
+            "value": "Isaac Lab 开源任务支持 ANYmal B",
+            "url": "https://github.com/isaac-sim/IsaacLab"
+          }
+        }
+      },
+      {
+        "id": "c",
+        "name": "ANYmal C 研究构型",
+        "fields": {
+          "joint_dof": {
+            "value": "四腿各 3 个旋转轴，共 12 轴",
+            "url": "https://www.anybotics.com/news/the-next-step-in-robotic-industrial-inspection/"
+          },
+          "body_payload": {
+            "value": "最大 10 kg（2019 发布口径）",
+            "url": "https://www.anybotics.com/news/the-next-step-in-robotic-industrial-inspection/"
+          },
+          "endurance": {
+            "value": "单电池约 2 h（2019 发布口径）",
+            "url": "https://www.anybotics.com/news/the-next-step-in-robotic-industrial-inspection/"
+          },
+          "urdf": {
+            "value": "原厂开源 C 构型简化 URDF",
+            "url": "https://github.com/ANYbotics/anymal_c_simple_description"
+          },
+          "mujoco": {
+            "value": "Google DeepMind 提供 C 构型 MJCF",
+            "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/anybotics_anymal_c"
+          },
+          "isaac_lab": {
+            "value": "Isaac Lab 提供 ANYmal C 运动任务",
+            "url": "https://github.com/isaac-sim/IsaacLab"
+          },
+          "rl_training": {
+            "value": "Isaac Lab 开源地形步态训练任务",
+            "url": "https://github.com/isaac-sim/IsaacLab"
+          }
+        }
+      },
+      {
+        "id": "x",
+        "name": "ANYmal X 防爆配置",
+        "fields": {
+          "joint_dof": {
+            "value": "四腿各 3 个旋转关节，共 12 轴",
+            "url": "https://www.anybotics.com/robotics/anymal-x/"
+          },
+          "sdk": {
+            "value": "原厂支持与集成接口由授权客户获取，具体功能核对防爆机型",
+            "url": "https://www.anybotics.com/robotics/anymal-x/"
+          }
+        }
+      }
+    ]
+  },
+  "deep-x30": {
+    "country": "中国",
+    "productUrl": "https://www.deeprobotics.cn/en/products/detail/6.html",
+    "overview": {
+      "height": {
+        "value": "69.5 cm（Pro）／71.5 cm（Max）",
+        "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
+      },
+      "dof": {
+        "value": "12 轴",
+        "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
+      },
+      "weight": {
+        "value": "约 56 kg（Pro）／59 kg（Max）",
+        "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
+      },
+      "use": {
+        "value": "工业巡检、室外作业、复杂地形移动",
+        "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
+      },
+      "production": {
+        "value": "原厂提供产品采购／商务咨询，具体产量未公开",
+        "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "四腿各 3 个旋转轴，共 12 轴",
+        "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
+      },
+      "arm_payload": {
+        "value": "基础本体未安装机械臂，单臂负载不适用",
+        "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
+      },
+      "walk_speed": {
+        "value": "行走 2.5 m/s，峰值约 4.5 m/s",
+        "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
+      },
+      "endurance": {
+        "value": "静置约 4 h、步行约 2.5 h、连续楼梯约 1.5 h",
+        "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
+      },
+      "body_payload": {
+        "value": "额定载荷 20 kg",
+        "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
+      },
+      "sensors": {
+        "value": "广角视觉、深度感知、激光雷达与 IMU，配置按版本核对",
+        "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
+      },
+      "sdk": {
+        "value": "原厂 robotserver C++ SDK 开放导航任务控制与状态监测",
+        "url": "https://github.com/DeepRoboticsLab/robotserver_sdk"
+      },
+      "policy_deploy": {
+        "value": "可通过原厂 SDK 对接导航和任务，低层学习策略权限待核实",
+        "url": "https://github.com/DeepRoboticsLab/robotserver_sdk"
+      },
+      "urdf": {
+        "value": "原厂 X30 URDF、MJCF 与 USD 模型",
+        "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/tree/main/X30"
+      },
+      "mujoco": {
+        "value": "原厂提供 X30 MJCF，按硬件版本核对",
+        "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/tree/main/X30"
+      }
+    },
+    "variants": [
+      {
+        "id": "pro",
+        "name": "X30 Pro",
+        "fields": {
+          "compute": {
+            "value": "双八核工业处理器",
+            "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
+          },
+          "dimensions": {
+            "value": "约 1000 × 470 × 695 mm",
+            "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
+          },
+          "weight": {
+            "value": "约 56 kg",
+            "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
+          }
+        }
+      },
+      {
+        "id": "max",
+        "name": "X30 Max",
+        "fields": {
+          "compute": {
+            "value": "三八核工业处理器",
+            "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
+          },
+          "dimensions": {
+            "value": "约 1000 × 470 × 715 mm",
+            "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
+          },
+          "weight": {
+            "value": "约 59 kg",
+            "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
+          }
+        }
+      }
+    ]
+  },
+  "deep-lite3": {
+    "country": "中国",
+    "productUrl": "https://www.deeprobotics.cn/products/detail/7.html",
+    "overview": {
+      "height": {
+        "value": "40.6–49.6 cm（按配置站姿）",
+        "url": "https://www.deeprobotics.cn/products/detail/7.html"
+      },
+      "dof": {
+        "value": "12 轴",
+        "url": "https://www.deeprobotics.cn/products/detail/7.html"
+      },
+      "weight": {
+        "value": "约 12–13.5 kg（含电池，按配置）",
+        "url": "https://www.deeprobotics.cn/products/detail/7.html"
+      },
+      "use": {
+        "value": "控制教学、步态学习、感知研究",
+        "url": "https://www.deeprobotics.cn/products/detail/7.html"
+      },
+      "production": {
+        "value": "官网开放下单，公布交付安排；具体产量未公开",
+        "url": "https://www.deeprobotics.cn/robot/index/lite3.html"
+      },
+      "price": {
+        "value": "¥16,900 起（官网体验版展示）",
+        "url": "https://www.deeprobotics.cn/robot/index/lite3.html"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "四腿各 3 个旋转关节，共 12 轴",
+        "url": "https://www.deeprobotics.cn/products/detail/7.html"
+      },
+      "arm_payload": {
+        "value": "基础本体未安装机械臂，单臂负载不适用",
+        "url": "https://www.deeprobotics.cn/products/detail/7.html"
+      },
+      "walk_speed": {
+        "value": "最大工作速度 2.5 m/s",
+        "url": "https://www.deeprobotics.cn/products/detail/7.html"
+      },
+      "urdf": {
+        "value": "原厂模型库提供 Lite3 URDF、MJCF 与 USD",
+        "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/tree/main/Lite3"
+      },
+      "mujoco": {
+        "value": "原厂 Lite3 MJCF 与部署仿真",
+        "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/tree/main/Lite3"
+      },
+      "isaac_lab": {
+        "value": "原厂 rl_training 基于 Isaac Lab，提供 Lite3 任务",
+        "url": "https://github.com/DeepRoboticsLab/rl_training"
+      },
+      "rl_training": {
+        "value": "原厂 RSL-RL 步态训练及推理代码",
+        "url": "https://github.com/DeepRoboticsLab/rl_training"
+      },
+      "endurance": {
+        "value": "空载约 1.5–2 h",
+        "url": "https://www.deeprobotics.cn/products/detail/7.html"
+      },
+      "max_torque": {
+        "value": "髋侧摆／前摆最大 24 N·m，膝关节最大 36 N·m",
+        "url": "https://developer.deeprobotics.cn/docs/lite3/guide/hardware/joint/"
+      }
+    },
+    "variants": [
+      {
+        "id": "experience",
+        "name": "Lite3 体验版",
+        "fields": {
+          "dimensions": {
+            "value": "约 610 × 370 × 406 mm",
+            "url": "https://www.deeprobotics.cn/products/detail/7.html"
+          },
+          "weight": {
+            "value": "约 12 kg（含电池）",
+            "url": "https://www.deeprobotics.cn/products/detail/7.html"
+          },
+          "body_payload": {
+            "value": "持续运行 5 kg",
+            "url": "https://www.deeprobotics.cn/products/detail/7.html"
+          },
+          "compute": {
+            "value": "八核 64 位工业级处理器 ×1",
+            "url": "https://www.deeprobotics.cn/products/detail/7.html"
+          },
+          "sensors": {
+            "value": "广角相机 ×1、超声波雷达 ×2、IMU",
+            "url": "https://www.deeprobotics.cn/products/detail/7.html"
+          },
+          "bus": {
+            "value": "官网未列外部通讯接口",
+            "url": "https://www.deeprobotics.cn/products/detail/7.html"
+          },
+          "sdk": {
+            "value": "官网未列外部通讯接口，实机开发权限需向原厂确认",
+            "url": "https://www.deeprobotics.cn/products/detail/7.html"
+          }
+        }
+      },
+      {
+        "id": "explore",
+        "name": "Lite3 探索版",
+        "fields": {
+          "dimensions": {
+            "value": "约 610 × 370 × 445 mm",
+            "url": "https://www.deeprobotics.cn/products/detail/7.html"
+          },
+          "weight": {
+            "value": "约 12.2 kg（含电池）",
+            "url": "https://www.deeprobotics.cn/products/detail/7.html"
+          },
+          "body_payload": {
+            "value": "持续运行 4.5 kg",
+            "url": "https://www.deeprobotics.cn/products/detail/7.html"
+          },
+          "compute": {
+            "value": "八核 64 位工业级处理器 ×1",
+            "url": "https://www.deeprobotics.cn/products/detail/7.html"
+          },
+          "sensors": {
+            "value": "广角相机 ×1、超声波雷达 ×2、IMU",
+            "url": "https://www.deeprobotics.cn/products/detail/7.html"
+          },
+          "bus": {
+            "value": "以太网，外部 24／12／5 V 供电；Motion SDK 使用 UDP",
+            "url": "https://www.deeprobotics.cn/products/detail/7.html"
+          },
+          "sdk": {
+            "value": "原厂开源运动 SDK 与底层关节例程",
+            "url": "https://github.com/DeepRoboticsLab/Lite3_MotionSDK"
+          },
+          "torque_control": {
+            "value": "原厂 SDK 支持纯力矩、位置、速度与混合控制",
+            "url": "https://github.com/DeepRoboticsLab/Lite3_MotionSDK"
+          },
+          "policy_deploy": {
+            "value": "原厂 sdk_deploy 提供 ONNX 策略的 MuJoCo 和实机运行",
+            "url": "https://github.com/DeepRoboticsLab/sdk_deploy"
+          },
+          "ros2": {
+            "value": "原厂 sdk_deploy 提供 ROS 2 状态与控制主题及实机部署",
+            "url": "https://github.com/DeepRoboticsLab/sdk_deploy"
+          }
+        }
+      },
+      {
+        "id": "pro",
+        "name": "Lite3 专业版",
+        "fields": {
+          "dimensions": {
+            "value": "约 610 × 370 × 450 mm",
+            "url": "https://www.deeprobotics.cn/products/detail/7.html"
+          },
+          "weight": {
+            "value": "约 12.9 kg（含电池）",
+            "url": "https://www.deeprobotics.cn/products/detail/7.html"
+          },
+          "body_payload": {
+            "value": "持续运行 4 kg",
+            "url": "https://www.deeprobotics.cn/products/detail/7.html"
+          },
+          "compute": {
+            "value": "八核 64 位工业级处理器 + NVIDIA Xavier NX",
+            "url": "https://www.deeprobotics.cn/products/detail/7.html"
+          },
+          "sensors": {
+            "value": "深度相机 ×1、广角相机 ×1、超声波雷达 ×2、IMU",
+            "url": "https://www.deeprobotics.cn/products/detail/7.html"
+          },
+          "bus": {
+            "value": "以太网、USB 3.0、HDMI；Motion SDK 使用 UDP",
+            "url": "https://www.deeprobotics.cn/products/detail/7.html"
+          },
+          "sdk": {
+            "value": "原厂开源运动 SDK 与底层关节例程",
+            "url": "https://github.com/DeepRoboticsLab/Lite3_MotionSDK"
+          },
+          "torque_control": {
+            "value": "原厂 SDK 支持纯力矩、位置、速度与混合控制",
+            "url": "https://github.com/DeepRoboticsLab/Lite3_MotionSDK"
+          },
+          "policy_deploy": {
+            "value": "原厂 sdk_deploy 提供 ONNX 策略的 MuJoCo 和实机运行",
+            "url": "https://github.com/DeepRoboticsLab/sdk_deploy"
+          },
+          "ros2": {
+            "value": "原厂 sdk_deploy 提供 ROS 2 状态与控制主题及实机部署",
+            "url": "https://github.com/DeepRoboticsLab/sdk_deploy"
+          }
+        }
+      },
+      {
+        "id": "lidar",
+        "name": "Lite3 激光版",
+        "fields": {
+          "dimensions": {
+            "value": "约 610 × 370 × 496 mm",
+            "url": "https://www.deeprobotics.cn/products/detail/7.html"
+          },
+          "weight": {
+            "value": "约 13.5 kg（含电池）",
+            "url": "https://www.deeprobotics.cn/products/detail/7.html"
+          },
+          "body_payload": {
+            "value": "持续运行 2.5 kg",
+            "url": "https://www.deeprobotics.cn/products/detail/7.html"
+          },
+          "compute": {
+            "value": "八核 64 位工业级处理器 + NVIDIA Xavier NX",
+            "url": "https://www.deeprobotics.cn/products/detail/7.html"
+          },
+          "sensors": {
+            "value": "激光雷达 ×1、深度相机 ×1、广角相机 ×1、超声波雷达 ×2、IMU",
+            "url": "https://www.deeprobotics.cn/products/detail/7.html"
+          },
+          "bus": {
+            "value": "以太网、USB 3.0、HDMI；Motion SDK 使用 UDP",
+            "url": "https://www.deeprobotics.cn/products/detail/7.html"
+          },
+          "sdk": {
+            "value": "原厂开源运动 SDK 与底层关节例程",
+            "url": "https://github.com/DeepRoboticsLab/Lite3_MotionSDK"
+          },
+          "torque_control": {
+            "value": "原厂 SDK 支持纯力矩、位置、速度与混合控制",
+            "url": "https://github.com/DeepRoboticsLab/Lite3_MotionSDK"
+          },
+          "policy_deploy": {
+            "value": "原厂 sdk_deploy 提供 ONNX 策略的 MuJoCo 和实机运行",
+            "url": "https://github.com/DeepRoboticsLab/sdk_deploy"
+          },
+          "ros2": {
+            "value": "原厂 sdk_deploy 提供 ROS 2 状态与控制主题及实机部署",
+            "url": "https://github.com/DeepRoboticsLab/sdk_deploy"
+          }
+        }
+      }
+    ]
+  },
+  "deep-lynx-m20": {
+    "country": "中国",
+    "productUrl": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html",
+    "overview": {
+      "height": {
+        "value": "57 cm（常规站姿）",
+        "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
+      },
+      "dof": {
+        "value": "16 轴",
+        "url": "https://www.deeprobotics.us/products/lynx-m20/"
+      },
+      "weight": {
+        "value": "约 35 kg（M20／Pro），36 kg（M20S）",
+        "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
+      },
+      "use": {
+        "value": "工业巡检、轮足越障、运动学习",
+        "url": "https://www.deeprobotics.us/products/lynx-m20/"
+      },
+      "production": {
+        "value": "原厂提供产品采购／商务咨询，具体产量未公开",
+        "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "12 个腿部旋转关节 + 4 个连续旋转轮轴",
+        "url": "https://www.deeprobotics.us/wp-content/uploads/2025/08/Lynx-M20-Series-Hardware-Development-Manual-V0.0.4-0.pdf"
+      },
+      "arm_payload": {
+        "value": "基础本体未安装机械臂，单臂负载不适用",
+        "url": "https://www.deeprobotics.us/wp-content/uploads/2025/08/Lynx-M20-Series-Hardware-Development-Manual-V0.0.4-0.pdf"
+      },
+      "sensors": {
+        "value": "激光雷达 ×2、广角相机 ×2、IMU",
+        "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
+      },
+      "ros2": {
+        "value": "原厂 sdk_deploy 基于 ROS 2，含关节／IMU 状态与控制主题",
+        "url": "https://github.com/DeepRoboticsLab/sdk_deploy"
+      },
+      "bus": {
+        "value": "底层 ROS 2／DDS 通信，原厂文档描述 drdds 消息",
+        "url": "https://github.com/DeepRoboticsLab/sdk_deploy"
+      },
+      "policy_deploy": {
+        "value": "原厂 sdk_deploy 提供 sim-to-sim 和 sim-to-real 策略推理",
+        "url": "https://github.com/DeepRoboticsLab/sdk_deploy"
+      },
+      "isaac_lab": {
+        "value": "原厂 Isaac Lab 训练代码支持 M20／M20S",
+        "url": "https://github.com/DeepRoboticsLab/rl_training"
+      },
+      "rl_training": {
+        "value": "原厂 rl_training 提供对应模型任务",
+        "url": "https://github.com/DeepRoboticsLab/rl_training"
+      },
+      "dimensions": {
+        "value": "约 820 × 430 × 570 mm",
+        "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
+      }
+    },
+    "variants": [
+      {
+        "id": "m20",
+        "name": "LYNX M20",
+        "fields": {
+          "walk_speed": {
+            "value": "推荐 2 m/s，实验上限约 5 m/s",
+            "url": "https://www.deeprobotics.us/products/lynx-m20/"
+          },
+          "endurance": {
+            "value": "空载约 3 h／15 km，满载约 2.5 h／12 km",
+            "url": "https://www.deeprobotics.us/products/lynx-m20/"
+          },
+          "body_payload": {
+            "value": "持续运行 15 kg",
+            "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
+          },
+          "sdk": {
+            "value": "原厂 SDK Deploy 提供 M20 控制，实机 SDK 模式需要激活码",
+            "url": "https://github.com/DeepRoboticsLab/sdk_deploy/tree/main/src/M20_sdk_deploy"
+          },
+          "urdf": {
+            "value": "原厂 M20 URDF、MJCF 与 USD",
+            "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/tree/main/M20"
+          },
+          "mujoco": {
+            "value": "原厂 M20 MuJoCo 仿真及部署",
+            "url": "https://github.com/DeepRoboticsLab/sdk_deploy/tree/main/src/M20_sdk_deploy"
+          },
+          "weight": {
+            "value": "约 35 kg（含电池）",
+            "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
+          },
+          "compute": {
+            "value": "八核 64 位工业级处理器 ×2",
+            "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
+          },
+          "bus": {
+            "value": "外部以太网与 72 V 电源，SDK 部署使用 ROS 2／DDS",
+            "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
+          }
+        }
+      },
+      {
+        "id": "m20-pro",
+        "name": "LYNX M20 Pro",
+        "fields": {
+          "weight": {
+            "value": "约 35 kg（含电池）",
+            "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
+          },
+          "body_payload": {
+            "value": "持续运行 15 kg",
+            "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
+          },
+          "walk_speed": {
+            "value": "工作速度 2 m/s，极限测试 5 m/s",
+            "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
+          },
+          "endurance": {
+            "value": "空载约 3 h／15 km，负载约 2.5 h／12 km",
+            "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
+          },
+          "compute": {
+            "value": "八核 64 位工业级处理器 ×3",
+            "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
+          },
+          "bus": {
+            "value": "以太网／USB，72／24／5 V 电源",
+            "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
+          },
+          "sdk": {
+            "value": "系列支持二次开发；Pro 专用底层权限与模型映射需按交付确认",
+            "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
+          }
+        }
+      },
+      {
+        "id": "m20s",
+        "name": "LYNX M20S",
+        "fields": {
+          "sdk": {
+            "value": "原厂提供独立 M20S 部署目录，需匹配固件及授权",
+            "url": "https://github.com/DeepRoboticsLab/sdk_deploy/tree/main/src/M20S_sdk_deploy"
+          },
+          "urdf": {
+            "value": "原厂 M20S 专用模型",
+            "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/tree/main/M20S"
+          },
+          "mujoco": {
+            "value": "原厂 M20S 独立仿真部署配置",
+            "url": "https://github.com/DeepRoboticsLab/sdk_deploy/tree/main/src/M20S_sdk_deploy"
+          },
+          "weight": {
+            "value": "约 36 kg（含电池）",
+            "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
+          },
+          "body_payload": {
+            "value": "持续运行 35 kg",
+            "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
+          },
+          "walk_speed": {
+            "value": "工作速度 2 m/s，极限测试 9 m/s",
+            "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
+          },
+          "endurance": {
+            "value": "空载约 3.5–5 h／16–20 km，负载约 2.5–3.5 h／12–15 km",
+            "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
+          },
+          "compute": {
+            "value": "八核 64 位工业级处理器 ×3",
+            "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
+          }
+        }
+      }
+    ]
+  },
+  "limx-tron-1": {
+    "country": "中国",
+    "productUrl": "https://www.limxdynamics.com/en/products/tron1",
+    "overview": {
+      "height": {
+        "value": "超过 80 cm（标准形态）",
+        "url": "https://www.limxdynamics.com/pdf/Tron1_1_b803c2ea26.pdf"
+      },
+      "dof": {
+        "value": "6 个腿轴，轮足另有 2 个轮轴",
+        "url": "https://www.limxdynamics.com/pdf/Tron1_1_b803c2ea26.pdf"
+      },
+      "weight": {
+        "value": "小于 20 kg",
+        "url": "https://www.limxdynamics.com/pdf/Tron1_1_b803c2ea26.pdf"
+      },
+      "use": {
+        "value": "双足／轮足控制、强化学习、教学",
+        "url": "https://www.limxdynamics.com/pdf/Tron1_1_b803c2ea26.pdf"
+      },
+      "production": {
+        "value": "原厂提供产品采购／商务咨询，具体产量未公开",
+        "url": "https://www.limxdynamics.com/en/products/tron1"
+      },
+      "price": {
+        "value": "标准版首发早鸟价 ¥69,800 起",
+        "url": "https://www.limxdynamics.com/zh/news/BK000014"
+      }
+    },
+    "common": {
+      "arm_payload": {
+        "value": "基础双足本体未安装机械臂，扩展机械臂负载按套件核对",
+        "url": "https://www.limxdynamics.com/pdf/Tron1_1_b803c2ea26.pdf"
+      },
+      "body_payload": {
+        "value": "标称 10 kg",
+        "url": "https://www.limxdynamics.com/pdf/Tron1_1_b803c2ea26.pdf"
+      },
+      "endurance": {
+        "value": "约 2 h",
+        "url": "https://www.limxdynamics.com/pdf/Tron1_1_b803c2ea26.pdf"
+      },
+      "sensors": {
+        "value": "IMU，可选 RGB-D 与其他传感器套件",
+        "url": "https://www.limxdynamics.com/pdf/Tron1_1_b803c2ea26.pdf"
+      },
+      "sdk": {
+        "value": "原厂公开 Python／C++ 低层运动接口",
+        "url": "https://support.limxdynamics.com/en/docs/tron-1-sdk/low-level-development"
+      },
+      "torque_control": {
+        "value": "SDK 支持关节位置、速度、力矩及增益控制",
+        "url": "https://support.limxdynamics.com/en/docs/tron-1-sdk/low-level-development"
+      },
+      "policy_deploy": {
+        "value": "原厂 ONNX 控制器支持点足、面足、轮足仿真和实机",
+        "url": "https://github.com/limxdynamics/tron1-rl-deploy-python"
+      },
+      "ros2": {
+        "value": "原厂提供独立 ROS 2 策略部署仓库",
+        "url": "https://github.com/limxdynamics/tron1-rl-deploy-ros2"
+      },
+      "urdf": {
+        "value": "原厂各足端的 URDF／xacro 与网格",
+        "url": "https://github.com/limxdynamics/tron1-robot-description"
+      },
+      "mujoco": {
+        "value": "原厂点足、面足与轮足 MuJoCo 模型",
+        "url": "https://github.com/limxdynamics/tron1-mujoco-sim"
+      },
+      "isaac_lab": {
+        "value": "原厂 Isaac Lab 提供三种足端训练任务",
+        "url": "https://github.com/limxdynamics/tron1-rl-isaaclab"
+      },
+      "rl_training": {
+        "value": "原厂训练项目及对应策略运行示例",
+        "url": "https://github.com/limxdynamics/tron1-rl-isaaclab"
+      }
+    },
+    "variants": [
+      {
+        "id": "wheel",
+        "name": "TRON 1 轮足",
+        "fields": {
+          "joint_dof": {
+            "value": "双腿各 3 个旋转关节 + 2 个连续旋转轮轴，共 8 轴",
+            "url": "https://www.limxdynamics.com/pdf/Tron1_1_b803c2ea26.pdf"
+          },
+          "walk_speed": {
+            "value": "轮足最高 3 m/s",
+            "url": "https://www.limxdynamics.com/pdf/Tron1_1_b803c2ea26.pdf"
+          }
+        }
+      },
+      {
+        "id": "point",
+        "name": "TRON 1 点足",
+        "fields": {
+          "joint_dof": {
+            "value": "双腿各 3 个旋转关节，共 6 轴，点接触足端",
+            "url": "https://www.limxdynamics.com/pdf/Tron1_1_b803c2ea26.pdf"
+          },
+          "walk_speed": {
+            "value": "点足小于 1 m/s",
+            "url": "https://www.limxdynamics.com/en/products/tron1/spec"
+          }
+        }
+      },
+      {
+        "id": "sole",
+        "name": "TRON 1 面足",
+        "fields": {
+          "joint_dof": {
+            "value": "双腿各 3 个旋转关节，共 6 轴，平面支撑足端",
+            "url": "https://www.limxdynamics.com/pdf/Tron1_1_b803c2ea26.pdf"
+          },
+          "walk_speed": {
+            "value": "面足小于 1 m/s",
+            "url": "https://www.limxdynamics.com/en/products/tron1/spec"
+          }
+        }
+      }
+    ]
+  }
+}
