@@ -2,7 +2,7 @@
 
 [浏览在线图鉴](https://chenxuh-autobot.github.io/REM-Robot_Embodiment_World/)
 
-追求小而精，涵盖具身智能业界和学界常见本体硬件，包含发布时间、本体参数、型号、开发接口、仿真资产和实机数据。
+包含本体发布时间、本体重要参数、开发接口、仿真资产和实机数据整理。
 
 个人整理资料，仅供学习参考使用。
 
@@ -10,7 +10,3 @@
 
     python3 scripts/build.py
     python3 -m http.server 8000 --directory docs
-
-## 发布
-
-GitHub Pages 直接从 main 分支的 docs 目录发布。每个型号都有独立的静态详情地址。图片作者、源文件和许可在站内「资料口径」页列出。
