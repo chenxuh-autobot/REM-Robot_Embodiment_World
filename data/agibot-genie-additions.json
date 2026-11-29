@@ -1,0 +1,253 @@
+[
+  {
+    "id": "agibot-genie-g1-max",
+    "name": "智元精灵 G1 MAX",
+    "maker": "智元机器人 AGIBOT",
+    "category": "bimanual",
+    "summary": "面向柔性制造的轮式双臂本体，支持升降俯仰、四轮四驱和热插拔换电。适合上下料、搬运和插接等移动操作任务。",
+    "release": {
+      "date": "2024-08-18",
+      "meaning": "同平台以「远征 A2-W」公开发布",
+      "url": "https://jp.agibot.com/article/188/detail/27.html"
+    },
+    "official": [
+      {
+        "title": "智元精灵 G1 MAX 产品页",
+        "url": "https://www.agibot.com.cn/products/G1_Max"
+      },
+      {
+        "title": "AGIBOT G1 MAX 英文产品页",
+        "url": "https://www.agibot.com/products/G1_MAX"
+      },
+      {
+        "title": "智元 818 新品发布会回顾",
+        "url": "https://jp.agibot.com/article/188/detail/27.html"
+      }
+    ],
+    "specs": [
+      {
+        "label": "整机尺寸",
+        "value": "770 × 620 × 1630 mm",
+        "url": "https://www.agibot.com.cn/products/G1_Max"
+      },
+      {
+        "label": "整机重量",
+        "value": "230 kg",
+        "url": "https://www.agibot.com.cn/products/G1_Max"
+      },
+      {
+        "label": "全身自由度",
+        "value": "22",
+        "url": "https://www.agibot.com.cn/products/G1_Max"
+      },
+      {
+        "label": "单臂自由度",
+        "value": "7",
+        "url": "https://www.agibot.com.cn/products/G1_Max"
+      },
+      {
+        "label": "单臂负载",
+        "value": "5 kg",
+        "url": "https://www.agibot.com.cn/products/G1_Max"
+      },
+      {
+        "label": "作业高度",
+        "value": "0–2 m",
+        "url": "https://www.agibot.com.cn/products/G1_Max"
+      },
+      {
+        "label": "底盘",
+        "value": "四轮四驱，可原地转向与蟹行",
+        "url": "https://www.agibot.com.cn/products/G1_Max"
+      },
+      {
+        "label": "电池",
+        "value": "2 kWh，支持热插拔",
+        "url": "https://www.agibot.com.cn/products/G1_Max"
+      },
+      {
+        "label": "充电／续航",
+        "value": "约 2 小时／约 5 小时",
+        "url": "https://www.agibot.com.cn/products/G1_Max"
+      },
+      {
+        "label": "感知",
+        "value": "360° 激光雷达、4 个 AI 视觉传感器、2 个六维力传感器",
+        "url": "https://www.agibot.com.cn/products/G1_Max"
+      }
+    ],
+    "variants": [
+      {
+        "name": "G1 MAX／远征 A2-W",
+        "detail": "中文官网命名为精灵 G1 MAX，英文官网的 G1 MAX 产品地址跳转至 A2_W 路由。首发日期记录 2024 年以远征 A2-W 名称发布的活动。",
+        "url": "https://www.agibot.com/products/G1_MAX"
+      },
+      {
+        "name": "精灵 G1",
+        "detail": "智元另列数采原生双臂平台，采用不同本体规格，有独立词条。",
+        "url": "https://www.agibot.com.cn/products/G1"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "文档",
+        "title": "G1 MAX 产品说明与官方咨询",
+        "url": "https://www.agibot.com.cn/products/G1_Max",
+        "scope": "官方介绍二次开发接口、感知和力控能力，可向厂商确认当前交付的工具与接口。"
+      },
+      {
+        "kind": "文档",
+        "title": "Genie Studio 具身智能开发平台",
+        "url": "https://genie.agibot.com/geniestudio",
+        "scope": "智元数采、训练与部署平台。选型时核对当前版本和 G1 MAX 支持范围。"
+      }
+    ],
+    "notes": [
+      "厂商确认提供二次开发接口和工具，尚未核实公开的 G1 MAX 专用 SDK 下载或精确型号的原厂仿真模型。",
+      "远征 A2-Max 有独立本体构型和发布记录。搜索 G1 MAX 或 A2-W 可以找到这款轮式双臂平台。"
+    ],
+    "tags": [
+      "智元",
+      "精灵",
+      "Genie",
+      "Agibot",
+      "G1 MAX",
+      "G1Max",
+      "A2-W",
+      "A2_W",
+      "轮式双臂",
+      "柔性制造"
+    ]
+  },
+  {
+    "id": "agibot-genie-g2",
+    "name": "智元精灵 G2",
+    "maker": "智元机器人 AGIBOT",
+    "category": "bimanual",
+    "summary": "新一代轮式双臂作业平台，配备全关节力矩传感的七轴双臂和四舵轮底盘，可用于移动操作和精密装配。",
+    "release": {
+      "date": "2025-10-16",
+      "meaning": "精灵 G2 正式发布",
+      "url": "https://www.agibot.com.cn/article/188/detail/96.html"
+    },
+    "official": [
+      {
+        "title": "智元精灵 G2 产品页",
+        "url": "https://www.agibot.com.cn/products/G2"
+      },
+      {
+        "title": "AGIBOT G2 用户手册",
+        "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+      },
+      {
+        "title": "智元精灵系列产品手册",
+        "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
+      }
+    ],
+    "specs": [
+      {
+        "label": "整机尺寸",
+        "value": "760 × 640 × 1225–1795 mm",
+        "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+      },
+      {
+        "label": "整机重量",
+        "value": "185 kg",
+        "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+      },
+      {
+        "label": "双臂自由度",
+        "value": "每臂 7 轴，均有力矩传感",
+        "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+      },
+      {
+        "label": "额定／峰值负载",
+        "value": "单臂 5 kg，双臂额定 10 kg、峰值 15 kg",
+        "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+      },
+      {
+        "label": "臂长",
+        "value": "696 mm",
+        "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+      },
+      {
+        "label": "重复／绝对定位精度",
+        "value": "±0.1 mm／±1 mm（机械臂）",
+        "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+      },
+      {
+        "label": "底盘",
+        "value": "四舵轮全向驱动，最大移动速度 1.5 m/s",
+        "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+      },
+      {
+        "label": "补能",
+        "value": "双电池热插拔，支持自主回充",
+        "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+      },
+      {
+        "label": "全身自由度",
+        "value": "26",
+        "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
+      }
+    ],
+    "variants": [
+      {
+        "name": "精灵 G2",
+        "detail": "独立工业级交互式具身作业型号，规格以本页引用的标准版用户手册为准。",
+        "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+      },
+      {
+        "name": "精灵 G2 Air／G2 Max",
+        "detail": "厂商产品手册为 Air 与 Max 另列参数和场景。Max 面向重载精细作业。",
+        "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "仿真",
+        "title": "精灵 G2 官方 xacro、URDF 和模型网格",
+        "url": "https://github.com/AgibotTech/genie_sim_robot_model/tree/main/robots/genie/g2",
+        "scope": "原厂 GenieSim G2 描述，覆盖 crs／crsB 机械臂和多个末端组合，含模型许可。"
+      },
+      {
+        "kind": "仿真",
+        "title": "Genie Sim 仿真平台",
+        "url": "https://github.com/AgibotTech/genie_sim",
+        "scope": "原厂仿真框架，配合 G2 机器人描述使用。仿真控制与实机接口分别核对。"
+      },
+      {
+        "kind": "文档",
+        "title": "精灵 G2 用户手册",
+        "url": "https://www.agibot.com/DOCS/OS/g2-user-manual",
+        "scope": "原厂结构、规格、控制和日常维护说明。"
+      },
+      {
+        "kind": "文档",
+        "title": "Genie Studio 具身智能开发平台",
+        "url": "https://genie.agibot.com/geniestudio",
+        "scope": "智元采训推开发平台，可核对当前 G2 支持的流程。"
+      },
+      {
+        "kind": "数据",
+        "title": "AGIBOT WORLD 2026",
+        "url": "https://www.agibot.com/news/newsroom/agibot-unveils-new-generation-of-embodie-63",
+        "scope": "原厂公布的实机操作数据项目，按任务批次核对所用构型和使用条款。"
+      }
+    ],
+    "notes": [
+      "条目参数沿用标准版 G2。核对 Air、Max 与末端配置时请查各自的官方资料。",
+      "原厂 G2 仿真模型公开，可按 crs 或 crsB 臂型选择。独立公开下载的 G2 实机低层 SDK 尚未核实。"
+    ],
+    "tags": [
+      "智元",
+      "Agibot",
+      "精灵 G2",
+      "Genie G2",
+      "轮式双臂",
+      "力控",
+      "GenieSim",
+      "亚毫米"
+    ]
+  }
+]

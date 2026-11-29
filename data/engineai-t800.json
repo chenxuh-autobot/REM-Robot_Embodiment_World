@@ -1,0 +1,157 @@
+[
+  {
+    "id": "engineai-t800",
+    "name": "ENGINEAI T800 系列",
+    "maker": "众擎机器人 / ENGINEAI",
+    "category": "humanoid",
+    "summary": "众擎的全尺寸双足人形平台，覆盖基础版、开源版、Pro 和 Max，公开了 Native SDK、ROS 2 接口及动作重定向资产。",
+    "release": {
+      "date": "2025-12-02",
+      "meaning": "众擎发布 T800 商售系列。官网后于 12 月 8 日刊登公告。",
+      "url": "https://www.sina.cn/media/7934412368"
+    },
+    "official": [
+      {
+        "title": "T800 官方产品页",
+        "url": "https://www.engineai.com.cn/product-t800"
+      },
+      {
+        "title": "正式发布公告",
+        "url": "https://www.engineai.com.cn/about-news-media/41.html"
+      },
+      {
+        "title": "首次公开展出",
+        "url": "https://www.engineai.com.cn/about-news-media/16.html"
+      },
+      {
+        "title": "机器人规格与电气接口",
+        "url": "https://www.engineai.com.cn/open/docs/t800/05/02?entry=docs"
+      }
+    ],
+    "specs": [
+      {
+        "label": "商售版站立高度",
+        "value": "1730 mm",
+        "url": "https://www.engineai.com.cn/product-t800"
+      },
+      {
+        "label": "本体及手部自由度",
+        "value": "25 轴（基础版、开源版）。29＋14 轴（Pro，含双手）。32＋14 轴（Max，含双手）。",
+        "url": "https://www.engineai.com.cn/product-t800"
+      },
+      {
+        "label": "开发版／Pro 带电重量",
+        "value": "约 84.5 kg／85.3 kg，按开发文档口径",
+        "url": "https://www.engineai.com.cn/open/docs/t800/05/02?entry=docs"
+      },
+      {
+        "label": "单臂／单腿自由度",
+        "value": "基础版与开源版单臂 5 轴，Pro 与 Max 单臂 7 轴。各版单腿 6 轴。",
+        "url": "https://www.engineai.com.cn/product-t800"
+      },
+      {
+        "label": "最大关节力矩",
+        "value": "450 N·m，厂商标称",
+        "url": "https://www.engineai.com.cn/product-t800"
+      },
+      {
+        "label": "传感器",
+        "value": "头部大视场双目相机，支持 3D LiDAR 的配置见版本表",
+        "url": "https://www.engineai.com.cn/product-t800"
+      },
+      {
+        "label": "续航",
+        "value": "厂商规格表标注 3–5 小时，随工况变化",
+        "url": "https://www.engineai.com.cn/product-t800"
+      },
+      {
+        "label": "电气接口",
+        "value": "开发文档列出 RJ45 千兆以太网等接口",
+        "url": "https://www.engineai.com.cn/open/docs/t800/05/02?entry=docs"
+      }
+    ],
+    "variants": [
+      {
+        "name": "基础版",
+        "detail": "25 轴，每臂 5 轴，Orin NX 16 GB。产品表未标注二次开发支持。",
+        "url": "https://www.engineai.com.cn/product-t800"
+      },
+      {
+        "name": "生态版（开源版，官网亦称开发版）",
+        "detail": "25 轴，每臂 5 轴，配 3D LiDAR。AGX Orin 64 GB，可定制 Thor，支持二次开发。",
+        "url": "https://www.engineai.com.cn/product-t800"
+      },
+      {
+        "name": "锐化版（Pro）",
+        "detail": "29 个本体关节，另含 14 个灵巧手关节。每臂 7 轴，支持二次开发。",
+        "url": "https://www.engineai.com.cn/product-t800"
+      },
+      {
+        "name": "旗舰版（Max）",
+        "detail": "32 个本体关节，另含 14 个灵巧手关节。产品表列 3 轴腰部、5G 与二次开发支持。",
+        "url": "https://www.engineai.com.cn/product-t800"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "SDK",
+        "title": "EngineAI Native Control SDK",
+        "url": "https://github.com/engineai-robotics/engineai_robotics_native_sdk",
+        "scope": "原厂控制 SDK，包含 T800 支持。先核对实机配置、固件与权限。"
+      },
+      {
+        "kind": "SDK",
+        "title": "T800 ROS 2 接口开发文档",
+        "url": "https://www.engineai.com.cn/open/docs/t800/ros2-interface/01?entry=home",
+        "scope": "原厂说明基于 ROS 2 Humble，包含接口范围和开发准备。"
+      },
+      {
+        "kind": "驱动",
+        "title": "EngineAI ROS 2 Workspace",
+        "url": "https://github.com/engineai-robotics/engineai_ros2_workspace",
+        "scope": "原厂二次开发工作区，提供 ROS 2 消息和通信示例。"
+      },
+      {
+        "kind": "仿真",
+        "title": "T800 MuJoCo 与动作重定向",
+        "url": "https://github.com/engineai-robotics/GMR/tree/main/assets/engineai_t800",
+        "scope": "原厂 GMR 项目提供的 T800 MJCF 和网格。模型版本与商售配置需逐项对应。"
+      },
+      {
+        "kind": "仿真",
+        "title": "Native SDK · 仿真与真机部署",
+        "url": "https://github.com/engineai-robotics/engineai_robotics_native_sdk",
+        "scope": "原厂提供 MuJoCo 环境和实机部署流程。按仓库说明选择 T800 模型。"
+      },
+      {
+        "kind": "文档",
+        "title": "T800 开源平台产品说明",
+        "url": "https://www.engineai.com.cn/open/docs/t800/05/01?entry=docs",
+        "scope": "原厂开发版、Pro 版配置与产品说明。"
+      },
+      {
+        "kind": "文档",
+        "title": "T800 连接、URDF 和 SDK 指南",
+        "url": "https://engineai.com.cn/open/docs/t800/support/01?entry=home&product=t800",
+        "scope": "原厂支持指南。文中的 PM01 硬件配置应按 T800 实机接口另行核对。"
+      }
+    ],
+    "notes": [
+      "2025 年 8 月世界机器人大会首次公开展示的 T800 采用当时的展机规格。条目参数采用 2025 年 12 月商售系列和现行开源文档。",
+      "产品页和开发文档的配置范围、重量口径与部分关节说明存在差异。下单、选 URDF 或部署策略前，按交付型号核对关节表及接口权限。",
+      "GMR 可处理 BVH、SMPL-X 或 AMASS 动作输入。现有官方入口中未核实到独立的 T800 实机数据集。"
+    ],
+    "tags": [
+      "众擎",
+      "T800",
+      "EngineAI T800",
+      "开源版",
+      "开发版",
+      "Pro",
+      "Max",
+      "Native SDK",
+      "ROS 2",
+      "GMR"
+    ]
+  }
+]

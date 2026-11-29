@@ -1,6 +1,6 @@
 # 数据源与字段
 
-条目按本体类别存放在 JSON 文件中，图像来源在 media.json 中单列。每个机型的规格、版本和链接由 scripts/build.py 生成到 docs/robots/ 下。
+条目按本体类别存放在 JSON 文件中，图像来源在 media.json 中单列。每个机型都需要本地图片、替代文字、来源和署名。已核实的许可用 license 和 licenseUrl 记录，其他图片用 rights 说明出版和来源。每个机型的规格、版本和链接由 scripts/build.py 生成到 docs/robots/ 下。
 
 | 字段 | 内容 |
 |---|---|
@@ -15,3 +15,13 @@
 | tags | 目录可检索的别称和术语 |
 
 资料优先采用厂商规格、文档、代码仓库，以及论文和数据项目原始页面。发布、商售和项目公开时间按事件文字区分。没有足够依据的数据保留为未确认，仿真链接标注模型使用范围。
+
+## 首页配图
+
+图片使用内置 ImageGen 生成，站点以 WebP 发布。概念图中的本体为虚构设计。
+
+```text
+Use case: stylized-concept.
+Asset type: original landscape hero artwork for a bilingual embodied AI robot catalog website, approximately 5:4 or 4:3 framing.
+Scene: an editorial studio photograph of three invented robotic embodiments in a dark robotics lab. A graphite and brushed-aluminum compact biped with a narrow rectangular sensor visor stands in the central-right middle distance. A wheel-legged field robot lower left and a single white and dark-metal bench manipulator farther right make the montage read as a varied hardware collection. Make the mechanisms plausible and distinct. The entire robots and important details fit with breathing room; allow safe overscan at every edge for responsive crops. Strong tonal depth against a near-black studio, cool metallic surfaces, restrained warm coral-red edge lighting, soft haze only in the far background, subtle hard-floor reflections. Sophisticated engineered realism, sharp hardware photography, sculptural silhouettes, crisp readable image at small screen width. Use no visual identity of any real product or manufacturer. No Unitree G1 references, logos, lettering, diagrams, data overlays, watermarks, frames or borders. Do not place any text in the image.
+```

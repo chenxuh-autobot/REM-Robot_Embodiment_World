@@ -248,5 +248,216 @@
     "license": "BSD-3-Clause",
     "licenseUrl": "https://github.com/unitreerobotics/unitree_mujoco/blob/1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d/LICENSE",
     "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d/unitree_robots/b2w/b2w.xml"
+  },
+  "booster-k1": {
+    "file": "booster-k1.webp",
+    "width": 620,
+    "height": 620,
+    "alt": "Booster K1 22 DoF · 仿真模型图",
+    "credit": "Booster Robotics 原厂模型 / REM 渲染",
+    "license": "BSD-3-Clause",
+    "licenseUrl": "https://github.com/BoosterRobotics/booster_assets/blob/12a97516f57469078707afb587a5f84c1cb110d1/LICENSE",
+    "url": "https://github.com/BoosterRobotics/booster_assets/blob/12a97516f57469078707afb587a5f84c1cb110d1/robots/K1/K1_22dof.xml"
+  },
+  "booster-t2": {
+    "file": "booster-t2.webp",
+    "width": 620,
+    "height": 620,
+    "alt": "Booster T2 31 DoF · 仿真模型图",
+    "credit": "Booster Robotics 原厂模型 / REM 渲染",
+    "license": "BSD-3-Clause",
+    "licenseUrl": "https://github.com/BoosterRobotics/booster_assets/blob/12a97516f57469078707afb587a5f84c1cb110d1/LICENSE",
+    "url": "https://github.com/BoosterRobotics/booster_assets/blob/12a97516f57469078707afb587a5f84c1cb110d1/robots/T2/T2_31dof/T2_31dof.xml"
+  },
+  "fourier-gr1": {
+    "file": "fourier-gr1.webp",
+    "width": 620,
+    "height": 620,
+    "alt": "Fourier GR-1（GR1T2） · 仿真模型图",
+    "credit": "傅利叶 原厂模型 / REM 渲染",
+    "license": "GPL-3.0",
+    "licenseUrl": "https://github.com/FFTAI/Wiki-GRx-Models/blob/7d96c758f048fe1bf92b3258864d94771ae0c093/LICENSE",
+    "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/7d96c758f048fe1bf92b3258864d94771ae0c093/GRX/GR1/gr1t2/urdf/gr1t2_fourier_hand_6dof.urdf"
+  },
+  "fourier-gr2": {
+    "file": "fourier-gr2.webp",
+    "width": 620,
+    "height": 620,
+    "alt": "Fourier GR-2（GR2 3.8.7） · 仿真模型图",
+    "credit": "傅利叶 原厂模型 / REM 渲染",
+    "license": "GPL-3.0",
+    "licenseUrl": "https://github.com/FFTAI/Wiki-GRx-Models/blob/7d96c758f048fe1bf92b3258864d94771ae0c093/LICENSE",
+    "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/7d96c758f048fe1bf92b3258864d94771ae0c093/GRX/GR2/gr2v3_8_7/mjcf/gr2v3_8_7.xml"
+  },
+  "deep-lite3": {
+    "file": "deep-lite3.webp",
+    "width": 680,
+    "height": 500,
+    "alt": "DEEP Robotics Lite3 · 仿真模型图",
+    "credit": "DEEPRoboticsLab 原厂模型 / REM 渲染",
+    "license": "BSD-3-Clause",
+    "licenseUrl": "https://github.com/DeepRoboticsLab/sdk_deploy/blob/aebe93a7db39ecfec01af40ba269b8456b733d94/LICENSE",
+    "url": "https://github.com/DeepRoboticsLab/sdk_deploy/blob/aebe93a7db39ecfec01af40ba269b8456b733d94/src/Lite3_sdk_deploy/Lite3_description/lite3_mjcf/mjcf/Lite3.xml"
+  },
+  "deep-lynx-m20": {
+    "file": "deep-lynx-m20.webp",
+    "width": 680,
+    "height": 500,
+    "alt": "DEEP Robotics LYNX M20 · 仿真模型图",
+    "credit": "DEEPRoboticsLab 原厂模型 / REM 渲染",
+    "license": "BSD-3-Clause",
+    "licenseUrl": "https://github.com/DeepRoboticsLab/sdk_deploy/blob/aebe93a7db39ecfec01af40ba269b8456b733d94/LICENSE",
+    "url": "https://github.com/DeepRoboticsLab/sdk_deploy/blob/aebe93a7db39ecfec01af40ba269b8456b733d94/src/M20_sdk_deploy/M20_description/m20_mjcf/mjcf/M20.xml"
+  },
+  "deep-x30": {
+    "file": "deep-x30.webp",
+    "width": 700,
+    "height": 700,
+    "alt": "DEEP Robotics X30 · 原厂产品图",
+    "credit": "云深处科技 / DEEP Robotics",
+    "url": "https://www.deeprobotics.us/wp-content/uploads/2025/07/deep-robotics-x30-quadruped-robot.png",
+    "rights": "原厂公开产品图片"
+  },
+  "unitree-as2-w": {
+    "file": "unitree-as2-w.webp",
+    "width": 680,
+    "height": 500,
+    "alt": "Unitree As2-W · 仿真模型图",
+    "credit": "Unitree Robotics 原厂模型 / REM 渲染",
+    "license": "BSD-3-Clause",
+    "licenseUrl": "https://github.com/unitreerobotics/unitree_ros/blob/ed3803887b2690d445b534084df0c50d7507d76a/LICENSE",
+    "url": "https://github.com/unitreerobotics/unitree_ros/blob/ed3803887b2690d445b534084df0c50d7507d76a/robots/as2w_description/as2w.urdf"
+  },
+  "engineai-pm01": {
+    "file": "engineai-pm01.webp",
+    "width": 680,
+    "height": 500,
+    "alt": "ENGINEAI PM01 · 仿真模型图",
+    "credit": "engineai-robotics 原厂模型 / REM 渲染",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/engineai-robotics/GMR/blob/71e02c0598f6d6c6fe1514bf1d69bc24e82f801e/LICENSE",
+    "url": "https://github.com/engineai-robotics/GMR/blob/71e02c0598f6d6c6fe1514bf1d69bc24e82f801e/assets/engineai_pm01/xml/serial_pm_v2.xml"
+  },
+  "xhumanoid-tienkung3": {
+    "file": "xhumanoid-tienkung3.webp",
+    "width": 680,
+    "height": 500,
+    "alt": "具身天工 3.0 · 仿真模型图",
+    "credit": "Open-X-Humanoid 原厂模型 / REM 渲染",
+    "license": "Apache-2.0",
+    "licenseUrl": "https://github.com/Open-X-Humanoid/xSIM_MUJOCO/blob/942469c660ec93e6d7ae9e78026db81cfa623591/LICENSE",
+    "url": "https://github.com/Open-X-Humanoid/xSIM_MUJOCO/blob/942469c660ec93e6d7ae9e78026db81cfa623591/resources/tiangong3/urdf/tiangong3.xml"
+  },
+  "agibot-x2": {
+    "file": "agibot-x2.webp",
+    "width": 680,
+    "height": 500,
+    "alt": "AGIBOT 灵犀 X2 Ultra · 仿真模型图",
+    "credit": "智元原厂模型 / REM 渲染",
+    "license": "MulanPSL-2.0",
+    "licenseUrl": "https://github.com/AgibotTech/agibot_x2_urdf/blob/575cc6b988f976c23550e0db85aa1e5475d3652d/LICENSE",
+    "url": "https://github.com/AgibotTech/agibot_x2_urdf/blob/575cc6b988f976c23550e0db85aa1e5475d3652d/X2_URDF-v1.4.0/X2-Ultra.xml"
+  },
+  "mobile-aloha": {
+    "file": "mobile-aloha.webp",
+    "width": 293,
+    "height": 388,
+    "alt": "Mobile ALOHA · 论文整机图",
+    "credit": "Zipeng Fu、Tony Z. Zhao、Chelsea Finn",
+    "url": "https://mobile-aloha.github.io/resources/mobile-aloha.pdf#page=3",
+    "rights": "原论文图 2 的整机视图节选"
+  },
+  "cobot-magic": {
+    "file": "cobot-magic.webp",
+    "width": 780,
+    "height": 439,
+    "alt": "COBOT MAGIC · 原厂产品图",
+    "credit": "松灵机器人 / AgileX Robotics",
+    "url": "https://www.agilex.ai/raw/images/page-manage_690aef2d5e78cfa260412cb5_1762324391141-521590441.png",
+    "rights": "原厂公开产品图片"
+  },
+  "reachy-2": {
+    "file": "reachy-2.webp",
+    "width": 684,
+    "height": 690,
+    "alt": "Reachy 2 · 原厂文档配图",
+    "credit": "Pollen Robotics",
+    "url": "https://docs.pollen-robotics.com/hello_reachy2.png",
+    "rights": "原厂文档首页配图"
+  },
+  "ddt-tita": {
+    "file": "ddt-tita.webp",
+    "width": 690,
+    "height": 690,
+    "alt": "DDT TITA · 原厂产品图",
+    "credit": "Direct Drive Tech",
+    "url": "https://shop.directdrive.com/cdn/shop/files/1_a859cd9f-c3be-460b-bf87-a8b3a594ebfc_1000x.jpg?v=1685304838",
+    "rights": "原厂公开产品图片"
+  },
+  "unitree-g1-d": {
+    "file": "unitree-g1-d.webp",
+    "width": 620,
+    "height": 620,
+    "alt": "Unitree G1-D 双臂机器人 · 仿真模型图",
+    "credit": "Unitree Robotics 原厂模型 / REM 渲染",
+    "url": "https://github.com/unitreerobotics/unitree_ros/blob/ed3803887b2690d445b534084df0c50d7507d76a/robots/g1_d_description/g1_d_with_dex1_1.urdf",
+    "license": "BSD-3-Clause",
+    "licenseUrl": "https://github.com/unitreerobotics/unitree_ros/blob/ed3803887b2690d445b534084df0c50d7507d76a/LICENSE"
+  },
+  "engineai-t800": {
+    "file": "engineai-t800.webp",
+    "width": 620,
+    "height": 620,
+    "alt": "ENGINEAI T800 · 仿真模型图",
+    "credit": "众擎 GMR 项目原厂模型 / REM 渲染",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/engineai-robotics/GMR/blob/71e02c0598f6d6c6fe1514bf1d69bc24e82f801e/LICENSE",
+    "url": "https://github.com/engineai-robotics/GMR/blob/71e02c0598f6d6c6fe1514bf1d69bc24e82f801e/assets/engineai_t800/t800_mocap.xml"
+  },
+  "agibot-genie-g1": {
+    "file": "agibot-genie-g1.webp",
+    "width": 471,
+    "height": 740,
+    "alt": "智元精灵 G1 整机 · 官网产品图",
+    "credit": "智元机器人 AGIBOT",
+    "url": "https://cms-tos.agibot.com/legacy/cn/public/static/index/images/pro-A2D/proA2DOne-img.png",
+    "rights": "厂商官网公开产品图，版权归原权利人"
+  },
+  "agibot-genie-g1-max": {
+    "file": "agibot-genie-g1-max.webp",
+    "width": 444,
+    "height": 705,
+    "alt": "智元精灵 G1 MAX 整机 · 官网产品图",
+    "credit": "智元机器人 AGIBOT",
+    "url": "https://cms-tos.agibot.com/legacy/cn/public/static/index/images/proA2WTwo-img.png",
+    "rights": "厂商官网公开产品图，版权归原权利人"
+  },
+  "agibot-genie-g2": {
+    "file": "agibot-genie-g2.webp",
+    "width": 760,
+    "height": 570,
+    "alt": "智元精灵 G2 整机 · 官网产品图",
+    "credit": "智元机器人 AGIBOT",
+    "url": "https://cms-tos.agibot.com/legacy/cn/public/static/index/images/G2/G2One-img1.jpg",
+    "rights": "厂商官网公开产品图，版权归原权利人"
+  },
+  "agibot-a2": {
+    "file": "agibot-a2.webp",
+    "width": 480,
+    "height": 720,
+    "alt": "智元远征 A2 Ultra · 厂商产品图",
+    "credit": "智元机器人 / AGIBOT",
+    "url": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/static/index/en/images/A2_Ultra/A2Ultra_Seven-img.png",
+    "rights": "厂商公开产品图，原图权利归权利人"
+  },
+  "agibot-a3": {
+    "file": "agibot-a3.webp",
+    "width": 620,
+    "height": 620,
+    "alt": "智元远征 A3 · T3.0 仿真模型图",
+    "credit": "智元机器人原厂模型 / REM 渲染",
+    "license": "MulanPSL-2.0",
+    "licenseUrl": "https://github.com/AgibotTech/A3-A3U-robot-model/blob/589f508ff357447c610a3f3004419035ddc8f153/LICENSE.txt",
+    "url": "https://github.com/AgibotTech/A3-A3U-robot-model/blob/589f508ff357447c610a3f3004419035ddc8f153/a3_t3d0/mjcf/a3_t3d0.xml"
   }
 }

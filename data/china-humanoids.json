@@ -1,0 +1,305 @@
+[
+  {
+    "id": "agibot-x2",
+    "name": "AGIBOT 灵犀 X2",
+    "maker": "智元机器人 / AGIBOT",
+    "category": "compact",
+    "summary": "面向交互和开发的紧凑双足人形系列。原厂已提供 X2 Ultra 的 AimDK，也发布了 EDU 与 Ultra 对应的 URDF 和 MuJoCo 模型。",
+    "release": {
+      "date": "2025-03-11",
+      "meaning": "灵犀 X2 系列首次发布，现行参数按 X2 Ultra 开发文档",
+      "url": "https://www.shio.gov.cn/TrueCMS/shxwbgs/wxdtt/content/1b0afef3-2b08-42bb-9ae0-a67851296bb6.htm"
+    },
+    "official": [
+      {
+        "title": "查看官网",
+        "url": "https://www.agibot.com/products/X2"
+      },
+      {
+        "title": "智元灵犀 X2 开发文档",
+        "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/part_name.html"
+      }
+    ],
+    "specs": [
+      {
+        "label": "旗舰版总自由度",
+        "value": "30 轴，按原厂开发文档的本体口径",
+        "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/part_name.html"
+      },
+      {
+        "label": "单臂 / 单腿",
+        "value": "每臂 7 轴，每腿 6 轴",
+        "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/part_name.html"
+      },
+      {
+        "label": "头部 / 腰部",
+        "value": "头部 1 轴，腰部 3 轴",
+        "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/part_name.html"
+      },
+      {
+        "label": "感知配置",
+        "value": "激光雷达、前视双目 RGB、RGB-D 相机与后视 RGB",
+        "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/part_name.html"
+      },
+      {
+        "label": "可选末端",
+        "value": "OmniPicker 夹爪，或 OmniHand 灵巧手（含触觉款）",
+        "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/part_name.html"
+      }
+    ],
+    "variants": [
+      {
+        "name": "X2 Ultra",
+        "detail": "30 轴旗舰版。可选夹爪或灵巧手，并支持扩展遥操作和充电站。",
+        "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/part_name.html"
+      },
+      {
+        "name": "X2 EDU",
+        "detail": "原厂 v1.4.0 资产将 EDU 与 Ultra 分别提供，按硬件版本选 URDF 或 MJCF。",
+        "url": "https://github.com/AgibotTech/agibot_x2_urdf"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "SDK",
+        "title": "AimDK X2 · 获取 SDK",
+        "url": "https://x2-aimdk.agibot.com/zh-cn/latest/get_sdk/index.html",
+        "scope": "智元原厂发布与安装入口，按实机版本选包。"
+      },
+      {
+        "kind": "仿真",
+        "title": "智元 X2 原厂 URDF / MJCF",
+        "url": "https://github.com/AgibotTech/agibot_x2_urdf",
+        "scope": "同一仓库含 v1.3.0 / v1.4.0，及 EDU、Ultra 与末端配置。"
+      },
+      {
+        "kind": "文档",
+        "title": "AimDK X2 · 产品简介",
+        "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/part_name.html",
+        "scope": "本体自由度、传感器与末端选配。"
+      },
+      {
+        "kind": "文档",
+        "title": "AimDK X2 · 末端执行器控制",
+        "url": "https://x2-aimdk.agibot.com/zh-cn/latest/Interface/control_mod/endeffector.html",
+        "scope": "原厂文档，按夹爪或手部型号选择接口。"
+      }
+    ],
+    "notes": [
+      "本页规格采用 X2 Ultra 的开发文档口径。具体硬件、末端与 SDK 版本以实机为准。",
+      "配图采用 v1.4.0 原厂仿真模型。"
+    ],
+    "tags": [
+      "灵犀X2",
+      "智元X2",
+      "X2 Ultra",
+      "X2 EDU",
+      "AimDK"
+    ]
+  },
+  {
+    "id": "engineai-pm01",
+    "name": "ENGINEAI PM01",
+    "maker": "众擎机器人 / ENGINEAI",
+    "category": "compact",
+    "summary": "众擎的紧凑双足人形，公开 ROS 2 文档、机器人描述与运动重定向资源。现行教育版、导航版分列。",
+    "release": {
+      "date": "2024-12-24",
+      "meaning": "众擎新品发布活动公开 PM01",
+      "url": "https://www.engineai.com.cn/about-news-media/35.html"
+    },
+    "official": [
+      {
+        "title": "查看官网",
+        "url": "https://www.engineai.com.cn/product-pm01"
+      },
+      {
+        "title": "官方规格对照",
+        "url": "https://en.engineai.com.cn/product-pm01.html"
+      },
+      {
+        "title": "官方资料下载",
+        "url": "https://www.engineai.com.cn/product-support-pm01"
+      }
+    ],
+    "specs": [
+      {
+        "label": "站立高度",
+        "value": "1400 mm（2026 版）",
+        "url": "https://en.engineai.com.cn/product-pm01.html"
+      },
+      {
+        "label": "本体关节自由度",
+        "value": "24 轴（2026 教育版）",
+        "url": "https://en.engineai.com.cn/product-pm01.html"
+      },
+      {
+        "label": "含电池重量",
+        "value": "约 44.0 kg（2026 教育版），约 44.5 kg（2026 导航版）",
+        "url": "https://en.engineai.com.cn/product-pm01.html"
+      },
+      {
+        "label": "单臂 / 单腿",
+        "value": "每臂 5 轴，每腿 6 轴（2026 教育版）",
+        "url": "https://en.engineai.com.cn/product-pm01.html"
+      },
+      {
+        "label": "最大关节力矩",
+        "value": "164 N·m，官网标称",
+        "url": "https://en.engineai.com.cn/product-pm01.html"
+      },
+      {
+        "label": "算力与感知",
+        "value": "Jetson Orin NX 16 GB，头部和腰部双目相机（2026 教育版）",
+        "url": "https://en.engineai.com.cn/product-pm01.html"
+      },
+      {
+        "label": "续航",
+        "value": "2 h（2026 教育版标称）",
+        "url": "https://en.engineai.com.cn/product-pm01.html"
+      }
+    ],
+    "variants": [
+      {
+        "name": "2026 教育版",
+        "detail": "约 44.0 kg，机身厚度 253 mm，原厂表列两组双目相机和二次开发支持。",
+        "url": "https://en.engineai.com.cn/product-pm01.html"
+      },
+      {
+        "name": "2026 导航版",
+        "detail": "约 44.5 kg，机身厚度 295 mm。导航相关配置查原厂独立规格表。",
+        "url": "https://en.engineai.com.cn/product-pm01.html"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "SDK",
+        "title": "PM01 ROS 2 入门",
+        "url": "https://engineai.com.cn/open/docs/pm01/01/01",
+        "scope": "众擎的 PM01 开发指南，从 ROS 2 环境到本体通信。"
+      },
+      {
+        "kind": "仿真",
+        "title": "EngineAI PM01 MuJoCo / GMR",
+        "url": "https://github.com/engineai-robotics/GMR",
+        "scope": "众擎仓库收录 PM01 MJCF 和动作重定向流程。"
+      },
+      {
+        "kind": "仿真",
+        "title": "EngineAI 机器人描述",
+        "url": "https://github.com/engineai-robotics/engineai_robotics_description",
+        "scope": "原厂模型入口，按仓库版本选择 PM01。"
+      },
+      {
+        "kind": "文档",
+        "title": "PM01 开放开发文档",
+        "url": "https://www.engineai.com.cn/open/docs/pm01/pm01/01?entry=home",
+        "scope": "厂商文档与产品概述。"
+      }
+    ],
+    "notes": [
+      "首发日期和当前 2026 两款配置的规格分别核对。原厂 GMR 模型图用于识别 PM01 本体。",
+      "将仿真策略迁移到实机时，按当前固件核对关节顺序和开发接口。"
+    ],
+    "tags": [
+      "众擎",
+      "PM01",
+      "PM-01",
+      "Education",
+      "Navigation",
+      "GMR"
+    ]
+  },
+  {
+    "id": "xhumanoid-tienkung3",
+    "name": "具身天工 3.0",
+    "maker": "北京人形机器人创新中心 / X-Humanoid",
+    "category": "humanoid",
+    "summary": "全尺寸通用人形平台，具身天工 3.0 提供 ROS 2 Jazzy SDK 示例与对应 MuJoCo 资源。",
+    "release": {
+      "date": "2026-02-10",
+      "meaning": "北京人形正式发布具身天工 3.0",
+      "url": "https://kfqgw.beijing.gov.cn/cxyzkfq/yzal/202602/t20260212_4511409.html"
+    },
+    "official": [
+      {
+        "title": "查看原厂发布",
+        "url": "https://www.x-humanoid.com/m/news-view-251.html"
+      },
+      {
+        "title": "北京人形官网",
+        "url": "https://www.x-humanoid.com/"
+      },
+      {
+        "title": "发布与参数",
+        "url": "https://kfqgw.beijing.gov.cn/cxyzkfq/yzal/202602/t20260212_4511409.html"
+      }
+    ],
+    "specs": [
+      {
+        "label": "身高",
+        "value": "169 cm",
+        "url": "https://kfqgw.beijing.gov.cn/cxyzkfq/yzal/202602/t20260212_4511409.html"
+      },
+      {
+        "label": "质量",
+        "value": "62 kg",
+        "url": "https://kfqgw.beijing.gov.cn/cxyzkfq/yzal/202602/t20260212_4511409.html"
+      },
+      {
+        "label": "总自由度",
+        "value": "43（发布口径）",
+        "url": "https://kfqgw.beijing.gov.cn/cxyzkfq/yzal/202602/t20260212_4511409.html"
+      },
+      {
+        "label": "本体结构",
+        "value": "高扭矩一体化关节，支持全身协同运动",
+        "url": "https://kfqgw.beijing.gov.cn/cxyzkfq/yzal/202602/t20260212_4511409.html"
+      },
+      {
+        "label": "公开开发环境",
+        "value": "ROS 2 Jazzy 示例集",
+        "url": "https://github.com/Open-X-Humanoid/xhumanoid_sdk"
+      }
+    ],
+    "variants": [
+      {
+        "name": "具身天工 3.0",
+        "detail": "169 cm 的 3.0 本体，选择三代专用的 SDK、URDF 与 MuJoCo 资产。",
+        "url": "https://www.x-humanoid.com/m/news-view-251.html"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "SDK",
+        "title": "天工 3.0 官方 xhumanoid_sdk",
+        "url": "https://github.com/Open-X-Humanoid/xhumanoid_sdk",
+        "scope": "ROS 2 Jazzy 示例集，接口与配置按厂商说明。"
+      },
+      {
+        "kind": "仿真",
+        "title": "xSIM_MUJOCO · 天工 3.0",
+        "url": "https://github.com/Open-X-Humanoid/xSIM_MUJOCO/tree/main/resources/tiangong3",
+        "scope": "北京人形团队提供的三代模型、网格与 URDF。"
+      },
+      {
+        "kind": "文档",
+        "title": "天工开源计划",
+        "url": "https://www.x-humanoid.com/detail/jstg.html",
+        "scope": "厂商开源资源索引与型号入口。"
+      }
+    ],
+    "notes": [
+      "43 自由度是整机发布口径。公开仿真或示例代码的关节列表可能按控制任务精简。",
+      "天工 3.0 的运动资源与早期 Tiangong / TienKung 版本分别使用。"
+    ],
+    "tags": [
+      "北京人形",
+      "天工3.0",
+      "具身天工",
+      "Tiangong",
+      "Tienkung",
+      "xSIM"
+    ]
+  }
+]

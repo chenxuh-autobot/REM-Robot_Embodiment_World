@@ -1157,10 +1157,16 @@
         "title": "官方下载中心",
         "url": "https://www.deeprobotics.us/downloads/",
         "scope": "原厂产品资料、文档和演示。"
+      },
+      {
+        "kind": "仿真",
+        "title": "X30 原厂 URDF / MJCF / USD",
+        "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/tree/main/X30",
+        "scope": "云深处公开的 X30 三种资产格式，按目录和具体配置选择。"
       }
     ],
     "notes": [
-      "没有核实到公开、直接对应 X30 的低层 SDK 下载和整机模型。Lite3 或 M20 的公开部署代码不能当作 X30 接口依据。",
+      "原厂已公开 X30 的模型。目前未核实到可下载的 X30 低层 SDK，具体接口可通过开发者资源中心查询。",
       "云深处官方产品沿革核实了发布年份，早期新闻页面存在日期口径差异。"
     ],
     "tags": [
@@ -1867,6 +1873,12 @@
         "title": "DDTRobot 开源项目",
         "url": "https://github.com/DDTRobot",
         "scope": "厂家原始代码和更新入口。"
+      },
+      {
+        "kind": "SDK",
+        "title": "TITA 官方 ROS 2 SDK",
+        "url": "https://github.com/DDTRobot/TITA-SDK-ROS2",
+        "scope": "直驱科技维护的 TITA ROS 2 SDK 和示例。"
       }
     ],
     "notes": [

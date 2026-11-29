@@ -5,6 +5,7 @@ import json
 import re
 from collections import Counter
 from html import escape
+from hashlib import sha256
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -15,15 +16,18 @@ TITLE = "REM-Robot_Embodiment_World"
 REPO = "https://github.com/chenxuh-autobot/REM-Robot_Embodiment_World"
 ORIGIN = "https://chenxuh-autobot.github.io/REM-Robot_Embodiment_World/"
 CATEGORIES = {
-    "compact": ("半尺寸人形", "COMPACT HUMANOIDS", "紧凑双足、教学与全身控制", "unitree-g1"),
+    "compact": ("半尺寸人形", "COMPACT HUMANOIDS", "紧凑双足、教学与全身控制", "agibot-x2"),
     "humanoid": ("全尺寸人形", "FULL-SIZE HUMANOIDS", "成人尺度的全身动力学与操作", "unitree-h1"),
     "arm": ("单臂机械臂", "SINGLE ARMS", "桌面采数、冗余逆解与力控", "franka-fr3"),
     "bimanual": ("双臂机械臂", "BIMANUAL SYSTEMS", "主从遥操作、双手协作与移动操作", "aloha-2"),
     "quadruped": ("四足机器人", "QUADRUPEDS", "多足接触、步态与巡检", "unitree-go2"),
-    "wheeled": ("轮足机器人", "WHEEL-LEGGED", "轮式移动与腿式越障", "limx-tron-1"),
+    "wheeled": ("轮足机器人", "WHEEL-LEGGED", "轮式移动与腿式越障", "unitree-go2-w"),
 }
 CATEGORY_ORDER = {key: i for i, key in enumerate(CATEGORIES)}
-FEATURED = ["unitree-g1", "unitree-h2", "franka-fr3", "aloha-2", "unitree-go2", "limx-tron-1"]
+HERO_IMAGE = "embodiment-lab.webp"
+HERO_IMAGE_SMALL = "embodiment-lab-704.webp"
+HERO_LEAD = "追求小而精，涵盖具身智能业界和学界常见本体硬件，包含发布时间、本体参数、型号、开发接口、仿真资产和实机数据。"
+STYLE_VERSION = sha256((DOCS / "assets/site.css").read_bytes()).hexdigest()[:10]
 KINDS = ("SDK", "仿真", "驱动", "文档", "数据", "论文", "硬件")
 KIND_DESCRIPTIONS = {
     "SDK": "控制、状态读取与策略部署",
@@ -96,9 +100,7 @@ def icon(name):
 
 
 def picture(slug, base, *, css="", eager=False):
-    img = ART.get(slug)
-    if not img:
-        return ""
+    img = ART[slug]
     load = 'fetchpriority="high"' if eager else 'loading="lazy" decoding="async"'
     return (f'<img class="{css}" src="{base}assets/media/{esc(img["file"])}" '
             f'alt="{esc(img["alt"])}" width="{img["width"]}" height="{img["height"]}" {load}>')
@@ -131,9 +133,9 @@ def footer(base):
 </footer>'''
 
 
-def page(title, description, path, base, active, body, *, social="unitree-g1", moment=False):
+def page(title, description, path, base, active, body, *, social=None, moment=False):
     canonical = ORIGIN + path
-    social_file = ART.get(social, ART.get("unitree-g1", {})).get("file", "unitree-g1.png")
+    social_file = ART[social]["file"] if social else HERO_IMAGE
     module = f'<script type="module" src="{base}assets/moments/moments.js"></script>' if moment else ""
     noindex = '<meta name="robots" content="noindex">' if path == "404.html" else ""
     return f'''<!doctype html>
@@ -159,7 +161,7 @@ def page(title, description, path, base, active, body, *, social="unitree-g1", m
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&amp;family=Martian+Mono:wght@400;500&amp;display=swap">
 <link rel="stylesheet" href="{base}assets/taste/motion.css">
-<link rel="stylesheet" href="{base}assets/site.css">
+<link rel="stylesheet" href="{base}assets/site.css?v={STYLE_VERSION}">
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 </head>
 <body class="page--{active}">
@@ -182,10 +184,7 @@ def card(row, base):
     kinds = set(res["kind"] for res in row["resources"])
     tokens = " ".join([slug, row["name"], row["maker"], *CATEGORIES[category][:2], row["summary"],
                        *row["tags"], *(item["name"] for item in row["variants"])])
-    metrics = "".join(f'<span>{esc(item["value"])}</span>' for item in row["specs"][:2])
     card_img = picture(slug, base, css="robot-card__image")
-    if not card_img:
-        card_img = f'<div class="robot-card__metrics"><span>{esc(row["maker"])}</span>{metrics}</div>'
     return f'''
   <article class="robot-card card" data-robot data-id="{slug}" data-category="{category}" data-date="{release}" data-name="{esc(row["name"])}" data-kinds="{esc(" ".join(kind for kind in ("SDK", "仿真") if kind in kinds))}" data-search="{esc(tokens)}">
     <a class="robot-card__link" href="{base}robots/{slug}/">
@@ -204,7 +203,6 @@ def card(row, base):
 
 def home(rows):
     counts = Counter(row["category"] for row in rows)
-    by_id = {row["id"]: row for row in rows}
     tiles = "".join(f'''
     <a class="category-tile card category-tile--{key}" href="{category_url("./", key)}">
       <div class="category-tile__art">{picture(model, "./", css="category-tile__img")}</div>
@@ -214,9 +212,6 @@ def home(rows):
         <span class="category-tile__count">{counts[key]} 个条目</span>
       </div>
     </a>''' for key, (cn, english, desc, model) in CATEGORIES.items())
-    highlights = "".join(card(by_id[slug], "./") for slug in FEATURED if slug in by_id)
-    hero_art = "g1-photo" if "g1-photo" in ART else "unitree-g1"
-    hero_kind = "实机照片" if hero_art == "g1-photo" else "MuJoCo 模型"
     return f'''
 <main id="main">
   <section class="hero home-hero" data-enter aria-labelledby="home-title">
@@ -224,7 +219,7 @@ def home(rows):
       <div class="hero__copy hero-text">
         <p class="kicker hero__eyebrow"><span></span> ROBOT EMBODIMENT WORLD</p>
         <h1 id="home-title">机器人<span>本体世界</span></h1>
-        <p class="hero__lead">具身智能的硬件图鉴。从本体参数、型号与发布时间，查到开发接口、仿真模型和实机数据。</p>
+        <p class="hero__lead">{HERO_LEAD}</p>
         <div class="btn-row">{button("./catalog/", "浏览机型")}{button("#categories", "按形态查找", False)}</div>
         <dl class="hero__facts">
           <div><dt>本体形态</dt><dd>{len(CATEGORIES):02}</dd></div>
@@ -233,10 +228,7 @@ def home(rows):
         </dl>
       </div>
       <div class="hero__stage" data-visual>
-        <div class="stage-marks" aria-hidden="true"></div>
-        <a class="hero__sample" href="./robots/unitree-g1/"><span>{hero_kind}</span><strong>UNITREE G1</strong><span class="sr-only">查看详情</span></a>
-        {picture(hero_art, "./", css="hero__image" + (" hero__image--photo" if hero_art == "g1-photo" else ""), eager=True)}
-        <span class="hero__stage-type" aria-hidden="true">G1</span>
+        <img class="hero__image" src="./assets/media/{HERO_IMAGE}" srcset="./assets/media/{HERO_IMAGE_SMALL} 704w, ./assets/media/{HERO_IMAGE} 1402w" sizes="(max-width: 650px) calc(100vw - 36px), (max-width: 1440px) 45vw, 628px" alt="AI 生成的机器人实验室概念图，包含人形机器人、轮足机器人和机械臂" width="1402" height="1122" fetchpriority="high">
       </div>
     </div>
   </section>
@@ -244,12 +236,6 @@ def home(rows):
     <div class="wrap">
       <div class="section-head"><div><p class="kicker">EMBODIMENTS</p><h2>按本体形态浏览</h2></div></div>
       <div class="category-grid grid">{tiles}</div>
-    </div>
-  </section>
-  <section id="featured" class="home-featured">
-    <div class="wrap">
-      <div class="section-head"><div><p class="kicker">SELECTED PLATFORMS</p><h2>代表机型</h2></div><a class="section-link" href="./catalog/">查看完整目录</a></div>
-      <div class="robot-grid grid">{highlights}</div>
     </div>
   </section>
   <section class="source-band" data-moment="giant-type-pass" data-moment-opts='{{"image":"../../media/unitree-go2.png","focusY":48}}'>
@@ -328,14 +314,14 @@ def robot_detail(row, rows):
     date_ref = f' · {external(release["url"], "来源")}' if release["url"] else ""
     detail_img = picture(slug, base, css="detail-hero__img", eager=True)
     lead_specs = "".join(f'<div><dt>{esc(spec["label"])}</dt><dd>{esc(spec["value"])}</dd></div>' for spec in row["specs"][:2])
-    art = f'<div class="detail-hero__art detail-hero__art--{category}" data-visual>{detail_img}</div>' if detail_img else ""
+
     related = [item for item in rows if item["category"] == category and item["id"] != slug][:3]
     return f'''
 <main id="main">
   <section class="hero detail-hero" data-enter>
     <div class="wrap">
       <nav class="breadcrumb" aria-label="面包屑"><a href="{base}catalog/">本体目录</a><span aria-hidden="true">/</span><a href="{category_url(base, category)}">{label}</a></nav>
-      <div class="detail-hero__grid {'detail-hero__grid--with-art' if art else ''}">
+      <div class="detail-hero__grid">
         <div class="detail-hero__copy">
           <p class="kicker">{english}</p><h1>{esc(row["name"])}</h1>
           <p class="detail-maker">{esc(row["maker"])}</p>
@@ -343,7 +329,7 @@ def robot_detail(row, rows):
           <p class="detail-release"><span>公开时间</span> {date} <span class="dim">· {esc(release["meaning"])}</span>{date_ref}</p>
           <div class="btn-row">{external(row["official"][0]["url"], row["official"][0]["title"], "btn btn--primary")}{button("#resources", "找开发资源", False)}</div>
         </div>
-        {art}
+        <div class="detail-hero__art detail-hero__art--{category}" data-visual>{detail_img}</div>
       </div>
       <dl class="detail-key-specs">{lead_specs}</dl>
     </div>
@@ -385,10 +371,18 @@ def robot_detail(row, rows):
 </main>'''
 
 
+def image_credit(entry):
+    attribution = [f'<strong>{esc(entry["alt"])}</strong>', esc(entry["credit"])]
+    if entry.get("licenseUrl"):
+        attribution.append(external(entry["licenseUrl"], entry["license"]))
+    elif entry.get("rights"):
+        attribution.append(esc(entry["rights"]))
+    attribution.append(external(entry["url"], "原始素材"))
+    return f'<li>{" · ".join(attribution)}</li>'
+
+
 def about():
-    attribution = "".join(f'<li><strong>{esc(entry["alt"])}</strong> · {esc(entry["credit"])} · '
-                          f'{external(entry["licenseUrl"], entry["license"])} · {external(entry["url"], "原始素材")}</li>'
-                          for entry in ART.values())
+    attribution = "".join(image_credit(entry) for entry in ART.values())
     return f'''
 <main id="main">
   <section class="hero catalog-hero" data-enter>
@@ -413,7 +407,7 @@ def about():
   <section class="detail-section" id="media">
     <div class="wrap detail-layout">
       <div><p class="kicker">VISUAL SOURCES</p><h2>图像来源</h2></div>
-      <div class="about-copy"><p>图鉴使用上游仿真项目的模型图，以及原厂模型的独立渲染。每幅图的构型、来源和许可列在下方。</p><ul class="credits">{attribution}</ul></div>
+      <div class="about-copy"><p>首页配图由 ImageGen 创作，展示虚构的机器人实验室。机型条目使用项目或厂商公开的图片，或依据原厂模型渲染。具体来源和许可标注列在下方。</p><ul class="credits">{attribution}</ul></div>
     </div>
   </section>
 </main>'''
@@ -424,11 +418,18 @@ def build(check=False):
     ART = json.loads((DATA / "media.json").read_text())
     for key, asset in ART.items():
         assert (DOCS / "assets/media" / asset["file"]).is_file(), key
-        assert url_ok(asset["url"]) and url_ok(asset["licenseUrl"]), key
+        assert url_ok(asset["url"]), key
+        assert asset["width"] > 0 and asset["height"] > 0 and asset["alt"] and asset["credit"], key
+        if asset.get("licenseUrl"):
+            assert asset.get("license") and url_ok(asset["licenseUrl"]), key
+        else:
+            assert asset.get("rights"), key
     rows = read_catalog()
     assert set(CATEGORIES) == {row["category"] for row in rows}, "All six categories need records"
-    assert set(FEATURED) <= {row["id"] for row in rows}, "A featured model is missing"
-    write("index.html", page(TITLE, "具身智能机器人本体图鉴。查询六类本体的版本、规格、开发接口、仿真资产与实机数据。", "", "./", "home", home(rows), moment=True), check)
+    missing_images = {row["id"] for row in rows} - ART.keys()
+    assert not missing_images, f"Robot images missing: {', '.join(sorted(missing_images))}"
+    assert all((DOCS / "assets/media" / file).is_file() for file in (HERO_IMAGE, HERO_IMAGE_SMALL)), "The homepage illustration is missing"
+    write("index.html", page(TITLE, HERO_LEAD, "", "./", "home", home(rows), moment=True), check)
     write("catalog/index.html", page(f"本体目录 | {TITLE}", "按形态、关键词、SDK 和仿真资源筛选机器人平台。", "catalog/", "../", "catalog", catalog(rows)), check)
     write("about/index.html", page(f"资料口径 | {TITLE}", "机型收录范围、时间与规格口径、图像来源。", "about/", "../", "about", about()), check)
     for row in rows:

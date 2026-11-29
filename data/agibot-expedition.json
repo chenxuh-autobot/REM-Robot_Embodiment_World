@@ -1,0 +1,287 @@
+[
+  {
+    "id": "agibot-a2",
+    "name": "智元远征 A2",
+    "maker": "智元机器人 · AGIBOT",
+    "category": "humanoid",
+    "summary": "智元全尺寸人形系列，覆盖多模态交互与商演。A2 Ultra 和 A2 Lite 采用双足架构，A2-W 采用轮式移动底盘。",
+    "release": {
+      "date": "2024-08-18",
+      "meaning": "远征 A2、A2-W、A2-Max 在智元年度新品发布会上公开发布",
+      "url": "https://jp.agibot.com/article/188/detail/27.html"
+    },
+    "official": [
+      {
+        "title": "A2 Ultra 与 A2 Lite 官方规格对照",
+        "url": "https://www.agibot.com/products/A2_Ultra"
+      },
+      {
+        "title": "A2 Lite 官方商城",
+        "url": "https://store.agibot.com/products/a2-lite"
+      },
+      {
+        "title": "A2-W 轮式版产品页",
+        "url": "https://www.agibot.com/product/169/detail/3.html"
+      },
+      {
+        "title": "2024 年远征系列发布回顾",
+        "url": "https://jp.agibot.com/article/188/detail/27.html"
+      }
+    ],
+    "specs": [
+      {
+        "label": "站立高度",
+        "value": "约 1.69 m（Ultra / Lite）",
+        "url": "https://www.agibot.com/products/A2_Ultra"
+      },
+      {
+        "label": "重量",
+        "value": "约 69 kg（Ultra）/ 64 kg（Lite，产品页约值）",
+        "url": "https://www.agibot.com/products/A2_Ultra"
+      },
+      {
+        "label": "总自由度",
+        "value": "40（Ultra，含双手）/ 23（Lite）",
+        "url": "https://www.agibot.com/products/A2_Ultra"
+      },
+      {
+        "label": "双足最大步速",
+        "value": "1.2 m/s（Ultra）/ 0.8 m/s（Lite）",
+        "url": "https://www.agibot.com/products/A2_Ultra"
+      },
+      {
+        "label": "单臂额定载荷",
+        "value": "约 2 kg（Ultra）",
+        "url": "https://open-sg.agibot.com/docs/aimdk/a2/v1_3/dev_guide/01-a2_overview"
+      },
+      {
+        "label": "续航",
+        "value": "Ultra 力控站立配合语音约 3 h，平地直腿行走约 1.5 h",
+        "url": "https://open-sg.agibot.com/docs/aimdk/a2/v1_3/dev_guide/01-a2_overview"
+      },
+      {
+        "label": "感知",
+        "value": "Ultra 配备 3D 激光雷达、RGB-D、RGB 和鱼眼相机",
+        "url": "https://www.agibot.com/products/A2_Ultra"
+      },
+      {
+        "label": "计算",
+        "value": "两款采用 16 核 CPU，Ultra 加配 Jetson Orin 64 GB",
+        "url": "https://www.agibot.com/products/A2_Ultra"
+      }
+    ],
+    "variants": [
+      {
+        "name": "A2 Ultra（旗舰版）",
+        "detail": "40 自由度，单臂 7 轴，单腿 6 轴，单手 6 轴。支持多模态感知、导航与交互。",
+        "url": "https://www.agibot.com/products/A2_Ultra"
+      },
+      {
+        "name": "A2 Lite（青春版）",
+        "detail": "23 自由度，单臂 5 轴。官方产品对照表主要介绍商演、编舞与集群控制能力。",
+        "url": "https://www.agibot.com/products/A2_Ultra"
+      },
+      {
+        "name": "A2-W（轮式版）",
+        "detail": "采用轮式移动底盘和两条 7 轴力控臂。适合双臂协作、拖拽示教与柔性作业。",
+        "url": "https://www.agibot.com/product/169/detail/3.html"
+      },
+      {
+        "name": "A2-Max（重载特种构型）",
+        "detail": "2024 年发布会上公开展示，采用腿部直线驱动关节和高扭矩关节模组。该次发布资料标注为研发阶段。",
+        "url": "https://jp.agibot.com/article/188/detail/27.html"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "SDK",
+        "title": "AimDK A2 使用指南",
+        "url": "https://open.agibot.com/docs/aimdk/a2/v1_2/getting_started/sdk_usage",
+        "scope": "官方旗舰款开发工具指南，说明开发包、环境和使用步骤。"
+      },
+      {
+        "kind": "文档",
+        "title": "A2 旗舰款开发概述",
+        "url": "https://open-sg.agibot.com/docs/aimdk/a2/v1_3/dev_guide/01-a2_overview",
+        "scope": "官方机械、电气、感知、臂部与运动规格。"
+      },
+      {
+        "kind": "文档",
+        "title": "智元 A2 下载与 SDK 入口",
+        "url": "https://www.agibot.com.cn/support/manuals/expedition/a2/sdk",
+        "scope": "官方文档中心的型号入口。"
+      }
+    ],
+    "notes": [
+      "条目配图和主要开发资料对应 A2 Ultra。Lite 的商演与编舞能力见其官方产品页。",
+      "开发者中心的「A2-lite 桌面级」单列产品形态，双足 A2 Lite 的开发权限请按实机配置核对。",
+      "A2-W 使用独立轮式底盘。选型时核对对应的控制、导航接口与底盘配置。",
+      "公开可下载的 A2 Ultra 仿真模型与按本体标注的实机数据入口待核实。"
+    ],
+    "tags": [
+      "远征",
+      "Yuanzheng",
+      "Expedition",
+      "全尺寸",
+      "双足",
+      "A2 Ultra",
+      "A2 Lite",
+      "A2-W",
+      "A2-Max",
+      "AimDK"
+    ]
+  },
+  {
+    "id": "agibot-a3",
+    "name": "智元远征 A3",
+    "maker": "智元机器人 · AGIBOT",
+    "category": "humanoid",
+    "summary": "1.73 米级的全尺寸双足平台。A3 面向轻量化动态运动与互动商演，A3 Ultra 加强了商业服务所需的感知和续航配置。",
+    "release": {
+      "date": "2026-02-13",
+      "meaning": "远征 A3 首次公开亮相，智元发布演示视频",
+      "url": "https://www.jiemian.com/article/14015940.html"
+    },
+    "official": [
+      {
+        "title": "远征 A3 官方产品页",
+        "url": "https://www.agibot.com/products/A3"
+      },
+      {
+        "title": "远征 A3 Ultra 官方产品页",
+        "url": "https://www.agibot.com/products/A3Ultra"
+      },
+      {
+        "title": "2026 合作伙伴大会 A3 公布资料",
+        "url": "https://www.agibot.com/news/newsroom/agibot-unveils-new-generation-of-embodie-63"
+      },
+      {
+        "title": "远征 A3 产品用户手册",
+        "url": "https://www.agibot.com.cn/support/manuals/expedition/a3/user-manual"
+      },
+      {
+        "title": "A3 Ultra 发布公告",
+        "url": "https://www.agibot.com/news/newsroom/post-85"
+      }
+    ],
+    "specs": [
+      {
+        "label": "站立高度",
+        "value": "约 1.73 m（A3）",
+        "url": "https://www.agibot.com/products/A3"
+      },
+      {
+        "label": "重量",
+        "value": "约 55 kg（A3）",
+        "url": "https://www.agibot.com/products/A3"
+      },
+      {
+        "label": "机身主动自由度",
+        "value": "31（A3，按开发手册分项加总，未含末端）",
+        "url": "https://open-eu.agibot.com/docs/en/aimdk/a3/v3_2/dev_guide/01-a3_overview"
+      },
+      {
+        "label": "单臂额定载荷",
+        "value": "5 kg（A3）",
+        "url": "https://open-eu.agibot.com/docs/en/aimdk/a3/v3_2/dev_guide/01-a3_overview"
+      },
+      {
+        "label": "供电输出",
+        "value": "最大电流 150 A、总功率 12 kW（A3，产品页）",
+        "url": "https://www.agibot.com/products/A3"
+      },
+      {
+        "label": "A3 续航与换电",
+        "value": "综合工况最长 10 h，约 10 s 换电（合作伙伴大会口径）",
+        "url": "https://www.agibot.com/news/newsroom/agibot-unveils-new-generation-of-embodie-63"
+      },
+      {
+        "label": "A3 Ultra 规格",
+        "value": "约 1.74 m、60 kg，51 主动自由度，单臂载荷 5 kg（发布配置）",
+        "url": "https://www.agibot.com/news/newsroom/post-85"
+      },
+      {
+        "label": "A3 Ultra 感知",
+        "value": "3D LiDAR、RGB-D、鱼眼与双目视觉，定位支持 GPS、RTK、UWB（发布配置）",
+        "url": "https://www.agibot.com/news/newsroom/post-85"
+      },
+      {
+        "label": "A3 Ultra 运行时长",
+        "value": "综合工况最长 8 h（发布口径）",
+        "url": "https://www.agibot.com/news/newsroom/post-85"
+      }
+    ],
+    "variants": [
+      {
+        "name": "远征 A3",
+        "detail": "2026 年 2 月公开。约 55 kg，头部 2、腰部 3，每臂 7、每腿 6 自由度，手部按末端配置计。",
+        "url": "https://open-eu.agibot.com/docs/en/aimdk/a3/v3_2/dev_guide/01-a3_overview"
+      },
+      {
+        "name": "远征 A3 Ultra",
+        "detail": "2026 年 7 月 18 日于 WAIC 发布。原厂发布公告列出 1.74 m、60 kg 与 51 主动自由度。",
+        "url": "https://www.agibot.com/news/newsroom/post-85"
+      },
+      {
+        "name": "T2.5 / T3.0 模型版本",
+        "detail": "开放模型库分别发布 A3 和 A3 Ultra 的 T2.5、T3.0 资产。下载时核对产品及硬件版本。",
+        "url": "https://github.com/AgibotTech/A3-A3U-robot-model"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "SDK",
+        "title": "AimDK A3 二次开发部署",
+        "url": "https://open.agibot.com/docs/aimdk/a3/v3_3/dev_guide/05-second_develop_program_deployment",
+        "scope": "A3 型号的官方二次开发和部署说明。"
+      },
+      {
+        "kind": "SDK",
+        "title": "AimDK A3 Ultra 二次开发部署",
+        "url": "https://open.agibot.com/docs/aimdk/a3-ultra/v3_3/dev_guide/05-second_develop_program_deployment",
+        "scope": "A3 Ultra 独立文档入口，含官方二次开发和部署要求。"
+      },
+      {
+        "kind": "仿真",
+        "title": "A3 / A3 Ultra 官方机器人模型",
+        "url": "https://github.com/AgibotTech/A3-A3U-robot-model",
+        "scope": "按 T2.5、T3.0 和机型组织的 URDF、MuJoCo MJCF 与网格。"
+      },
+      {
+        "kind": "仿真",
+        "title": "SONIC for A3",
+        "url": "https://github.com/AgibotTech/sonic_for_a3",
+        "scope": "原厂发布的 A3 强化学习、仿真和部署适配项目。"
+      },
+      {
+        "kind": "文档",
+        "title": "远征 A3 本体参数与开发概述",
+        "url": "https://open-eu.agibot.com/docs/en/aimdk/a3/v3_2/dev_guide/01-a3_overview",
+        "scope": "官方开发文档涵盖接口、关节和硬件参数。"
+      },
+      {
+        "kind": "文档",
+        "title": "远征 A3 Ultra 本体参数与开发概述",
+        "url": "https://open-eu.agibot.com/docs/en/aimdk/a3-ultra/v3_3/dev_guide/01-a3_overview",
+        "scope": "官方 A3 Ultra 开发文档及规格。"
+      }
+    ],
+    "notes": [
+      "配图为 A3 T3.0 原厂仿真资产渲染。型号、硬件修订版、手部装配和自由度统计口径请按各自文档核对。",
+      "智元另发布 A3 Ultra 产品规格与开发分支。选择 SDK、模型和策略时先核对本体型号及固件版本。",
+      "公开可下载、按 A3 本体标注的实机数据入口待核实。"
+    ],
+    "tags": [
+      "远征",
+      "Yuanzheng",
+      "Expedition",
+      "全尺寸",
+      "双足",
+      "A3 Ultra",
+      "AimDK",
+      "SONIC",
+      "URDF",
+      "MuJoCo"
+    ]
+  }
+]
