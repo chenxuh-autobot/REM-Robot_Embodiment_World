@@ -1,0 +1,1083 @@
+[
+  {
+    "id": "ubtech-walker-s2",
+    "name": "Walker S2",
+    "short_name": "Walker S2",
+    "maker": "优必选 / UBTECH",
+    "maker_zh": "优必选",
+    "category": "humanoid",
+    "summary": "工业双足人形系列，支持双臂搬运和自主换电。EDU 的关节、重量与续航单独采用原厂教学文档。",
+    "release": {
+      "date": "",
+      "meaning": "首次正式发布日期待核实，参数采用现行官方资料。",
+      "url": "https://www.ubtrobot.com/cn/humanoid/products/walker-s2"
+    },
+    "official": [
+      {
+        "title": "查看官方资料",
+        "url": "https://www.ubtrobot.com/cn/humanoid/products/walker-s2"
+      }
+    ],
+    "specs": [
+      {
+        "label": "整机负载",
+        "value": "双臂协同最高 15 kg；不是单臂额定值",
+        "url": "https://www.ubtrobot.com/cn/humanoid/products/walker-s2"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Walker S2 工业版",
+        "detail": "工业搬运、自主换电，参数以工业版交付资料为准。",
+        "url": "https://www.ubtrobot.com/cn/humanoid/products/walker-s2"
+      },
+      {
+        "name": "Walker S2 EDU",
+        "detail": "科研教学版本。采用 EDU 文档，重量不含灵巧手。",
+        "url": "https://www.ubtrobot.com/cn/humanoid/products/walker-s2"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "文档",
+        "title": "Walker S2 EDU · 产品组成",
+        "url": "https://docs.ubtrobot.com/walker-s2-edu/docs/user-guide/6/",
+        "scope": "EDU 高度、重量、计算与电源参数。"
+      },
+      {
+        "kind": "文档",
+        "title": "Walker S2 EDU · 产品概况",
+        "url": "https://docs.ubtrobot.com/walker-s2-edu/docs/user-guide/5/",
+        "scope": "42 自由度及全身关节、遥操作与二次开发接口。"
+      }
+    ],
+    "notes": [
+      "工业型号配图。工业版支持配套换电站约 3 分钟自主换电，24/7 指连续补能作业，并非单电池续航。",
+      "EDU 文档为 42 自由度三代手配置，不与工业宣传中的其他手部配置混用。"
+    ],
+    "tags": [
+      "Walker S2",
+      "优必选",
+      "ubtech-walker-s2"
+    ]
+  },
+  {
+    "id": "ubtech-walker-c",
+    "name": "Walker C",
+    "short_name": "Walker C",
+    "maker": "优必选 / UBTECH",
+    "maker_zh": "优必选",
+    "category": "humanoid",
+    "summary": "面向展厅、办公楼和公共空间的双足服务人形，提供多语言交互、导览与关节控制接口。",
+    "release": {
+      "date": "",
+      "meaning": "首次正式发布日期待核实，参数采用现行官方资料。",
+      "url": "https://www.ubtrobot.com/en/humanoid/products/walker-c/"
+    },
+    "official": [
+      {
+        "title": "查看官方资料",
+        "url": "https://www.ubtrobot.com/en/humanoid/products/walker-c/"
+      }
+    ],
+    "specs": [
+      {
+        "label": "关节自由度",
+        "value": "20 轴",
+        "url": "https://www.ubtrobot.com/en/humanoid/products/walker-c/"
+      },
+      {
+        "label": "传感器",
+        "value": "双 RGB-D、双全场景双目结构光 3D 相机及 IMU",
+        "url": "https://www.ubtrobot.com/en/humanoid/products/walker-c/"
+      },
+      {
+        "label": "移动速度",
+        "value": "官网展示稳定跑步约 6 km/h",
+        "url": "https://www.ubtrobot.com/en/humanoid/products/walker-c/"
+      },
+      {
+        "label": "续航",
+        "value": "行走约 2 h；站立约 4 h；充电约 1.5 h",
+        "url": "https://www.ubtrobot.com/en/humanoid/products/walker-c/"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Walker C",
+        "detail": "采用原厂产品页公开配置。",
+        "url": "https://www.ubtrobot.com/en/humanoid/products/walker-c/"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "文档",
+        "title": "官方产品与规格",
+        "url": "https://www.ubtrobot.com/en/humanoid/products/walker-c/",
+        "scope": "原厂本体配置与应用说明。"
+      }
+    ],
+    "notes": [
+      "官方英文表格中 Arm 的 Weight:5kg 未明确负载工况，此处不将其解释为单臂额定负载。",
+      "产品页未给出可直接下载的对应 SDK 或仿真模型，接口开放不等于软件全部开源。"
+    ],
+    "tags": [
+      "Walker C",
+      "优必选",
+      "ubtech-walker-c"
+    ]
+  },
+  {
+    "id": "limx-oli",
+    "name": "Oli",
+    "short_name": "Oli",
+    "maker": "逐际动力 / LimX Dynamics",
+    "maker_zh": "逐际动力",
+    "category": "humanoid",
+    "summary": "面向具身智能研究和算法验证的全尺寸人形。Oli EDU 提供高低层开发接口与模块化开发工具。",
+    "release": {
+      "date": "",
+      "meaning": "首次正式发布日期待核实，参数采用现行官方资料。",
+      "url": "https://www.limxdynamics.com/en/products/oli/spec"
+    },
+    "official": [
+      {
+        "title": "查看官方资料",
+        "url": "https://www.limxdynamics.com/en/products/oli/spec"
+      }
+    ],
+    "specs": [
+      {
+        "label": "关节自由度",
+        "value": "31 轴：单腿 6、单臂 7、腰 3、颈 2",
+        "url": "https://www.limxdynamics.com/en/products/oli/spec"
+      },
+      {
+        "label": "单臂负载",
+        "value": "最高 3 kg",
+        "url": "https://www.limxdynamics.com/en/products/oli/spec"
+      },
+      {
+        "label": "最大关节扭矩",
+        "value": "最高扭矩电机 150 N·m，非所有关节",
+        "url": "https://www.limxdynamics.com/en/products/oli/spec"
+      },
+      {
+        "label": "移动速度",
+        "value": "最高 5 km/h",
+        "url": "https://www.limxdynamics.com/en/products/oli/spec"
+      },
+      {
+        "label": "续航",
+        "value": "约 1.5 h",
+        "url": "https://www.limxdynamics.com/en/products/oli/spec"
+      },
+      {
+        "label": "计算平台",
+        "value": "运控 RK3588；感知 Orin NX 16 GB；可选 AGX Orin 背包",
+        "url": "https://www.limxdynamics.com/en/products/oli/spec"
+      },
+      {
+        "label": "AI 算力",
+        "value": "感知 157 TOPS；可选背包 275 TOPS，分别计",
+        "url": "https://www.limxdynamics.com/en/products/oli/spec"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Oli EDU",
+        "detail": "采用当前原厂 EDU 规格，夹爪、灵巧手与算力背包按选配表。",
+        "url": "https://www.limxdynamics.com/en/products/oli/spec"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "文档",
+        "title": "Oli EDU 官方规格",
+        "url": "https://www.limxdynamics.com/en/products/oli/spec",
+        "scope": "关节、计算、接口与选配。"
+      },
+      {
+        "kind": "文档",
+        "title": "逐际动力开发支持 FAQ",
+        "url": "https://www.limxdynamics.com/en/faq",
+        "scope": "Oli、TRON 和 Luna 的开发范围分别说明。"
+      }
+    ],
+    "notes": [
+      "31 轴采用官方主动关节口径，末端夹爪和灵巧手另选。",
+      "外接算力背包属于可选配置，不与标准感知计算板合并计数。"
+    ],
+    "tags": [
+      "Oli",
+      "逐际动力",
+      "limx-oli"
+    ]
+  },
+  {
+    "id": "limx-luna",
+    "name": "Luna",
+    "short_name": "Luna",
+    "maker": "逐际动力 / LimX Dynamics",
+    "maker_zh": "逐际动力",
+    "category": "humanoid",
+    "summary": "面向商演和互动的全尺寸人形，支持动作编排、视频模仿和多机协同，内容制作通过 LimX Studio。",
+    "release": {
+      "date": "",
+      "meaning": "首次正式发布日期待核实，参数采用现行官方资料。",
+      "url": "https://www.limxdynamics.com/en/products/luna/spec"
+    },
+    "official": [
+      {
+        "title": "查看官方资料",
+        "url": "https://www.limxdynamics.com/en/products/luna/spec"
+      }
+    ],
+    "specs": [
+      {
+        "label": "关节自由度",
+        "value": "27 轴：腿 6×2、臂 5×2、腰 3、颈 2",
+        "url": "https://www.limxdynamics.com/en/products/luna/spec"
+      },
+      {
+        "label": "单臂负载",
+        "value": "最高 3 kg",
+        "url": "https://www.limxdynamics.com/en/products/luna/spec"
+      },
+      {
+        "label": "最大关节扭矩",
+        "value": "最高扭矩电机 200 N·m",
+        "url": "https://www.limxdynamics.com/en/products/luna/spec"
+      },
+      {
+        "label": "移动速度",
+        "value": "最高 5 km/h",
+        "url": "https://www.limxdynamics.com/en/products/luna/spec"
+      },
+      {
+        "label": "续航",
+        "value": "约 4 h，依工况",
+        "url": "https://www.limxdynamics.com/en/products/luna/spec"
+      },
+      {
+        "label": "计算平台",
+        "value": "RK3588，运控 16 GB / 感知 8 GB",
+        "url": "https://www.limxdynamics.com/en/products/luna/spec"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Luna",
+        "detail": "采用原厂产品页公开配置。",
+        "url": "https://www.limxdynamics.com/en/products/luna/spec"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "文档",
+        "title": "官方产品与规格",
+        "url": "https://www.limxdynamics.com/en/products/luna/spec",
+        "scope": "原厂本体配置与应用说明。"
+      }
+    ],
+    "notes": [
+      "官网 FAQ 的 54 kg 与现行规格页的 56 kg 不同，本条采用规格页含电池重量。",
+      "灵巧手为选配；27 轴不应直接叠加到未确认的末端构型。"
+    ],
+    "tags": [
+      "Luna",
+      "逐际动力",
+      "limx-luna"
+    ]
+  },
+  {
+    "id": "limx-tron-2",
+    "name": "TRON 2",
+    "short_name": "TRON 2",
+    "maker": "逐际动力 / LimX Dynamics",
+    "maker_zh": "逐际动力",
+    "category": "bimanual",
+    "summary": "可在双臂、双足与双轮足之间配置的具身平台。按双臂操作平台入目录，其他形态在型号中单列。",
+    "release": {
+      "date": "",
+      "meaning": "首次正式发布日期待核实，参数采用现行官方资料。",
+      "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+    },
+    "official": [
+      {
+        "title": "查看官方资料",
+        "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+      }
+    ],
+    "specs": [
+      {
+        "label": "单臂负载",
+        "value": "双臂形态单臂最高 5 kg，伸展 3 kg",
+        "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+      }
+    ],
+    "variants": [
+      {
+        "name": "双臂形态",
+        "detail": "双臂操作形态，单臂最高 5 kg、伸展 3 kg，重复定位精度 ±0.5 mm。",
+        "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+      },
+      {
+        "name": "双足形态",
+        "detail": "双足运动配置，不带入双臂负载口径。",
+        "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+      },
+      {
+        "name": "双轮足形态",
+        "detail": "轮足运动配置，按对应机器人描述选择模型。",
+        "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "文档",
+        "title": "TRON 2 官方规格",
+        "url": "https://www.limxdynamics.com/en/products/tron2/spec",
+        "scope": "双臂与双足／双轮足配置分别列参数。"
+      },
+      {
+        "kind": "仿真",
+        "title": "TRON 2 原厂机器人描述",
+        "url": "https://github.com/limxdynamics/tron2-robot-description",
+        "scope": "TRON2A / TRON2B 的多种构型，含 URDF、MuJoCo 和 USD。"
+      }
+    ],
+    "notes": [
+      "双臂、双足、双轮足为不同配置，臂和腿的自由度及负载不可拼成同一台整机参数。",
+      "Standard / EDU 的开发功能按原厂对照表和交付权限确认。"
+    ],
+    "tags": [
+      "TRON 2",
+      "逐际动力",
+      "limx-tron-2"
+    ]
+  },
+  {
+    "id": "galbot-g1",
+    "name": "Galbot G1",
+    "short_name": "Galbot G1",
+    "maker": "银河通用 / Galbot",
+    "maker_zh": "银河通用",
+    "category": "wheeled-humanoid",
+    "summary": "轮式双臂可折叠人形，面向零售、仓储和工业操作。采用现行官网规格及原厂使用手册。",
+    "release": {
+      "date": "2024-06-17",
+      "meaning": "Galbot 官方发布首代 G1 产品介绍视频，现行参数采用官网新版。",
+      "url": "https://www.youtube.com/watch?v=9ML9mOcHSQA"
+    },
+    "official": [
+      {
+        "title": "查看官方资料",
+        "url": "https://www.galbot.com/g1/"
+      }
+    ],
+    "specs": [
+      {
+        "label": "关节自由度",
+        "value": "颈 2、双臂 7×2、腰 3、折叠腿 2；不含底盘和末端",
+        "url": "https://www.galbot.com/g1/"
+      },
+      {
+        "label": "单臂负载",
+        "value": "腕部中心单臂 5 kg，双臂合计 10 kg",
+        "url": "https://www.galbot.com/g1/"
+      },
+      {
+        "label": "移动速度",
+        "value": "底盘最高 1.5 m/s",
+        "url": "https://www.galbot.com/g1/"
+      },
+      {
+        "label": "续航",
+        "value": "工作约 8 h；适配器充电约 3.5 h",
+        "url": "https://www.galbot.com/g1/"
+      },
+      {
+        "label": "计算平台",
+        "value": "NVIDIA AGX Orin 64 GB",
+        "url": "https://www.galbot.com/g1/"
+      },
+      {
+        "label": "AI 算力",
+        "value": "275 TOPS",
+        "url": "https://www.galbot.com/g1/"
+      },
+      {
+        "label": "工作空间",
+        "value": "腕部中心垂直 0–2100 mm，水平 1900 mm",
+        "url": "https://www.galbot.com/g1/"
+      },
+      {
+        "label": "传感器",
+        "value": "双目、躯干 RGB、腕部深度及六维力、3D 雷达、超声、IMU",
+        "url": "https://www.galbot.com/g1/"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Galbot G1",
+        "detail": "采用原厂产品页公开配置。",
+        "url": "https://www.galbot.com/g1/"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "文档",
+        "title": "Galbot G1 原厂快速使用手册",
+        "url": "https://developer.galbot.com/docs/g1/2.2.4/zh/g1/",
+        "scope": "版本化手册、部件与维护说明。"
+      },
+      {
+        "kind": "文档",
+        "title": "Galbot G1 产品规格",
+        "url": "https://www.galbot.com/g1/",
+        "scope": "现行本体、计算和传感器参数。"
+      }
+    ],
+    "notes": [
+      "采用当前产品页 92.5 kg、8 h 及腕部中心工作空间，早期宣传资料口径不混用。",
+      "银河通用为 Galbot；不与星海图 Galaxea 的 R1、A1 等产品混淆。",
+      "原厂开发平台提供使用文档；底层力矩、公开模型及实机数据集未核实。"
+    ],
+    "tags": [
+      "Galbot G1",
+      "银河通用",
+      "galbot-g1"
+    ]
+  },
+  {
+    "id": "galbot-s1",
+    "name": "Galbot S1",
+    "short_name": "Galbot S1",
+    "maker": "银河通用 / Galbot",
+    "maker_zh": "银河通用",
+    "category": "wheeled-humanoid",
+    "summary": "面向工业与物流的重载轮式双臂平台，配备升降结构、四轮转向底盘和可热插拔双电池。",
+    "release": {
+      "date": "",
+      "meaning": "首次正式发布日期待核实，参数采用现行官方资料。",
+      "url": "https://www.galbot.com/s1/"
+    },
+    "official": [
+      {
+        "title": "查看官方资料",
+        "url": "https://www.galbot.com/s1/"
+      }
+    ],
+    "specs": [
+      {
+        "label": "关节自由度",
+        "value": "颈 2、双臂各 7、升降 1；官网未给含底盘总值",
+        "url": "https://www.galbot.com/s1/"
+      },
+      {
+        "label": "整机负载",
+        "value": "双臂协同最高 50 kg，不代表单臂负载",
+        "url": "https://www.galbot.com/s1/"
+      },
+      {
+        "label": "移动速度",
+        "value": "最高 1.5 m/s",
+        "url": "https://www.galbot.com/s1/"
+      },
+      {
+        "label": "续航",
+        "value": "满电运行约 8 h，热插拔补能支持连续作业",
+        "url": "https://www.galbot.com/s1/"
+      },
+      {
+        "label": "计算平台",
+        "value": "NVIDIA AGX Orin 64 GB",
+        "url": "https://www.galbot.com/s1/"
+      },
+      {
+        "label": "AI 算力",
+        "value": "275 TOPS",
+        "url": "https://www.galbot.com/s1/"
+      },
+      {
+        "label": "工作空间",
+        "value": "腕部中心水平 0–2400 mm，垂直 2390 mm",
+        "url": "https://www.galbot.com/s1/"
+      },
+      {
+        "label": "传感器",
+        "value": "双目、深度相机、六维力传感器、多组 3D 激光雷达",
+        "url": "https://www.galbot.com/s1/"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Galbot S1",
+        "detail": "采用原厂产品页公开配置。",
+        "url": "https://www.galbot.com/s1/"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "文档",
+        "title": "官方产品与规格",
+        "url": "https://www.galbot.com/s1/",
+        "scope": "原厂本体配置与应用说明。"
+      }
+    ],
+    "notes": [
+      "50 kg 为双臂合计最高负载。24/7 为补能作业能力，单次满电约 8 h。",
+      "页面场景描述的 2.3 m 与参数表的 2390 mm 口径不同，工作空间采用腕部中心参数表。",
+      "本条只确认官方产品与规格，未将公司其他项目认定为 S1 的公开 SDK。"
+    ],
+    "tags": [
+      "Galbot S1",
+      "银河通用",
+      "galbot-s1"
+    ]
+  },
+  {
+    "id": "galbot-et1",
+    "name": "Galbot ET1 银河星仔",
+    "short_name": "Galbot ET1 银河星仔",
+    "maker": "银河通用 / Galbot",
+    "maker_zh": "银河通用",
+    "category": "compact",
+    "summary": "面向互动和演艺的紧凑双足人形，标准版、专业版与旗舰版分别列手部及计算配置。",
+    "release": {
+      "date": "",
+      "meaning": "首次正式发布日期待核实，参数采用现行官方资料。",
+      "url": "https://www.galbot.com/et1/"
+    },
+    "official": [
+      {
+        "title": "查看官方资料",
+        "url": "https://www.galbot.com/et1/"
+      }
+    ],
+    "specs": [
+      {
+        "label": "关节自由度",
+        "value": "标准版 26 轴；专业／旗舰另含 12 轴灵巧手",
+        "url": "https://www.galbot.com/et1/"
+      },
+      {
+        "label": "计算平台",
+        "value": "基础主控 RK3588 + RDK X5",
+        "url": "https://www.galbot.com/et1/"
+      },
+      {
+        "label": "传感器",
+        "value": "双目摄像头",
+        "url": "https://www.galbot.com/et1/"
+      }
+    ],
+    "variants": [
+      {
+        "name": "标准版",
+        "detail": "26 自由度，基础主控 RK3588 + RDK X5。",
+        "url": "https://www.galbot.com/et1/"
+      },
+      {
+        "name": "专业版",
+        "detail": "增加灵巧手与 Orin Nano 模块。",
+        "url": "https://www.galbot.com/et1/"
+      },
+      {
+        "name": "旗舰版",
+        "detail": "增加灵巧手与 NX 模块。",
+        "url": "https://www.galbot.com/et1/"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "文档",
+        "title": "官方产品与规格",
+        "url": "https://www.galbot.com/et1/",
+        "scope": "原厂本体配置与应用说明。"
+      }
+    ],
+    "notes": [
+      "专业版与旗舰版的额外算力依型号单列，不视为标准版配置。",
+      "官网未核实到可直接下载的 ET1 专用底层 SDK、仿真资产或实机数据集。"
+    ],
+    "tags": [
+      "Galbot ET1 银河星仔",
+      "银河通用",
+      "galbot-et1"
+    ]
+  },
+  {
+    "id": "noetix-n2",
+    "name": "N2",
+    "short_name": "N2",
+    "maker": "松延动力 / Noetix Robotics",
+    "maker_zh": "松延动力",
+    "category": "compact",
+    "summary": "面向高动态运动、展示与科研的紧凑人形，原厂公开 N2 DDS SDK 与 Isaac Gym 训练框架。",
+    "release": {
+      "date": "",
+      "meaning": "首次正式发布日期待核实，参数采用现行官方资料。",
+      "url": "https://www.noetixrobotics.com/en/detail/N2/"
+    },
+    "official": [
+      {
+        "title": "查看官方资料",
+        "url": "https://www.noetixrobotics.com/en/detail/N2/"
+      }
+    ],
+    "specs": [
+      {
+        "label": "关节自由度",
+        "value": "18 轴；每腿 5、每臂 4",
+        "url": "https://www.noetixrobotics.com/en/detail/N2/"
+      },
+      {
+        "label": "最大关节扭矩",
+        "value": "最大膝关节扭矩 150 N·m",
+        "url": "https://www.noetixrobotics.com/en/detail/N2/"
+      },
+      {
+        "label": "传感器",
+        "value": "深度相机、IMU",
+        "url": "https://www.noetixrobotics.com/en/detail/N2/"
+      },
+      {
+        "label": "续航",
+        "value": "1–2 h",
+        "url": "https://www.noetixrobotics.com/en/detail/N2/"
+      }
+    ],
+    "variants": [
+      {
+        "name": "N2 标准版",
+        "detail": "标准版，官网未列完整二次开发支持。",
+        "url": "https://www.noetixrobotics.com/en/detail/N2/"
+      },
+      {
+        "name": "N2 EDU",
+        "detail": "EDU 增加算力模块和二次开发支持。",
+        "url": "https://www.noetixrobotics.com/en/detail/N2/"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "文档",
+        "title": "N2 官方规格",
+        "url": "https://www.noetixrobotics.com/en/detail/N2/",
+        "scope": "当前产品配置与标准版／EDU 差异。"
+      },
+      {
+        "kind": "SDK",
+        "title": "N2 原厂 DDS SDK",
+        "url": "https://github.com/Noetix-Robotics/noetix_sdk_n2",
+        "scope": "实机接口与示例按 README 和硬件版本核对。"
+      },
+      {
+        "kind": "仿真",
+        "title": "N2 原厂强化学习工程",
+        "url": "https://github.com/Noetix-Robotics/noetix_n2_gym",
+        "scope": "N2 为 Isaac Gym；E1 为 Isaac Lab，依各项目环境安装。"
+      }
+    ],
+    "notes": [
+      "参数按现行官网规格表；EDU 与标准版的开发能力、计算板和选配分别确认。",
+      "产品页标称扭矩为膝关节最大值，不适用于所有关节。"
+    ],
+    "tags": [
+      "N2",
+      "松延动力",
+      "noetix-n2"
+    ]
+  },
+  {
+    "id": "noetix-e1",
+    "name": "E1",
+    "short_name": "E1",
+    "maker": "松延动力 / Noetix Robotics",
+    "maker_zh": "松延动力",
+    "category": "compact",
+    "summary": "面向研究和展示的双足人形，提供标准版与 EDU，原厂公开 E1 SDK 和 Isaac Lab 训练框架。",
+    "release": {
+      "date": "",
+      "meaning": "首次正式发布日期待核实，参数采用现行官方资料。",
+      "url": "https://www.noetixrobotics.com/en/detail/E1/"
+    },
+    "official": [
+      {
+        "title": "查看官方资料",
+        "url": "https://www.noetixrobotics.com/en/detail/E1/"
+      }
+    ],
+    "specs": [
+      {
+        "label": "关节自由度",
+        "value": "23–28 轴，依选配",
+        "url": "https://www.noetixrobotics.com/en/detail/E1/"
+      },
+      {
+        "label": "最大关节扭矩",
+        "value": "最大膝关节扭矩 150 N·m",
+        "url": "https://www.noetixrobotics.com/en/detail/E1/"
+      },
+      {
+        "label": "传感器",
+        "value": "深度相机、IMU",
+        "url": "https://www.noetixrobotics.com/en/detail/E1/"
+      },
+      {
+        "label": "续航",
+        "value": "2–3 h（官网规格表；宣传区另称最高 2 h）",
+        "url": "https://www.noetixrobotics.com/en/detail/E1/"
+      }
+    ],
+    "variants": [
+      {
+        "name": "E1 标准版",
+        "detail": "标准版，官网未列完整二次开发支持。",
+        "url": "https://www.noetixrobotics.com/en/detail/E1/"
+      },
+      {
+        "name": "E1 EDU",
+        "detail": "EDU 增加算力模块和二次开发支持。",
+        "url": "https://www.noetixrobotics.com/en/detail/E1/"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "文档",
+        "title": "E1 官方规格",
+        "url": "https://www.noetixrobotics.com/en/detail/E1/",
+        "scope": "当前产品配置与标准版／EDU 差异。"
+      },
+      {
+        "kind": "SDK",
+        "title": "E1 原厂 DDS SDK",
+        "url": "https://github.com/Noetix-Robotics/noetix_sdk_e1",
+        "scope": "实机接口与示例按 README 和硬件版本核对。"
+      },
+      {
+        "kind": "仿真",
+        "title": "E1 原厂强化学习工程",
+        "url": "https://github.com/Noetix-Robotics/noetix_e1_lab",
+        "scope": "N2 为 Isaac Gym；E1 为 Isaac Lab，依各项目环境安装。"
+      }
+    ],
+    "notes": [
+      "参数按现行官网规格表；EDU 与标准版的开发能力、计算板和选配分别确认。",
+      "产品页标称扭矩为膝关节最大值，不适用于所有关节。"
+    ],
+    "tags": [
+      "E1",
+      "松延动力",
+      "noetix-e1"
+    ]
+  },
+  {
+    "id": "noetix-bumi",
+    "name": "Bumi 小布米",
+    "short_name": "Bumi 小布米",
+    "maker": "松延动力 / Noetix Robotics",
+    "maker_zh": "松延动力",
+    "category": "compact",
+    "summary": "98 cm 的紧凑人形，提供消费与 EDU 系列，支持手机控制、动作示教及原厂 DDS 开发资源。",
+    "release": {
+      "date": "",
+      "meaning": "首次正式发布日期待核实，参数采用现行官方资料。",
+      "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+    },
+    "official": [
+      {
+        "title": "查看官方资料",
+        "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+      }
+    ],
+    "specs": [
+      {
+        "label": "关节自由度",
+        "value": "21 轴：腿 6×2、臂 4×2、腰 1",
+        "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+      },
+      {
+        "label": "最大关节扭矩",
+        "value": "最大膝关节扭矩 70 N·m",
+        "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+      },
+      {
+        "label": "移动速度",
+        "value": "最高 0.5 m/s",
+        "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+      },
+      {
+        "label": "续航",
+        "value": "约 2–3 h，官网宣传最高 3 h",
+        "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+      },
+      {
+        "label": "传感器",
+        "value": "相机、IMU",
+        "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Lite",
+        "detail": "消费标准系列，功能按官方对照表。",
+        "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+      },
+      {
+        "name": "Pro",
+        "detail": "消费系列 Pro，动作内容与联网配置依版本。",
+        "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+      },
+      {
+        "name": "EDU-Air",
+        "detail": "EDU 入门配置，不配高算力扩展板。",
+        "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+      },
+      {
+        "name": "EDU-Pro",
+        "detail": "增加 Orin Nano Super 二开算力板。",
+        "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+      },
+      {
+        "name": "EDU-Max",
+        "detail": "增加 Orin NX 二开算力板。",
+        "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "文档",
+        "title": "Bumi 综合使用文档",
+        "url": "https://web.noetixrobotics.com/docs/",
+        "scope": "二开算力模块、联网与使用流程。"
+      },
+      {
+        "kind": "SDK",
+        "title": "Bumi 原厂 DDS SDK",
+        "url": "https://github.com/Noetix-Robotics/noetix_sdk_bumi",
+        "scope": "高低层与媒体控制示例，先核对实机权限。"
+      },
+      {
+        "kind": "仿真",
+        "title": "Bumi 原厂 Isaac Lab 工程",
+        "url": "https://github.com/Noetix-Robotics/noetix_bumi_lab",
+        "scope": "原厂训练工程，按项目模型与依赖安装。"
+      }
+    ],
+    "notes": [
+      "产品系列包含 Lite、Pro、EDU-Air、EDU-Pro、EDU-Max；低层开发与计算模块按版本分别确认。",
+      "原厂 SDK 同时提供高层与低层示例，不据此推断每个消费 SKU 都开放相同权限。"
+    ],
+    "tags": [
+      "Bumi 小布米",
+      "松延动力",
+      "noetix-bumi"
+    ]
+  },
+  {
+    "id": "xiaomi-cyberone",
+    "name": "CyberOne 铁大",
+    "short_name": "CyberOne 铁大",
+    "maker": "小米机器人实验室 / Xiaomi",
+    "maker_zh": "小米机器人实验室",
+    "category": "humanoid",
+    "summary": "小米于 2022 年展示的全尺寸双足仿生人形，整合自研关节与音视觉交互，用于机器人技术探索。",
+    "release": {
+      "date": "2022-08-11",
+      "meaning": "小米新品发布会展示 CyberOne；链接为小米日本随后发布的官方公告。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000013.000098799.html"
+    },
+    "official": [
+      {
+        "title": "查看官方资料",
+        "url": "https://prtimes.jp/main/html/rd/p/000000013.000098799.html"
+      }
+    ],
+    "specs": [
+      {
+        "label": "关节自由度",
+        "value": "21 轴（2022 发布口径）",
+        "url": "https://prtimes.jp/main/html/rd/p/000000013.000098799.html"
+      },
+      {
+        "label": "最大关节扭矩",
+        "value": "髋关节瞬时峰值 300 N·m",
+        "url": "https://prtimes.jp/main/html/rd/p/000000013.000098799.html"
+      },
+      {
+        "label": "单臂负载",
+        "value": "单手最高承重 1.5 kg（发布口径）",
+        "url": "https://prtimes.jp/main/html/rd/p/000000013.000098799.html"
+      },
+      {
+        "label": "传感器",
+        "value": "Mi-Sense 深度视觉与音频识别模块",
+        "url": "https://prtimes.jp/main/html/rd/p/000000013.000098799.html"
+      }
+    ],
+    "variants": [
+      {
+        "name": "CyberOne 铁大",
+        "detail": "采用原厂产品页公开配置。",
+        "url": "https://prtimes.jp/main/html/rd/p/000000013.000098799.html"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "文档",
+        "title": "官方产品与规格",
+        "url": "https://prtimes.jp/main/html/rd/p/000000013.000098799.html",
+        "scope": "原厂本体配置与应用说明。"
+      }
+    ],
+    "notes": [
+      "参数对应 2022 年发布展示平台；未核实到现行量产销售、公开报价或 CyberOne 专用公开 SDK。",
+      "CyberDog 系列开源仓库不视为 CyberOne 兼容资源。",
+      "配图采用小米日本官方新闻稿原始素材，展示 CyberOne 上半身。"
+    ],
+    "tags": [
+      "CyberOne 铁大",
+      "小米机器人实验室",
+      "xiaomi-cyberone"
+    ]
+  },
+  {
+    "id": "xiaomi-cyberdog-2",
+    "name": "CyberDog 2",
+    "short_name": "CyberDog 2",
+    "maker": "小米机器人实验室 / Xiaomi",
+    "maker_zh": "小米机器人实验室",
+    "category": "quadruped",
+    "summary": "小米第二代仿生四足机器人，采用 CyberGear 关节，提供 ROS 2 环境与原厂开源资料索引。",
+    "release": {
+      "date": "2023-08",
+      "meaning": "小米 2023 年中报记载于 8 月公开第二代 CyberDog 2。",
+      "url": "https://ir.mi.com/system/files-encrypted/nasdaq_kms/assets/2023/08/29/6-36-44/2023082900551.pdf"
+    },
+    "official": [
+      {
+        "title": "查看官方资料",
+        "url": "https://www.mi.com/cyberdog2/specs"
+      }
+    ],
+    "specs": [
+      {
+        "label": "关节自由度",
+        "value": "12 轴，单腿 3 轴",
+        "url": "https://www.mi.com/cyberdog2/specs"
+      },
+      {
+        "label": "本体尺寸",
+        "value": "站立 562 ×339 ×481 mm",
+        "url": "https://www.mi.com/cyberdog2/specs"
+      },
+      {
+        "label": "整机负载",
+        "value": "最高 1 kg",
+        "url": "https://www.mi.com/cyberdog2/specs"
+      },
+      {
+        "label": "移动速度",
+        "value": "最大前进速度 1.6 m/s（官网规格页）",
+        "url": "https://www.mi.com/cyberdog2/specs"
+      }
+    ],
+    "variants": [
+      {
+        "name": "CyberDog 2",
+        "detail": "采用原厂产品页公开配置。",
+        "url": "https://www.mi.com/cyberdog2/specs"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "文档",
+        "title": "CyberDog 2 官方产品说明书",
+        "url": "https://agreement.cyberdog.xiaomi.com/guide.html",
+        "scope": "原厂产品使用、功能与维护。"
+      },
+      {
+        "kind": "文档",
+        "title": "MiRoboticsLab 官方开源索引",
+        "url": "https://github.com/MiRoboticsLab/blogs",
+        "scope": "按官方索引选择 CyberDog 2 资料和版本。"
+      }
+    ],
+    "notes": [
+      "当前官网最大前进速度为 1.6 m/s，不采用二手资料的其他数值。",
+      "开源工程按 CyberDog 2 对应分支与硬件核对，不直接沿用初代 CyberDog 模型。",
+      "配图采用官网规格页产品画面，展示头部与躯干局部。"
+    ],
+    "tags": [
+      "CyberDog 2",
+      "小米机器人实验室",
+      "xiaomi-cyberdog-2"
+    ]
+  },
+  {
+    "id": "xpeng-iron",
+    "name": "IRON",
+    "short_name": "IRON",
+    "maker": "小鹏机器人 / XPENG",
+    "maker_zh": "小鹏机器人",
+    "category": "humanoid",
+    "summary": "小鹏 2026 AI Day 展示的新一代通用人形，采用三颗图灵芯片与全身触觉，面向零售门店助手。",
+    "release": {
+      "date": "2026-11-25",
+      "meaning": "小鹏第八届 AI Day 首次公开展示本条所述新一代通用 IRON。",
+      "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
+    },
+    "official": [
+      {
+        "title": "查看官方资料",
+        "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
+      }
+    ],
+    "specs": [
+      {
+        "label": "关节自由度",
+        "value": "76 自由度，采用 2026-11-25 官方公告",
+        "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
+      },
+      {
+        "label": "计算平台",
+        "value": "三颗自研图灵 AI 芯片",
+        "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
+      },
+      {
+        "label": "传感器",
+        "value": "超过 1500 个触觉感知点，覆盖超过 80% 关键身体区域",
+        "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
+      }
+    ],
+    "variants": [
+      {
+        "name": "IRON",
+        "detail": "采用原厂产品页公开配置。",
+        "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "文档",
+        "title": "官方产品与规格",
+        "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174",
+        "scope": "原厂本体配置与应用说明。"
+      }
+    ],
+    "notes": [
+      "采用 2026-11-25 最新公告，早期原型的 62／82 自由度、尺寸与手部参数不混用。",
+      "门店训练和正式发布为未来计划；截至本次核实不表述为已完成商业交付。",
+      "未核实到可公开下载的本型号 SDK、URDF、仿真工程或实机数据集。",
+      "配图为 2026-11-25 新一代 IRON 与何小鹏同台的官方发布会实机画面。"
+    ],
+    "tags": [
+      "IRON",
+      "小鹏机器人",
+      "xpeng-iron"
+    ]
+  }
+]

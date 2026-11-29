@@ -1,0 +1,987 @@
+{
+  "ubtech-walker-s2": {
+    "country": "中国",
+    "productUrl": "https://www.ubtrobot.com/cn/humanoid/products/walker-s2",
+    "overview": {
+      "height": {
+        "value": "176 cm（EDU）",
+        "url": "https://docs.ubtrobot.com/walker-s2-edu/docs/user-guide/6/"
+      },
+      "weight": {
+        "value": "70 kg，不含灵巧手（EDU）",
+        "url": "https://docs.ubtrobot.com/walker-s2-edu/docs/user-guide/6/"
+      },
+      "dof": {
+        "value": "42 轴，含三代手（EDU）",
+        "url": "https://docs.ubtrobot.com/walker-s2-edu/docs/user-guide/5/"
+      },
+      "use": {
+        "value": "工业搬运；EDU 用于科研教学",
+        "url": "https://www.ubtrobot.com/cn/humanoid/products/walker-s2"
+      },
+      "production": {
+        "value": "官网展示量产交付，工业版配置按合同核对",
+        "url": "https://www.ubtrobot.com/cn/humanoid/products/walker-s2"
+      }
+    },
+    "common": {
+      "body_payload": {
+        "value": "双臂协同最高 15 kg；不是单臂额定值",
+        "url": "https://www.ubtrobot.com/cn/humanoid/products/walker-s2"
+      }
+    },
+    "variants": [
+      {
+        "id": "industrial",
+        "name": "Walker S2 工业版",
+        "fields": {
+          "teleop_data": {
+            "value": "工业产线任务；换电能力按交付配置",
+            "url": "https://www.ubtrobot.com/cn/humanoid/products/walker-s2"
+          }
+        }
+      },
+      {
+        "id": "edu",
+        "name": "Walker S2 EDU",
+        "fields": {
+          "joint_dof": {
+            "value": "42 轴：头 2、双臂 7×2、腰 2、双手 6×2、双腿 6×2",
+            "url": "https://docs.ubtrobot.com/walker-s2-edu/docs/user-guide/5/"
+          },
+          "endurance": {
+            "value": "综合约 2.5 h",
+            "url": "https://docs.ubtrobot.com/walker-s2-edu/docs/user-guide/6/"
+          },
+          "compute": {
+            "value": "x86 + NVIDIA Jetson Orin",
+            "url": "https://docs.ubtrobot.com/walker-s2-edu/docs/user-guide/6/"
+          },
+          "sensors": {
+            "value": "深度相机、六维力传感器、IMU、鱼眼相机",
+            "url": "https://docs.ubtrobot.com/walker-s2-edu/docs/user-guide/6/"
+          },
+          "sdk": {
+            "value": "开放全身关节与传感器接口，具体 SDK 包按原厂获取",
+            "url": "https://docs.ubtrobot.com/walker-s2-edu/docs/user-guide/5/"
+          },
+          "teleop_data": {
+            "value": "支持遥操作、数据采集与二次开发",
+            "url": "https://docs.ubtrobot.com/walker-s2-edu/docs/user-guide/5/"
+          }
+        }
+      }
+    ]
+  },
+  "ubtech-walker-c": {
+    "country": "中国",
+    "productUrl": "https://www.ubtrobot.com/en/humanoid/products/walker-c/",
+    "overview": {
+      "height": {
+        "value": "163 cm",
+        "url": "https://www.ubtrobot.com/en/humanoid/products/walker-c/"
+      },
+      "weight": {
+        "value": "43 kg",
+        "url": "https://www.ubtrobot.com/en/humanoid/products/walker-c/"
+      },
+      "dof": {
+        "value": "20 轴",
+        "url": "https://www.ubtrobot.com/en/humanoid/products/walker-c/"
+      },
+      "use": {
+        "value": "接待导览、展览展示、商业交互",
+        "url": "https://www.ubtrobot.com/en/humanoid/products/walker-c/"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "20 轴",
+        "url": "https://www.ubtrobot.com/en/humanoid/products/walker-c/"
+      },
+      "sensors": {
+        "value": "双 RGB-D、双全场景双目结构光 3D 相机及 IMU",
+        "url": "https://www.ubtrobot.com/en/humanoid/products/walker-c/"
+      },
+      "walk_speed": {
+        "value": "官网展示稳定跑步约 6 km/h",
+        "url": "https://www.ubtrobot.com/en/humanoid/products/walker-c/"
+      },
+      "endurance": {
+        "value": "行走约 2 h；站立约 4 h；充电约 1.5 h",
+        "url": "https://www.ubtrobot.com/en/humanoid/products/walker-c/"
+      },
+      "sdk": {
+        "value": "产品页列关节控制与通信接口，获取方式和权限待原厂确认",
+        "url": "https://www.ubtrobot.com/en/humanoid/products/walker-c/"
+      }
+    },
+    "variants": [
+      {
+        "id": "standard",
+        "name": "Walker C",
+        "fields": {}
+      }
+    ]
+  },
+  "limx-oli": {
+    "country": "中国",
+    "productUrl": "https://www.limxdynamics.com/en/products/oli/spec",
+    "overview": {
+      "height": {
+        "value": "165 cm",
+        "url": "https://www.limxdynamics.com/en/products/oli/spec"
+      },
+      "weight": {
+        "value": "≤55 kg（含电池）",
+        "url": "https://www.limxdynamics.com/en/products/oli/spec"
+      },
+      "dof": {
+        "value": "31 个主动自由度",
+        "url": "https://www.limxdynamics.com/en/products/oli/spec"
+      },
+      "use": {
+        "value": "科研、算法验证、系统集成",
+        "url": "https://www.limxdynamics.com/en/products/oli/spec"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "31 轴：单腿 6、单臂 7、腰 3、颈 2",
+        "url": "https://www.limxdynamics.com/en/products/oli/spec"
+      },
+      "arm_payload": {
+        "value": "最高 3 kg",
+        "url": "https://www.limxdynamics.com/en/products/oli/spec"
+      },
+      "max_torque": {
+        "value": "最高扭矩电机 150 N·m，非所有关节",
+        "url": "https://www.limxdynamics.com/en/products/oli/spec"
+      },
+      "walk_speed": {
+        "value": "最高 5 km/h",
+        "url": "https://www.limxdynamics.com/en/products/oli/spec"
+      },
+      "endurance": {
+        "value": "约 1.5 h",
+        "url": "https://www.limxdynamics.com/en/products/oli/spec"
+      },
+      "compute": {
+        "value": "运控 RK3588；感知 Orin NX 16 GB；可选 AGX Orin 背包",
+        "url": "https://www.limxdynamics.com/en/products/oli/spec"
+      },
+      "ai_power": {
+        "value": "感知 157 TOPS；可选背包 275 TOPS，分别计",
+        "url": "https://www.limxdynamics.com/en/products/oli/spec"
+      },
+      "sdk": {
+        "value": "关节和末端控制接口、高层行走与操作接口",
+        "url": "https://www.limxdynamics.com/en/products/oli/spec"
+      },
+      "urdf": {
+        "value": "官方 FAQ 确认提供完整 URDF，按交付版本获取",
+        "url": "https://www.limxdynamics.com/en/faq"
+      }
+    },
+    "variants": [
+      {
+        "id": "edu",
+        "name": "Oli EDU",
+        "fields": {}
+      }
+    ]
+  },
+  "limx-luna": {
+    "country": "中国",
+    "productUrl": "https://www.limxdynamics.com/en/products/luna/spec",
+    "overview": {
+      "height": {
+        "value": "160 cm",
+        "url": "https://www.limxdynamics.com/en/products/luna/spec"
+      },
+      "weight": {
+        "value": "56 kg（含电池，现行规格页）",
+        "url": "https://www.limxdynamics.com/en/products/luna/spec"
+      },
+      "dof": {
+        "value": "27 个主动自由度",
+        "url": "https://www.limxdynamics.com/en/products/luna/spec"
+      },
+      "use": {
+        "value": "商演、展馆互动、多机表演",
+        "url": "https://www.limxdynamics.com/en/products/luna/spec"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "27 轴：腿 6×2、臂 5×2、腰 3、颈 2",
+        "url": "https://www.limxdynamics.com/en/products/luna/spec"
+      },
+      "arm_payload": {
+        "value": "最高 3 kg",
+        "url": "https://www.limxdynamics.com/en/products/luna/spec"
+      },
+      "max_torque": {
+        "value": "最高扭矩电机 200 N·m",
+        "url": "https://www.limxdynamics.com/en/products/luna/spec"
+      },
+      "walk_speed": {
+        "value": "最高 5 km/h",
+        "url": "https://www.limxdynamics.com/en/products/luna/spec"
+      },
+      "endurance": {
+        "value": "约 4 h，依工况",
+        "url": "https://www.limxdynamics.com/en/products/luna/spec"
+      },
+      "compute": {
+        "value": "RK3588，运控 16 GB / 感知 8 GB",
+        "url": "https://www.limxdynamics.com/en/products/luna/spec"
+      },
+      "sdk": {
+        "value": "LimX Studio 支持动作编排、示教与任务编辑，部分服务需订阅",
+        "url": "https://www.limxdynamics.com/en/products/luna/spec"
+      }
+    },
+    "variants": [
+      {
+        "id": "standard",
+        "name": "Luna",
+        "fields": {}
+      }
+    ]
+  },
+  "limx-tron-2": {
+    "country": "中国",
+    "productUrl": "https://www.limxdynamics.com/en/products/tron2/spec",
+    "overview": {
+      "dof": {
+        "value": "双臂各 7 轴；双腿各 5 轴；主动视觉头 2 轴（分形态）",
+        "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+      },
+      "use": {
+        "value": "双臂遥操作、VLA 采数、移动操作与运动研究",
+        "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+      }
+    },
+    "common": {
+      "sdk": {
+        "value": "支持 Python、C++ 开发，具体权限按 Standard / EDU 核对",
+        "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+      },
+      "ros2": {
+        "value": "官方规格列 ROS 1 / ROS 2 兼容",
+        "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+      },
+      "urdf": {
+        "value": "原厂提供 TRON2A / TRON2B URDF、xacro 与网格",
+        "url": "https://github.com/limxdynamics/tron2-robot-description"
+      },
+      "mujoco": {
+        "value": "原厂模型仓库含 MuJoCo XML",
+        "url": "https://github.com/limxdynamics/tron2-robot-description"
+      }
+    },
+    "variants": [
+      {
+        "id": "dual-arm",
+        "name": "双臂形态",
+        "fields": {
+          "joint_dof": {
+            "value": "每臂 7 轴，主动视觉头 2 轴",
+            "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+          },
+          "arm_payload": {
+            "value": "双臂形态单臂最高 5 kg，伸展 3 kg",
+            "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+          },
+          "repeatability": {
+            "value": "双臂形态 ±0.5 mm",
+            "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+          },
+          "teleop_data": {
+            "value": "双臂配置支持 VR 遥操作与数据采集",
+            "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+          }
+        }
+      },
+      {
+        "id": "biped",
+        "name": "双足形态",
+        "fields": {
+          "joint_dof": {
+            "value": "每腿 5 轴",
+            "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+          },
+          "walk_speed": {
+            "value": "2–3 m/s，实验室标称",
+            "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+          },
+          "body_payload": {
+            "value": "平地 30 kg；爬楼 20 kg（腿式配置）",
+            "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+          },
+          "arm_payload": {
+            "value": "腿式构型未安装机械臂，单臂负载不适用",
+            "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+          }
+        }
+      },
+      {
+        "id": "wheeled",
+        "name": "双轮足形态",
+        "fields": {
+          "joint_dof": {
+            "value": "每腿 5 轴，轮驱动构型依模型核对",
+            "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+          },
+          "walk_speed": {
+            "value": "3–5 m/s，实验室标称",
+            "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+          },
+          "arm_payload": {
+            "value": "腿式构型未安装机械臂，单臂负载不适用",
+            "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+          }
+        }
+      }
+    ]
+  },
+  "galbot-g1": {
+    "country": "中国",
+    "productUrl": "https://www.galbot.com/g1/",
+    "overview": {
+      "height": {
+        "value": "最高 1730 mm",
+        "url": "https://www.galbot.com/g1/"
+      },
+      "weight": {
+        "value": "92.5 kg",
+        "url": "https://www.galbot.com/g1/"
+      },
+      "dof": {
+        "value": "21 轴，不含底盘和末端",
+        "url": "https://www.galbot.com/g1/"
+      },
+      "use": {
+        "value": "零售取送、仓储、工业操作",
+        "url": "https://www.galbot.com/g1/"
+      },
+      "production": {
+        "value": "官网披露多城市零售点位部署",
+        "url": "https://www.galbot.com/g1/"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "颈 2、双臂 7×2、腰 3、折叠腿 2；不含底盘和末端",
+        "url": "https://www.galbot.com/g1/"
+      },
+      "arm_payload": {
+        "value": "腕部中心单臂 5 kg，双臂合计 10 kg",
+        "url": "https://www.galbot.com/g1/"
+      },
+      "walk_speed": {
+        "value": "底盘最高 1.5 m/s",
+        "url": "https://www.galbot.com/g1/"
+      },
+      "endurance": {
+        "value": "工作约 8 h；适配器充电约 3.5 h",
+        "url": "https://www.galbot.com/g1/"
+      },
+      "compute": {
+        "value": "NVIDIA AGX Orin 64 GB",
+        "url": "https://www.galbot.com/g1/"
+      },
+      "ai_power": {
+        "value": "275 TOPS",
+        "url": "https://www.galbot.com/g1/"
+      },
+      "reach": {
+        "value": "腕部中心垂直 0–2100 mm，水平 1900 mm",
+        "url": "https://www.galbot.com/g1/"
+      },
+      "sensors": {
+        "value": "双目、躯干 RGB、腕部深度及六维力、3D 雷达、超声、IMU",
+        "url": "https://www.galbot.com/g1/"
+      }
+    },
+    "variants": [
+      {
+        "id": "standard",
+        "name": "Galbot G1",
+        "fields": {}
+      }
+    ]
+  },
+  "galbot-s1": {
+    "country": "中国",
+    "productUrl": "https://www.galbot.com/s1/",
+    "overview": {
+      "height": {
+        "value": "最高 1793 mm",
+        "url": "https://www.galbot.com/s1/"
+      },
+      "weight": {
+        "value": "320 kg",
+        "url": "https://www.galbot.com/s1/"
+      },
+      "dof": {
+        "value": "颈 2、双臂 7×2、升降 1；底盘另计",
+        "url": "https://www.galbot.com/s1/"
+      },
+      "use": {
+        "value": "工业重载搬运、仓储与物流",
+        "url": "https://www.galbot.com/s1/"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "颈 2、双臂各 7、升降 1；官网未给含底盘总值",
+        "url": "https://www.galbot.com/s1/"
+      },
+      "body_payload": {
+        "value": "双臂协同最高 50 kg，不代表单臂负载",
+        "url": "https://www.galbot.com/s1/"
+      },
+      "walk_speed": {
+        "value": "最高 1.5 m/s",
+        "url": "https://www.galbot.com/s1/"
+      },
+      "endurance": {
+        "value": "满电运行约 8 h，热插拔补能支持连续作业",
+        "url": "https://www.galbot.com/s1/"
+      },
+      "compute": {
+        "value": "NVIDIA AGX Orin 64 GB",
+        "url": "https://www.galbot.com/s1/"
+      },
+      "ai_power": {
+        "value": "275 TOPS",
+        "url": "https://www.galbot.com/s1/"
+      },
+      "reach": {
+        "value": "腕部中心水平 0–2400 mm，垂直 2390 mm",
+        "url": "https://www.galbot.com/s1/"
+      },
+      "sensors": {
+        "value": "双目、深度相机、六维力传感器、多组 3D 激光雷达",
+        "url": "https://www.galbot.com/s1/"
+      }
+    },
+    "variants": [
+      {
+        "id": "standard",
+        "name": "Galbot S1",
+        "fields": {}
+      }
+    ]
+  },
+  "galbot-et1": {
+    "country": "中国",
+    "productUrl": "https://www.galbot.com/et1/",
+    "overview": {
+      "height": {
+        "value": "1250 mm",
+        "url": "https://www.galbot.com/et1/"
+      },
+      "weight": {
+        "value": "32 kg（含电池）",
+        "url": "https://www.galbot.com/et1/"
+      },
+      "dof": {
+        "value": "标准版 26；专业／旗舰版 26＋12",
+        "url": "https://www.galbot.com/et1/"
+      },
+      "use": {
+        "value": "迎宾互动、游乐场、舞台演出",
+        "url": "https://www.galbot.com/et1/"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "标准版 26 轴；专业／旗舰另含 12 轴灵巧手",
+        "url": "https://www.galbot.com/et1/"
+      },
+      "compute": {
+        "value": "基础主控 RK3588 + RDK X5",
+        "url": "https://www.galbot.com/et1/"
+      },
+      "sensors": {
+        "value": "双目摄像头",
+        "url": "https://www.galbot.com/et1/"
+      }
+    },
+    "variants": [
+      {
+        "id": "standard",
+        "name": "标准版",
+        "fields": {}
+      },
+      {
+        "id": "pro",
+        "name": "专业版",
+        "fields": {
+          "joint_dof": {
+            "value": "26＋12 轴（含灵巧手）",
+            "url": "https://www.galbot.com/et1/"
+          },
+          "compute": {
+            "value": "Orin Nano",
+            "url": "https://www.galbot.com/et1/"
+          },
+          "ai_power": {
+            "value": "40 TOPS（高性能计算模块）",
+            "url": "https://www.galbot.com/et1/"
+          }
+        }
+      },
+      {
+        "id": "flagship",
+        "name": "旗舰版",
+        "fields": {
+          "joint_dof": {
+            "value": "26＋12 轴（含灵巧手）",
+            "url": "https://www.galbot.com/et1/"
+          },
+          "compute": {
+            "value": "Orin NX",
+            "url": "https://www.galbot.com/et1/"
+          },
+          "ai_power": {
+            "value": "100 TOPS（高性能计算模块）",
+            "url": "https://www.galbot.com/et1/"
+          }
+        }
+      }
+    ]
+  },
+  "noetix-n2": {
+    "country": "中国",
+    "productUrl": "https://www.noetixrobotics.com/en/detail/N2/",
+    "overview": {
+      "height": {
+        "value": "118 cm",
+        "url": "https://www.noetixrobotics.com/en/detail/N2/"
+      },
+      "weight": {
+        "value": "约 30 kg（产品页口径）",
+        "url": "https://www.noetixrobotics.com/en/detail/N2/"
+      },
+      "dof": {
+        "value": "18 轴；每腿 5、每臂 4",
+        "url": "https://www.noetixrobotics.com/en/detail/N2/"
+      },
+      "use": {
+        "value": "运动控制、科研教学、交互展示",
+        "url": "https://www.noetixrobotics.com/en/detail/N2/"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "18 轴；每腿 5、每臂 4",
+        "url": "https://www.noetixrobotics.com/en/detail/N2/"
+      },
+      "max_torque": {
+        "value": "最大膝关节扭矩 150 N·m",
+        "url": "https://www.noetixrobotics.com/en/detail/N2/"
+      },
+      "sensors": {
+        "value": "深度相机、IMU",
+        "url": "https://www.noetixrobotics.com/en/detail/N2/"
+      },
+      "endurance": {
+        "value": "1–2 h",
+        "url": "https://www.noetixrobotics.com/en/detail/N2/"
+      }
+    },
+    "variants": [
+      {
+        "id": "standard",
+        "name": "N2 标准版",
+        "fields": {
+          "ai_power": {
+            "value": "6 TOPS",
+            "url": "https://www.noetixrobotics.com/en/detail/N2/"
+          }
+        }
+      },
+      {
+        "id": "edu",
+        "name": "N2 EDU",
+        "fields": {
+          "compute": {
+            "value": "NVIDIA Jetson Orin Nano Super",
+            "url": "https://www.noetixrobotics.com/en/detail/N2/"
+          },
+          "ai_power": {
+            "value": "基础 6 TOPS + 扩展 67 TOPS（分模块）",
+            "url": "https://www.noetixrobotics.com/en/detail/N2/"
+          },
+          "sdk": {
+            "value": "原厂 DDS SDK，按交付权限使用",
+            "url": "https://github.com/Noetix-Robotics/noetix_sdk_n2"
+          },
+          "rl_training": {
+            "value": "原厂强化学习训练工程",
+            "url": "https://github.com/Noetix-Robotics/noetix_n2_gym"
+          }
+        }
+      }
+    ]
+  },
+  "noetix-e1": {
+    "country": "中国",
+    "productUrl": "https://www.noetixrobotics.com/en/detail/E1/",
+    "overview": {
+      "height": {
+        "value": "140 cm",
+        "url": "https://www.noetixrobotics.com/en/detail/E1/"
+      },
+      "weight": {
+        "value": "40 kg（产品页口径）",
+        "url": "https://www.noetixrobotics.com/en/detail/E1/"
+      },
+      "dof": {
+        "value": "23–28 轴，依选配",
+        "url": "https://www.noetixrobotics.com/en/detail/E1/"
+      },
+      "use": {
+        "value": "运动控制、科研教学、交互展示",
+        "url": "https://www.noetixrobotics.com/en/detail/E1/"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "23–28 轴，依选配",
+        "url": "https://www.noetixrobotics.com/en/detail/E1/"
+      },
+      "max_torque": {
+        "value": "最大膝关节扭矩 150 N·m",
+        "url": "https://www.noetixrobotics.com/en/detail/E1/"
+      },
+      "sensors": {
+        "value": "深度相机、IMU",
+        "url": "https://www.noetixrobotics.com/en/detail/E1/"
+      },
+      "endurance": {
+        "value": "2–3 h（官网规格表；宣传区另称最高 2 h）",
+        "url": "https://www.noetixrobotics.com/en/detail/E1/"
+      }
+    },
+    "variants": [
+      {
+        "id": "standard",
+        "name": "E1 标准版",
+        "fields": {
+          "ai_power": {
+            "value": "6 TOPS",
+            "url": "https://www.noetixrobotics.com/en/detail/E1/"
+          }
+        }
+      },
+      {
+        "id": "edu",
+        "name": "E1 EDU",
+        "fields": {
+          "compute": {
+            "value": "NVIDIA Jetson Orin Nano Super",
+            "url": "https://www.noetixrobotics.com/en/detail/E1/"
+          },
+          "ai_power": {
+            "value": "基础 6 TOPS + 扩展 67 TOPS（分模块）",
+            "url": "https://www.noetixrobotics.com/en/detail/E1/"
+          },
+          "sdk": {
+            "value": "原厂 DDS SDK，按交付权限使用",
+            "url": "https://github.com/Noetix-Robotics/noetix_sdk_e1"
+          },
+          "rl_training": {
+            "value": "原厂强化学习训练工程",
+            "url": "https://github.com/Noetix-Robotics/noetix_e1_lab"
+          },
+          "isaac_lab": {
+            "value": "原厂 Isaac Lab 训练框架",
+            "url": "https://github.com/Noetix-Robotics/noetix_e1_lab"
+          }
+        }
+      }
+    ]
+  },
+  "noetix-bumi": {
+    "country": "中国",
+    "productUrl": "https://www.noetixrobotics.com/en/detail/Bumi/",
+    "overview": {
+      "height": {
+        "value": "98 cm",
+        "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+      },
+      "weight": {
+        "value": "约 17 kg",
+        "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+      },
+      "dof": {
+        "value": "21 轴",
+        "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+      },
+      "use": {
+        "value": "交互陪伴、编程教学、科研开发",
+        "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "21 轴：腿 6×2、臂 4×2、腰 1",
+        "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+      },
+      "max_torque": {
+        "value": "最大膝关节扭矩 70 N·m",
+        "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+      },
+      "walk_speed": {
+        "value": "最高 0.5 m/s",
+        "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+      },
+      "endurance": {
+        "value": "约 2–3 h，官网宣传最高 3 h",
+        "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+      },
+      "sensors": {
+        "value": "相机、IMU",
+        "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+      }
+    },
+    "variants": [
+      {
+        "id": "lite",
+        "name": "Lite",
+        "fields": {
+          "ai_power": {
+            "value": "基础 6 TOPS",
+            "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+          }
+        }
+      },
+      {
+        "id": "pro",
+        "name": "Pro",
+        "fields": {
+          "ai_power": {
+            "value": "基础 6 TOPS",
+            "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+          }
+        }
+      },
+      {
+        "id": "edu-air",
+        "name": "EDU-Air",
+        "fields": {
+          "ai_power": {
+            "value": "基础 6 TOPS",
+            "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+          },
+          "sdk": {
+            "value": "EDU 开发接口按原厂 DDS SDK 与权限核对",
+            "url": "https://github.com/Noetix-Robotics/noetix_sdk_bumi"
+          },
+          "isaac_lab": {
+            "value": "原厂 Bumi Isaac Lab 工程，按对应硬件与模型核对",
+            "url": "https://github.com/Noetix-Robotics/noetix_bumi_lab"
+          },
+          "rl_training": {
+            "value": "原厂提供强化学习训练工程",
+            "url": "https://github.com/Noetix-Robotics/noetix_bumi_lab"
+          }
+        }
+      },
+      {
+        "id": "edu-pro",
+        "name": "EDU-Pro",
+        "fields": {
+          "compute": {
+            "value": "Orin Nano Super",
+            "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+          },
+          "ai_power": {
+            "value": "基础 6 TOPS + 扩展 67 TOPS",
+            "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+          },
+          "sdk": {
+            "value": "原厂 DDS SDK",
+            "url": "https://github.com/Noetix-Robotics/noetix_sdk_bumi"
+          },
+          "isaac_lab": {
+            "value": "原厂 Bumi Isaac Lab 工程，按对应硬件与模型核对",
+            "url": "https://github.com/Noetix-Robotics/noetix_bumi_lab"
+          },
+          "rl_training": {
+            "value": "原厂提供强化学习训练工程",
+            "url": "https://github.com/Noetix-Robotics/noetix_bumi_lab"
+          }
+        }
+      },
+      {
+        "id": "edu-max",
+        "name": "EDU-Max",
+        "fields": {
+          "compute": {
+            "value": "Orin NX",
+            "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+          },
+          "ai_power": {
+            "value": "基础 6 TOPS + 扩展 117 TOPS",
+            "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+          },
+          "sdk": {
+            "value": "原厂 DDS SDK",
+            "url": "https://github.com/Noetix-Robotics/noetix_sdk_bumi"
+          },
+          "isaac_lab": {
+            "value": "原厂 Bumi Isaac Lab 工程，按对应硬件与模型核对",
+            "url": "https://github.com/Noetix-Robotics/noetix_bumi_lab"
+          },
+          "rl_training": {
+            "value": "原厂提供强化学习训练工程",
+            "url": "https://github.com/Noetix-Robotics/noetix_bumi_lab"
+          }
+        }
+      }
+    ]
+  },
+  "xiaomi-cyberone": {
+    "country": "中国",
+    "productUrl": "https://prtimes.jp/main/html/rd/p/000000013.000098799.html",
+    "overview": {
+      "height": {
+        "value": "177 cm",
+        "url": "https://prtimes.jp/main/html/rd/p/000000013.000098799.html"
+      },
+      "weight": {
+        "value": "52 kg",
+        "url": "https://prtimes.jp/main/html/rd/p/000000013.000098799.html"
+      },
+      "dof": {
+        "value": "21 轴",
+        "url": "https://prtimes.jp/main/html/rd/p/000000013.000098799.html"
+      },
+      "use": {
+        "value": "双足平衡、感知与人机交互研究",
+        "url": "https://prtimes.jp/main/html/rd/p/000000013.000098799.html"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "21 轴（2022 发布口径）",
+        "url": "https://prtimes.jp/main/html/rd/p/000000013.000098799.html"
+      },
+      "max_torque": {
+        "value": "髋关节瞬时峰值 300 N·m",
+        "url": "https://prtimes.jp/main/html/rd/p/000000013.000098799.html"
+      },
+      "arm_payload": {
+        "value": "单手最高承重 1.5 kg（发布口径）",
+        "url": "https://prtimes.jp/main/html/rd/p/000000013.000098799.html"
+      },
+      "sensors": {
+        "value": "Mi-Sense 深度视觉与音频识别模块",
+        "url": "https://prtimes.jp/main/html/rd/p/000000013.000098799.html"
+      }
+    },
+    "variants": [
+      {
+        "id": "standard",
+        "name": "CyberOne 铁大",
+        "fields": {}
+      }
+    ]
+  },
+  "xiaomi-cyberdog-2": {
+    "country": "中国",
+    "productUrl": "https://www.mi.com/cyberdog2/specs",
+    "overview": {
+      "height": {
+        "value": "481 mm（站立）",
+        "url": "https://www.mi.com/cyberdog2/specs"
+      },
+      "weight": {
+        "value": "8.9 ±0.5 kg（含电池）",
+        "url": "https://www.mi.com/cyberdog2/specs"
+      },
+      "dof": {
+        "value": "12 轴",
+        "url": "https://www.mi.com/cyberdog2/specs"
+      },
+      "use": {
+        "value": "四足运动、交互、教学开发",
+        "url": "https://www.mi.com/cyberdog2/specs"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "12 轴，单腿 3 轴",
+        "url": "https://www.mi.com/cyberdog2/specs"
+      },
+      "dimensions": {
+        "value": "站立 562 ×339 ×481 mm",
+        "url": "https://www.mi.com/cyberdog2/specs"
+      },
+      "body_payload": {
+        "value": "最高 1 kg",
+        "url": "https://www.mi.com/cyberdog2/specs"
+      },
+      "walk_speed": {
+        "value": "最大前进速度 1.6 m/s（官网规格页）",
+        "url": "https://www.mi.com/cyberdog2/specs"
+      },
+      "ros2": {
+        "value": "Ubuntu 18.04 + ROS 2（产品规格页）",
+        "url": "https://www.mi.com/cyberdog2/specs"
+      }
+    },
+    "variants": [
+      {
+        "id": "standard",
+        "name": "CyberDog 2",
+        "fields": {}
+      }
+    ]
+  },
+  "xpeng-iron": {
+    "country": "中国",
+    "productUrl": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174",
+    "overview": {
+      "dof": {
+        "value": "76 自由度（2026-11-25 新一代）",
+        "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
+      },
+      "use": {
+        "value": "零售门店助手、导航与操作",
+        "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
+      },
+      "production": {
+        "value": "官方计划 2027 Q1 门店训练，Q2 正式公开发布",
+        "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "76 自由度，采用 2026-11-25 官方公告",
+        "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
+      },
+      "compute": {
+        "value": "三颗自研图灵 AI 芯片",
+        "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
+      },
+      "sensors": {
+        "value": "超过 1500 个触觉感知点，覆盖超过 80% 关键身体区域",
+        "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
+      }
+    },
+    "variants": [
+      {
+        "id": "standard",
+        "name": "IRON",
+        "fields": {}
+      }
+    ]
+  }
+}

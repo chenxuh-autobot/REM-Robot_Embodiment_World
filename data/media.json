@@ -448,5 +448,145 @@
     "kind": "product-render",
     "rights": "官方发布的产品素材，图像权利归原权利人",
     "url": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/uploads/images/20260429/a657e46f829152dbed8c7cd370ef8054.png"
+  },
+  "ubtech-walker-s2": {
+    "file": "ubtech-walker-s2-product.webp",
+    "width": 200,
+    "height": 200,
+    "alt": "Walker S2 · 官方产品图",
+    "credit": "优必选",
+    "kind": "product-render",
+    "rights": "原厂公开发布的产品素材，图像权利归原权利人；用于本体识别与资料引用",
+    "url": "https://dwebsite.ubtrobot.com/resources/image/2025/07/17/698774330323013.png"
+  },
+  "ubtech-walker-c": {
+    "file": "ubtech-walker-c-product.webp",
+    "width": 200,
+    "height": 200,
+    "alt": "Walker C · 官方产品图",
+    "credit": "优必选",
+    "kind": "product-render",
+    "rights": "原厂公开发布的产品素材，图像权利归原权利人；用于本体识别与资料引用",
+    "url": "https://dwebsite.ubtrobot.com/resources/image/2025/04/24/669032370982981.png"
+  },
+  "limx-oli": {
+    "file": "limx-oli-product.webp",
+    "width": 192,
+    "height": 208,
+    "alt": "Oli · 官方产品图",
+    "credit": "逐际动力",
+    "kind": "product-render",
+    "rights": "原厂公开发布的产品素材，图像权利归原权利人；用于本体识别与资料引用",
+    "url": "https://www.limxdynamics.com/images/header/product-1.png"
+  },
+  "limx-luna": {
+    "file": "limx-luna-product.webp",
+    "width": 192,
+    "height": 208,
+    "alt": "Luna · 官方产品图",
+    "credit": "逐际动力",
+    "kind": "product-render",
+    "rights": "原厂公开发布的产品素材，图像权利归原权利人；用于本体识别与资料引用",
+    "url": "https://www.limxdynamics.com/images/header/product-6.png"
+  },
+  "limx-tron-2": {
+    "file": "limx-tron-2-product.webp",
+    "width": 508,
+    "height": 508,
+    "alt": "TRON 2 · 官方产品图",
+    "credit": "逐际动力",
+    "kind": "product-render",
+    "rights": "原厂公开发布的产品素材，图像权利归原权利人；用于本体识别与资料引用",
+    "url": "https://limx-video-oss.limxdynamics.com/limx-website/products/tron2/arm-ball-catch.png"
+  },
+  "galbot-g1": {
+    "file": "galbot-g1-product.webp",
+    "width": 625,
+    "height": 1400,
+    "alt": "Galbot G1 · 官方产品图",
+    "credit": "银河通用",
+    "kind": "product-render",
+    "rights": "原厂公开发布的产品素材，图像权利归原权利人；用于本体识别与资料引用",
+    "url": "https://www.galbot.com/_nuxt/g1-spec-robot.BYUAn6RQ.jpg"
+  },
+  "galbot-s1": {
+    "file": "galbot-s1-product.webp",
+    "width": 837,
+    "height": 1400,
+    "alt": "Galbot S1 · 官方产品图",
+    "credit": "银河通用",
+    "kind": "product-render",
+    "rights": "原厂公开发布的产品素材，图像权利归原权利人；用于本体识别与资料引用",
+    "url": "https://www.galbot.com/_nuxt/s1-spec-robot-v2.BSvgtlns.webp"
+  },
+  "galbot-et1": {
+    "file": "galbot-et1-product.webp",
+    "width": 840,
+    "height": 1400,
+    "alt": "Galbot ET1 银河星仔 · 官方产品图",
+    "credit": "银河通用",
+    "kind": "product-render",
+    "rights": "原厂公开发布的产品素材，图像权利归原权利人；用于本体识别与资料引用",
+    "url": "https://oss-cn-beijing.galbot.com/online/portal/website/posters/et1-spec-robot-v3.webp"
+  },
+  "noetix-n2": {
+    "file": "noetix-n2-product.webp",
+    "width": 188,
+    "height": 452,
+    "alt": "N2 · 官方产品图",
+    "credit": "松延动力",
+    "kind": "product-render",
+    "rights": "原厂公开发布的产品素材，图像权利归原权利人；用于本体识别与资料引用",
+    "url": "https://image.noetixrobotics.com/pc/msiajc4kjhil3s3kb.png"
+  },
+  "noetix-e1": {
+    "file": "noetix-e1-product.webp",
+    "width": 168,
+    "height": 452,
+    "alt": "E1 · 官方产品图",
+    "credit": "松延动力",
+    "kind": "product-render",
+    "rights": "原厂公开发布的产品素材，图像权利归原权利人；用于本体识别与资料引用",
+    "url": "https://image.noetixrobotics.com/pc/msiajc4kjhil3s3kc.png"
+  },
+  "noetix-bumi": {
+    "file": "noetix-bumi-product.webp",
+    "width": 180,
+    "height": 452,
+    "alt": "Bumi 小布米 · 官方产品图",
+    "credit": "松延动力",
+    "kind": "product-render",
+    "rights": "原厂公开发布的产品素材，图像权利归原权利人；用于本体识别与资料引用",
+    "url": "https://image.noetixrobotics.com/pc/msiajc4kjhil3s3k.png"
+  },
+  "xiaomi-cyberone": {
+    "file": "xiaomi-cyberone-product.webp",
+    "width": 650,
+    "height": 279,
+    "alt": "CyberOne 铁大 · 官方产品图",
+    "credit": "小米机器人实验室",
+    "kind": "product-render",
+    "rights": "原厂公开发布的产品素材，图像权利归原权利人；用于本体识别与资料引用",
+    "url": "https://prtimes.jp/i/98799/13/resize/d98799-13-332f21826417871f0b13-0.jpg"
+  },
+  "xiaomi-cyberdog-2": {
+    "file": "xiaomi-cyberdog-2-product.webp",
+    "width": 1400,
+    "height": 642,
+    "alt": "CyberDog 2 · 官方产品图",
+    "credit": "小米机器人实验室",
+    "kind": "product-render",
+    "rights": "原厂公开发布的产品素材，图像权利归原权利人；用于本体识别与资料引用",
+    "url": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/cyberdog2wm2bn5/specs/3250.png"
+  },
+  "xpeng-iron": {
+    "file": "xpeng-iron-product.webp",
+    "width": 1400,
+    "height": 933,
+    "alt": "IRON · 2026 年新一代发布会实机画面",
+    "credit": "小鹏机器人",
+    "kind": "official-photo",
+    "rights": "原厂公开发布的产品素材，图像权利归原权利人；用于本体识别与资料引用",
+    "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-25/b2d739b7343d4131b5840eda59f5dc48.jpg"
   }
 }
