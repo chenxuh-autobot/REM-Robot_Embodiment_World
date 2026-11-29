@@ -286,8 +286,8 @@ def home(rows):
         <p class="hero__lead">{HERO_LEAD}</p>
         <div class="btn-row">{button("./catalog/", "浏览机型")}{button("#categories", "按形态查找", False)}</div>
         <dl class="hero__facts">
-          <div><dt>本体形态</dt><dd>{len(CATEGORIES):02}</dd></div>
-          <div><dt>收录平台</dt><dd>{len(rows):02}</dd></div>
+          <div><dt>本体类别</dt><dd>{len(CATEGORIES):02}</dd></div>
+          <div><dt>共收录本体</dt><dd>{len(rows):02}</dd></div>
           <div><dt>目录更新</dt><dd class="date">2026.11</dd></div>
         </dl>
       </div>
