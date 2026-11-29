@@ -1,10 +1,10 @@
 # REM-Robot_Embodiment_World
 
-[浏览在线图鉴](https://chenxuh-autobot.github.io/REM-Robot_Embodiment_World/)
+[Explore the Online Robot Embodiment Catalog](https://chenxuh-autobot.github.io/REM-Robot_Embodiment_World/?utm_source=chatgpt.com)
 
-包含本体发布时间、本体重要参数、开发接口、仿真资产和实机数据整理。
+Includes release dates, key hardware specifications, development interfaces, simulation assets, and real-world robot datasets.
 
-个人整理资料，仅供学习参考使用。
+Independently curated for educational and reference purposes only.
 
 ## 本地查看
 
