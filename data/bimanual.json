@@ -349,7 +349,7 @@
     "id": "reachy-2",
     "name": "Reachy 2",
     "maker": "Pollen Robotics · Hugging Face",
-    "maker_zh": "花粉机器人 · 抱抱脸",
+    "maker_zh": "Hugging face",
     "category": "wheeled-humanoid",
     "summary": "可选单臂、双臂及全向底座的上半身平台，提供 Python、ROS 2 和 VR 遥操作，用于视觉反馈、双臂技能及人机交互。",
     "release": {

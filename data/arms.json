@@ -3,7 +3,7 @@
     "id": "so-101",
     "name": "SO-101",
     "maker": "The Robot Studio × Hugging Face",
-    "maker_zh": "机器人工作室 × 抱抱脸",
+    "maker_zh": "Hugging face",
     "category": "arm",
     "summary": "可自行 3D 打印并使用 LeRobot 的桌面机械臂。示教时由主臂记录动作，从臂执行，可配合相机采集抓取和摆放数据。",
     "release": {
