@@ -20,7 +20,7 @@
 
 新增企业产品记录存放在 `company-additions.json`，对应型号详情在 `company-additions-profiles.json`，与原有分类数据一同参与构建。
 
-各类本体共用详情布局，详细参数按类别采用五套独立标准。分型号详情存放在 `*-profiles.json`，其中 `humanoid-profiles.json` 收录原有人形，`company-additions-profiles.json` 收录新增企业产品，`arm-profiles.json` 收录单臂，`bimanual-profiles.json` 收录双臂，`legged-profiles.json` 收录四足和轮足。每条记录用条目 ID 关联目录，包含国家、官网入口、六项整机概览、共有参数和具体型号。共有参数适用于该记录下所有型号，型号字段优先显示。
+各类本体共用详情布局，详细参数按类别采用五套独立标准。分型号详情存放在 `*-profiles.json`，其中 `humanoid-profiles.json` 收录原有人形，`company-additions-profiles.json` 收录新增企业产品，`arm-profiles.json` 收录单臂，`bimanual-profiles.json` 收录双臂，`legged-profiles.json` 收录四足和轮足。每条记录用条目 ID 关联目录，包含国家、官网入口、分类整机概览、共有参数和具体型号。共有参数适用于该记录下所有型号，型号字段优先显示。
 
 | 详情标准 | 适用类别 | 核心机械指标 |
 |---|---|---|
@@ -41,3 +41,5 @@ Use case: stylized-concept.
 Asset type: original landscape hero artwork for a bilingual embodied AI robot catalog website, approximately 5:4 or 4:3 framing.
 Scene: an editorial studio photograph of three invented robotic embodiments in a dark robotics lab. A graphite and brushed-aluminum compact biped with a narrow rectangular sensor visor stands in the central-right middle distance. A wheel-legged field robot lower left and a single white and dark-metal bench manipulator farther right make the montage read as a varied hardware collection. Make the mechanisms plausible and distinct. The entire robots and important details fit with breathing room; allow safe overscan at every edge for responsive crops. Strong tonal depth against a near-black studio, cool metallic surfaces, restrained warm coral-red edge lighting, soft haze only in the far background, subtle hard-floor reflections. Sophisticated engineered realism, sharp hardware photography, sculptural silhouettes, crisp readable image at small screen width. Use no visual identity of any real product or manufacturer. No Unitree G1 references, logos, lettering, diagrams, data overlays, watermarks, frames or borders. Do not place any text in the image.
 ```
+
+首屏概览也使用五套类别标准（`OVERVIEW_STANDARDS`）。半尺寸与全尺寸人形共用一套，单臂与双臂共用一套，其余三类各自独立；同类条目字段和顺序保持一致。优先采用明确的家族概览，再使用各型号共有值；型号不同或资料不齐时指向本体参数，避免把单个配置当成全系列。售价与供货折叠展示，保留来源。机械臂集成平台引用部件性能时明确标明部件口径。

@@ -362,6 +362,18 @@
           "teleop_data": {
             "value": "四臂主从同步示教，原厂 data_tools 提供数据转换",
             "url": "https://github.com/agilexrobotics/data_tools"
+          },
+          "arm_payload": {
+            "value": "所配 PiPER 单臂额定 1.5 kg，集成工况需核对",
+            "url": "https://global.agilex.ai/products/piper-6-dof-robotic-arm"
+          },
+          "reach": {
+            "value": "所配 PiPER 单臂工作半径 626 mm",
+            "url": "https://global.agilex.ai/products/piper-6-dof-robotic-arm"
+          },
+          "repeatability": {
+            "value": "所配 PiPER 标称 ±0.1 mm，非整机定位精度",
+            "url": "https://global.agilex.ai/products/piper-6-dof-robotic-arm"
           }
         }
       }

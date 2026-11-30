@@ -35,6 +35,16 @@ OVERVIEW_FIELDS = (
     ("height", "整机高度"), ("dof", "整机自由度"), ("weight", "整机重量"),
     ("use", "应用场景"), ("price", "本体售价"), ("production", "量产情况"),
 )
+# Shared field sets make entries comparable within the same embodiment family.
+OVERVIEW_STANDARDS = {
+    "humanoid": (("height", "整机高度"), ("weight", "整机重量"), ("dof", "整机自由度"), ("arm_payload", "单臂负载"), ("walk_speed", "行走速度"), ("endurance", "续航时间"), ("use", "应用场景")),
+    "arm": (("dof", "操作臂自由度"), ("arm_payload", "单臂负载"), ("reach", "工作半径／空间"), ("repeatability", "重复定位精度"), ("weight", "本体重量"), ("use", "应用场景")),
+    "wheeled-humanoid": (("dof", "整机自由度"), ("arm_payload", "单臂负载"), ("work_height", "作业高度"), ("base_drive", "底盘形式"), ("walk_speed", "移动速度"), ("endurance", "续航与补能"), ("use", "应用场景")),
+    "quadruped": (("weight", "整机重量"), ("body_payload", "整机负载"), ("walk_speed", "行走速度"), ("endurance", "续航时间"), ("dimensions", "本体尺寸"), ("use", "应用场景")),
+    "wheeled": (("weight", "整机重量"), ("body_payload", "整机负载"), ("wheel_diameter", "轮径／轮胎"), ("walk_speed", "移动速度"), ("endurance", "续航时间"), ("dimensions", "本体尺寸"), ("use", "应用场景")),
+}
+OVERVIEW_STANDARDS["compact"] = OVERVIEW_STANDARDS["humanoid"]
+OVERVIEW_STANDARDS["bimanual"] = OVERVIEW_STANDARDS["arm"]
 SPEC_GROUPS = (
     ("机械性能", (
         ("joint_dof", "关节自由度"), ("max_torque", "最大关节扭矩"),
@@ -135,7 +145,7 @@ def read_profiles(rows):
         profiles.update(entries)
     platform_ids = {row["id"] for row in rows}
     assert set(profiles) == platform_ids, (platform_ids - profiles.keys(), profiles.keys() - platform_ids)
-    overview_keys = dict(OVERVIEW_FIELDS).keys()
+    overview_keys = set(dict(OVERVIEW_FIELDS)) | {key for fields in OVERVIEW_STANDARDS.values() for key, _ in fields}
     spec_keys = {key for groups in PARAMETER_STANDARDS.values() for _, fields in groups for key, _ in fields}
     spec_keys.update(("arm_payload", "reach"))  # Optional mounted arm fields on mobile bases.
 
@@ -382,14 +392,37 @@ def catalog(rows):
 </main>'''
 
 
-def product_overview(profile):
+def overview_fact(profile, key):
+    """Use a family summary when available; never pass one variant off as all."""
+    if key in profile["overview"]:
+        return profile["overview"][key]
+    source_key = "joint_dof" if key == "dof" else key
+    facts = [(profile["common"] | model["fields"]).get(source_key) for model in profile["variants"]]
+    known = [fact for fact in facts if fact]
+    if not known:
+        return None
+    if len(known) == len(facts) and len({fact["value"] for fact in known}) == 1:
+        return known[0]
+    return {"value": "按型号区分，查看本体参数", "url": "#specifications"}
+
+
+def product_overview(profile, category):
     stats = []
-    for key, label in OVERVIEW_FIELDS:
-        fact = profile["overview"].get(key)
-        value = (external(fact["url"], fact["value"], "overview-value") if fact
-                 else f'<span class="dim">{UNKNOWN_SPEC}</span>')
+    for key, label in OVERVIEW_STANDARDS[category]:
+        fact = overview_fact(profile, key)
+        if fact and fact["url"].startswith("#"):
+            value = f'<a class="overview-value" href="{fact["url"]}">{esc(fact["value"])}</a>'
+        else:
+            value = (external(fact["url"], fact["value"], "overview-value") if fact
+                     else f'<span class="dim">{UNKNOWN_SPEC}</span>')
         stats.append(f'<div class="overview-item"><dt>{label}</dt><dd>{value}</dd></div>')
-    return f'<dl class="product-overview" aria-label="整机概览">{"".join(stats)}</dl>'
+    procurement = []
+    for key, label in (("price", "公开售价"), ("production", "供货情况")):
+        fact = profile["overview"].get(key)
+        if fact:
+            procurement.append(f'<p>{label} · {external(fact["url"], fact["value"])}</p>')
+    purchasing = ('<details class="overview-purchasing"><summary>售价与供货参考</summary>' + "".join(procurement) + '</details>') if procurement else ""
+    return f'<dl class="product-overview" aria-label="整机概览">{"".join(stats)}</dl>{purchasing}'
 
 
 def parameter_groups(fields, category):
@@ -453,7 +486,7 @@ def robot_detail(row, rows, profile):
             <div><dt>发布时间</dt><dd>{date}</dd></div>
           </dl>
           <div class="btn-row">{external(profile.get("productUrl") or first_official["url"], "访问产品官网", "btn btn--primary")}{button("#resources", "查看开发资源", False)}</div>'''
-    overview = product_overview(profile)
+    overview = product_overview(profile, category)
     parameters = product_parameters(profile, category)
     release_source = f'<li>{external(release["url"], "发布资料")}</li>' if release["url"] else ""
 
