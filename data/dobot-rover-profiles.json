@@ -1,0 +1,45 @@
+{
+  "dobot-rover-x1": {
+    "country": "中国",
+    "productUrl": "https://www.dobot.cn/products/humanoid-robots/rover-x1.html",
+    "overview": {
+      "use": {
+        "value": "家庭陪伴、跟随拍摄、户外载物与移动感知拓展",
+        "url": "https://www.dobot.cn/products/humanoid-robots/rover-x1.html"
+      },
+      "price": {
+        "value": "首发人民币 7,499 元；当前成交价以厂商报价为准",
+        "url": "https://www.dobot.cn/news/blog/1445.html"
+      },
+      "production": {
+        "value": "原厂提供购买入口，具体批量交付数据未公开",
+        "url": "https://www.dobot.cn/products/humanoid-robots/rover-x1.html"
+      }
+    },
+    "common": {
+      "walk_speed": {
+        "value": "CES 2026 现场展示达 1.8 m/s；非额定工况规格",
+        "url": "https://www.dobot-robots.com/insights/news/inffni-a-sub-brand-of-dobot-robotics-makes-its-mark-at-ces-2026.html"
+      },
+      "terrain": {
+        "value": "CES 2026 展示 16 cm 台阶、35° 斜坡；支持轮腿模式切换",
+        "url": "https://www.dobot-robots.com/insights/news/inffni-a-sub-brand-of-dobot-robotics-makes-its-mark-at-ces-2026.html"
+      },
+      "sensors": {
+        "value": "前后镜头、机载视觉跟随；公开页未列完整传感器规格",
+        "url": "https://www.dobot.cn/products/humanoid-robots/rover-x1.html"
+      },
+      "teleop_data": {
+        "value": "支持手持遥控、视觉跟随与绳控；未公开训练数据导出接口",
+        "url": "https://www.dobot.cn/products/humanoid-robots/rover-x1.html"
+      }
+    },
+    "variants": [
+      {
+        "id": "rover-x1",
+        "name": "Rover X1",
+        "fields": {}
+      }
+    ]
+  }
+}

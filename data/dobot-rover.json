@@ -1,0 +1,87 @@
+[
+  {
+    "id": "dobot-rover-x1",
+    "name": "DOBOT Rover X1",
+    "short_name": "Rover X1",
+    "maker": "DOBOT",
+    "maker_zh": "越疆机器人",
+    "category": "wheeled",
+    "summary": "支持轮腿切换、跟随拍摄和载物拓展的家庭智能机器狗。",
+    "release": {
+      "date": "2025-12-03",
+      "meaning": "原厂中文发布文章日期；CES 2026 另有海外品牌发布。",
+      "url": "https://www.dobot.cn/news/blog/1445.html"
+    },
+    "official": [
+      {
+        "title": "Rover X1 产品官网",
+        "url": "https://www.dobot.cn/products/humanoid-robots/rover-x1.html"
+      },
+      {
+        "title": "原厂发布消息",
+        "url": "https://www.dobot.cn/news/blog/1445.html"
+      }
+    ],
+    "specs": [
+      {
+        "label": "运动形态",
+        "value": "四足轮腿结构，支持轮式与足式切换",
+        "url": "https://www.dobot.cn/products/humanoid-robots/rover-x1.html"
+      },
+      {
+        "label": "移动速度",
+        "value": "CES 2026 展示达 1.8 m/s；非额定速度规格",
+        "url": "https://www.dobot-robots.com/insights/news/inffni-a-sub-brand-of-dobot-robotics-makes-its-mark-at-ces-2026.html"
+      },
+      {
+        "label": "越障能力",
+        "value": "CES 2026 展示跨越 16 cm 台阶及 35° 斜坡",
+        "url": "https://www.dobot-robots.com/insights/news/inffni-a-sub-brand-of-dobot-robotics-makes-its-mark-at-ces-2026.html"
+      },
+      {
+        "label": "感知与交互",
+        "value": "前后镜头、视觉目标跟随；语音与避障在中文产品页标注预研／OTA",
+        "url": "https://www.dobot.cn/products/humanoid-robots/rover-x1.html"
+      },
+      {
+        "label": "首发价格",
+        "value": "人民币 7,499 元（发布时价格）",
+        "url": "https://www.dobot.cn/news/blog/1445.html"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Rover X1",
+        "detail": "家庭轮腿机器狗；原厂公开页未提供可逐项比较的多 SKU 规格表。",
+        "url": "https://www.dobot.cn/products/humanoid-robots/rover-x1.html"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "文档",
+        "title": "Rover X1 原厂产品与手册申请入口",
+        "url": "https://www.dobot.cn/products/humanoid-robots/rover-x1.html",
+        "scope": "公开介绍扩展、跟随及遥控方式，完整手册需向厂商申请。"
+      },
+      {
+        "kind": "文档",
+        "title": "CES 2026 原厂演示记录",
+        "url": "https://www.dobot-robots.com/insights/news/inffni-a-sub-brand-of-dobot-robotics-makes-its-mark-at-ces-2026.html",
+        "scope": "记录轮腿模式、现场速度和越障展示，未提供公开关节 SDK 或仿真资产。"
+      }
+    ],
+    "notes": [
+      "速度、台阶和坡度为原厂 CES 现场展示记录，不能等同于所有工况的额定性能。",
+      "中文原厂页将视觉避障和 AI 语音标注为预研 OTA 功能；实际交付以固件及采购配置为准。",
+      "未查到可核实的公开关节 SDK、ROS 2 驱动、URDF、MuJoCo 或 Isaac Lab 项目；模块化宣传不等于底层控制开放。"
+    ],
+    "tags": [
+      "越疆",
+      "DOBOT",
+      "INFFNI",
+      "Rover X1",
+      "轮腿",
+      "家庭机器狗"
+    ]
+  }
+]

@@ -1,0 +1,986 @@
+{
+  "dobot-nova": {
+    "country": "中国",
+    "productUrl": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html",
+    "overview": {
+      "dof": {
+        "value": "6 个旋转关节",
+        "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+      },
+      "arm_payload": {
+        "value": "2 / 5 kg，按型号",
+        "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+      },
+      "reach": {
+        "value": "625 / 850 mm，按型号",
+        "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+      },
+      "repeatability": {
+        "value": "±0.05 mm",
+        "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+      },
+      "weight": {
+        "value": "11 / 14 kg，按型号；不含控制柜",
+        "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+      },
+      "use": {
+        "value": "咖啡、餐饮零售、理疗及轻量操作集成",
+        "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+      },
+      "production": {
+        "value": "官方产品页提供选型与采购咨询",
+        "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+      }
+    },
+    "common": {
+      "sdk": {
+        "value": "原厂开源 Python TCP/IP API（MIT）；适用控制器 V4.4.0.0 及以上。需先切换 TCP/IP 控制模式。",
+        "url": "https://github.com/Dobot-Arm/TCP-IP-Python-V4"
+      },
+      "ros2": {
+        "value": "原厂 ROS 2 V4 驱动；Ubuntu 22.04 / Humble，含 MoveIt 与状态反馈。已列出 nova2 / nova5 配置。",
+        "url": "https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4"
+      },
+      "urdf": {
+        "value": "原厂 cra_description 提供相应型号 URDF/Xacro 与 STL；按控制柜版本和型号加载。已列出 nova2 / nova5 配置。",
+        "url": "https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4/tree/main/cra_description"
+      },
+      "policy_deploy": {
+        "value": "可在外部计算机通过 ServoJ / ServoP 下发关节／笛卡尔位置指令并读取状态；需自行接入策略与频率管理。",
+        "url": "https://github.com/Dobot-Arm/TCP-IP-Python-V4/blob/main/dobot_api.py"
+      },
+      "torque_control": {
+        "value": "公开 API 提供位置伺服与条件性力控指令；未确认可逐关节直接下发纯力矩。力控接口须匹配传感器、型号及固件。",
+        "url": "https://github.com/Dobot-Arm/TCP-IP-Python-V4/blob/main/dobot_api.py"
+      },
+      "joint_dof": {
+        "value": "6 个旋转关节；J1/J4/J5/J6 ±360°，J2 ±180°，J3 随型号",
+        "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+      },
+      "repeatability": {
+        "value": "±0.05 mm",
+        "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+      },
+      "bus": {
+        "value": "控制柜 2×Ethernet（TCP/IP、Modbus TCP）；RS485 / Modbus RTU；末端 RS485、2 路 DI/DO",
+        "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+      },
+      "endurance": {
+        "value": "DSC 控制柜输入 30–60 V DC；本体由控制柜供电",
+        "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+      },
+      "compute": {
+        "value": "配套 DSC 控制柜执行运动控制，使用 PC / App / 示教器编程；策略推理计算机需另配",
+        "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+      },
+      "sensors": {
+        "value": "智能碰撞检测与五档保护；视觉、夹爪等按应用外接",
+        "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+      },
+      "end_effector": {
+        "value": "末端 RS485 与 2 路 DI/DO，用于集成夹爪等工具；2 / 5 kg 为总末端负载额度",
+        "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+      },
+      "teleop_data": {
+        "value": "支持拖动示教与轨迹回放；Python API 可读关节／TCP 状态，数据集采集流程需自建",
+        "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+      }
+    },
+    "variants": [
+      {
+        "id": "nova2",
+        "name": "Nova 2",
+        "fields": {
+          "arm_payload": {
+            "value": "2 kg",
+            "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+          },
+          "reach": {
+            "value": "625 mm",
+            "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+          },
+          "weight": {
+            "value": "11 kg",
+            "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+          },
+          "walk_speed": {
+            "value": "TCP 最大 1.6 m/s；各轴最大 135°/s",
+            "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+          },
+          "joint_dof": {
+            "value": "6 个旋转关节；J3 ±156°，其余范围见系列公共参数",
+            "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+          }
+        }
+      },
+      {
+        "id": "nova5",
+        "name": "Nova 5",
+        "fields": {
+          "arm_payload": {
+            "value": "5 kg",
+            "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+          },
+          "reach": {
+            "value": "850 mm",
+            "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+          },
+          "weight": {
+            "value": "14 kg",
+            "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+          },
+          "walk_speed": {
+            "value": "TCP 最大 2 m/s；各轴最大 100°/s",
+            "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+          },
+          "joint_dof": {
+            "value": "6 个旋转关节；J3 ±160°，其余范围见系列公共参数",
+            "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+          }
+        }
+      }
+    ]
+  },
+  "dobot-cra": {
+    "country": "中国",
+    "productUrl": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html",
+    "overview": {
+      "dof": {
+        "value": "6 个旋转关节",
+        "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+      },
+      "arm_payload": {
+        "value": "3–30 kg，按型号；海外页面含长臂与 30 kg 型号",
+        "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html"
+      },
+      "reach": {
+        "value": "620–1800 mm，按型号",
+        "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html"
+      },
+      "repeatability": {
+        "value": "±0.02–±0.05 mm，按型号及官网版本",
+        "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html"
+      },
+      "weight": {
+        "value": "16.5–73 kg，按型号及官网版本",
+        "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html"
+      },
+      "use": {
+        "value": "上下料、装配、检测、焊接、搬运和码垛",
+        "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+      }
+    },
+    "common": {
+      "sdk": {
+        "value": "原厂开源 Python TCP/IP API（MIT）；适用控制器 V4.4.0.0 及以上。需先切换 TCP/IP 控制模式。",
+        "url": "https://github.com/Dobot-Arm/TCP-IP-Python-V4"
+      },
+      "ros2": {
+        "value": "原厂 ROS 2 V4 驱动；Ubuntu 22.04 / Humble，含 MoveIt 与状态反馈。常规 CR3/5/7/10/12/16/20 与 CR6AL 可见配置；CR16AL / CR30A 不推定兼容。",
+        "url": "https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4"
+      },
+      "urdf": {
+        "value": "原厂 cra_description 提供相应型号 URDF/Xacro 与 STL；按控制柜版本和型号加载。常规 CR3/5/7/10/12/16/20 与 CR6AL 可见配置；CR16AL / CR30A 不推定兼容。",
+        "url": "https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4/tree/main/cra_description"
+      },
+      "policy_deploy": {
+        "value": "可在外部计算机通过 ServoJ / ServoP 下发关节／笛卡尔位置指令并读取状态；需自行接入策略与频率管理。",
+        "url": "https://github.com/Dobot-Arm/TCP-IP-Python-V4/blob/main/dobot_api.py"
+      },
+      "torque_control": {
+        "value": "公开 API 提供位置伺服与条件性力控指令；未确认可逐关节直接下发纯力矩。力控接口须匹配传感器、型号及固件。",
+        "url": "https://github.com/Dobot-Arm/TCP-IP-Python-V4/blob/main/dobot_api.py"
+      },
+      "joint_dof": {
+        "value": "6 个旋转关节，J1/J2/J4/J5/J6 ±360°；J3 按型号",
+        "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html"
+      },
+      "compute": {
+        "value": "配套控制柜运行 DobotStudio Pro；支持图形化、脚本和拖动示教。外部 AI 计算机需另配",
+        "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+      },
+      "bus": {
+        "value": "关节伺服采用 EtherCAT；系统支持 TCP/IP、Modbus、Ethernet/IP、Profinet，具体接口随控制柜",
+        "url": "https://www.dobot-robots.com/insights/news/dobot-robotics-expands-its-offering-in-the-german-market.html"
+      },
+      "sensors": {
+        "value": "常规 CRA 提供碰撞检测；CR3A / CR5A / CR10A 可选 SafeSkin。关节力矩传感器属于 CRAF 力控系列配置，不能套用普通 CRA",
+        "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+      },
+      "teleop_data": {
+        "value": "支持拖动示教、轨迹回放；可通过 SDK 反馈做操作数据记录，需自行接入相机与数据格式",
+        "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+      },
+      "end_effector": {
+        "value": "末端提供 DI/DO、模拟输入与 RS485；数量随型号，适配工具需核对电气及负载",
+        "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+      }
+    },
+    "variants": [
+      {
+        "id": "cr3a",
+        "name": "CR3A",
+        "fields": {
+          "arm_payload": {
+            "value": "3 kg",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          },
+          "reach": {
+            "value": "620 mm",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          },
+          "weight": {
+            "value": "16.5 kg（中文官网配置）",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          },
+          "repeatability": {
+            "value": "±0.02 mm（中文官网）",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          },
+          "walk_speed": {
+            "value": "TCP 最大 2 m/s（中文官网配置；海外更新页列出更高速度，须按购置版本核对）；关节 J1/J2 180°/s，J3–J6 223°/s",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          }
+        }
+      },
+      {
+        "id": "cr5a",
+        "name": "CR5A",
+        "fields": {
+          "arm_payload": {
+            "value": "5 kg",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          },
+          "reach": {
+            "value": "900 mm",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          },
+          "weight": {
+            "value": "25 kg（中文官网配置）",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          },
+          "repeatability": {
+            "value": "±0.02 mm（中文官网）",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          },
+          "walk_speed": {
+            "value": "TCP 最大 2 m/s（中文官网配置；海外更新页列出更高速度，须按购置版本核对）",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          }
+        }
+      },
+      {
+        "id": "cr7a",
+        "name": "CR7A",
+        "fields": {
+          "arm_payload": {
+            "value": "7 kg",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          },
+          "reach": {
+            "value": "800 mm",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          },
+          "weight": {
+            "value": "24.5 kg（中文官网配置）",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          },
+          "repeatability": {
+            "value": "±0.02 mm（中文官网）",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          },
+          "walk_speed": {
+            "value": "TCP 最大 2 m/s（中文官网配置；海外更新页列出更高速度，须按购置版本核对）",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          }
+        }
+      },
+      {
+        "id": "cr10a",
+        "name": "CR10A",
+        "fields": {
+          "arm_payload": {
+            "value": "10 kg",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          },
+          "reach": {
+            "value": "1300 mm",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          },
+          "weight": {
+            "value": "40 kg（中文官网配置）",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          },
+          "repeatability": {
+            "value": "±0.03 mm（中文官网）",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          },
+          "walk_speed": {
+            "value": "TCP 最大 2 m/s（中文官网配置；海外更新页列出更高速度，须按购置版本核对）",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          }
+        }
+      },
+      {
+        "id": "cr12a",
+        "name": "CR12A",
+        "fields": {
+          "arm_payload": {
+            "value": "12 kg",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          },
+          "reach": {
+            "value": "1200 mm",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          },
+          "weight": {
+            "value": "39.5 kg（中文官网配置）",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          },
+          "repeatability": {
+            "value": "±0.03 mm（中文官网）",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          },
+          "walk_speed": {
+            "value": "TCP 最大 2 m/s（中文官网配置；海外更新页列出更高速度，须按购置版本核对）",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          }
+        }
+      },
+      {
+        "id": "cr16a",
+        "name": "CR16A",
+        "fields": {
+          "arm_payload": {
+            "value": "16 kg",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          },
+          "reach": {
+            "value": "1000 mm",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          },
+          "weight": {
+            "value": "40 kg（中文官网配置）",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          },
+          "repeatability": {
+            "value": "±0.03 mm（中文官网）",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          },
+          "walk_speed": {
+            "value": "TCP 最大 2 m/s（中文官网配置；海外更新页列出更高速度，须按购置版本核对）",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          }
+        }
+      },
+      {
+        "id": "cr20a",
+        "name": "CR20A",
+        "fields": {
+          "arm_payload": {
+            "value": "20 kg",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          },
+          "reach": {
+            "value": "1700 mm",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          },
+          "weight": {
+            "value": "70 kg（中文官网配置）",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          },
+          "repeatability": {
+            "value": "±0.05 mm（中文官网）",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          },
+          "walk_speed": {
+            "value": "TCP 最大 2 m/s（中文官网配置；海外更新页列出更高速度，须按购置版本核对）",
+            "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+          }
+        }
+      },
+      {
+        "id": "cr6al",
+        "name": "CR6AL",
+        "fields": {
+          "arm_payload": {
+            "value": "6 kg",
+            "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html"
+          },
+          "reach": {
+            "value": "1800 mm",
+            "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html"
+          },
+          "weight": {
+            "value": "41.5 kg",
+            "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html"
+          },
+          "repeatability": {
+            "value": "±0.02 mm（海外官网）",
+            "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html"
+          },
+          "walk_speed": {
+            "value": "TCP 最大 5 m/s（海外官网配置）",
+            "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html"
+          },
+          "sdk": {
+            "value": "系列 API 是否覆盖此型号与当前控制柜版本，须向厂商核对；不据家族名称自动推定",
+            "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html"
+          }
+        }
+      },
+      {
+        "id": "cr16al",
+        "name": "CR16AL",
+        "fields": {
+          "arm_payload": {
+            "value": "16 kg",
+            "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html"
+          },
+          "reach": {
+            "value": "1300 mm",
+            "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html"
+          },
+          "weight": {
+            "value": "40 kg",
+            "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html"
+          },
+          "repeatability": {
+            "value": "±0.04 mm（海外官网）",
+            "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html"
+          },
+          "walk_speed": {
+            "value": "TCP 最大 4 m/s（海外官网配置）",
+            "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html"
+          },
+          "sdk": {
+            "value": "系列 API 是否覆盖此型号与当前控制柜版本，须向厂商核对；不据家族名称自动推定",
+            "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html"
+          }
+        }
+      },
+      {
+        "id": "cr30a",
+        "name": "CR30A",
+        "fields": {
+          "arm_payload": {
+            "value": "30 kg",
+            "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html"
+          },
+          "reach": {
+            "value": "1305 mm",
+            "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html"
+          },
+          "weight": {
+            "value": "70 kg",
+            "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html"
+          },
+          "repeatability": {
+            "value": "±0.05 mm（海外官网）",
+            "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html"
+          },
+          "walk_speed": {
+            "value": "TCP 最大 4 m/s（海外官网配置）",
+            "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html"
+          },
+          "sdk": {
+            "value": "系列 API 是否覆盖此型号与当前控制柜版本，须向厂商核对；不据家族名称自动推定",
+            "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html"
+          }
+        }
+      }
+    ]
+  },
+  "dobot-magician-e6": {
+    "country": "中国",
+    "productUrl": "https://www.dobot.cn/products/education/magician-e6.html",
+    "overview": {
+      "dof": {
+        "value": "6 个旋转关节",
+        "url": "https://www.dobot.cn/products/education/magician-e6.html"
+      },
+      "arm_payload": {
+        "value": "0.75 kg（现行产品页）",
+        "url": "https://www.dobot.cn/products/education/magician-e6.html"
+      },
+      "reach": {
+        "value": "450 mm",
+        "url": "https://www.dobot.cn/products/education/magician-e6.html"
+      },
+      "repeatability": {
+        "value": "±0.1 mm",
+        "url": "https://www.dobot.cn/products/education/magician-e6.html"
+      },
+      "weight": {
+        "value": "≤7.2 kg",
+        "url": "https://www.dobot.cn/products/education/magician-e6.html"
+      },
+      "use": {
+        "value": "机器人教育、科研、桌面自动化与视觉抓取验证",
+        "url": "https://www.dobot.cn/products/education/magician-e6.html"
+      }
+    },
+    "common": {
+      "sdk": {
+        "value": "原厂开源 Python TCP/IP API（MIT）；适用控制器 V4.4.0.0 及以上。需先切换 TCP/IP 控制模式。",
+        "url": "https://github.com/Dobot-Arm/TCP-IP-Python-V4"
+      },
+      "ros2": {
+        "value": "原厂 ROS 2 V4 驱动；Ubuntu 22.04 / Humble，含 MoveIt 与状态反馈。使用 e6（me6）配置。",
+        "url": "https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4"
+      },
+      "urdf": {
+        "value": "原厂 cra_description 提供相应型号 URDF/Xacro 与 STL；按控制柜版本和型号加载。使用 e6（me6）配置。",
+        "url": "https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4/tree/main/cra_description"
+      },
+      "policy_deploy": {
+        "value": "可在外部计算机通过 ServoJ / ServoP 下发关节／笛卡尔位置指令并读取状态；需自行接入策略与频率管理。",
+        "url": "https://github.com/Dobot-Arm/TCP-IP-Python-V4/blob/main/dobot_api.py"
+      },
+      "torque_control": {
+        "value": "公开 API 提供位置伺服与条件性力控指令；未确认可逐关节直接下发纯力矩。力控接口须匹配传感器、型号及固件。",
+        "url": "https://github.com/Dobot-Arm/TCP-IP-Python-V4/blob/main/dobot_api.py"
+      },
+      "joint_dof": {
+        "value": "6 个旋转关节；J1/J6 ±360°、J2 ±135°、J3 ±154°、J4 ±160°、J5 ±173°",
+        "url": "https://www.dobot.cn/products/education/magician-e6.html"
+      },
+      "arm_payload": {
+        "value": "750 g；含工具与工件的末端负载",
+        "url": "https://www.dobot.cn/products/education/magician-e6.html"
+      },
+      "reach": {
+        "value": "450 mm",
+        "url": "https://www.dobot.cn/products/education/magician-e6.html"
+      },
+      "repeatability": {
+        "value": "±0.1 mm",
+        "url": "https://www.dobot.cn/products/education/magician-e6.html"
+      },
+      "weight": {
+        "value": "≤7.2 kg",
+        "url": "https://www.dobot.cn/products/education/magician-e6.html"
+      },
+      "walk_speed": {
+        "value": "TCP 最大 0.5 m/s；单轴最大 120°/s",
+        "url": "https://www.dobot.cn/products/education/magician-e6.html"
+      },
+      "compute": {
+        "value": "控制器内置底座；DobotStudio Pro 编程；不含独立 AI 推理算力说明",
+        "url": "https://www.dobot.cn/products/education/magician-e6.html"
+      },
+      "bus": {
+        "value": "2×Ethernet，TCP/IP 与 Modbus TCP；底座 16DI/16DO，末端 2DI/2DO",
+        "url": "https://www.dobot.cn/products/education/magician-e6.html"
+      },
+      "endurance": {
+        "value": "AC 100–240 V，50/60 Hz；额定 DC 48 V / 5 A，功耗 130 W",
+        "url": "https://www.dobot.cn/products/education/magician-e6.html"
+      },
+      "sensors": {
+        "value": "碰撞检测；提供外接 ABZ 编码器接口，视觉套件等按需配置",
+        "url": "https://www.dobot.cn/products/education/magician-e6.html"
+      },
+      "end_effector": {
+        "value": "末端 24 V、2DI/2DO；I/O 总输出最大 2 A，单路最大 0.5 A。夹爪／吸盘按课程或应用选配",
+        "url": "https://www.dobot.cn/products/education/magician-e6.html"
+      },
+      "teleop_data": {
+        "value": "支持拖动示教与轨迹回放；API 可读取状态并外接相机，未等同于现成 LeRobot 数据采集适配",
+        "url": "https://www.dobot.cn/products/education/magician-e6.html"
+      }
+    },
+    "variants": [
+      {
+        "id": "e6",
+        "name": "Magician E6",
+        "fields": {
+          "arm_payload": {
+            "value": "750 g（现行版本；2023 首发报道为 500 g）",
+            "url": "https://www.dobot.cn/products/education/magician-e6.html"
+          }
+        }
+      }
+    ]
+  },
+  "dobot-crh": {
+    "country": "中国",
+    "productUrl": "https://www.dobot.cn/products/cr30h/crh.html",
+    "overview": {
+      "dof": {
+        "value": "6 个旋转关节",
+        "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+      },
+      "arm_payload": {
+        "value": "7.5 / 12 / 30 kg，按型号",
+        "url": "https://www.dobot.cn/products/cr30h/crh.html"
+      },
+      "use": {
+        "value": "高节拍上下料、装配、搬运和重载码垛",
+        "url": "https://www.dobot.cn/products/cr30h/crh.html"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "6 个旋转关节",
+        "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+      }
+    },
+    "variants": [
+      {
+        "id": "cr7ht",
+        "name": "CR7HT",
+        "fields": {
+          "arm_payload": {
+            "value": "7.5 kg",
+            "url": "https://www.dobot.cn/products/cr30h/crh.html"
+          },
+          "weight": {
+            "value": "22.4 kg",
+            "url": "https://www.dobot.cn/products/cr30h/crh.html"
+          },
+          "repeatability": {
+            "value": "±0.02 mm",
+            "url": "https://www.dobot.cn/products/cr30h/crh.html"
+          },
+          "walk_speed": {
+            "value": "J6 最大 450°/s；TCP 瞬时速度最高 7 m/s（非连续工作速度）",
+            "url": "https://www.dobot.cn/products/cr30h/crh.html"
+          },
+          "sensors": {
+            "value": "各关节内置扭矩传感器；1 N 级感知，10 ms 响应",
+            "url": "https://www.dobot.cn/products/cr30h/crh.html"
+          },
+          "bus": {
+            "value": "内部走线 C1 支持 120 W 持续供电，C2 千兆以太网；原厂公布 1000 Hz 控制刷新率",
+            "url": "https://www.dobot.cn/products/cr30h/crh.html"
+          },
+          "compute": {
+            "value": "配套运动控制系统含 HyperMove；1000 Hz 为控制刷新指标，非已确认外部 SDK 控制频率",
+            "url": "https://www.dobot.cn/products/cr30h/crh.html"
+          },
+          "sdk": {
+            "value": "产品公开页介绍开发功能；未核实 CR7HT / CR12HT 专用公开 SDK 与固件兼容清单",
+            "url": "https://www.dobot.cn/products/cr30h/crh.html"
+          },
+          "teleop_data": {
+            "value": "支持力矩感知与拖动示教；通用录制数据格式及外部遥操作接口未核实",
+            "url": "https://www.dobot.cn/products/cr30h/crh.html"
+          }
+        }
+      },
+      {
+        "id": "cr12ht",
+        "name": "CR12HT",
+        "fields": {
+          "arm_payload": {
+            "value": "12 kg",
+            "url": "https://www.dobot.cn/products/cr30h/crh.html"
+          },
+          "weight": {
+            "value": "34.6 kg",
+            "url": "https://www.dobot.cn/products/cr30h/crh.html"
+          },
+          "repeatability": {
+            "value": "±0.03 mm",
+            "url": "https://www.dobot.cn/products/cr30h/crh.html"
+          },
+          "walk_speed": {
+            "value": "J6 最大 450°/s；TCP 瞬时速度最高 7 m/s（非连续工作速度）",
+            "url": "https://www.dobot.cn/products/cr30h/crh.html"
+          },
+          "sensors": {
+            "value": "各关节内置扭矩传感器；1 N 级感知，10 ms 响应",
+            "url": "https://www.dobot.cn/products/cr30h/crh.html"
+          },
+          "bus": {
+            "value": "内部走线 C1 支持 120 W 持续供电，C2 千兆以太网；原厂公布 1000 Hz 控制刷新率",
+            "url": "https://www.dobot.cn/products/cr30h/crh.html"
+          },
+          "compute": {
+            "value": "配套运动控制系统含 HyperMove；1000 Hz 为控制刷新指标，非已确认外部 SDK 控制频率",
+            "url": "https://www.dobot.cn/products/cr30h/crh.html"
+          },
+          "sdk": {
+            "value": "产品公开页介绍开发功能；未核实 CR7HT / CR12HT 专用公开 SDK 与固件兼容清单",
+            "url": "https://www.dobot.cn/products/cr30h/crh.html"
+          },
+          "teleop_data": {
+            "value": "支持力矩感知与拖动示教；通用录制数据格式及外部遥操作接口未核实",
+            "url": "https://www.dobot.cn/products/cr30h/crh.html"
+          }
+        }
+      },
+      {
+        "id": "cr30h",
+        "name": "CR30H",
+        "fields": {
+          "arm_payload": {
+            "value": "30 kg",
+            "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+          },
+          "reach": {
+            "value": "1800 mm",
+            "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+          },
+          "weight": {
+            "value": "100 kg（本体）；控制柜另重 19 kg",
+            "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+          },
+          "repeatability": {
+            "value": "±0.05 mm",
+            "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+          },
+          "joint_dof": {
+            "value": "6 个旋转关节；J1/J2/J4/J5/J6 ±360°，J3 ±163°",
+            "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+          },
+          "walk_speed": {
+            "value": "TCP 最大 6 m/s；J1/J2 150°/s，J3 200°/s，J4–J6 300°/s",
+            "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+          },
+          "endurance": {
+            "value": "控制柜单相 AC 200–240 V / 50–60 Hz；典型 500 W，最大 2500 W",
+            "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+          },
+          "bus": {
+            "value": "2×Ethernet（TCP/IP、Modbus TCP、Ethernet/IP、Profinet）、RS485 / Modbus RTU；末端 4DI/DO、1×RS485",
+            "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+          },
+          "end_effector": {
+            "value": "末端 0/12/24 V，平均 2 A、最大 3 A；工具与工件总负载按额定负载评估",
+            "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+          },
+          "compute": {
+            "value": "CC365 控制柜与 DobotStudio Pro 4.7；按实际硬件／固件配套",
+            "url": "https://www.dobot.cn/service/download-center"
+          },
+          "sdk": {
+            "value": "原厂下载中心单列 CC365 / V4.7 的 CR30H 系列软件；不得直接套用 CRA 的 V4.5 / V4.6 版本",
+            "url": "https://www.dobot.cn/service/download-center"
+          },
+          "sensors": {
+            "value": "标准版；未标配 CR30HT 的关节扭矩传感器",
+            "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+          },
+          "ros2": {
+            "value": "原厂 ROS 2 V4 仓库含 cr30h_moveit；实机仍须核对 CC365 / V4.7 兼容性，不能沿用 CRA 软件版本",
+            "url": "https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4"
+          },
+          "urdf": {
+            "value": "原厂 cra_description 与 cr30h_moveit 提供 CR30H 机器人描述及规划配置，不代表覆盖所有 CRH 型号",
+            "url": "https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4"
+          }
+        }
+      },
+      {
+        "id": "cr30ht",
+        "name": "CR30HT",
+        "fields": {
+          "arm_payload": {
+            "value": "30 kg",
+            "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+          },
+          "reach": {
+            "value": "1800 mm",
+            "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+          },
+          "weight": {
+            "value": "102 kg（本体）；控制柜另重 19 kg",
+            "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+          },
+          "repeatability": {
+            "value": "±0.05 mm",
+            "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+          },
+          "joint_dof": {
+            "value": "6 个旋转关节；J1/J2/J4/J5/J6 ±360°，J3 ±163°",
+            "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+          },
+          "walk_speed": {
+            "value": "TCP 最大 6 m/s；J1/J2 150°/s，J3 200°/s，J4–J6 300°/s",
+            "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+          },
+          "endurance": {
+            "value": "控制柜单相 AC 200–240 V / 50–60 Hz；典型 500 W，最大 2500 W",
+            "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+          },
+          "bus": {
+            "value": "2×Ethernet（TCP/IP、Modbus TCP、Ethernet/IP、Profinet）、RS485 / Modbus RTU；末端 4DI/DO、1×RS485",
+            "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+          },
+          "end_effector": {
+            "value": "末端 0/12/24 V，平均 2 A、最大 3 A；工具与工件总负载按额定负载评估",
+            "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+          },
+          "compute": {
+            "value": "CC365 控制柜与 DobotStudio Pro 4.7；按实际硬件／固件配套",
+            "url": "https://www.dobot.cn/service/download-center"
+          },
+          "sdk": {
+            "value": "原厂下载中心单列 CC365 / V4.7 的 CR30H 系列软件；不得直接套用 CRA 的 V4.5 / V4.6 版本",
+            "url": "https://www.dobot.cn/service/download-center"
+          },
+          "sensors": {
+            "value": "内置关节扭矩传感器，精度 0.1% F.S.；支持拖动示教和碰撞检测",
+            "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+          }
+        }
+      },
+      {
+        "id": "cr30h-food",
+        "name": "CR30H-Food",
+        "fields": {
+          "arm_payload": {
+            "value": "30 kg",
+            "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+          },
+          "reach": {
+            "value": "1800 mm",
+            "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+          },
+          "weight": {
+            "value": "100 kg（本体）；控制柜另重 19 kg",
+            "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+          },
+          "repeatability": {
+            "value": "±0.05 mm",
+            "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+          },
+          "joint_dof": {
+            "value": "6 个旋转关节；J1/J2/J4/J5/J6 ±360°，J3 ±163°",
+            "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+          },
+          "walk_speed": {
+            "value": "TCP 最大 6 m/s；J1/J2 150°/s，J3 200°/s，J4–J6 300°/s",
+            "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+          },
+          "endurance": {
+            "value": "控制柜单相 AC 200–240 V / 50–60 Hz；典型 500 W，最大 2500 W",
+            "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+          },
+          "bus": {
+            "value": "2×Ethernet（TCP/IP、Modbus TCP、Ethernet/IP、Profinet）、RS485 / Modbus RTU；末端 4DI/DO、1×RS485",
+            "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+          },
+          "end_effector": {
+            "value": "末端 0/12/24 V，平均 2 A、最大 3 A；工具与工件总负载按额定负载评估",
+            "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+          },
+          "compute": {
+            "value": "CC365 控制柜与 DobotStudio Pro 4.7；按实际硬件／固件配套",
+            "url": "https://www.dobot.cn/service/download-center"
+          },
+          "sdk": {
+            "value": "原厂下载中心单列 CC365 / V4.7 的 CR30H 系列软件；不得直接套用 CRA 的 V4.5 / V4.6 版本",
+            "url": "https://www.dobot.cn/service/download-center"
+          },
+          "sensors": {
+            "value": "食品级材质及润滑脂；未标配 CR30HT 的关节扭矩传感器",
+            "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+          }
+        }
+      }
+    ]
+  },
+  "dobot-vega7": {
+    "country": "中国",
+    "productUrl": "https://www.dobot.cn/products/humanoid-robots/vega7.html",
+    "overview": {
+      "dof": {
+        "value": "7 个旋转关节",
+        "url": "https://www.dobot.cn/products/humanoid-robots/vega7.html"
+      },
+      "arm_payload": {
+        "value": "7 kg",
+        "url": "https://www.dobot.cn/products/humanoid-robots/vega7.html"
+      },
+      "reach": {
+        "value": "725 mm",
+        "url": "https://www.dobot.cn/products/humanoid-robots/vega7.html"
+      },
+      "repeatability": {
+        "value": "±0.03 mm",
+        "url": "https://www.dobot.cn/products/humanoid-robots/vega7.html"
+      },
+      "weight": {
+        "value": "12 kg（单臂）",
+        "url": "https://www.dobot.cn/products/humanoid-robots/vega7.html"
+      },
+      "use": {
+        "value": "精密插拔装配、轮式双臂集成、遥操作与具身数据采集",
+        "url": "https://www.dobot.cn/products/humanoid-robots/vega7.html"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "7 个旋转关节；J1/J3/J5 ±178°，J2 −90°至 +120°，J4 −60°至 +145°，J6 ±60°，J7 ±90°",
+        "url": "https://www.dobot.cn/products/humanoid-robots/vega7.html"
+      },
+      "arm_payload": {
+        "value": "7 kg（单臂）",
+        "url": "https://www.dobot.cn/products/humanoid-robots/vega7.html"
+      },
+      "reach": {
+        "value": "725 mm",
+        "url": "https://www.dobot.cn/products/humanoid-robots/vega7.html"
+      },
+      "repeatability": {
+        "value": "±0.03 mm",
+        "url": "https://www.dobot.cn/products/humanoid-robots/vega7.html"
+      },
+      "weight": {
+        "value": "12 kg（单臂）",
+        "url": "https://www.dobot.cn/products/humanoid-robots/vega7.html"
+      },
+      "walk_speed": {
+        "value": "J1/J2 最大 180°/s，J3–J7 最大 225°/s",
+        "url": "https://www.dobot.cn/products/humanoid-robots/vega7.html"
+      },
+      "sensors": {
+        "value": "所有关节标配扭矩传感器和电磁制动器；力控精度 ≤0.15 N / ≤0.05 N·m，分辨率 ≤0.01 N·m，闭环带宽 ≥100 Hz",
+        "url": "https://www.dobot.cn/products/humanoid-robots/vega7.html"
+      },
+      "bus": {
+        "value": "本体 EtherCAT；末端两个通信接口支持 EtherCAT、CAN、RS485；GMSL 相机线内置至末端",
+        "url": "https://www.dobot.cn/products/humanoid-robots/vega7.html"
+      },
+      "endurance": {
+        "value": "DC 30–67 V；典型 48 V DC（±15%），外部供电",
+        "url": "https://www.dobot.cn/products/humanoid-robots/vega7.html"
+      },
+      "end_effector": {
+        "value": "末端 24 V，额定 3 A / 最大 5 A；工具通信支持 EtherCAT、CAN、RS485",
+        "url": "https://www.dobot.cn/products/humanoid-robots/vega7.html"
+      },
+      "torque_control": {
+        "value": "官方公布全关节扭矩传感器及力控性能；未公开核实逐关节力矩指令 API、实时控制周期或授权范围",
+        "url": "https://www.dobot.cn/products/humanoid-robots/vega7.html"
+      },
+      "teleop_data": {
+        "value": "原厂列出遥操作、模仿学习、VLA 训练和力矩数据采集应用；具体采集软件与数据格式未公开核实",
+        "url": "https://www.dobot.cn/products/humanoid-robots/vega7.html"
+      }
+    },
+    "variants": [
+      {
+        "id": "vega7",
+        "name": "VEGA 7",
+        "fields": {
+          "arm_payload": {
+            "value": "7 kg",
+            "url": "https://www.dobot.cn/products/humanoid-robots/vega7.html"
+          },
+          "reach": {
+            "value": "725 mm",
+            "url": "https://www.dobot.cn/products/humanoid-robots/vega7.html"
+          },
+          "weight": {
+            "value": "12 kg（单臂）",
+            "url": "https://www.dobot.cn/products/humanoid-robots/vega7.html"
+          }
+        }
+      }
+    ]
+  }
+}

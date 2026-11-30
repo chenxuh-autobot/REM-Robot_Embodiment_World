@@ -1,0 +1,240 @@
+{
+  "dobot-atom": {
+    "country": "中国",
+    "productUrl": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html",
+    "overview": {
+      "dof": {
+        "value": "Standard 20；Max 41（官方标称）",
+        "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+      },
+      "use": {
+        "value": "工业精细操作、设备操作、商业服务",
+        "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+      },
+      "price": {
+        "value": "2025-03-18发布预售起价19.9万元；现价与配置需询价",
+        "url": "https://www.dobot.cn/news/cases/1217.html"
+      }
+    },
+    "common": {},
+    "variants": [
+      {
+        "id": "standard",
+        "name": "Standard 标准版",
+        "fields": {
+          "joint_dof": {
+            "value": "20个自由度（原厂未公开本页关节逐项拆分）",
+            "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+          },
+          "endurance": {
+            "value": "支持快速更换电池；未公开续航时长",
+            "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+          },
+          "sensors": {
+            "value": "麦克风阵列，支持360°声源定位、降噪与回声消除",
+            "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+          }
+        }
+      },
+      {
+        "id": "max",
+        "name": "Max 旗舰版",
+        "fields": {
+          "joint_dof": {
+            "value": "整机41自由度；原厂另列6自由度灵巧手，未在本页明确计入口径",
+            "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+          },
+          "ai_power": {
+            "value": "1500 TOPS（原厂标称，未列精度口径）",
+            "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+          },
+          "sensors": {
+            "value": "60 fps Full HD双目RGB、头顶RealSense D455、360°激光雷达；腕部和腰部深度相机",
+            "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+          },
+          "sdk": {
+            "value": "提供完整开发接口；官方另有Atom系列C++ RPC/DDS SDK，商业版本兼容性需核对",
+            "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+          },
+          "urdf": {
+            "value": "可选具身智能套件提供高精度URDF；官方ROS仓库另含P2双足与W-P3轮式模型",
+            "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+          },
+          "teleop_data": {
+            "value": "支持全身或上下肢分离遥操作、VR/MR沉浸式交互与多模态采集工具",
+            "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+          },
+          "ros2": {
+            "value": "官方Atom ROS 2包包含P2双足配置及Gazebo；需按交付硬件选择模型",
+            "url": "https://github.com/Dobot-Arm/dobot_atom_ros2"
+          },
+          "policy_deploy": {
+            "value": "官方发布Pi0.5微调、policy server与Atom DDS实机推理范例；须核对上肢及手部配置",
+            "url": "https://github.com/Dobot-Edu/Atom-Pi0.5-JAX"
+          },
+          "mujoco": {
+            "value": "ATOM Learning提供MuJoCo Sim2Sim及MJCF资源，需匹配机器人关节配置",
+            "url": "https://github.com/embodied-dobot/atom-locomotion-training"
+          },
+          "rl_training": {
+            "value": "ATOM Learning：Isaac Gym上的PPO步态训练；非Isaac Lab",
+            "url": "https://github.com/embodied-dobot/atom-locomotion-training"
+          }
+        }
+      }
+    ]
+  },
+  "dobot-lumo": {
+    "country": "中国",
+    "productUrl": "https://www.dobot.cn/products/humanoid-robots/lumo.html",
+    "overview": {
+      "height": {
+        "value": "1.24 m",
+        "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+      },
+      "weight": {
+        "value": "标准约40.5 kg；旗舰约41 kg（含电池）",
+        "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+      },
+      "dof": {
+        "value": "30",
+        "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+      },
+      "arm_payload": {
+        "value": "特定姿态最大3 kg；全空间≤2 kg（不含末端）",
+        "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+      },
+      "endurance": {
+        "value": "约2 h（常规运动工况）",
+        "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+      },
+      "use": {
+        "value": "商业演出、文娱互动、展厅导览、科研教育",
+        "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "30；头部1、腰部3、每臂7、每腿6（原厂未明确逐轴关节型式）",
+        "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+      },
+      "max_torque": {
+        "value": "130 N·m",
+        "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+      },
+      "arm_payload": {
+        "value": "特定姿态最大3 kg；全空间≤2 kg；不含末端执行器",
+        "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+      },
+      "endurance": {
+        "value": "约2 h（常规运动工况）",
+        "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+      },
+      "sdk": {
+        "value": "官方声明提供C++ SDK、Python SDK及Docker；尚未核实公开下载地址",
+        "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+      },
+      "ros2": {
+        "value": "官方列明ROS2开发能力；具体发行版与包地址待原厂确认",
+        "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+      },
+      "teleop_data": {
+        "value": "官方列明数据采集、清洗、标注、训练及仿真流程；未公开对应采集代码地址",
+        "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+      }
+    },
+    "variants": [
+      {
+        "id": "l1-standard",
+        "name": "L1 标准款",
+        "fields": {
+          "compute": {
+            "value": "瑞芯微RK3588",
+            "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+          },
+          "ai_power": {
+            "value": "6 TOPS",
+            "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+          },
+          "sensors": {
+            "value": "5分区电容触摸；4阵列麦克风；交互屏和RGB灯带；本款不配旗舰双目与3D激光雷达",
+            "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+          },
+          "bus": {
+            "value": "外部通信：Wi-Fi 6（Sta/AP）、BLE5.2；内部关节总线未公开",
+            "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+          }
+        }
+      },
+      {
+        "id": "l1-flagship",
+        "name": "L1 旗舰款",
+        "fields": {
+          "compute": {
+            "value": "NVIDIA Jetson Thor T4000",
+            "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+          },
+          "ai_power": {
+            "value": "1200 TFLOPS（FP4）",
+            "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+          },
+          "sensors": {
+            "value": "双目RGB、3D激光雷达、5分区电容触摸、4阵列麦克风、交互屏和RGB灯带",
+            "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+          },
+          "bus": {
+            "value": "外部通信：Wi-Fi 6（Sta/AP）、BLE5.2、4G/5G；内部关节总线未公开",
+            "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+          }
+        }
+      }
+    ]
+  },
+  "dobot-atom-d": {
+    "country": "中国",
+    "productUrl": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html",
+    "overview": {
+      "dof": {
+        "value": "双臂各7自由度；头部2；末端另计",
+        "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+      },
+      "use": {
+        "value": "大规模数据采集、VR/MR遥操作与示教",
+        "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "双臂各7自由度、头部2自由度；不含可更换末端",
+        "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+      },
+      "base_drive": {
+        "value": "支架式平台；官方图有脚轮，未见自主底盘驱动规格",
+        "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+      },
+      "sensors": {
+        "value": "头顶RealSense D455（原厂标称探测距离可达6 m）、60 fps Full HD双目RGB；可搭配腕部相机",
+        "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+      },
+      "bus": {
+        "value": "数据可经以太网传输至外置主机；内部关节总线未公开",
+        "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+      },
+      "end_effector": {
+        "value": "可选灵巧手、夹爪、腕部相机",
+        "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+      },
+      "teleop_data": {
+        "value": "面向大规模数据采集；双目适配VR/MR头显，以太网传输采集数据",
+        "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+      }
+    },
+    "variants": [
+      {
+        "id": "atom-d",
+        "name": "Atom D 数采版",
+        "fields": {}
+      }
+    ]
+  }
+}

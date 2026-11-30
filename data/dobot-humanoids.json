@@ -1,0 +1,232 @@
+[
+  {
+    "id": "dobot-atom",
+    "name": "DOBOT Atom",
+    "short_name": "Atom",
+    "maker": "DOBOT",
+    "maker_zh": "越疆机器人",
+    "category": "humanoid",
+    "summary": "直膝行走的全尺寸双足人形，提供标准版与旗舰版。",
+    "release": {
+      "date": "2025-03-18",
+      "meaning": "正式发布并开启预售；报道于2025-03-25刊发。",
+      "url": "https://www.dobot.cn/news/cases/1217.html"
+    },
+    "official": [
+      {
+        "title": "产品官网",
+        "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+      }
+    ],
+    "specs": [
+      {
+        "label": "关节自由度",
+        "value": "Standard 20；Max 41（官方标称）",
+        "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+      },
+      {
+        "label": "旗舰算力",
+        "value": "Max 1500 TOPS",
+        "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+      },
+      {
+        "label": "交互与操作",
+        "value": "直膝行走、视觉驱动操作、遥操作",
+        "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Standard 标准版",
+        "detail": "20自由度；基础步行和上肢互动；可快速换电。",
+        "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+      },
+      {
+        "name": "Max 旗舰版",
+        "detail": "41自由度；6自由度灵巧手；1500 TOPS；多相机及激光雷达；支持遥操作。",
+        "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "文档",
+        "title": "Atom 系列产品与配置说明",
+        "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html",
+        "scope": "Standard、Max及独立Atom D平台的官方说明"
+      },
+      {
+        "kind": "SDK",
+        "title": "Atom C++ SDK",
+        "url": "https://github.com/Dobot-Arm/dobot_atom_sdk",
+        "scope": "Atom系列高层RPC、底层DDS、关节录制；需匹配硬件与固件版本"
+      },
+      {
+        "kind": "驱动",
+        "title": "Atom ROS 2 与 Gazebo",
+        "url": "https://github.com/Dobot-Arm/dobot_atom_ros2",
+        "scope": "含P2双足与W-P3轮式配置，不能将两个形态混用"
+      },
+      {
+        "kind": "仿真",
+        "title": "ATOM 步态训练与 MuJoCo Sim2Sim",
+        "url": "https://github.com/embodied-dobot/atom-locomotion-training",
+        "scope": "Isaac Gym / PPO / MuJoCo，模型与关节配置需核对；非Isaac Lab"
+      },
+      {
+        "kind": "数据",
+        "title": "Atom Pi0.5 训练与实机部署",
+        "url": "https://github.com/Dobot-Edu/Atom-Pi0.5-JAX",
+        "scope": "遥操作数据转LeRobot v2.1、Pi0.5微调和DDS实机推理"
+      }
+    ],
+    "notes": [
+      "Max的41自由度与6自由度灵巧手沿用原厂表述，未自行相加；版本关节拆分以交付配置为准。",
+      "Atom D是支架式双臂采数平台，单独归入双臂机械臂。",
+      "开源训练及ROS模型有P2/W-P3等工程配置，不能保证与每一商业版本直接对应。"
+    ],
+    "tags": [
+      "工业操作",
+      "双足",
+      "直膝行走",
+      "遥操作"
+    ]
+  },
+  {
+    "id": "dobot-lumo",
+    "name": "DOBOT LUMO",
+    "short_name": "LUMO",
+    "maker": "DOBOT",
+    "maker_zh": "越疆机器人",
+    "category": "compact",
+    "summary": "1.24米的紧凑双足人形，标准款与旗舰款采用不同计算和感知配置。",
+    "release": {
+      "date": "",
+      "meaning": "尚未核实原厂公开发布日，产品页现可访问。",
+      "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+    },
+    "official": [
+      {
+        "title": "产品官网",
+        "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+      }
+    ],
+    "specs": [
+      {
+        "label": "整机高度",
+        "value": "1240 mm",
+        "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+      },
+      {
+        "label": "整机自由度",
+        "value": "30",
+        "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+      },
+      {
+        "label": "重量",
+        "value": "标准约40.5 kg；旗舰约41 kg（含电池）",
+        "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+      },
+      {
+        "label": "单臂负载",
+        "value": "特定姿态最大3 kg；全空间≤2 kg（不含末端）",
+        "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+      },
+      {
+        "label": "续航",
+        "value": "约2 h（常规运动工况）",
+        "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+      }
+    ],
+    "variants": [
+      {
+        "name": "L1 标准款",
+        "detail": "RK3588、6 TOPS，基础运动与交互。",
+        "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+      },
+      {
+        "name": "L1 旗舰款",
+        "detail": "Jetson Thor T4000、1200 TFLOPS（FP4），双目RGB、3D激光雷达与4G/5G。",
+        "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "文档",
+        "title": "LUMO 参数与二次开发说明",
+        "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html",
+        "scope": "原厂公开标准/旗舰完整参数对照，声明ROS2、C++/Python SDK及Docker；未找到独立公开下载地址"
+      }
+    ],
+    "notes": [
+      "TOPS与FP4 TFLOPS并非同一计量口径，不直接横向比较。",
+      "原厂宣称提供数据、训练与仿真开发流程，但未核实公开URDF/MuJoCo/Isaac Lab或RL代码地址。",
+      "30自由度为原厂整机标称；分项头1、腰3、双臂14、双腿12。"
+    ],
+    "tags": [
+      "紧凑双足",
+      "科研教育",
+      "人机交互"
+    ]
+  },
+  {
+    "id": "dobot-atom-d",
+    "name": "DOBOT Atom D",
+    "short_name": "Atom D",
+    "maker": "DOBOT",
+    "maker_zh": "越疆机器人",
+    "category": "bimanual",
+    "summary": "采用双七自由度机械臂与二自由度头部的支架式遥操作数采平台。",
+    "release": {
+      "date": "",
+      "meaning": "Atom系列官网公开列出数采版，未核实Atom D独立发布日。",
+      "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+    },
+    "official": [
+      {
+        "title": "产品官网",
+        "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+      }
+    ],
+    "specs": [
+      {
+        "label": "操作臂自由度",
+        "value": "双臂各7；头部2；末端执行器另计",
+        "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+      },
+      {
+        "label": "相机",
+        "value": "头顶RealSense D455；60 fps Full HD双目",
+        "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+      },
+      {
+        "label": "数据传输",
+        "value": "以太网连接外置主机",
+        "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Atom D 数采版",
+        "detail": "支架式双臂；可搭配灵巧手、夹爪与腕部相机。",
+        "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "文档",
+        "title": "Atom D 官方配置说明",
+        "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html",
+        "scope": "页面的Atom D数采版段落与官方独立产品图"
+      }
+    ],
+    "notes": [
+      "官方图为支架式双臂采集设备，未把底部脚轮视为自主移动底盘。",
+      "原厂页面未明确Atom D与开源Atom SDK/ROS模型的适配关系，未直接标注已支持。"
+    ],
+    "tags": [
+      "双臂",
+      "数据采集",
+      "VR/MR"
+    ]
+  }
+]
