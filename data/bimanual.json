@@ -101,6 +101,18 @@
         "title": "ALOHA 2 技术报告",
         "url": "https://arxiv.org/abs/2405.02292",
         "scope": "硬件变更、可维护性与仿真系统辨识。"
+      },
+      {
+        "kind": "SDK",
+        "title": "策略部署参考",
+        "url": "https://github.com/tonyzhaozh/act",
+        "scope": "家族共有：支持用示教数据训练并运行 ACT 策略，按 ALOHA 2 关节映射与相机修改配置"
+      },
+      {
+        "kind": "仿真",
+        "title": "机器人描述与资产",
+        "url": "https://github.com/Interbotix/interbotix_ros_manipulators",
+        "scope": "家族共有：X-Series 官方描述包含 ViperX／WidowX 和夹爪"
       }
     ],
     "notes": [
@@ -221,6 +233,24 @@
         "title": "Mobile ALOHA 论文",
         "url": "https://arxiv.org/abs/2401.02117",
         "scope": "说明全身遥操作和固定、移动数据联合训练。"
+      },
+      {
+        "kind": "SDK",
+        "title": "策略部署参考",
+        "url": "https://github.com/MarkFzp/act-plus-plus",
+        "scope": "Stanford 论文原型：作者公开 ACT 联合训练与实机推理流程"
+      },
+      {
+        "kind": "仿真",
+        "title": "机器人描述与资产",
+        "url": "https://github.com/Interbotix/interbotix_ros_manipulators",
+        "scope": "Stanford 论文原型：臂的官方 URDF 可作为组件，需结合底盘与外参装配"
+      },
+      {
+        "kind": "SDK",
+        "title": "开发 SDK 与接口",
+        "url": "https://github.com/Interbotix/aloha",
+        "scope": "Trossen Aloha Mobile：厂商 ALOHA 软件栈与移动版安装说明"
       }
     ],
     "notes": [
@@ -580,6 +610,24 @@
         "title": "OpenArm 数据采集配置",
         "url": "https://github.com/enactic/dora-openarm-data-collection",
         "scope": "Enactic 基于 dora-rs 的真机、仿真、VR/示教端数据流。"
+      },
+      {
+        "kind": "SDK",
+        "title": "策略部署参考",
+        "url": "https://github.com/enactic/dora-openarm-evaluation",
+        "scope": "家族共有：原厂开源 dora 策略评测与推理流程"
+      },
+      {
+        "kind": "文档",
+        "title": "Isaac Lab 训练工程",
+        "url": "https://github.com/enactic/openarm_isaac_lab/pull/18",
+        "scope": "OpenArm 2.0：原厂仓库 PR #18 提供 V2+Cell USD 与任务，当前仍为未合并贡献，需单独核对分支"
+      },
+      {
+        "kind": "仿真",
+        "title": "Isaac Lab 训练工程",
+        "url": "https://github.com/enactic/openarm_isaac_lab",
+        "scope": "OpenArm 1.0：原厂 main 提供单／双臂 Reach、Lift、Drawer 环境，测试版本 Isaac Lab 2.3.0"
       }
     ],
     "notes": [

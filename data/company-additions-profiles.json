@@ -28,6 +28,10 @@
       "body_payload": {
         "value": "双臂协同最高 15 kg；不是单臂额定值",
         "url": "https://www.ubtrobot.com/cn/humanoid/products/walker-s2"
+      },
+      "arm_payload": {
+        "value": "官网披露双臂协同最高 15 kg，未单列单臂额定值",
+        "url": "https://www.ubtrobot.com/cn/humanoid/products/walker-s2"
       }
     },
     "variants": [
@@ -38,6 +42,10 @@
           "teleop_data": {
             "value": "工业产线任务；换电能力按交付配置",
             "url": "https://www.ubtrobot.com/cn/humanoid/products/walker-s2"
+          },
+          "joint_dof": {
+            "value": "52 自由度（2025 年原厂年报的工业版发布口径，与 EDU 42 轴分列）",
+            "url": "https://owebsite-cdn.ubtrobot.com/resources/file/2026/04/21/797179114676293.pdf"
           }
         }
       },
@@ -68,6 +76,26 @@
           "teleop_data": {
             "value": "支持遥操作、数据采集与二次开发",
             "url": "https://docs.ubtrobot.com/walker-s2-edu/docs/user-guide/5/"
+          },
+          "ros2": {
+            "value": "原厂 ROS 2 SDK，推荐 Ubuntu 22.04；基于 ROSA 2.0 应用框架",
+            "url": "https://docs.ubtrobot.com/walker-s2-edu/docs/sdk/7/"
+          },
+          "policy_deploy": {
+            "value": "开发者模式可取得关节控制接口，内置运控会退出；用户程序需自行承担闭环控制",
+            "url": "https://docs.ubtrobot.com/walker-s2-edu/docs/sdk/5/"
+          },
+          "bus": {
+            "value": "外部以太网连接，SDK 在 ROS 2 容器内运行；内部电机总线未披露",
+            "url": "https://docs.ubtrobot.com/walker-s2-edu/docs/sdk/5/"
+          },
+          "urdf": {
+            "value": "原厂 WalkerS2-Model 提供 EDU 探索者的 URDF 与 USD，含夹爪／三代手版本",
+            "url": "https://github.com/UBTECH-Robot/WalkerS2-Model"
+          },
+          "torque_control": {
+            "value": "JointCmd 定义含 MODE_EFFORT 与 effort 字段；具体力矩模式可用性按交付固件确认",
+            "url": "https://docs.ubtrobot.com/walker-s2-edu/docs/sdk/7/2/"
           }
         }
       }
@@ -113,6 +141,10 @@
       },
       "sdk": {
         "value": "产品页列关节控制与通信接口，获取方式和权限待原厂确认",
+        "url": "https://www.ubtrobot.com/en/humanoid/products/walker-c/"
+      },
+      "bus": {
+        "value": "Wi-Fi、蓝牙；产品页列通信接口，底层总线型号未公开",
         "url": "https://www.ubtrobot.com/en/humanoid/products/walker-c/"
       }
     },
@@ -179,8 +211,44 @@
         "url": "https://www.limxdynamics.com/en/products/oli/spec"
       },
       "urdf": {
-        "value": "官方 FAQ 确认提供完整 URDF，按交付版本获取",
-        "url": "https://www.limxdynamics.com/en/faq"
+        "value": "原厂 HU_D04 Oli URDF、MJCF 与 USD，含夹爪及灵巧手构型",
+        "url": "https://github.com/limxdynamics/humanoid-description"
+      },
+      "bus": {
+        "value": "Wi-Fi 6、蓝牙、USB、RJ45 千兆以太网、Type-C，具体接口配置按交付确认",
+        "url": "https://www.limxdynamics.com/en/products/oli/spec"
+      },
+      "sensors": {
+        "value": "自研六轴 IMU；规格表列头部、胸部深度感知与可扩展腕部／腰部相机及雷达",
+        "url": "https://www.limxdynamics.com/en/products/oli/spec"
+      },
+      "teleop_data": {
+        "value": "主控软件 2.6.3（2026-11-18）新增上身／全身遥操作，需另购遥操配件；Studio 可采集数据",
+        "url": "https://www.limxdynamics.com/en/products/oli/download"
+      },
+      "mujoco": {
+        "value": "原厂 HU_D04 基础款 MJCF，包含平行踝与腰部闭环约束；手部构型按仓库格式选择",
+        "url": "https://github.com/limxdynamics/humanoid-description"
+      },
+      "ros2": {
+        "value": "原厂模型包兼容 ROS 1／ROS 2，可用 colcon 构建及 RViz 显示",
+        "url": "https://github.com/limxdynamics/humanoid-description"
+      },
+      "isaac_lab": {
+        "value": "原厂 humanoid-rl-isaaclab 提供 Oli 运动训练任务",
+        "url": "https://github.com/limxdynamics/humanoid-rl-isaaclab"
+      },
+      "rl_training": {
+        "value": "原厂 Isaac Lab 训练框架，包含运动策略训练与 sim-to-real 流程",
+        "url": "https://github.com/limxdynamics/humanoid-rl-isaaclab"
+      },
+      "policy_deploy": {
+        "value": "原厂 humanoid-rl-deploy-python 基于 ONNX Runtime 运行与部署策略",
+        "url": "https://github.com/limxdynamics/humanoid-rl-deploy-python"
+      },
+      "torque_control": {
+        "value": "原厂 RobotCmd 包含每关节 q、dq、tau、Kp、Kd，典型 1 kHz；按本体类型与交付权限使用",
+        "url": "https://github.com/limxdynamics/limxsdk-lowlevel"
       }
     },
     "variants": [
@@ -210,6 +278,10 @@
       "use": {
         "value": "商演、展馆互动、多机表演",
         "url": "https://www.limxdynamics.com/en/products/luna/spec"
+      },
+      "price": {
+        "value": "国内发布零售价 ¥298,000；限时优惠与现价以原厂报价为准",
+        "url": "https://www.limxdynamics.com/en/news/BK000061"
       }
     },
     "common": {
@@ -240,6 +312,42 @@
       "sdk": {
         "value": "LimX Studio 支持动作编排、示教与任务编辑，部分服务需订阅",
         "url": "https://www.limxdynamics.com/en/products/luna/spec"
+      },
+      "sensors": {
+        "value": "自研六轴 IMU、RGB 相机",
+        "url": "https://www.limxdynamics.com/en/products/luna/spec"
+      },
+      "bus": {
+        "value": "Wi-Fi 6、蓝牙；原厂未披露内部电机总线",
+        "url": "https://www.limxdynamics.com/en/products/luna/spec"
+      },
+      "teleop_data": {
+        "value": "Studio 支持视频模仿、手动示教和动作编排，云端动捕训练平台需订阅",
+        "url": "https://www.limxdynamics.com/en/products/luna/spec"
+      },
+      "urdf": {
+        "value": "原厂 HU_L04 Luna URDF／MJCF／USD，27 个主动关节",
+        "url": "https://github.com/limxdynamics/luna-description"
+      },
+      "mujoco": {
+        "value": "原厂 Luna MJCF 包含踝与腰部平行连杆闭环约束",
+        "url": "https://github.com/limxdynamics/luna-description"
+      },
+      "ros2": {
+        "value": "原厂 HU_L04_description 支持 ROS 1 catkin 与 ROS 2 ament 构建",
+        "url": "https://github.com/limxdynamics/luna-description"
+      },
+      "isaac_lab": {
+        "value": "原厂 Luna BeyondMimic 适配 Isaac Lab 2.1.0／Isaac Sim 4.5.0",
+        "url": "https://github.com/limxdynamics/luna-beyondmimic"
+      },
+      "rl_training": {
+        "value": "原厂公开 Luna 全身动作跟踪 PPO 训练任务",
+        "url": "https://github.com/limxdynamics/luna-beyondmimic"
+      },
+      "policy_deploy": {
+        "value": "训练工程可导出 policy.onnx、50 Hz 参考轨迹及参数，实机部署需匹配原厂控制配置",
+        "url": "https://github.com/limxdynamics/luna-beyondmimic"
       }
     },
     "variants": [
@@ -261,6 +369,10 @@
       "use": {
         "value": "双臂遥操作、VLA 采数、移动操作与运动研究",
         "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+      },
+      "price": {
+        "value": "国内发布价 ¥49,800 起，按版本配置",
+        "url": "https://www.limxdynamics.com/zh/news/BK000047"
       }
     },
     "common": {
@@ -279,6 +391,34 @@
       "mujoco": {
         "value": "原厂模型仓库含 MuJoCo XML",
         "url": "https://github.com/limxdynamics/tron2-robot-description"
+      },
+      "bus": {
+        "value": "以太网 ×1、USB 3.0 ×1、EtherCAT ×2、RS485 ×1",
+        "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+      },
+      "compute": {
+        "value": "开发扩展模块采用 Intel Core Ultra、2 TB 存储；按交付选配核对",
+        "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+      },
+      "sensors": {
+        "value": "机身 IMU；规格表另列腰部 RGB-D，具体传感配置按交付版本",
+        "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+      },
+      "isaac_lab": {
+        "value": "原厂 tron2_rl_lab 提供 SF／WF／DASF 对应 Isaac Lab 任务",
+        "url": "https://github.com/limxdynamics/tron2_rl_lab"
+      },
+      "rl_training": {
+        "value": "原厂 Isaac Lab + PPO 训练工程，按机器人形态选择任务",
+        "url": "https://github.com/limxdynamics/tron2_rl_lab"
+      },
+      "policy_deploy": {
+        "value": "原厂 Python 部署框架加载 ONNX 策略，支持 MuJoCo 与实机；按 SF／WF／DASF 配置匹配",
+        "url": "https://github.com/limxdynamics/tron2_rl_deploy_python"
+      },
+      "torque_control": {
+        "value": "原厂 RobotCmd 包含每关节 q、dq、tau、Kp、Kd，典型 1 kHz；按本体类型与交付权限使用",
+        "url": "https://github.com/limxdynamics/limxsdk-lowlevel"
       }
     },
     "variants": [
@@ -300,6 +440,14 @@
           },
           "teleop_data": {
             "value": "双臂配置支持 VR 遥操作与数据采集",
+            "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+          },
+          "end_effector": {
+            "value": "可选夹爪或灵巧手；夹爪标称夹持力 20 N、最大开口 85 mm",
+            "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+          },
+          "sensors": {
+            "value": "机身 IMU，双臂配置包含头部及腕部 RGB-D 相机",
             "url": "https://www.limxdynamics.com/en/products/tron2/spec"
           }
         }
@@ -323,6 +471,22 @@
           "arm_payload": {
             "value": "腿式构型未安装机械臂，单臂负载不适用",
             "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+          },
+          "base_drive": {
+            "value": "双腿面足构型",
+            "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+          },
+          "end_effector": {
+            "value": "腿式配置无操作臂末端",
+            "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+          },
+          "repeatability": {
+            "value": "无操作臂，机械臂重复定位精度不适用",
+            "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+          },
+          "reach": {
+            "value": "无操作臂，机械臂工作半径不适用",
+            "url": "https://www.limxdynamics.com/en/products/tron2/spec"
           }
         }
       },
@@ -340,6 +504,22 @@
           },
           "arm_payload": {
             "value": "腿式构型未安装机械臂，单臂负载不适用",
+            "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+          },
+          "base_drive": {
+            "value": "双腿轮足构型",
+            "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+          },
+          "end_effector": {
+            "value": "腿式配置无操作臂末端",
+            "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+          },
+          "repeatability": {
+            "value": "无操作臂，机械臂重复定位精度不适用",
+            "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+          },
+          "reach": {
+            "value": "无操作臂，机械臂工作半径不适用",
             "url": "https://www.limxdynamics.com/en/products/tron2/spec"
           }
         }
@@ -403,6 +583,38 @@
       "sensors": {
         "value": "双目、躯干 RGB、腕部深度及六维力、3D 雷达、超声、IMU",
         "url": "https://www.galbot.com/g1/"
+      },
+      "base_drive": {
+        "value": "四轮全向移动底盘，底盘长宽约 600 × 600 mm",
+        "url": "https://www.galbot.com/g1/"
+      },
+      "work_height": {
+        "value": "腕部中心垂直工作范围 0–2100 mm",
+        "url": "https://www.galbot.com/g1/"
+      },
+      "bus": {
+        "value": "Wi-Fi 2.4/5 GHz、蓝牙 5.2、USB 3.0；电机内部总线未披露",
+        "url": "https://www.galbot.com/g1/"
+      },
+      "sdk": {
+        "value": "原厂 GalbotSDK 提供高层任务与低层关节、底盘和传感器接口；按购买服务与交付权限获取",
+        "url": "https://developer.galbot.com/"
+      },
+      "policy_deploy": {
+        "value": "GalbotSDK 控制接口支持端到端模型动作指令直通，具体部署和实时约束按原厂接口确认",
+        "url": "https://developer.galbot.com/"
+      },
+      "urdf": {
+        "value": "开发者平台列出 URDF／MJCF／USD 数字资产，具体机型包按原厂交付获取",
+        "url": "https://developer.galbot.com/"
+      },
+      "mujoco": {
+        "value": "原厂开发平台列出 MJCF 资产服务，模型与配置按交付包核对",
+        "url": "https://developer.galbot.com/"
+      },
+      "end_effector": {
+        "value": "可更换灵巧手、吸盘或夹爪",
+        "url": "https://www.galbot.com/g1/"
       }
     },
     "variants": [
@@ -465,6 +677,38 @@
       },
       "sensors": {
         "value": "双目、深度相机、六维力传感器、多组 3D 激光雷达",
+        "url": "https://www.galbot.com/s1/"
+      },
+      "base_drive": {
+        "value": "四轮转向全向底盘，730 × 730 mm",
+        "url": "https://www.galbot.com/s1/"
+      },
+      "work_height": {
+        "value": "腕部中心垂直可达 2390 mm；宣传作业范围地面至 2.3 m",
+        "url": "https://www.galbot.com/s1/"
+      },
+      "bus": {
+        "value": "Wi-Fi 2.4/5 GHz、蓝牙 5.2、USB 3.0；电机内部总线未披露，外部以太网",
+        "url": "https://www.galbot.com/s1/"
+      },
+      "sdk": {
+        "value": "原厂 GalbotSDK 提供高层任务与低层关节、底盘和传感器接口；按购买服务与交付权限获取",
+        "url": "https://developer.galbot.com/"
+      },
+      "policy_deploy": {
+        "value": "GalbotSDK 控制接口支持端到端模型动作指令直通，具体部署和实时约束按原厂接口确认",
+        "url": "https://developer.galbot.com/"
+      },
+      "urdf": {
+        "value": "开发者平台列出 URDF／MJCF／USD 数字资产，具体机型包按原厂交付获取",
+        "url": "https://developer.galbot.com/"
+      },
+      "mujoco": {
+        "value": "原厂开发平台列出 MJCF 资产服务，模型与配置按交付包核对",
+        "url": "https://developer.galbot.com/"
+      },
+      "arm_payload": {
+        "value": "官网披露双臂协同最高 50 kg，未单列单臂额定值",
         "url": "https://www.galbot.com/s1/"
       }
     },
@@ -592,6 +836,18 @@
       "endurance": {
         "value": "1–2 h",
         "url": "https://www.noetixrobotics.com/en/detail/N2/"
+      },
+      "bus": {
+        "value": "内部 EtherCAT 与 CAN FD；外部千兆以太网，开发 SDK 使用 Cyclone DDS",
+        "url": "https://web.noetixrobotics.com/docs/%E9%80%9A%E7%94%A8%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA/N2%20%E7%BB%BC%E5%90%88%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3/"
+      },
+      "compute": {
+        "value": "运控 RK3588S（6 TOPS，8+64 GB）；EDU 另配 Orin Nano Super",
+        "url": "https://web.noetixrobotics.com/docs/%E9%80%9A%E7%94%A8%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA/N2%20%E7%BB%BC%E5%90%88%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3/"
+      },
+      "teleop_data": {
+        "value": "原厂支持手动示教与动作录制回放；开发 SDK 可订阅关节及 IMU 状态",
+        "url": "https://web.noetixrobotics.com/docs/%E9%80%9A%E7%94%A8%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA/N2%20%E7%BB%BC%E5%90%88%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3/"
       }
     },
     "variants": [
@@ -602,6 +858,10 @@
           "ai_power": {
             "value": "6 TOPS",
             "url": "https://www.noetixrobotics.com/en/detail/N2/"
+          },
+          "sdk": {
+            "value": "标准款高层能力与带算力板 DDS 开发权限有区别；可用接口按交付配置确认",
+            "url": "https://web.noetixrobotics.com/docs/%E9%80%9A%E7%94%A8%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA/N2%20%E7%BB%BC%E5%90%88%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3/"
           }
         }
       },
@@ -623,6 +883,22 @@
           },
           "rl_training": {
             "value": "原厂强化学习训练工程",
+            "url": "https://github.com/Noetix-Robotics/noetix_n2_gym"
+          },
+          "torque_control": {
+            "value": "原厂 LowController 的 MotorCmd 提供位置、速度、kp、kd 与 tau 前馈；需教育版低层权限",
+            "url": "https://github.com/Noetix-Robotics/noetix_sdk_n2/blob/main/examples/cpp/example_low.cpp"
+          },
+          "policy_deploy": {
+            "value": "原厂低层 SDK 示例包含 ONNX Runtime 策略推理与关节命令下发，需匹配模型和固件",
+            "url": "https://github.com/Noetix-Robotics/noetix_sdk_n2/tree/main/examples"
+          },
+          "urdf": {
+            "value": "原厂训练仓库提供 N2 18 轴与 10 轴 URDF，需匹配当前本体",
+            "url": "https://github.com/Noetix-Robotics/noetix_n2_gym/tree/main/resources/robots/N2/urdf"
+          },
+          "mujoco": {
+            "value": "原厂 N2 Gym 提供 MJCF 与 MuJoCo sim2sim 脚本",
             "url": "https://github.com/Noetix-Robotics/noetix_n2_gym"
           }
         }
@@ -664,8 +940,20 @@
         "url": "https://www.noetixrobotics.com/en/detail/E1/"
       },
       "endurance": {
-        "value": "2–3 h（官网规格表；宣传区另称最高 2 h）",
-        "url": "https://www.noetixrobotics.com/en/detail/E1/"
+        "value": "当前综合手册列 3–4 h；产品页另列 2–3 h，按版本与工况核对",
+        "url": "https://web.noetixrobotics.com/docs/%E9%80%9A%E7%94%A8%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA/E1%20%E7%BB%BC%E5%90%88%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3/"
+      },
+      "bus": {
+        "value": "内部 EtherCAT 与 CAN FD；外部千兆以太网，开发 SDK 使用 Cyclone DDS",
+        "url": "https://web.noetixrobotics.com/docs/%E9%80%9A%E7%94%A8%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA/E1%20%E7%BB%BC%E5%90%88%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3/"
+      },
+      "compute": {
+        "value": "运控 RK3588S（6 TOPS，8+64 GB）；EDU 另配 Orin Nano Super",
+        "url": "https://web.noetixrobotics.com/docs/%E9%80%9A%E7%94%A8%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA/E1%20%E7%BB%BC%E5%90%88%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3/"
+      },
+      "teleop_data": {
+        "value": "原厂支持手动示教与动作录制回放；开发 SDK 可订阅关节及 IMU 状态",
+        "url": "https://web.noetixrobotics.com/docs/%E9%80%9A%E7%94%A8%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA/E1%20%E7%BB%BC%E5%90%88%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3/"
       }
     },
     "variants": [
@@ -676,6 +964,10 @@
           "ai_power": {
             "value": "6 TOPS",
             "url": "https://www.noetixrobotics.com/en/detail/E1/"
+          },
+          "sdk": {
+            "value": "标准版规格表未列二次开发，DDS SDK 对应带算力板的教育版",
+            "url": "https://web.noetixrobotics.com/docs/%E9%80%9A%E7%94%A8%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA/E1%20%E7%BB%BC%E5%90%88%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3/"
           }
         }
       },
@@ -701,6 +993,22 @@
           },
           "isaac_lab": {
             "value": "原厂 Isaac Lab 训练框架",
+            "url": "https://github.com/Noetix-Robotics/noetix_e1_lab"
+          },
+          "torque_control": {
+            "value": "原厂 LowController 的 MotorCmd 提供位置、速度、kp、kd 与 tau 前馈；需教育版低层权限",
+            "url": "https://github.com/Noetix-Robotics/noetix_sdk_e1/blob/main/examples/cpp/example_low.cpp"
+          },
+          "policy_deploy": {
+            "value": "原厂低层 SDK 示例包含 ONNX Runtime 策略推理与关节命令下发，需匹配模型和固件",
+            "url": "https://github.com/Noetix-Robotics/noetix_sdk_e1/tree/main/examples"
+          },
+          "urdf": {
+            "value": "原厂 E1 Lab 仓库含 12／24 轴等 URDF，需匹配硬件与训练任务",
+            "url": "https://github.com/Noetix-Robotics/noetix_e1_lab/tree/main/source/NoetixE1/NoetixE1/assets/robots/e1/urdf"
+          },
+          "mujoco": {
+            "value": "原厂 E1 Lab 提供 MuJoCo 跨仿真验证与导出策略示例",
             "url": "https://github.com/Noetix-Robotics/noetix_e1_lab"
           }
         }
@@ -748,6 +1056,18 @@
       "sensors": {
         "value": "相机、IMU",
         "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+      },
+      "bus": {
+        "value": "内部 EtherCAT 与 CAN FD；外部千兆以太网，开发 SDK 使用 Cyclone DDS",
+        "url": "https://web.noetixrobotics.com/docs/"
+      },
+      "compute": {
+        "value": "运控 RK3576（6 TOPS，8+64 GB）；算力板按教育版本选配",
+        "url": "https://web.noetixrobotics.com/docs/"
+      },
+      "teleop_data": {
+        "value": "原厂支持手动示教与动作录制回放；开发 SDK 可订阅关节及 IMU 状态",
+        "url": "https://web.noetixrobotics.com/docs/"
       }
     },
     "variants": [
@@ -758,6 +1078,18 @@
           "ai_power": {
             "value": "基础 6 TOPS",
             "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+          },
+          "sdk": {
+            "value": "标准配置支持 HighController 高层接口；LowController 仅教育版本开放",
+            "url": "https://web.noetixrobotics.com/docs/"
+          },
+          "torque_control": {
+            "value": "标准配置仅高层控制；原厂参数表将 LowController 开放限定在教育版",
+            "url": "https://web.noetixrobotics.com/docs/"
+          },
+          "policy_deploy": {
+            "value": "可调用原厂高层动作；替换底层运动策略需教育版 LowController 权限",
+            "url": "https://web.noetixrobotics.com/docs/"
           }
         }
       },
@@ -768,6 +1100,18 @@
           "ai_power": {
             "value": "基础 6 TOPS",
             "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+          },
+          "sdk": {
+            "value": "标准配置支持 HighController 高层接口；LowController 仅教育版本开放",
+            "url": "https://web.noetixrobotics.com/docs/"
+          },
+          "torque_control": {
+            "value": "标准配置仅高层控制；原厂参数表将 LowController 开放限定在教育版",
+            "url": "https://web.noetixrobotics.com/docs/"
+          },
+          "policy_deploy": {
+            "value": "可调用原厂高层动作；替换底层运动策略需教育版 LowController 权限",
+            "url": "https://web.noetixrobotics.com/docs/"
           }
         }
       },
@@ -789,6 +1133,22 @@
           },
           "rl_training": {
             "value": "原厂提供强化学习训练工程",
+            "url": "https://github.com/Noetix-Robotics/noetix_bumi_lab"
+          },
+          "torque_control": {
+            "value": "原厂 LowController 的 MotorCmd 提供位置、速度、kp、kd 与 tau 前馈；需教育版低层权限",
+            "url": "https://github.com/Noetix-Robotics/noetix_sdk_bumi/blob/main/examples/cpp/example_low.cpp"
+          },
+          "policy_deploy": {
+            "value": "原厂低层 SDK 示例包含 ONNX Runtime 策略推理与关节命令下发，需匹配模型和固件",
+            "url": "https://github.com/Noetix-Robotics/noetix_sdk_bumi/tree/main/examples"
+          },
+          "urdf": {
+            "value": "原厂 Bumi Lab 提供 BUMI V3／bumi URDF，需匹配硬件版本",
+            "url": "https://github.com/Noetix-Robotics/noetix_bumi_lab/tree/main/source/NoetixBumi/NoetixBumi/assets/robots/bumi/urdf"
+          },
+          "mujoco": {
+            "value": "原厂 Bumi Lab 提供 MuJoCo 模型与 WalkRun／Mimic 策略验证",
             "url": "https://github.com/Noetix-Robotics/noetix_bumi_lab"
           }
         }
@@ -816,6 +1176,22 @@
           "rl_training": {
             "value": "原厂提供强化学习训练工程",
             "url": "https://github.com/Noetix-Robotics/noetix_bumi_lab"
+          },
+          "torque_control": {
+            "value": "原厂 LowController 的 MotorCmd 提供位置、速度、kp、kd 与 tau 前馈；需教育版低层权限",
+            "url": "https://github.com/Noetix-Robotics/noetix_sdk_bumi/blob/main/examples/cpp/example_low.cpp"
+          },
+          "policy_deploy": {
+            "value": "原厂低层 SDK 示例包含 ONNX Runtime 策略推理与关节命令下发，需匹配模型和固件",
+            "url": "https://github.com/Noetix-Robotics/noetix_sdk_bumi/tree/main/examples"
+          },
+          "urdf": {
+            "value": "原厂 Bumi Lab 提供 BUMI V3／bumi URDF，需匹配硬件版本",
+            "url": "https://github.com/Noetix-Robotics/noetix_bumi_lab/tree/main/source/NoetixBumi/NoetixBumi/assets/robots/bumi/urdf"
+          },
+          "mujoco": {
+            "value": "原厂 Bumi Lab 提供 MuJoCo 模型与 WalkRun／Mimic 策略验证",
+            "url": "https://github.com/Noetix-Robotics/noetix_bumi_lab"
           }
         }
       },
@@ -841,6 +1217,22 @@
           },
           "rl_training": {
             "value": "原厂提供强化学习训练工程",
+            "url": "https://github.com/Noetix-Robotics/noetix_bumi_lab"
+          },
+          "torque_control": {
+            "value": "原厂 LowController 的 MotorCmd 提供位置、速度、kp、kd 与 tau 前馈；需教育版低层权限",
+            "url": "https://github.com/Noetix-Robotics/noetix_sdk_bumi/blob/main/examples/cpp/example_low.cpp"
+          },
+          "policy_deploy": {
+            "value": "原厂低层 SDK 示例包含 ONNX Runtime 策略推理与关节命令下发，需匹配模型和固件",
+            "url": "https://github.com/Noetix-Robotics/noetix_sdk_bumi/tree/main/examples"
+          },
+          "urdf": {
+            "value": "原厂 Bumi Lab 提供 BUMI V3／bumi URDF，需匹配硬件版本",
+            "url": "https://github.com/Noetix-Robotics/noetix_bumi_lab/tree/main/source/NoetixBumi/NoetixBumi/assets/robots/bumi/urdf"
+          },
+          "mujoco": {
+            "value": "原厂 Bumi Lab 提供 MuJoCo 模型与 WalkRun／Mimic 策略验证",
             "url": "https://github.com/Noetix-Robotics/noetix_bumi_lab"
           }
         }
@@ -883,6 +1275,10 @@
       },
       "sensors": {
         "value": "Mi-Sense 深度视觉与音频识别模块",
+        "url": "https://prtimes.jp/main/html/rd/p/000000013.000098799.html"
+      },
+      "teleop_data": {
+        "value": "发布资料确认可通过示教编程；未公开完整采集工具链",
         "url": "https://prtimes.jp/main/html/rd/p/000000013.000098799.html"
       }
     },
@@ -935,6 +1331,30 @@
       "ros2": {
         "value": "Ubuntu 18.04 + ROS 2（产品规格页）",
         "url": "https://www.mi.com/cyberdog2/specs"
+      },
+      "endurance": {
+        "value": "约 90 min，为趴下、站立和常规地面行走等基础行为综合测试；充电约 90 min",
+        "url": "https://www.mi.com/cyberdog2/specs"
+      },
+      "weight": {
+        "value": "8.9 ±0.5 kg（含电池）",
+        "url": "https://www.mi.com/cyberdog2/specs"
+      },
+      "compute": {
+        "value": "六核 NVIDIA Carmel ARM v8.2 CPU；Volta GPU 384 CUDA 核／48 Tensor 核；8 GB LPDDR4x",
+        "url": "https://www.mi.com/cyberdog2/specs"
+      },
+      "sensors": {
+        "value": "RealSense D430、鱼眼／RGB／AI 交互相机、TG30 雷达、超声／ToF、UWB、触摸、麦克风、IMU",
+        "url": "https://www.mi.com/cyberdog2/specs"
+      },
+      "bus": {
+        "value": "Wi-Fi 802.11 a/b/g/n/ac、蓝牙 5.0、外置 Type-C；内部总线未公开",
+        "url": "https://www.mi.com/cyberdog2/specs"
+      },
+      "terrain": {
+        "value": "支持动态平衡、倒地恢复与多种步态；官网未给坡度及台阶尺寸指标",
+        "url": "https://www.mi.com/cyberdog2/specs"
       }
     },
     "variants": [
@@ -973,6 +1393,10 @@
       },
       "sensors": {
         "value": "超过 1500 个触觉感知点，覆盖超过 80% 关键身体区域",
+        "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
+      },
+      "sdk": {
+        "value": "官方宣布建设开放机器人生态供合作伙伴下载能力包；尚未公布公开 SDK 下载入口",
         "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
       }
     },

@@ -8,9 +8,9 @@
     "category": "humanoid",
     "summary": "工业双足人形系列，支持双臂搬运和自主换电。EDU 的关节、重量与续航单独采用原厂教学文档。",
     "release": {
-      "date": "",
-      "meaning": "首次正式发布日期待核实，参数采用现行官方资料。",
-      "url": "https://www.ubtrobot.com/cn/humanoid/products/walker-s2"
+      "date": "2025",
+      "meaning": "原厂发展历程记载的发布年份，未精确到日。",
+      "url": "https://www.ubtrobot.com/cn/about/company-profile"
     },
     "official": [
       {
@@ -49,6 +49,12 @@
         "title": "Walker S2 EDU · 产品概况",
         "url": "https://docs.ubtrobot.com/walker-s2-edu/docs/user-guide/5/",
         "scope": "42 自由度及全身关节、遥操作与二次开发接口。"
+      },
+      {
+        "kind": "仿真",
+        "title": "机器人描述与资产",
+        "url": "https://github.com/UBTECH-Robot/WalkerS2-Model",
+        "scope": "Walker S2 EDU：原厂 WalkerS2-Model 提供 EDU 探索者的 URDF 与 USD，含夹爪／三代手版本"
       }
     ],
     "notes": [
@@ -70,9 +76,9 @@
     "category": "humanoid",
     "summary": "面向展厅、办公楼和公共空间的双足服务人形，提供多语言交互、导览与关节控制接口。",
     "release": {
-      "date": "",
-      "meaning": "首次正式发布日期待核实，参数采用现行官方资料。",
-      "url": "https://www.ubtrobot.com/en/humanoid/products/walker-c/"
+      "date": "2025",
+      "meaning": "原厂2025中期报告记载上半年发布并亮相大阪世博会。",
+      "url": "https://owebsite-cdn.ubtrobot.com/resources/file/2025/09/16/720367161532485.pdf"
     },
     "official": [
       {
@@ -136,9 +142,9 @@
     "category": "humanoid",
     "summary": "面向具身智能研究和算法验证的全尺寸人形。Oli EDU 提供高低层开发接口与模块化开发工具。",
     "release": {
-      "date": "",
-      "meaning": "首次正式发布日期待核实，参数采用现行官方资料。",
-      "url": "https://www.limxdynamics.com/en/products/oli/spec"
+      "date": "2025-07-30",
+      "meaning": "原厂正式发布 Oli，全尺寸通用人形系列。",
+      "url": "https://www.limxdynamics.com/en/news/BK000043"
     },
     "official": [
       {
@@ -202,6 +208,24 @@
         "title": "逐际动力开发支持 FAQ",
         "url": "https://www.limxdynamics.com/en/faq",
         "scope": "Oli、TRON 和 Luna 的开发范围分别说明。"
+      },
+      {
+        "kind": "驱动",
+        "title": "ROS 2 驱动与接口",
+        "url": "https://github.com/limxdynamics/humanoid-description",
+        "scope": "家族共有：原厂模型包兼容 ROS 1／ROS 2，可用 colcon 构建及 RViz 显示"
+      },
+      {
+        "kind": "SDK",
+        "title": "策略部署参考",
+        "url": "https://github.com/limxdynamics/humanoid-rl-deploy-python",
+        "scope": "家族共有：原厂 humanoid-rl-deploy-python 基于 ONNX Runtime 运行与部署策略"
+      },
+      {
+        "kind": "仿真",
+        "title": "Isaac Lab 训练工程",
+        "url": "https://github.com/limxdynamics/humanoid-rl-isaaclab",
+        "scope": "家族共有：原厂 humanoid-rl-isaaclab 提供 Oli 运动训练任务"
       }
     ],
     "notes": [
@@ -223,9 +247,9 @@
     "category": "humanoid",
     "summary": "面向商演和互动的全尺寸人形，支持动作编排、视频模仿和多机协同，内容制作通过 LimX Studio。",
     "release": {
-      "date": "",
-      "meaning": "首次正式发布日期待核实，参数采用现行官方资料。",
-      "url": "https://www.limxdynamics.com/en/products/luna/spec"
+      "date": "2026-05-25",
+      "meaning": "中文原厂发布稿日期；英文稿为次日。",
+      "url": "https://www.limxdynamics.com/en/news/BK000061"
     },
     "official": [
       {
@@ -278,6 +302,18 @@
         "title": "官方产品与规格",
         "url": "https://www.limxdynamics.com/en/products/luna/spec",
         "scope": "原厂本体配置与应用说明。"
+      },
+      {
+        "kind": "驱动",
+        "title": "ROS 2 驱动与接口",
+        "url": "https://github.com/limxdynamics/luna-description",
+        "scope": "家族共有：原厂 HU_L04_description 支持 ROS 1 catkin 与 ROS 2 ament 构建"
+      },
+      {
+        "kind": "SDK",
+        "title": "策略部署参考",
+        "url": "https://github.com/limxdynamics/luna-beyondmimic",
+        "scope": "家族共有：训练工程可导出 policy.onnx、50 Hz 参考轨迹及参数，实机部署需匹配原厂控制配置"
       }
     ],
     "notes": [
@@ -299,9 +335,9 @@
     "category": "bimanual",
     "summary": "可在双臂、双足与双轮足之间配置的具身平台。按双臂操作平台入目录，其他形态在型号中单列。",
     "release": {
-      "date": "",
-      "meaning": "首次正式发布日期待核实，参数采用现行官方资料。",
-      "url": "https://www.limxdynamics.com/en/products/tron2/spec"
+      "date": "2025-12-18",
+      "meaning": "原厂正式发布并开放预订。",
+      "url": "https://www.limxdynamics.com/zh/news/BK000047"
     },
     "official": [
       {
@@ -345,6 +381,18 @@
         "title": "TRON 2 原厂机器人描述",
         "url": "https://github.com/limxdynamics/tron2-robot-description",
         "scope": "TRON2A / TRON2B 的多种构型，含 URDF、MuJoCo 和 USD。"
+      },
+      {
+        "kind": "SDK",
+        "title": "策略部署参考",
+        "url": "https://github.com/limxdynamics/tron2_rl_deploy_python",
+        "scope": "家族共有：原厂 Python 部署框架加载 ONNX 策略，支持 MuJoCo 与实机；按 SF／WF／DASF 配置匹配"
+      },
+      {
+        "kind": "仿真",
+        "title": "Isaac Lab 训练工程",
+        "url": "https://github.com/limxdynamics/tron2_rl_lab",
+        "scope": "家族共有：原厂 tron2_rl_lab 提供 SF／WF／DASF 对应 Isaac Lab 任务"
       }
     ],
     "notes": [
@@ -679,6 +727,18 @@
         "title": "N2 原厂强化学习工程",
         "url": "https://github.com/Noetix-Robotics/noetix_n2_gym",
         "scope": "N2 为 Isaac Gym；E1 为 Isaac Lab，依各项目环境安装。"
+      },
+      {
+        "kind": "SDK",
+        "title": "策略部署参考",
+        "url": "https://github.com/Noetix-Robotics/noetix_sdk_n2/tree/main/examples",
+        "scope": "N2 EDU：原厂低层 SDK 示例包含 ONNX Runtime 策略推理与关节命令下发，需匹配模型和固件"
+      },
+      {
+        "kind": "仿真",
+        "title": "机器人描述与资产",
+        "url": "https://github.com/Noetix-Robotics/noetix_n2_gym/tree/main/resources/robots/N2/urdf",
+        "scope": "N2 EDU：原厂训练仓库提供 N2 18 轴与 10 轴 URDF，需匹配当前本体"
       }
     ],
     "notes": [
@@ -762,6 +822,18 @@
         "title": "E1 原厂强化学习工程",
         "url": "https://github.com/Noetix-Robotics/noetix_e1_lab",
         "scope": "N2 为 Isaac Gym；E1 为 Isaac Lab，依各项目环境安装。"
+      },
+      {
+        "kind": "SDK",
+        "title": "策略部署参考",
+        "url": "https://github.com/Noetix-Robotics/noetix_sdk_e1/tree/main/examples",
+        "scope": "E1 EDU：原厂低层 SDK 示例包含 ONNX Runtime 策略推理与关节命令下发，需匹配模型和固件"
+      },
+      {
+        "kind": "仿真",
+        "title": "机器人描述与资产",
+        "url": "https://github.com/Noetix-Robotics/noetix_e1_lab/tree/main/source/NoetixE1/NoetixE1/assets/robots/e1/urdf",
+        "scope": "E1 EDU：原厂 E1 Lab 仓库含 12／24 轴等 URDF，需匹配硬件与训练任务"
       }
     ],
     "notes": [
@@ -783,9 +855,9 @@
     "category": "compact",
     "summary": "98 cm 的紧凑人形，提供消费与 EDU 系列，支持手机控制、动作示教及原厂 DDS 开发资源。",
     "release": {
-      "date": "",
-      "meaning": "首次正式发布日期待核实，参数采用现行官方资料。",
-      "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+      "date": "2025-10",
+      "meaning": "原厂发展历程记载的正式发布月份。",
+      "url": "https://www.noetixrobotics.com/en/about/"
     },
     "official": [
       {
@@ -865,6 +937,18 @@
         "title": "Bumi 原厂 Isaac Lab 工程",
         "url": "https://github.com/Noetix-Robotics/noetix_bumi_lab",
         "scope": "原厂训练工程，按项目模型与依赖安装。"
+      },
+      {
+        "kind": "SDK",
+        "title": "策略部署参考",
+        "url": "https://github.com/Noetix-Robotics/noetix_sdk_bumi/tree/main/examples",
+        "scope": "EDU-Air：原厂低层 SDK 示例包含 ONNX Runtime 策略推理与关节命令下发，需匹配模型和固件"
+      },
+      {
+        "kind": "仿真",
+        "title": "机器人描述与资产",
+        "url": "https://github.com/Noetix-Robotics/noetix_bumi_lab/tree/main/source/NoetixBumi/NoetixBumi/assets/robots/bumi/urdf",
+        "scope": "EDU-Air：原厂 Bumi Lab 提供 BUMI V3／bumi URDF，需匹配硬件版本"
       }
     ],
     "notes": [

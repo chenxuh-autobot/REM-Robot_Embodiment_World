@@ -1,0 +1,2059 @@
+{
+  "verified_on": "2026-11-30",
+  "summary": {
+    "added_fields": 325,
+    "revised_fields": 24,
+    "reviewed_entries": 59,
+    "updated_entries": 51,
+    "configurations": 149,
+    "detail_missing_before": 1285,
+    "detail_missing_after": 844,
+    "overview_missing_before": 62,
+    "overview_missing_after": 41,
+    "verified_release_dates_added": 6,
+    "development_resource_links_added": 82
+  },
+  "method": "优先核对厂商产品手册、开发文档、原厂代码仓库、论文与作者代码。家族共用字段展开为型号单元格计数，包含明确的不适用及权限条件，不代表全部为新增数值测量。",
+  "remaining_policy": "缺少可靠来源的数值及软件权限继续保留待核实，不用模型极限、部件堵转参数或另一版本规格替代。",
+  "important_corrections": [
+    "X30与X30 Pro按当前原厂对照命名",
+    "B2-W的40 N·m轮端扭矩不再填作腿部关节扭矩",
+    "G1-D旗舰续航按当前官网约6h",
+    "Trossen Mobile ALOHA使用SLATE，不继承斯坦福原型TRACER",
+    "OpenArm V2/Cell的IsaacLab贡献PR #18尚未合并",
+    "Spot安装载荷质量与SDK集成限制分列，关节控制需要授权",
+    "ANYmal X按新版宣传册预备规格，与D/B/C分列",
+    "Luna中文发布稿与英文稿相差一天，日期采用中文原稿",
+    "M20手册关节及轮端数值仅保留在M20，未在无明确证据时外推M20 Pro或M20S"
+  ],
+  "source_urls": [
+    "https://arxiv.org/html/2401.02117",
+    "https://bostondynamics.com/products/spot/",
+    "https://dev.bostondynamics.com/docs/payload/docker_containers.html",
+    "https://dev.bostondynamics.com/docs/payload/payload_configuration_requirements.html",
+    "https://developer.galbot.com/",
+    "https://developer.nvidia.com/blog/jetson-xavier-nx-the-worlds-smallest-ai-supercomputer/",
+    "https://doc-pre.booster.tech/docs/developer-guide/cpp/rpc/motion/",
+    "https://docs.booster.tech/docs/developer-guide/booster-os-python-sdk/common-data-types/joint-related-data/joint-command/",
+    "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications/",
+    "https://docs.isaacsim.omniverse.nvidia.com/latest/assets/usd_assets_robots_quadruped.html",
+    "https://docs.openarm.dev/hardware/openarm-2.0/general/",
+    "https://docs.openarm.dev/hardware/openarm-2.0/gripper/",
+    "https://docs.openarm.dev/hardware/openarm-2.0/motor/",
+    "https://docs.openarm.dev/hardware/openarm-cell/general/",
+    "https://docs.openarm.dev/hardware/openarm-ker/calibration-workflow/",
+    "https://docs.openarm.dev/hardware/openarm-ker/encoder-module/",
+    "https://docs.openarm.dev/hardware/openarm-ker/general/",
+    "https://docs.openarm.dev/overview/whats-new-in-2.0/",
+    "https://docs.pollen-robotics.com/hardware-guide/specifications/general/",
+    "https://docs.pollen-robotics.com/hardware-guide/specifications/grippers/",
+    "https://docs.pollen-robotics.com/hardware-guide/specifications/mobile-base/",
+    "https://docs.trossenrobotics.com/aloha_docs/2.0/specifications.html",
+    "https://docs.trossenrobotics.com/interbotix_xsarms_docs/ros_interface/ros2/overview/xs_msgs.html",
+    "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/avx300s.html",
+    "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/wx250s.html",
+    "https://docs.ubtrobot.com/walker-s2-edu/docs/sdk/5/",
+    "https://docs.ubtrobot.com/walker-s2-edu/docs/sdk/7/",
+    "https://docs.ubtrobot.com/walker-s2-edu/docs/sdk/7/2/",
+    "https://download.franka.de/documents/100010_Product%20Manual%20Franka%20Emika%20Robot_10.21_EN.pdf",
+    "https://download.franka.de/documents/220010_Product%20Manual_Franka%20Hand_1.2_EN.pdf",
+    "https://download.franka.de/documents/Datasheet%20Franka%20Research%203_R02212_1.2_EN.pdf",
+    "https://franka.de/gello",
+    "https://franka.de/hubfs/Hardware%20Manual%20Franka%20Research%203_Arm_v1_R02210_1.1_EN.pdf",
+    "https://github.com/ANYbotics/anymal_b_simple_description",
+    "https://github.com/ANYbotics/anymal_c_simple_description",
+    "https://github.com/ANYbotics/anymal_d_simple_description",
+    "https://github.com/BoosterRobotics/booster_robotics_sdk/blob/main/example/low_level/b1_low_sdk_example.cpp",
+    "https://github.com/BoosterRobotics/booster_teleop",
+    "https://github.com/BoosterRobotics/booster_train",
+    "https://github.com/DeepRoboticsLab/rl_training",
+    "https://github.com/DeepRoboticsLab/sdk_deploy",
+    "https://github.com/DeepRoboticsLab/sdk_deploy/tree/main/src/Lite3_sdk_deploy",
+    "https://github.com/FFTAI/fourier-grx-N1/blob/main/docs/reference/developer.md",
+    "https://github.com/FFTAI/fourier-grx-N1/blob/main/docs/training/n1.md",
+    "https://github.com/FFTAI/fourier-grx-N1/blob/main/docs/training/sim2real.md",
+    "https://github.com/FFTAI/fourier-grx-client",
+    "https://github.com/FFTAI/fourier-grx-client/blob/main/src/fourier_grx_client/client.py",
+    "https://github.com/Kinovarobotics/Kinova-kortex2_Gen3_G3L",
+    "https://github.com/Noetix-Robotics/noetix_bumi_lab",
+    "https://github.com/Noetix-Robotics/noetix_bumi_lab/tree/main/source/NoetixBumi/NoetixBumi/assets/robots/bumi/urdf",
+    "https://github.com/Noetix-Robotics/noetix_e1_lab",
+    "https://github.com/Noetix-Robotics/noetix_e1_lab/tree/main/source/NoetixE1/NoetixE1/assets/robots/e1/urdf",
+    "https://github.com/Noetix-Robotics/noetix_n2_gym",
+    "https://github.com/Noetix-Robotics/noetix_n2_gym/tree/main/resources/robots/N2/urdf",
+    "https://github.com/Noetix-Robotics/noetix_sdk_bumi/blob/main/examples/cpp/example_low.cpp",
+    "https://github.com/Noetix-Robotics/noetix_sdk_bumi/tree/main/examples",
+    "https://github.com/Noetix-Robotics/noetix_sdk_e1/blob/main/examples/cpp/example_low.cpp",
+    "https://github.com/Noetix-Robotics/noetix_sdk_e1/tree/main/examples",
+    "https://github.com/Noetix-Robotics/noetix_sdk_n2/blob/main/examples/cpp/example_low.cpp",
+    "https://github.com/Noetix-Robotics/noetix_sdk_n2/tree/main/examples",
+    "https://github.com/TheRobotStudio/SO-ARM100",
+    "https://github.com/UBTECH-Robot/WalkerS2-Model",
+    "https://github.com/UniversalRobots/RTDE_Python_Client_Library",
+    "https://github.com/agilexrobotics/Agilex-College/blob/master/isaac_sim/agx_arm_IsaacLab/IsaacLab_Data_Collection/README_EN.md",
+    "https://github.com/agilexrobotics/Agilex-College/blob/master/isaac_sim/agx_arm_IsaacLab/IsaacLab_Data_Collection/scripts/sb3/train.py",
+    "https://github.com/agilexrobotics/agx_arm_urdf",
+    "https://github.com/agilexrobotics/aloha-agilex",
+    "https://github.com/agilexrobotics/pyAgxArm",
+    "https://github.com/agilexrobotics/pyAgxArm/blob/master/pyAgxArm/api/constants.py",
+    "https://github.com/boston-dynamics/spot-sdk/blob/master/docs/concepts/robot_services.md",
+    "https://github.com/enactic/openarm_isaac_lab",
+    "https://github.com/enactic/openarm_isaac_lab/pull/18",
+    "https://github.com/engineai-robotics/engineai_rl_lab",
+    "https://github.com/hshi74/toddlerbot/tree/main/toddlerbot/descriptions/toddlerbot_2xc",
+    "https://github.com/hshi74/toddlerbot/tree/main/toddlerbot/descriptions/toddlerbot_2xm",
+    "https://github.com/isaac-sim/IsaacLab/blob/main/docs/source/features/isaac_teleop.rst",
+    "https://github.com/isaac-sim/IsaacLab/blob/main/source/isaaclab_assets/isaaclab_assets/robots/anymal.py",
+    "https://github.com/isaac-sim/IsaacLab/blob/release/3.0.0-beta2/source/isaaclab_tasks/isaaclab_tasks/manager_based/locomotion/velocity/config/spot/flat_env_cfg.py",
+    "https://github.com/isaac-sim/IsaacLabTutorial",
+    "https://github.com/limxdynamics/humanoid-description",
+    "https://github.com/limxdynamics/humanoid-rl-deploy-python",
+    "https://github.com/limxdynamics/humanoid-rl-isaaclab",
+    "https://github.com/limxdynamics/limxsdk-lowlevel",
+    "https://github.com/limxdynamics/luna-beyondmimic",
+    "https://github.com/limxdynamics/luna-description",
+    "https://github.com/limxdynamics/tron2_rl_deploy_python",
+    "https://github.com/limxdynamics/tron2_rl_lab",
+    "https://github.com/unitreerobotics/unitree_rl_lab",
+    "https://github.com/unitreerobotics/unitree_rl_mjlab",
+    "https://github.com/unitreerobotics/unitree_sdk2_python/blob/master/example/b2/camera/capture_image.py",
+    "https://github.com/unitreerobotics/unitree_sdk2_python/blob/master/example/b2w/camera/capture_image.py",
+    "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/b2",
+    "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/b2w",
+    "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/go2w",
+    "https://github.com/xArm-Developer/xArm-Python-SDK/blob/master/doc/api/xarm_api.md",
+    "https://huggingface.co/docs/lerobot/so101",
+    "https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf",
+    "https://marketing.unitree.com/article/en/G1/User_Manual.html",
+    "https://owebsite-cdn.ubtrobot.com/resources/file/2026/04/21/797179114676293.pdf",
+    "https://pollen-robotics.com/assets/reachy2/datasheets/reachy2-dual-arm.pdf",
+    "https://pollen-robotics.com/assets/reachy2/datasheets/reachy2-single-arm.pdf",
+    "https://prtimes.jp/main/html/rd/p/000000013.000098799.html",
+    "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR2/GR-2_Introduction/",
+    "https://web.noetixrobotics.com/docs/",
+    "https://web.noetixrobotics.com/docs/%E9%80%9A%E7%94%A8%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA/E1%20%E7%BB%BC%E5%90%88%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3/",
+    "https://web.noetixrobotics.com/docs/%E9%80%9A%E7%94%A8%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA/N2%20%E7%BB%BC%E5%90%88%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3/",
+    "https://www.agibot.com.cn/products/G1",
+    "https://www.agibot.com.cn/support/manuals/genie/g2/user-manual",
+    "https://www.anybotics.com/anymal-technical-specifications.pdf",
+    "https://www.anybotics.com/news/the-next-step-in-robotic-industrial-inspection/",
+    "https://www.deeprobotics.cn/en/index.php/products/detail/1.html",
+    "https://www.deeprobotics.cn/en/products/detail/6.html",
+    "https://www.deeprobotics.cn/products/detail/7.html",
+    "https://www.deeprobotics.us/wp-content/uploads/2025/08/Lynx-M20-Series-Hardware-Development-Manual-V0.0.4-0.pdf",
+    "https://www.galbot.com/g1/",
+    "https://www.galbot.com/s1/",
+    "https://www.kinovarobotics.com/product/gen3-lite-robots",
+    "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf",
+    "https://www.limxdynamics.com/en/news/BK000061",
+    "https://www.limxdynamics.com/en/products/luna/spec",
+    "https://www.limxdynamics.com/en/products/oli/download",
+    "https://www.limxdynamics.com/en/products/oli/spec",
+    "https://www.limxdynamics.com/en/products/tron2/spec",
+    "https://www.limxdynamics.com/zh/news/BK000047",
+    "https://www.limxdynamics.com/zh/products/tron1/spec",
+    "https://www.mi.com/cyberdog2/specs",
+    "https://www.research-collection.ethz.ch/server/api/core/bitstreams/3298a5df-1931-4ca0-a095-7c368ca2b72b/content",
+    "https://www.ubtrobot.com/cn/humanoid/products/walker-s2",
+    "https://www.ubtrobot.com/en/humanoid/products/walker-c/",
+    "https://www.unitree.com/G1-D/",
+    "https://www.unitree.com/b2/",
+    "https://www.unitree.com/cn/b2-w/",
+    "https://www.unitree.com/go2-w/",
+    "https://www.unitree.com/go2/",
+    "https://www.unitree.com/h1/",
+    "https://www.unitree.com/mobile/As2-W/",
+    "https://www.universal-robots.com/manuals/EN/PDF/SW5_20/user-manual-UR5e-PDF_online/710-965-00_UR5e_User_Manual_en_Global.pdf",
+    "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
+  ],
+  "entries": [
+    {
+      "id": "agibot-x2",
+      "category": "compact",
+      "missing_detail_before": 42,
+      "missing_detail_after": 42,
+      "missing_overview_before": [],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "ultra-refresh": [
+          "isaac_lab",
+          "rl_training"
+        ],
+        "ultra": [
+          "isaac_lab",
+          "rl_training",
+          "teleop_data"
+        ],
+        "edu": [
+          "ai_power",
+          "isaac_lab",
+          "rl_training",
+          "teleop_data"
+        ],
+        "embodied": [
+          "max_torque",
+          "ai_power",
+          "bus",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "urdf",
+          "isaac_lab",
+          "mujoco",
+          "rl_training"
+        ],
+        "lite-refresh": [
+          "max_torque",
+          "ai_power",
+          "bus",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "urdf",
+          "isaac_lab",
+          "mujoco",
+          "rl_training",
+          "teleop_data"
+        ],
+        "standard": [
+          "arm_payload",
+          "endurance",
+          "ai_power",
+          "bus",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "urdf",
+          "isaac_lab",
+          "mujoco",
+          "rl_training",
+          "teleop_data"
+        ]
+      }
+    },
+    {
+      "id": "booster-k1",
+      "category": "compact",
+      "missing_detail_before": 35,
+      "missing_detail_after": 23,
+      "missing_overview_before": [
+        "arm_payload"
+      ],
+      "missing_overview_after": [
+        "arm_payload"
+      ],
+      "remaining_by_model": {
+        "geek": [
+          "max_torque",
+          "arm_payload"
+        ],
+        "education": [
+          "max_torque",
+          "arm_payload"
+        ],
+        "professional": [
+          "max_torque",
+          "arm_payload"
+        ],
+        "air": [
+          "joint_dof",
+          "max_torque",
+          "arm_payload",
+          "walk_speed",
+          "endurance",
+          "compute",
+          "ai_power",
+          "sensors",
+          "bus",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "urdf",
+          "isaac_lab",
+          "mujoco",
+          "rl_training",
+          "teleop_data"
+        ]
+      }
+    },
+    {
+      "id": "booster-t1",
+      "category": "compact",
+      "missing_detail_before": 16,
+      "missing_detail_after": 4,
+      "missing_overview_before": [
+        "arm_payload"
+      ],
+      "missing_overview_after": [
+        "arm_payload"
+      ],
+      "remaining_by_model": {
+        "basic": [
+          "arm_payload"
+        ],
+        "standard": [
+          "arm_payload"
+        ],
+        "custom-gripper": [
+          "arm_payload"
+        ],
+        "custom-dex": [
+          "arm_payload"
+        ]
+      }
+    },
+    {
+      "id": "booster-t2",
+      "category": "compact",
+      "missing_detail_before": 18,
+      "missing_detail_after": 0,
+      "missing_overview_before": [],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "e1": [],
+        "e2": [],
+        "e3": [],
+        "p1": [],
+        "p2": [],
+        "p3": []
+      }
+    },
+    {
+      "id": "noetix-bumi",
+      "category": "compact",
+      "missing_detail_before": 49,
+      "missing_detail_after": 18,
+      "missing_overview_before": [
+        "arm_payload"
+      ],
+      "missing_overview_after": [
+        "arm_payload"
+      ],
+      "remaining_by_model": {
+        "lite": [
+          "arm_payload",
+          "ros2",
+          "urdf",
+          "isaac_lab",
+          "mujoco",
+          "rl_training"
+        ],
+        "pro": [
+          "arm_payload",
+          "ros2",
+          "urdf",
+          "isaac_lab",
+          "mujoco",
+          "rl_training"
+        ],
+        "edu-air": [
+          "arm_payload",
+          "ros2"
+        ],
+        "edu-pro": [
+          "arm_payload",
+          "ros2"
+        ],
+        "edu-max": [
+          "arm_payload",
+          "ros2"
+        ]
+      }
+    },
+    {
+      "id": "noetix-e1",
+      "category": "compact",
+      "missing_detail_before": 22,
+      "missing_detail_after": 12,
+      "missing_overview_before": [
+        "arm_payload",
+        "walk_speed"
+      ],
+      "missing_overview_after": [
+        "arm_payload",
+        "walk_speed"
+      ],
+      "remaining_by_model": {
+        "standard": [
+          "arm_payload",
+          "walk_speed",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "urdf",
+          "isaac_lab",
+          "mujoco",
+          "rl_training"
+        ],
+        "edu": [
+          "arm_payload",
+          "walk_speed",
+          "ros2"
+        ]
+      }
+    },
+    {
+      "id": "engineai-pm01",
+      "category": "compact",
+      "missing_detail_before": 17,
+      "missing_detail_after": 13,
+      "missing_overview_before": [
+        "arm_payload"
+      ],
+      "missing_overview_after": [
+        "arm_payload"
+      ],
+      "remaining_by_model": {
+        "education-2026": [
+          "arm_payload",
+          "ai_power",
+          "teleop_data"
+        ],
+        "navigation-2026": [
+          "arm_payload",
+          "walk_speed",
+          "ai_power",
+          "bus",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "urdf",
+          "mujoco",
+          "teleop_data"
+        ]
+      }
+    },
+    {
+      "id": "fourier-n1",
+      "category": "compact",
+      "missing_detail_before": 8,
+      "missing_detail_after": 5,
+      "missing_overview_before": [
+        "arm_payload"
+      ],
+      "missing_overview_after": [
+        "arm_payload"
+      ],
+      "remaining_by_model": {
+        "n1": [
+          "arm_payload",
+          "ai_power",
+          "ros2",
+          "isaac_lab",
+          "teleop_data"
+        ]
+      }
+    },
+    {
+      "id": "galbot-et1",
+      "category": "compact",
+      "missing_detail_before": 43,
+      "missing_detail_after": 43,
+      "missing_overview_before": [
+        "arm_payload",
+        "walk_speed",
+        "endurance"
+      ],
+      "missing_overview_after": [
+        "arm_payload",
+        "walk_speed",
+        "endurance"
+      ],
+      "remaining_by_model": {
+        "standard": [
+          "max_torque",
+          "arm_payload",
+          "walk_speed",
+          "endurance",
+          "ai_power",
+          "bus",
+          "sdk",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "urdf",
+          "isaac_lab",
+          "mujoco",
+          "rl_training",
+          "teleop_data"
+        ],
+        "pro": [
+          "max_torque",
+          "arm_payload",
+          "walk_speed",
+          "endurance",
+          "bus",
+          "sdk",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "urdf",
+          "isaac_lab",
+          "mujoco",
+          "rl_training",
+          "teleop_data"
+        ],
+        "flagship": [
+          "max_torque",
+          "arm_payload",
+          "walk_speed",
+          "endurance",
+          "bus",
+          "sdk",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "urdf",
+          "isaac_lab",
+          "mujoco",
+          "rl_training",
+          "teleop_data"
+        ]
+      }
+    },
+    {
+      "id": "noetix-n2",
+      "category": "compact",
+      "missing_detail_before": 23,
+      "missing_detail_after": 13,
+      "missing_overview_before": [
+        "arm_payload",
+        "walk_speed"
+      ],
+      "missing_overview_after": [
+        "arm_payload",
+        "walk_speed"
+      ],
+      "remaining_by_model": {
+        "standard": [
+          "arm_payload",
+          "walk_speed",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "urdf",
+          "isaac_lab",
+          "mujoco",
+          "rl_training"
+        ],
+        "edu": [
+          "arm_payload",
+          "walk_speed",
+          "ros2",
+          "isaac_lab"
+        ]
+      }
+    },
+    {
+      "id": "toddlerbot",
+      "category": "compact",
+      "missing_detail_before": 25,
+      "missing_detail_after": 23,
+      "missing_overview_before": [
+        "endurance"
+      ],
+      "missing_overview_after": [
+        "endurance"
+      ],
+      "remaining_by_model": {
+        "v1": [
+          "max_torque",
+          "walk_speed",
+          "endurance",
+          "ai_power",
+          "ros2",
+          "torque_control",
+          "urdf",
+          "isaac_lab",
+          "mujoco"
+        ],
+        "2xc": [
+          "max_torque",
+          "arm_payload",
+          "endurance",
+          "ai_power",
+          "ros2",
+          "torque_control",
+          "isaac_lab"
+        ],
+        "2xm": [
+          "max_torque",
+          "arm_payload",
+          "endurance",
+          "ai_power",
+          "ros2",
+          "torque_control",
+          "isaac_lab"
+        ]
+      }
+    },
+    {
+      "id": "unitree-g1",
+      "category": "compact",
+      "missing_detail_before": 39,
+      "missing_detail_after": 35,
+      "missing_overview_before": [
+        "walk_speed"
+      ],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "standard": [
+          "ai_power",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "isaac_lab",
+          "rl_training",
+          "teleop_data"
+        ],
+        "edu": [
+          "ai_power"
+        ],
+        "edu-flagship-a-b": [
+          "ai_power"
+        ],
+        "edu-flagship-c": [
+          "ai_power",
+          "policy_deploy",
+          "isaac_lab",
+          "mujoco",
+          "rl_training",
+          "teleop_data"
+        ],
+        "plus": [
+          "walk_speed",
+          "ai_power",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "urdf",
+          "isaac_lab",
+          "mujoco",
+          "rl_training",
+          "teleop_data"
+        ],
+        "plus-edu": [
+          "walk_speed",
+          "ai_power",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "urdf",
+          "isaac_lab",
+          "mujoco",
+          "rl_training",
+          "teleop_data"
+        ]
+      }
+    },
+    {
+      "id": "unitree-r1",
+      "category": "compact",
+      "missing_detail_before": 27,
+      "missing_detail_after": 27,
+      "missing_overview_before": [
+        "arm_payload",
+        "walk_speed"
+      ],
+      "missing_overview_after": [
+        "arm_payload",
+        "walk_speed"
+      ],
+      "remaining_by_model": {
+        "air": [
+          "max_torque",
+          "arm_payload",
+          "walk_speed",
+          "compute",
+          "ai_power",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "isaac_lab",
+          "mujoco",
+          "rl_training",
+          "teleop_data"
+        ],
+        "standard": [
+          "max_torque",
+          "arm_payload",
+          "walk_speed",
+          "compute",
+          "ai_power",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "isaac_lab",
+          "rl_training",
+          "teleop_data"
+        ],
+        "edu": [
+          "max_torque",
+          "arm_payload",
+          "walk_speed",
+          "isaac_lab"
+        ]
+      }
+    },
+    {
+      "id": "xiaomi-cyberone",
+      "category": "humanoid",
+      "missing_detail_before": 14,
+      "missing_detail_after": 13,
+      "missing_overview_before": [
+        "walk_speed",
+        "endurance"
+      ],
+      "missing_overview_after": [
+        "walk_speed",
+        "endurance"
+      ],
+      "remaining_by_model": {
+        "standard": [
+          "walk_speed",
+          "endurance",
+          "compute",
+          "ai_power",
+          "bus",
+          "sdk",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "urdf",
+          "isaac_lab",
+          "mujoco",
+          "rl_training"
+        ]
+      }
+    },
+    {
+      "id": "engineai-t800",
+      "category": "humanoid",
+      "missing_detail_before": 34,
+      "missing_detail_after": 26,
+      "missing_overview_before": [
+        "arm_payload"
+      ],
+      "missing_overview_after": [
+        "arm_payload"
+      ],
+      "remaining_by_model": {
+        "base": [
+          "arm_payload",
+          "walk_speed",
+          "ai_power",
+          "bus",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "urdf",
+          "mujoco",
+          "teleop_data"
+        ],
+        "development": [
+          "arm_payload",
+          "ai_power",
+          "teleop_data"
+        ],
+        "pro": [
+          "arm_payload",
+          "ai_power",
+          "teleop_data"
+        ],
+        "max": [
+          "arm_payload",
+          "walk_speed",
+          "compute",
+          "ai_power",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "urdf",
+          "mujoco",
+          "teleop_data"
+        ]
+      }
+    },
+    {
+      "id": "fourier-gr1",
+      "category": "humanoid",
+      "missing_detail_before": 22,
+      "missing_detail_after": 14,
+      "missing_overview_before": [],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "gr-1": [
+          "ai_power",
+          "isaac_lab",
+          "mujoco",
+          "rl_training"
+        ],
+        "gr-1l": [
+          "ai_power",
+          "isaac_lab",
+          "mujoco",
+          "rl_training"
+        ],
+        "gr-1-pro": [
+          "ai_power",
+          "mujoco",
+          "rl_training"
+        ],
+        "gr-1l-pro": [
+          "ai_power",
+          "mujoco",
+          "rl_training"
+        ]
+      }
+    },
+    {
+      "id": "fourier-gr2",
+      "category": "humanoid",
+      "missing_detail_before": 14,
+      "missing_detail_after": 4,
+      "missing_overview_before": [],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "base-hand": [
+          "ros2",
+          "mujoco"
+        ],
+        "dexterous-hand": [
+          "ros2",
+          "mujoco"
+        ]
+      }
+    },
+    {
+      "id": "xpeng-iron",
+      "category": "humanoid",
+      "missing_detail_before": 15,
+      "missing_detail_after": 14,
+      "missing_overview_before": [
+        "height",
+        "weight",
+        "arm_payload",
+        "walk_speed",
+        "endurance"
+      ],
+      "missing_overview_after": [
+        "height",
+        "weight",
+        "arm_payload",
+        "walk_speed",
+        "endurance"
+      ],
+      "remaining_by_model": {
+        "standard": [
+          "max_torque",
+          "arm_payload",
+          "walk_speed",
+          "endurance",
+          "ai_power",
+          "bus",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "urdf",
+          "isaac_lab",
+          "mujoco",
+          "rl_training",
+          "teleop_data"
+        ]
+      }
+    },
+    {
+      "id": "limx-luna",
+      "category": "humanoid",
+      "missing_detail_before": 11,
+      "missing_detail_after": 2,
+      "missing_overview_before": [],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "standard": [
+          "ai_power",
+          "torque_control"
+        ]
+      }
+    },
+    {
+      "id": "limx-oli",
+      "category": "humanoid",
+      "missing_detail_before": 9,
+      "missing_detail_after": 0,
+      "missing_overview_before": [],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "edu": []
+      }
+    },
+    {
+      "id": "unitree-h1",
+      "category": "humanoid",
+      "missing_detail_before": 6,
+      "missing_detail_after": 3,
+      "missing_overview_before": [
+        "arm_payload"
+      ],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "h1": [
+          "arm_payload",
+          "ai_power"
+        ],
+        "h1-2": [
+          "ai_power"
+        ]
+      }
+    },
+    {
+      "id": "unitree-h2",
+      "category": "humanoid",
+      "missing_detail_before": 13,
+      "missing_detail_after": 13,
+      "missing_overview_before": [],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "standard": [
+          "ai_power",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "isaac_lab",
+          "rl_training",
+          "teleop_data"
+        ],
+        "edu": [
+          "ai_power",
+          "isaac_lab"
+        ],
+        "plus": [
+          "torque_control",
+          "urdf",
+          "mujoco",
+          "rl_training"
+        ]
+      }
+    },
+    {
+      "id": "ubtech-walker-c",
+      "category": "humanoid",
+      "missing_detail_before": 13,
+      "missing_detail_after": 12,
+      "missing_overview_before": [
+        "arm_payload"
+      ],
+      "missing_overview_after": [
+        "arm_payload"
+      ],
+      "remaining_by_model": {
+        "standard": [
+          "max_torque",
+          "arm_payload",
+          "compute",
+          "ai_power",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "urdf",
+          "isaac_lab",
+          "mujoco",
+          "rl_training",
+          "teleop_data"
+        ]
+      }
+    },
+    {
+      "id": "ubtech-walker-s2",
+      "category": "humanoid",
+      "missing_detail_before": 29,
+      "missing_detail_after": 21,
+      "missing_overview_before": [
+        "arm_payload",
+        "walk_speed"
+      ],
+      "missing_overview_after": [
+        "walk_speed"
+      ],
+      "remaining_by_model": {
+        "industrial": [
+          "max_torque",
+          "walk_speed",
+          "endurance",
+          "compute",
+          "ai_power",
+          "sensors",
+          "bus",
+          "sdk",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "urdf",
+          "isaac_lab",
+          "mujoco",
+          "rl_training"
+        ],
+        "edu": [
+          "max_torque",
+          "walk_speed",
+          "ai_power",
+          "isaac_lab",
+          "mujoco",
+          "rl_training"
+        ]
+      }
+    },
+    {
+      "id": "xhumanoid-tienkung3",
+      "category": "humanoid",
+      "missing_detail_before": 11,
+      "missing_detail_after": 11,
+      "missing_overview_before": [
+        "arm_payload",
+        "walk_speed",
+        "endurance"
+      ],
+      "missing_overview_after": [
+        "arm_payload",
+        "walk_speed",
+        "endurance"
+      ],
+      "remaining_by_model": {
+        "tien-kung-3": [
+          "max_torque",
+          "arm_payload",
+          "walk_speed",
+          "endurance",
+          "compute",
+          "ai_power",
+          "torque_control",
+          "policy_deploy",
+          "isaac_lab",
+          "rl_training",
+          "teleop_data"
+        ]
+      }
+    },
+    {
+      "id": "agibot-a2",
+      "category": "humanoid",
+      "missing_detail_before": 56,
+      "missing_detail_after": 56,
+      "missing_overview_before": [],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "ultra": [
+          "max_torque",
+          "ai_power",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "urdf",
+          "isaac_lab",
+          "mujoco",
+          "rl_training",
+          "teleop_data"
+        ],
+        "lite": [
+          "max_torque",
+          "arm_payload",
+          "endurance",
+          "ai_power",
+          "sensors",
+          "bus",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "urdf",
+          "isaac_lab",
+          "mujoco",
+          "rl_training",
+          "teleop_data"
+        ],
+        "max": [
+          "max_torque",
+          "arm_payload",
+          "walk_speed",
+          "endurance",
+          "compute",
+          "ai_power",
+          "sensors",
+          "bus",
+          "sdk",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "urdf",
+          "isaac_lab",
+          "mujoco",
+          "rl_training",
+          "teleop_data"
+        ],
+        "a2-w": [
+          "max_torque",
+          "arm_payload",
+          "endurance",
+          "compute",
+          "ai_power",
+          "sensors",
+          "bus",
+          "sdk",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "urdf",
+          "isaac_lab",
+          "mujoco",
+          "rl_training"
+        ]
+      }
+    },
+    {
+      "id": "agibot-a3",
+      "category": "humanoid",
+      "missing_detail_before": 13,
+      "missing_detail_after": 13,
+      "missing_overview_before": [],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "a3": [
+          "max_torque",
+          "ai_power",
+          "ros2",
+          "torque_control",
+          "isaac_lab",
+          "teleop_data"
+        ],
+        "ultra": [
+          "ai_power",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "isaac_lab",
+          "rl_training",
+          "teleop_data"
+        ]
+      }
+    },
+    {
+      "id": "agibot-genie-g1",
+      "category": "wheeled-humanoid",
+      "missing_detail_before": 10,
+      "missing_detail_after": 9,
+      "missing_overview_before": [
+        "work_height",
+        "walk_speed"
+      ],
+      "missing_overview_after": [
+        "walk_speed"
+      ],
+      "remaining_by_model": {
+        "g1": [
+          "max_torque",
+          "walk_speed",
+          "body_payload",
+          "bus",
+          "ros2",
+          "torque_control",
+          "isaac_lab",
+          "mujoco",
+          "rl_training"
+        ]
+      }
+    },
+    {
+      "id": "galbot-g1",
+      "category": "wheeled-humanoid",
+      "missing_detail_before": 15,
+      "missing_detail_after": 7,
+      "missing_overview_before": [
+        "work_height",
+        "base_drive"
+      ],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "standard": [
+          "max_torque",
+          "body_payload",
+          "ros2",
+          "torque_control",
+          "isaac_lab",
+          "rl_training",
+          "teleop_data"
+        ]
+      }
+    },
+    {
+      "id": "galbot-s1",
+      "category": "wheeled-humanoid",
+      "missing_detail_before": 15,
+      "missing_detail_after": 7,
+      "missing_overview_before": [
+        "arm_payload",
+        "work_height",
+        "base_drive"
+      ],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "standard": [
+          "max_torque",
+          "end_effector",
+          "ros2",
+          "torque_control",
+          "isaac_lab",
+          "rl_training",
+          "teleop_data"
+        ]
+      }
+    },
+    {
+      "id": "reachy-2",
+      "category": "wheeled-humanoid",
+      "missing_detail_before": 32,
+      "missing_detail_after": 16,
+      "missing_overview_before": [
+        "work_height",
+        "base_drive"
+      ],
+      "missing_overview_after": [
+        "work_height"
+      ],
+      "remaining_by_model": {
+        "dual-mobile": [
+          "max_torque",
+          "work_height",
+          "isaac_lab",
+          "rl_training"
+        ],
+        "single-mobile": [
+          "max_torque",
+          "work_height",
+          "isaac_lab",
+          "rl_training"
+        ],
+        "dual-fixed": [
+          "max_torque",
+          "work_height",
+          "isaac_lab",
+          "rl_training"
+        ],
+        "single-fixed": [
+          "max_torque",
+          "work_height",
+          "isaac_lab",
+          "rl_training"
+        ]
+      }
+    },
+    {
+      "id": "unitree-g1-d",
+      "category": "wheeled-humanoid",
+      "missing_detail_before": 32,
+      "missing_detail_after": 29,
+      "missing_overview_before": [
+        "base_drive"
+      ],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "g1-d-flagship": [
+          "max_torque",
+          "body_payload",
+          "ai_power",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "mujoco",
+          "rl_training"
+        ],
+        "g1-d-standard": [
+          "max_torque",
+          "body_payload",
+          "ai_power",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "isaac_lab",
+          "mujoco",
+          "rl_training"
+        ],
+        "g1-a-standard": [
+          "max_torque",
+          "body_payload",
+          "ai_power",
+          "bus",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "urdf",
+          "isaac_lab",
+          "mujoco",
+          "rl_training",
+          "teleop_data"
+        ]
+      }
+    },
+    {
+      "id": "agibot-genie-g1-max",
+      "category": "wheeled-humanoid",
+      "missing_detail_before": 12,
+      "missing_detail_after": 12,
+      "missing_overview_before": [
+        "walk_speed"
+      ],
+      "missing_overview_after": [
+        "walk_speed"
+      ],
+      "remaining_by_model": {
+        "g1-max": [
+          "max_torque",
+          "end_effector",
+          "walk_speed",
+          "body_payload",
+          "compute",
+          "bus",
+          "ros2",
+          "policy_deploy",
+          "urdf",
+          "isaac_lab",
+          "mujoco",
+          "rl_training"
+        ]
+      }
+    },
+    {
+      "id": "agibot-genie-g2",
+      "category": "wheeled-humanoid",
+      "missing_detail_before": 46,
+      "missing_detail_after": 42,
+      "missing_overview_before": [
+        "work_height"
+      ],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "g2-high-compute": [
+          "max_torque",
+          "body_payload",
+          "ros2",
+          "policy_deploy",
+          "isaac_lab",
+          "mujoco",
+          "rl_training"
+        ],
+        "g2-low-compute": [
+          "max_torque",
+          "body_payload",
+          "ros2",
+          "policy_deploy",
+          "isaac_lab",
+          "mujoco",
+          "rl_training"
+        ],
+        "g2-air": [
+          "max_torque",
+          "work_height",
+          "end_effector",
+          "endurance",
+          "body_payload",
+          "compute",
+          "ai_power",
+          "bus",
+          "sdk",
+          "ros2",
+          "torque_control",
+          "urdf",
+          "isaac_lab",
+          "mujoco",
+          "rl_training"
+        ],
+        "g2-max": [
+          "max_torque",
+          "work_height",
+          "end_effector",
+          "body_payload",
+          "bus",
+          "sdk",
+          "ros2",
+          "torque_control",
+          "urdf",
+          "isaac_lab",
+          "mujoco",
+          "rl_training",
+          "teleop_data"
+        ]
+      }
+    },
+    {
+      "id": "franka-panda",
+      "category": "arm",
+      "missing_detail_before": 2,
+      "missing_detail_after": 0,
+      "missing_overview_before": [
+        "repeatability"
+      ],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "fer": []
+      }
+    },
+    {
+      "id": "franka-fr3",
+      "category": "arm",
+      "missing_detail_before": 10,
+      "missing_detail_after": 4,
+      "missing_overview_before": [],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "v2": [
+          "isaac_lab",
+          "rl_training"
+        ],
+        "v1": [
+          "isaac_lab",
+          "rl_training"
+        ]
+      }
+    },
+    {
+      "id": "kinova-gen3",
+      "category": "arm",
+      "missing_detail_before": 21,
+      "missing_detail_after": 14,
+      "missing_overview_before": [
+        "repeatability"
+      ],
+      "missing_overview_after": [
+        "repeatability"
+      ],
+      "remaining_by_model": {
+        "gen3-7dof": [
+          "repeatability",
+          "max_torque",
+          "isaac_lab",
+          "rl_training"
+        ],
+        "gen3-6dof": [
+          "repeatability",
+          "max_torque",
+          "isaac_lab",
+          "mujoco",
+          "rl_training"
+        ],
+        "gen3-lite": [
+          "repeatability",
+          "max_torque",
+          "isaac_lab",
+          "mujoco",
+          "rl_training"
+        ]
+      }
+    },
+    {
+      "id": "piper",
+      "category": "arm",
+      "missing_detail_before": 33,
+      "missing_detail_after": 21,
+      "missing_overview_before": [],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "piper": [
+          "max_torque"
+        ],
+        "piper-x": [
+          "max_torque",
+          "isaac_lab",
+          "mujoco",
+          "rl_training"
+        ],
+        "piper-l": [
+          "arm_payload",
+          "reach",
+          "repeatability",
+          "max_torque",
+          "weight",
+          "isaac_lab",
+          "mujoco",
+          "rl_training"
+        ],
+        "piper-h": [
+          "arm_payload",
+          "reach",
+          "repeatability",
+          "max_torque",
+          "weight",
+          "isaac_lab",
+          "mujoco",
+          "rl_training"
+        ]
+      }
+    },
+    {
+      "id": "so-101",
+      "category": "arm",
+      "missing_detail_before": 25,
+      "missing_detail_after": 16,
+      "missing_overview_before": [
+        "arm_payload",
+        "reach",
+        "repeatability",
+        "weight"
+      ],
+      "missing_overview_after": [
+        "arm_payload",
+        "reach",
+        "repeatability",
+        "weight"
+      ],
+      "remaining_by_model": {
+        "follower-12v": [
+          "arm_payload",
+          "reach",
+          "repeatability",
+          "weight",
+          "ros2"
+        ],
+        "follower-7v4": [
+          "arm_payload",
+          "reach",
+          "repeatability",
+          "weight",
+          "ros2"
+        ],
+        "leader": [
+          "arm_payload",
+          "reach",
+          "repeatability",
+          "max_torque",
+          "weight",
+          "ros2"
+        ]
+      }
+    },
+    {
+      "id": "xarm-7",
+      "category": "arm",
+      "missing_detail_before": 19,
+      "missing_detail_after": 13,
+      "missing_overview_before": [],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "standard": [
+          "max_torque",
+          "torque_control",
+          "isaac_lab",
+          "rl_training"
+        ],
+        "mirror": [
+          "arm_payload",
+          "reach",
+          "repeatability",
+          "max_torque",
+          "weight",
+          "torque_control",
+          "isaac_lab",
+          "mujoco",
+          "rl_training"
+        ]
+      }
+    },
+    {
+      "id": "ur5e",
+      "category": "arm",
+      "missing_detail_before": 5,
+      "missing_detail_after": 3,
+      "missing_overview_before": [],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "ur5e": [
+          "max_torque",
+          "isaac_lab",
+          "rl_training"
+        ]
+      }
+    },
+    {
+      "id": "widowx-250s",
+      "category": "arm",
+      "missing_detail_before": 6,
+      "missing_detail_after": 4,
+      "missing_overview_before": [
+        "weight"
+      ],
+      "missing_overview_after": [
+        "weight"
+      ],
+      "remaining_by_model": {
+        "wx250s": [
+          "max_torque",
+          "weight",
+          "isaac_lab",
+          "rl_training"
+        ]
+      }
+    },
+    {
+      "id": "aloha-2",
+      "category": "bimanual",
+      "missing_detail_before": 10,
+      "missing_detail_after": 6,
+      "missing_overview_before": [
+        "weight"
+      ],
+      "missing_overview_after": [
+        "weight"
+      ],
+      "remaining_by_model": {
+        "stationary": [
+          "max_torque",
+          "weight",
+          "isaac_lab"
+        ],
+        "solo": [
+          "max_torque",
+          "weight",
+          "isaac_lab"
+        ]
+      }
+    },
+    {
+      "id": "cobot-magic",
+      "category": "bimanual",
+      "missing_detail_before": 6,
+      "missing_detail_after": 5,
+      "missing_overview_before": [
+        "weight"
+      ],
+      "missing_overview_after": [
+        "weight"
+      ],
+      "remaining_by_model": {
+        "integrated": [
+          "max_torque",
+          "dimensions",
+          "weight",
+          "walk_speed",
+          "endurance"
+        ]
+      }
+    },
+    {
+      "id": "mobile-aloha",
+      "category": "bimanual",
+      "missing_detail_before": 19,
+      "missing_detail_after": 12,
+      "missing_overview_before": [
+        "reach",
+        "repeatability"
+      ],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "stanford": [
+          "repeatability",
+          "max_torque",
+          "dimensions",
+          "weight",
+          "torque_control",
+          "isaac_lab"
+        ],
+        "trossen-mobile": [
+          "max_torque",
+          "dimensions",
+          "torque_control",
+          "isaac_lab",
+          "mujoco",
+          "rl_training"
+        ]
+      }
+    },
+    {
+      "id": "openarm",
+      "category": "bimanual",
+      "missing_detail_before": 36,
+      "missing_detail_after": 10,
+      "missing_overview_before": [
+        "repeatability"
+      ],
+      "missing_overview_after": [
+        "repeatability"
+      ],
+      "remaining_by_model": {
+        "v2": [
+          "repeatability"
+        ],
+        "v1": [
+          "reach",
+          "repeatability",
+          "dimensions",
+          "weight"
+        ],
+        "cell": [
+          "repeatability"
+        ],
+        "ker": [
+          "repeatability",
+          "urdf",
+          "isaac_lab",
+          "mujoco"
+        ]
+      }
+    },
+    {
+      "id": "limx-tron-2",
+      "category": "bimanual",
+      "missing_detail_before": 47,
+      "missing_detail_after": 17,
+      "missing_overview_before": [
+        "reach",
+        "weight"
+      ],
+      "missing_overview_after": [
+        "weight"
+      ],
+      "remaining_by_model": {
+        "dual-arm": [
+          "reach",
+          "max_torque",
+          "dimensions",
+          "weight",
+          "base_drive",
+          "walk_speed",
+          "endurance"
+        ],
+        "biped": [
+          "max_torque",
+          "dimensions",
+          "weight",
+          "endurance",
+          "teleop_data"
+        ],
+        "wheeled": [
+          "max_torque",
+          "dimensions",
+          "weight",
+          "endurance",
+          "teleop_data"
+        ]
+      }
+    },
+    {
+      "id": "anymal",
+      "category": "quadruped",
+      "missing_detail_before": 60,
+      "missing_detail_after": 38,
+      "missing_overview_before": [
+        "dimensions"
+      ],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "current": [
+          "max_torque",
+          "ai_power",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "mujoco",
+          "rl_training"
+        ],
+        "b": [
+          "max_torque",
+          "walk_speed",
+          "terrain",
+          "endurance",
+          "body_payload",
+          "dimensions",
+          "weight",
+          "compute",
+          "ai_power",
+          "sensors",
+          "bus",
+          "ros2",
+          "torque_control",
+          "teleop_data"
+        ],
+        "c": [
+          "max_torque",
+          "walk_speed",
+          "dimensions",
+          "ai_power",
+          "bus",
+          "ros2"
+        ],
+        "x": [
+          "max_torque",
+          "body_payload",
+          "compute",
+          "ai_power",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "urdf",
+          "isaac_lab",
+          "mujoco",
+          "rl_training"
+        ]
+      }
+    },
+    {
+      "id": "spot",
+      "category": "quadruped",
+      "missing_detail_before": 21,
+      "missing_detail_after": 7,
+      "missing_overview_before": [],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "spot": [
+          "max_torque",
+          "ai_power"
+        ],
+        "arm": [
+          "max_torque",
+          "ai_power",
+          "rl_training"
+        ],
+        "enterprise": [
+          "max_torque",
+          "ai_power"
+        ]
+      }
+    },
+    {
+      "id": "xiaomi-cyberdog-2",
+      "category": "quadruped",
+      "missing_detail_before": 16,
+      "missing_detail_after": 10,
+      "missing_overview_before": [
+        "endurance"
+      ],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "standard": [
+          "max_torque",
+          "ai_power",
+          "sdk",
+          "torque_control",
+          "policy_deploy",
+          "urdf",
+          "isaac_lab",
+          "mujoco",
+          "rl_training",
+          "teleop_data"
+        ]
+      }
+    },
+    {
+      "id": "deep-lite3",
+      "category": "quadruped",
+      "missing_detail_before": 15,
+      "missing_detail_after": 6,
+      "missing_overview_before": [],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "experience": [
+          "ai_power",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "teleop_data"
+        ],
+        "explore": [
+          "ai_power"
+        ],
+        "pro": [],
+        "lidar": []
+      }
+    },
+    {
+      "id": "deep-x30",
+      "category": "quadruped",
+      "missing_detail_before": 18,
+      "missing_detail_after": 14,
+      "missing_overview_before": [],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "pro": [
+          "max_torque",
+          "ai_power",
+          "ros2",
+          "torque_control",
+          "isaac_lab",
+          "rl_training",
+          "teleop_data"
+        ],
+        "max": [
+          "max_torque",
+          "ai_power",
+          "ros2",
+          "torque_control",
+          "isaac_lab",
+          "rl_training",
+          "teleop_data"
+        ]
+      }
+    },
+    {
+      "id": "unitree-b2",
+      "category": "quadruped",
+      "missing_detail_before": 7,
+      "missing_detail_after": 3,
+      "missing_overview_before": [],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "b2": [
+          "ai_power",
+          "isaac_lab",
+          "rl_training"
+        ]
+      }
+    },
+    {
+      "id": "unitree-go2",
+      "category": "quadruped",
+      "missing_detail_before": 34,
+      "missing_detail_after": 13,
+      "missing_overview_before": [],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "air": [
+          "max_torque",
+          "ai_power",
+          "ros2",
+          "torque_control",
+          "policy_deploy"
+        ],
+        "pro": [
+          "ai_power",
+          "ros2",
+          "torque_control",
+          "policy_deploy"
+        ],
+        "x": [
+          "ai_power",
+          "ros2",
+          "torque_control",
+          "policy_deploy"
+        ],
+        "edu": []
+      }
+    },
+    {
+      "id": "deep-lynx-m20",
+      "category": "wheeled",
+      "missing_detail_before": 23,
+      "missing_detail_after": 15,
+      "missing_overview_before": [
+        "wheel_diameter"
+      ],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "m20": [
+          "ai_power",
+          "torque_control"
+        ],
+        "m20-pro": [
+          "ai_power",
+          "torque_control",
+          "urdf",
+          "mujoco",
+          "teleop_data",
+          "max_torque",
+          "wheel_torque",
+          "wheel_diameter"
+        ],
+        "m20s": [
+          "max_torque",
+          "wheel_torque",
+          "wheel_diameter",
+          "ai_power",
+          "torque_control"
+        ]
+      }
+    },
+    {
+      "id": "limx-tron-1",
+      "category": "wheeled",
+      "missing_detail_before": 30,
+      "missing_detail_after": 5,
+      "missing_overview_before": [
+        "wheel_diameter",
+        "dimensions"
+      ],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "wheel": [
+          "wheel_torque",
+          "wheel_diameter",
+          "ai_power"
+        ],
+        "point": [
+          "ai_power"
+        ],
+        "sole": [
+          "ai_power"
+        ]
+      }
+    },
+    {
+      "id": "unitree-as2-w",
+      "category": "wheeled",
+      "missing_detail_before": 21,
+      "missing_detail_after": 17,
+      "missing_overview_before": [],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "standard": [
+          "wheel_torque",
+          "ai_power",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "isaac_lab",
+          "mujoco",
+          "rl_training",
+          "teleop_data"
+        ],
+        "edu": [
+          "wheel_torque",
+          "ros2",
+          "torque_control",
+          "policy_deploy",
+          "isaac_lab",
+          "mujoco",
+          "rl_training",
+          "teleop_data"
+        ]
+      }
+    },
+    {
+      "id": "unitree-b2-w",
+      "category": "wheeled",
+      "missing_detail_before": 7,
+      "missing_detail_after": 4,
+      "missing_overview_before": [],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "b2w": [
+          "max_torque",
+          "ai_power",
+          "isaac_lab",
+          "rl_training"
+        ]
+      }
+    },
+    {
+      "id": "unitree-go2-w",
+      "category": "wheeled",
+      "missing_detail_before": 8,
+      "missing_detail_after": 5,
+      "missing_overview_before": [],
+      "missing_overview_after": [],
+      "remaining_by_model": {
+        "go2w": [
+          "wheel_torque",
+          "ai_power",
+          "isaac_lab",
+          "rl_training",
+          "teleop_data"
+        ]
+      }
+    }
+  ]
+}

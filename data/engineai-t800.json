@@ -136,6 +136,12 @@
         "title": "T800 连接、URDF 和 SDK 指南",
         "url": "https://engineai.com.cn/open/docs/t800/support/01?entry=home&product=t800",
         "scope": "原厂支持指南。文中的 PM01 硬件配置应按 T800 实机接口另行核对。"
+      },
+      {
+        "kind": "仿真",
+        "title": "Isaac Lab 训练工程",
+        "url": "https://github.com/engineai-robotics/engineai_rl_lab",
+        "scope": "家族共有：原厂 engineai_rl_lab 提供 T800 基型 Isaac Lab 2.3.2 任务；各版需核对关节、末端资产与交付权限"
       }
     ],
     "notes": [

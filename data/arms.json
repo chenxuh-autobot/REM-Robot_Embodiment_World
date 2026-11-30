@@ -112,6 +112,18 @@
         "title": "SmolVLA 与 SO-101",
         "url": "https://huggingface.co/docs/lerobot/smolvla",
         "scope": "LeRobot 提供真机策略训练和推理用例。"
+      },
+      {
+        "kind": "仿真",
+        "title": "Isaac Lab 训练工程",
+        "url": "https://github.com/isaac-sim/IsaacLabTutorial",
+        "scope": "SO-101 Follower · 12 V：NVIDIA 官方 SO-101 教程含状态／腕相机任务，实机需按电压与标定适配"
+      },
+      {
+        "kind": "仿真",
+        "title": "Isaac Lab 训练工程",
+        "url": "https://github.com/isaac-sim/IsaacLab/blob/main/docs/source/features/isaac_teleop.rst",
+        "scope": "SO-101 Leader · 示教主臂：官方 SO-101 主臂遥操示例；需自行编译 Isaac Capture 的 so101_leader 插件"
       }
     ],
     "notes": [
@@ -270,6 +282,30 @@
         "title": "松灵官方开发资源索引",
         "url": "https://github.com/agilexrobotics/agilexrobotics",
         "scope": "厂商汇总的说明书、固件和技术案例，含中文手册入口。"
+      },
+      {
+        "kind": "仿真",
+        "title": "Isaac Lab 训练工程",
+        "url": "https://github.com/agilexrobotics/Agilex-College/blob/master/isaac_sim/agx_arm_IsaacLab/IsaacLab_Data_Collection/README_EN.md",
+        "scope": "PiPER：原厂 Agilex-College 提供 PiPER 叠方块 Isaac Lab 外部工程、示教录制与回放"
+      },
+      {
+        "kind": "仿真",
+        "title": "策略训练与导出",
+        "url": "https://github.com/agilexrobotics/Agilex-College/blob/master/isaac_sim/agx_arm_IsaacLab/IsaacLab_Data_Collection/scripts/sb3/train.py",
+        "scope": "PiPER：原厂示例含 Stable-Baselines3 PPO 训练入口及 sb3_ppo_cfg.yaml；按工程版本配置任务"
+      },
+      {
+        "kind": "仿真",
+        "title": "机器人描述与资产",
+        "url": "https://github.com/agilexrobotics/agx_arm_urdf/tree/main/piper_l",
+        "scope": "PiPER L：原厂 piper_l 模型目录，按交付关节配置核对"
+      },
+      {
+        "kind": "仿真",
+        "title": "机器人描述与资产",
+        "url": "https://github.com/agilexrobotics/agx_arm_urdf/tree/main/piper_h",
+        "scope": "PiPER H：原厂 piper_h 模型目录，按交付关节配置核对"
       }
     ],
     "notes": [
@@ -574,6 +610,18 @@
         "title": "OpenVLA · Panda 微调",
         "url": "https://openvla.github.io/",
         "scope": "项目展示 Panda 的实机微调与评估。"
+      },
+      {
+        "kind": "驱动",
+        "title": "ROS 2 驱动与接口",
+        "url": "https://github.com/frankarobotics/franka_ros2",
+        "scope": "家族共有：原厂 franka_ros2，包含 ros2_control 与 MoveIt"
+      },
+      {
+        "kind": "仿真",
+        "title": "Isaac Lab 训练工程",
+        "url": "https://github.com/isaac-sim/IsaacLab",
+        "scope": "家族共有：NVIDIA Isaac Lab 提供 Franka Panda 任务与资产"
       }
     ],
     "notes": [
@@ -849,6 +897,12 @@
         "title": "UFACTORY 下载中心",
         "url": "https://www.ufactory.cc/downloads",
         "scope": "厂商手册、软件与硬件图纸入口。"
+      },
+      {
+        "kind": "数据",
+        "title": "遥操作与采集资料",
+        "url": "https://github.com/xArm-Developer/xArm-Python-SDK/blob/master/doc/api/xarm_api.md",
+        "scope": "家族共有：SDK 支持拖动示教轨迹录制、回放及关节状态读取，可接入用户采集流程"
       }
     ],
     "notes": [

@@ -128,6 +128,18 @@
         "title": "Booster Gym",
         "url": "https://github.com/BoosterRobotics/booster_gym",
         "scope": "厂商双足运动强化学习框架，附 T1 训练和部署示例。"
+      },
+      {
+        "kind": "仿真",
+        "title": "机器人描述与资产",
+        "url": "https://github.com/BoosterRobotics/booster_assets/tree/main/robots/T1",
+        "scope": "家族共有：原厂 URDF 与网格"
+      },
+      {
+        "kind": "仿真",
+        "title": "Isaac Lab 训练工程",
+        "url": "https://github.com/BoosterRobotics/booster_train",
+        "scope": "家族共有：原厂 booster_train 提供 T1 基型任务，测试环境 Isaac Lab 2.3.2；扩展末端需调整模型"
       }
     ],
     "notes": [
@@ -263,6 +275,24 @@
         "title": "Booster K1 关节限位",
         "url": "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications/#joint-ids-and-limits",
         "scope": "厂商规格手册内含关节 ID、角度限位和各版计算模块。"
+      },
+      {
+        "kind": "仿真",
+        "title": "机器人描述与资产",
+        "url": "https://github.com/BoosterRobotics/booster_assets/tree/main/robots/K1",
+        "scope": "K1 极客版：原厂 URDF 与网格"
+      },
+      {
+        "kind": "仿真",
+        "title": "Isaac Lab 训练工程",
+        "url": "https://github.com/BoosterRobotics/booster_train",
+        "scope": "K1 极客版：原厂 booster_train 支持 K1 基型，测试环境为 Isaac Lab 2.3.2 / Isaac Sim 5.1；扩展末端需调整模型"
+      },
+      {
+        "kind": "仿真",
+        "title": "策略训练与导出",
+        "url": "https://github.com/BoosterRobotics/booster_gym",
+        "scope": "K1 极客版：原厂 Booster GYM 提供 K1 支持"
       }
     ],
     "notes": [
@@ -381,6 +411,36 @@
         "title": "Booster Deploy",
         "url": "https://github.com/BoosterRobotics/booster_deploy",
         "scope": "厂商策略部署框架，同一策略可接入仿真和受支持的实机。"
+      },
+      {
+        "kind": "驱动",
+        "title": "ROS 2 驱动与接口",
+        "url": "https://github.com/BoosterRobotics/booster_robotics_sdk_ros2",
+        "scope": "家族共有：原厂提供 ROS 2 消息与服务包，按固件及机型核对"
+      },
+      {
+        "kind": "仿真",
+        "title": "机器人描述与资产",
+        "url": "https://github.com/BoosterRobotics/booster_assets/tree/main/robots/T2",
+        "scope": "家族共有：原厂 URDF 与网格"
+      },
+      {
+        "kind": "仿真",
+        "title": "Isaac Lab 训练工程",
+        "url": "https://github.com/BoosterRobotics/booster_train",
+        "scope": "家族共有：原厂 booster_train 提供 T2 基型任务，测试环境 Isaac Lab 2.3.2；扩展末端需调整模型"
+      },
+      {
+        "kind": "仿真",
+        "title": "策略训练与导出",
+        "url": "https://github.com/BoosterRobotics/booster_gym",
+        "scope": "家族共有：原厂 Booster GYM 提供 T2 训练支持"
+      },
+      {
+        "kind": "数据",
+        "title": "遥操作与采集资料",
+        "url": "https://github.com/BoosterRobotics/booster_teleop",
+        "scope": "家族共有：原厂 booster_teleop 提供 PICO／Noitom 全身遥操和轨迹录制；要求固件高于 1.8.4 及匹配系统版本"
       }
     ],
     "notes": [
@@ -504,6 +564,24 @@
         "title": "ToddlerBot · CoRL 2025",
         "url": "https://proceedings.mlr.press/v305/shi25a.html",
         "scope": "机械设计、电机系统辨识、遥操作和行走操作实验。"
+      },
+      {
+        "kind": "仿真",
+        "title": "机器人描述与资产",
+        "url": "https://github.com/hshi74/toddlerbot/tree/main/toddlerbot/descriptions/toddlerbot_2xc",
+        "scope": "ToddlerBot 2.0 · 2XC：作者提供 2XC 专用 URDF、关节配置与碰撞模型"
+      },
+      {
+        "kind": "数据",
+        "title": "遥操作与采集资料",
+        "url": "https://github.com/hshi74/toddlerbot/blob/main/CHANGELOG.md",
+        "scope": "ToddlerBot 2.0 · 2XC：Meta Quest 遥操作示例"
+      },
+      {
+        "kind": "仿真",
+        "title": "机器人描述与资产",
+        "url": "https://github.com/hshi74/toddlerbot/tree/main/toddlerbot/descriptions/toddlerbot_2xm",
+        "scope": "ToddlerBot 2.0 · 2XM：作者提供 2XM 专用 URDF、关节配置与碰撞模型"
       }
     ],
     "notes": [
@@ -607,6 +685,18 @@
         "title": "傅利叶 N1 标定与开发文档",
         "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/Fouriern1/N1_Introduction/",
         "scope": "含关节正方向、坐标、零位和限位。"
+      },
+      {
+        "kind": "SDK",
+        "title": "策略部署参考",
+        "url": "https://github.com/FFTAI/fourier-grx-N1/blob/main/docs/training/sim2real.md",
+        "scope": "家族共有：原厂给出 FourierN1 策略的 MuJoCo 验证与实机部署流程，按对应分支和 SDK 版本使用"
+      },
+      {
+        "kind": "仿真",
+        "title": "策略训练与导出",
+        "url": "https://github.com/FFTAI/fourier-grx-N1/blob/main/docs/training/n1.md",
+        "scope": "家族共有：原厂 Wiki-GRx-Gym 的 FourierN1 分支提供 Isaac Gym 行走训练（不等同 Isaac Lab）"
       }
     ],
     "notes": [
@@ -746,6 +836,12 @@
         "title": "Fourier F.A.R.T.S. · GR1T1 / GR1T2",
         "url": "https://github.com/FFTAI/teleoperation/blob/devel/README.md",
         "scope": "原厂遥操作说明，核对机型、末端及头显。"
+      },
+      {
+        "kind": "仿真",
+        "title": "Isaac Lab 训练工程",
+        "url": "https://github.com/isaac-sim/IsaacLabEvalTasks",
+        "scope": "GR-1 Pro：NVIDIA 评测项目含 GR1-T2 示例，按任务的末端配置选择"
       }
     ],
     "notes": [
@@ -864,6 +960,12 @@
         "title": "Fourier 遥操作系统",
         "url": "https://github.com/FFTAI/teleoperation",
         "scope": "厂商 F.A.R.T.S. 项目，按说明核对 GRx 型号、末端和头显。"
+      },
+      {
+        "kind": "数据",
+        "title": "遥操作与采集资料",
+        "url": "https://github.com/FFTAI/teleoperation/blob/devel/README.md",
+        "scope": "家族共有：原厂 F.A.R.T.S. 支持 GR2，按末端和头显配置"
       }
     ],
     "notes": [

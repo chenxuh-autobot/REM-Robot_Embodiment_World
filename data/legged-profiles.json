@@ -56,6 +56,30 @@
       "mujoco": {
         "value": "原厂 MuJoCo 模型与场景",
         "url": "https://github.com/unitreerobotics/unitree_mujoco/tree/main/unitree_robots/go2"
+      },
+      "weight": {
+        "value": "约 15 kg",
+        "url": "https://www.unitree.com/go2/"
+      },
+      "terrain": {
+        "value": "支持碎石、斜坡等复杂地形，实际能力随模式、配置与固件变化",
+        "url": "https://www.unitree.com/go2/"
+      },
+      "isaac_lab": {
+        "value": "原厂 Isaac Lab 项目包含 Go2 仿真任务；实机开发权限与仿真资产分开核对",
+        "url": "https://github.com/unitreerobotics/unitree_rl_lab"
+      },
+      "rl_training": {
+        "value": "原厂 MJLab 提供 Go2 速度跟踪步态训练；消费版实机部署仍受接口权限限制",
+        "url": "https://github.com/unitreerobotics/unitree_rl_mjlab"
+      },
+      "bus": {
+        "value": "Wi-Fi 6 双频与蓝牙；4G 按配置，实机开发通信另需相应 SDK 权限",
+        "url": "https://www.unitree.com/go2/"
+      },
+      "teleop_data": {
+        "value": "原厂 App 提供实时高清图传、远程监控与遥控；原始训练数据采集需开发接口",
+        "url": "https://www.unitree.com/go2/"
       }
     },
     "variants": [
@@ -81,6 +105,10 @@
           },
           "compute": {
             "value": "8 核高性能 CPU",
+            "url": "https://www.unitree.com/go2/"
+          },
+          "terrain": {
+            "value": "最大爬升落差约 15 cm，最大斜坡 30°",
             "url": "https://www.unitree.com/go2/"
           }
         }
@@ -112,6 +140,10 @@
           "compute": {
             "value": "8 核高性能 CPU",
             "url": "https://www.unitree.com/go2/"
+          },
+          "terrain": {
+            "value": "最大爬升落差约 16 cm，最大斜坡 40°",
+            "url": "https://www.unitree.com/go2/"
           }
         }
       },
@@ -141,6 +173,10 @@
           },
           "compute": {
             "value": "8 核高性能 CPU",
+            "url": "https://www.unitree.com/go2/"
+          },
+          "terrain": {
+            "value": "最大爬升落差约 16 cm，最大斜坡 40°",
             "url": "https://www.unitree.com/go2/"
           }
         }
@@ -203,6 +239,10 @@
           },
           "ai_power": {
             "value": "选配模组 40–100 TOPS，按交付配置",
+            "url": "https://www.unitree.com/go2/"
+          },
+          "terrain": {
+            "value": "最大爬升落差约 16 cm，最大斜坡 40°",
             "url": "https://www.unitree.com/go2/"
           }
         }
@@ -294,6 +334,22 @@
       "bus": {
         "value": "开发侧采用 Cyclone DDS 以太网通信，内部电机总线按硬件核对",
         "url": "https://github.com/unitreerobotics/unitree_sdk2"
+      },
+      "weight": {
+        "value": "约 60 kg（含电池）",
+        "url": "https://www.unitree.com/b2/"
+      },
+      "terrain": {
+        "value": "越障最高 40 cm、斜坡角度 >45°，最长跳跃距离 >1.6 m（原厂测试口径）",
+        "url": "https://www.unitree.com/b2/"
+      },
+      "policy_deploy": {
+        "value": "可将用户策略输出接入 SDK2 低层关节命令；需自行完成动作映射、频率与限位处理",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/b2"
+      },
+      "teleop_data": {
+        "value": "原厂示例支持运动指令，并提供前后相机图像抓取与保存；连续数据集需自行同步状态",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2_python/blob/master/example/b2/camera/capture_image.py"
       }
     },
     "variants": [
@@ -393,6 +449,18 @@
       "wheel_diameter": {
         "value": "7 英寸充气胎",
         "url": "https://www.unitree.com/go2-w/"
+      },
+      "weight": {
+        "value": "约 18 kg（含电池）",
+        "url": "https://www.unitree.com/go2-w/"
+      },
+      "terrain": {
+        "value": "最大爬升落差 <70 cm，最大爬坡角 35°（原厂规格表）",
+        "url": "https://www.unitree.com/go2-w/"
+      },
+      "policy_deploy": {
+        "value": "可将用户策略输出接入 SDK2 低层关节命令；需自行完成动作映射、频率与限位处理",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/go2w"
       }
     },
     "variants": [
@@ -431,10 +499,6 @@
     "common": {
       "joint_dof": {
         "value": "12 个腿部旋转关节 + 4 个连续旋转轮轴",
-        "url": "https://www.unitree.com/cn/b2-w/"
-      },
-      "max_torque": {
-        "value": "轮端峰值 40 N·m，腿关节规格按本体配置",
         "url": "https://www.unitree.com/cn/b2-w/"
       },
       "arm_payload": {
@@ -494,8 +558,24 @@
         "url": "https://www.unitree.com/cn/b2-w/"
       },
       "wheel_torque": {
-        "value": "40 N·m",
+        "value": "轮端最大 40 N·m",
         "url": "https://www.unitree.com/cn/b2-w/"
+      },
+      "weight": {
+        "value": "约 85 kg（含电池）",
+        "url": "https://www.unitree.com/cn/b2-w/"
+      },
+      "terrain": {
+        "value": "楼梯台阶 20–25 cm，正向上下 40 cm 高台，斜坡 >45°（测试口径）",
+        "url": "https://www.unitree.com/cn/b2-w/"
+      },
+      "policy_deploy": {
+        "value": "可将用户策略输出接入 SDK2 低层关节命令；需自行完成动作映射、频率与限位处理",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/b2w"
+      },
+      "teleop_data": {
+        "value": "原厂示例支持运动指令，并提供前后相机图像抓取与保存；连续数据集需自行同步状态",
+        "url": "https://github.com/unitreerobotics/unitree_sdk2_python/blob/master/example/b2w/camera/capture_image.py"
       }
     },
     "variants": [
@@ -583,12 +663,20 @@
       "wheel_diameter": {
         "value": "7 英寸（约 178 mm）",
         "url": "https://www.unitree.com/mobile/As2-W/"
+      },
+      "weight": {
+        "value": "约 25 kg",
+        "url": "https://www.unitree.com/mobile/As2-W/"
+      },
+      "terrain": {
+        "value": "楼梯台阶 30 cm；高台 40–80 cm；斜坡约 45°（实验室口径）",
+        "url": "https://www.unitree.com/mobile/As2-W/"
       }
     },
     "variants": [
       {
         "id": "standard",
-        "name": "As2-W 标准版",
+        "name": "As2-W X",
         "fields": {}
       },
       {
@@ -642,8 +730,8 @@
         "url": "https://bostondynamics.com/products/spot/"
       },
       "body_payload": {
-        "value": "基础本体最大载荷 14 kg，臂及其他载荷共享预算",
-        "url": "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf"
+        "value": "SDK 集成文档仍要求全部载荷合计低于 14 kg；按所购硬件与载荷组合核对",
+        "url": "https://dev.bostondynamics.com/docs/payload/payload_configuration_requirements.html"
       },
       "dimensions": {
         "value": "约 1100 × 500 mm，默认步行高 610 mm",
@@ -684,6 +772,18 @@
       "weight": {
         "value": "33.8 kg（当前基础款，含电池）",
         "url": "https://bostondynamics.com/products/spot/"
+      },
+      "terrain": {
+        "value": "最大坡度 ±30°，最大台阶高度 300 mm",
+        "url": "https://bostondynamics.com/products/spot/"
+      },
+      "urdf": {
+        "value": "Robot State Service 可通过 GetRobotHardwareConfiguration 获取实机 URDF／骨架配置",
+        "url": "https://github.com/boston-dynamics/spot-sdk/blob/master/docs/concepts/robot_services.md"
+      },
+      "compute": {
+        "value": "用户应用可在外部服务器或可选 CORE I/O 计算载荷运行，支持容器部署",
+        "url": "https://dev.bostondynamics.com/docs/payload/docker_containers.html"
       }
     },
     "variants": [
@@ -702,6 +802,14 @@
           "weight": {
             "value": "33.8 kg（当前基础款，含电池）",
             "url": "https://bostondynamics.com/products/spot/"
+          },
+          "isaac_lab": {
+            "value": "NVIDIA Isaac Lab 提供基础 Spot 的平地速度跟踪任务，需匹配框架版本",
+            "url": "https://github.com/isaac-sim/IsaacLab/blob/release/3.0.0-beta2/source/isaaclab_tasks/isaaclab_tasks/manager_based/locomotion/velocity/config/spot/flat_env_cfg.py"
+          },
+          "rl_training": {
+            "value": "Isaac Lab 公开 Spot 步态训练配置，实机运行另需 Joint Control／RL Research Kit 权限",
+            "url": "https://github.com/isaac-sim/IsaacLab/blob/release/3.0.0-beta2/source/isaaclab_tasks/isaaclab_tasks/manager_based/locomotion/velocity/config/spot/flat_env_cfg.py"
           }
         }
       },
@@ -728,6 +836,10 @@
           "reach": {
             "value": "机械臂与夹爪总长 984 mm",
             "url": "https://support.bostondynamics.com/s/article/spot-arm-specifications"
+          },
+          "isaac_lab": {
+            "value": "NVIDIA 提供基础 Spot 资产；含机械臂运动任务需自行适配，不能直接沿用基础任务",
+            "url": "https://docs.isaacsim.omniverse.nvidia.com/latest/assets/usd_assets_robots_quadruped.html"
           }
         }
       },
@@ -750,6 +862,14 @@
           "weight": {
             "value": "33.8 kg（基础本体，扩展载荷另计）",
             "url": "https://bostondynamics.com/products/spot/"
+          },
+          "isaac_lab": {
+            "value": "NVIDIA Isaac Lab 提供基础 Spot 的平地速度跟踪任务，需匹配框架版本",
+            "url": "https://github.com/isaac-sim/IsaacLab/blob/release/3.0.0-beta2/source/isaaclab_tasks/isaaclab_tasks/manager_based/locomotion/velocity/config/spot/flat_env_cfg.py"
+          },
+          "rl_training": {
+            "value": "Isaac Lab 公开 Spot 步态训练配置，实机运行另需 Joint Control／RL Research Kit 权限",
+            "url": "https://github.com/isaac-sim/IsaacLab/blob/release/3.0.0-beta2/source/isaaclab_tasks/isaaclab_tasks/manager_based/locomotion/velocity/config/spot/flat_env_cfg.py"
           }
         }
       }
@@ -760,7 +880,7 @@
     "productUrl": "https://www.anybotics.com/robotics/anymal/",
     "overview": {
       "height": {
-        "value": "89 cm（现行规格标准步行高度）",
+        "value": "D 默认步行高度 890 mm；其他型号请切换查看",
         "url": "https://www.anybotics.com/anymal-technical-specifications.pdf"
       },
       "dof": {
@@ -768,7 +888,7 @@
         "url": "https://www.anybotics.com/anymal-technical-specifications.pdf"
       },
       "weight": {
-        "value": "50 kg，含巡检载荷约 55.7 kg",
+        "value": "D 基础 50 kg，巡检配置 55.7 kg；其他型号请切换查看",
         "url": "https://www.anybotics.com/anymal-technical-specifications.pdf"
       },
       "use": {
@@ -793,7 +913,7 @@
     "variants": [
       {
         "id": "current",
-        "name": "ANYmal 现行巡检配置",
+        "name": "ANYmal D 巡检配置（公开规格书）",
         "fields": {
           "joint_dof": {
             "value": "四腿各 3 个旋转关节，共 12 轴",
@@ -822,6 +942,30 @@
           "body_payload": {
             "value": "可额外集成约 10 kg 传感载荷",
             "url": "https://www.anybotics.com/robotics/anymal/"
+          },
+          "dimensions": {
+            "value": "930 × 530 × 890 mm（默认步行姿态），卧姿高 470 mm",
+            "url": "https://www.anybotics.com/anymal-technical-specifications.pdf"
+          },
+          "weight": {
+            "value": "基础 50 kg，含规格书巡检载荷 55.7 kg",
+            "url": "https://www.anybotics.com/anymal-technical-specifications.pdf"
+          },
+          "terrain": {
+            "value": "坡度 ±30°；楼梯坡度 ≤45°、级高 ≤230 mm；单级台阶 250 mm",
+            "url": "https://www.anybotics.com/anymal-technical-specifications.pdf"
+          },
+          "teleop_data": {
+            "value": "支持 Show & Go 人工引导、图像／声学／点云采集与巡检结果导出",
+            "url": "https://www.anybotics.com/anymal-technical-specifications.pdf"
+          },
+          "urdf": {
+            "value": "原厂公开 ANYmal D 简化 URDF／网格，完整控制环境按 Research 社区权限",
+            "url": "https://github.com/ANYbotics/anymal_d_simple_description"
+          },
+          "isaac_lab": {
+            "value": "Isaac Lab 提供 ANYMAL_D_CFG 机器人配置与 USD 资产，可用于自定义运动任务",
+            "url": "https://github.com/isaac-sim/IsaacLab/blob/main/source/isaaclab_assets/isaaclab_assets/robots/anymal.py"
           }
         }
       },
@@ -848,6 +992,14 @@
           "rl_training": {
             "value": "Isaac Lab 开源任务支持 ANYmal B",
             "url": "https://github.com/isaac-sim/IsaacLab"
+          },
+          "sdk": {
+            "value": "公开简化机器人描述；扩展仿真与控制软件仅向 ANYmal Research 社区成员提供",
+            "url": "https://github.com/ANYbotics/anymal_b_simple_description"
+          },
+          "policy_deploy": {
+            "value": "原厂扩展控制环境由 Research 社区成员获取，自定义实机策略需核对该环境权限",
+            "url": "https://github.com/ANYbotics/anymal_b_simple_description"
           }
         }
       },
@@ -882,6 +1034,38 @@
           "rl_training": {
             "value": "Isaac Lab 开源地形步态训练任务",
             "url": "https://github.com/isaac-sim/IsaacLab"
+          },
+          "compute": {
+            "value": "Intel i7 六核处理器（2019 原厂发布口径）",
+            "url": "https://www.anybotics.com/news/the-next-step-in-robotic-industrial-inspection/"
+          },
+          "sensors": {
+            "value": "360° LiDAR／深度视觉、广角遥操作相机，巡检云台带视觉、热成像和照明",
+            "url": "https://www.anybotics.com/news/the-next-step-in-robotic-industrial-inspection/"
+          },
+          "terrain": {
+            "value": "原厂说明支持工业台阶和陡楼梯，数值极限按硬件和场景核对",
+            "url": "https://www.anybotics.com/news/the-next-step-in-robotic-industrial-inspection/"
+          },
+          "torque_control": {
+            "value": "原厂采用力矩可控执行器，客户可调用的低层接口仍按授权确认",
+            "url": "https://www.anybotics.com/news/the-next-step-in-robotic-industrial-inspection/"
+          },
+          "teleop_data": {
+            "value": "集成广角相机与工业级遥控器供遥操作，数据接口按客户软件环境核对",
+            "url": "https://www.anybotics.com/news/the-next-step-in-robotic-industrial-inspection/"
+          },
+          "weight": {
+            "value": "约 50 kg（使用 ANYmal C 的研究论文口径）",
+            "url": "https://www.research-collection.ethz.ch/server/api/core/bitstreams/3298a5df-1931-4ca0-a095-7c368ca2b72b/content"
+          },
+          "sdk": {
+            "value": "公开简化机器人描述；扩展仿真与控制软件仅向 ANYmal Research 社区成员提供",
+            "url": "https://github.com/ANYbotics/anymal_c_simple_description"
+          },
+          "policy_deploy": {
+            "value": "原厂扩展控制环境由 Research 社区成员获取，自定义实机策略需核对该环境权限",
+            "url": "https://github.com/ANYbotics/anymal_c_simple_description"
           }
         }
       },
@@ -896,6 +1080,38 @@
           "sdk": {
             "value": "原厂支持与集成接口由授权客户获取，具体功能核对防爆机型",
             "url": "https://www.anybotics.com/robotics/anymal-x/"
+          },
+          "dimensions": {
+            "value": "960 × 596 × 1015 mm（原厂 ANYmal X 宣传册）",
+            "url": "https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf"
+          },
+          "weight": {
+            "value": "92 kg（新版原厂宣传册预备规格，以交付认证配置为准）",
+            "url": "https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf"
+          },
+          "walk_speed": {
+            "value": "典型 0.6 m/s，最大 <1.3 m/s，楼梯 >0.1 m/s",
+            "url": "https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf"
+          },
+          "endurance": {
+            "value": "单次充电 >3 h，任务间自动回到非危险区域充电站",
+            "url": "https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf"
+          },
+          "terrain": {
+            "value": "楼梯坡度 ≤45°，最大级高 230 mm，支持镂空和格栅台阶",
+            "url": "https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf"
+          },
+          "bus": {
+            "value": "Wi-Fi 6、5G／4G LTE，离线数据缓冲；Shift 平台提供 REST API",
+            "url": "https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf"
+          },
+          "teleop_data": {
+            "value": "支持远程任务辅助与巡检数据接入，原厂 Shift 平台提供 REST API",
+            "url": "https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf"
+          },
+          "sensors": {
+            "value": "巡检载荷含 20×光学变焦相机、640×512 热成像与声学成像，可选气体传感器；按交付配置",
+            "url": "https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf"
           }
         }
       }
@@ -906,7 +1122,7 @@
     "productUrl": "https://www.deeprobotics.cn/en/products/detail/6.html",
     "overview": {
       "height": {
-        "value": "69.5 cm（Pro）／71.5 cm（Max）",
+        "value": "X30 69.5 cm／X30 Pro 71.5 cm",
         "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
       },
       "dof": {
@@ -914,7 +1130,7 @@
         "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
       },
       "weight": {
-        "value": "约 56 kg（Pro）／59 kg（Max）",
+        "value": "X30 约 56 kg／X30 Pro 约 59 kg（含电池）",
         "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
       },
       "use": {
@@ -940,7 +1156,7 @@
         "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
       },
       "endurance": {
-        "value": "静置约 4 h、步行约 2.5 h、连续楼梯约 1.5 h",
+        "value": "当前官网空载约 4 h，负载约 2.5 h；充电约 1.5 h",
         "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
       },
       "body_payload": {
@@ -948,7 +1164,7 @@
         "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
       },
       "sensors": {
-        "value": "广角视觉、深度感知、激光雷达与 IMU，配置按版本核对",
+        "value": "当前官网列 LiDAR ×4、广角相机 ×1；其他载荷按交付配置",
         "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
       },
       "sdk": {
@@ -966,12 +1182,16 @@
       "mujoco": {
         "value": "原厂提供 X30 MJCF，按硬件版本核对",
         "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/tree/main/X30"
+      },
+      "terrain": {
+        "value": "最大楼梯级高 20 cm，最大斜坡 30°；原厂演示另有 45° 楼梯场景",
+        "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
       }
     },
     "variants": [
       {
         "id": "pro",
-        "name": "X30 Pro",
+        "name": "X30",
         "fields": {
           "compute": {
             "value": "双八核工业处理器",
@@ -984,12 +1204,16 @@
           "weight": {
             "value": "约 56 kg",
             "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
+          },
+          "bus": {
+            "value": "以太网，外部供电接口 72 V",
+            "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
           }
         }
       },
       {
         "id": "max",
-        "name": "X30 Max",
+        "name": "X30 Pro",
         "fields": {
           "compute": {
             "value": "三八核工业处理器",
@@ -1001,6 +1225,10 @@
           },
           "weight": {
             "value": "约 59 kg",
+            "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
+          },
+          "bus": {
+            "value": "以太网、USB 2.0／3.0，外部供电 24／12／5 V",
             "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
           }
         }
@@ -1072,6 +1300,10 @@
       "max_torque": {
         "value": "髋侧摆／前摆最大 24 N·m，膝关节最大 36 N·m",
         "url": "https://developer.deeprobotics.cn/docs/lite3/guide/hardware/joint/"
+      },
+      "terrain": {
+        "value": "最大楼梯级高 15 cm，最大斜坡 40°（当前四配置规格表）",
+        "url": "https://www.deeprobotics.cn/products/detail/7.html"
       }
     },
     "variants": [
@@ -1152,6 +1384,10 @@
           "ros2": {
             "value": "原厂 sdk_deploy 提供 ROS 2 状态与控制主题及实机部署",
             "url": "https://github.com/DeepRoboticsLab/sdk_deploy"
+          },
+          "teleop_data": {
+            "value": "原厂支持键盘、手柄和 ROS 2 速度指令，公开状态／关节／IMU 主题可用于记录",
+            "url": "https://github.com/DeepRoboticsLab/sdk_deploy/tree/main/src/Lite3_sdk_deploy"
           }
         }
       },
@@ -1198,6 +1434,14 @@
           "ros2": {
             "value": "原厂 sdk_deploy 提供 ROS 2 状态与控制主题及实机部署",
             "url": "https://github.com/DeepRoboticsLab/sdk_deploy"
+          },
+          "ai_power": {
+            "value": "所配 Jetson Xavier NX 模组峰值 21 TOPS（INT8，模组口径，取决于功耗模式）",
+            "url": "https://developer.nvidia.com/blog/jetson-xavier-nx-the-worlds-smallest-ai-supercomputer/"
+          },
+          "teleop_data": {
+            "value": "原厂支持键盘、手柄和 ROS 2 速度指令，公开状态／关节／IMU 主题可用于记录",
+            "url": "https://github.com/DeepRoboticsLab/sdk_deploy/tree/main/src/Lite3_sdk_deploy"
           }
         }
       },
@@ -1244,6 +1488,14 @@
           "ros2": {
             "value": "原厂 sdk_deploy 提供 ROS 2 状态与控制主题及实机部署",
             "url": "https://github.com/DeepRoboticsLab/sdk_deploy"
+          },
+          "ai_power": {
+            "value": "所配 Jetson Xavier NX 模组峰值 21 TOPS（INT8，模组口径，取决于功耗模式）",
+            "url": "https://developer.nvidia.com/blog/jetson-xavier-nx-the-worlds-smallest-ai-supercomputer/"
+          },
+          "teleop_data": {
+            "value": "原厂支持键盘、手柄和 ROS 2 速度指令，公开状态／关节／IMU 主题可用于记录",
+            "url": "https://github.com/DeepRoboticsLab/sdk_deploy/tree/main/src/Lite3_sdk_deploy"
           }
         }
       }
@@ -1352,6 +1604,26 @@
           "bus": {
             "value": "外部以太网与 72 V 电源，SDK 部署使用 ROS 2／DDS",
             "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
+          },
+          "terrain": {
+            "value": "楼梯级高 25 cm，高台 80 cm，斜坡 45°（原厂测试口径）",
+            "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
+          },
+          "teleop_data": {
+            "value": "原厂部署程序支持键盘、手柄及 ROS 2 指令，并公开状态／关节／IMU 主题",
+            "url": "https://github.com/DeepRoboticsLab/sdk_deploy"
+          },
+          "max_torque": {
+            "value": "开发手册 V0.0.4：髋与膝最大 76 N·m @72 V；现行交付修订需核对",
+            "url": "https://www.deeprobotics.us/wp-content/uploads/2025/08/Lynx-M20-Series-Hardware-Development-Manual-V0.0.4-0.pdf"
+          },
+          "wheel_torque": {
+            "value": "开发手册 V0.0.4：轮端最大 21.6 N·m @72 V；不外推到 M20S",
+            "url": "https://www.deeprobotics.us/wp-content/uploads/2025/08/Lynx-M20-Series-Hardware-Development-Manual-V0.0.4-0.pdf"
+          },
+          "wheel_diameter": {
+            "value": "开发手册 RWheel=0.18 m（轮胎半径），对应直径约 360 mm；按交付修订核对",
+            "url": "https://www.deeprobotics.us/wp-content/uploads/2025/08/Lynx-M20-Series-Hardware-Development-Manual-V0.0.4-0.pdf"
           }
         }
       },
@@ -1386,6 +1658,18 @@
           "sdk": {
             "value": "系列支持二次开发；Pro 专用底层权限与模型映射需按交付确认",
             "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
+          },
+          "terrain": {
+            "value": "楼梯级高 25 cm，高台 80 cm，斜坡 45°（原厂测试口径）",
+            "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
+          },
+          "isaac_lab": {
+            "value": "原厂任务矩阵明确列 M20／M20S，Pro 与现有任务的映射按交付确认",
+            "url": "https://github.com/DeepRoboticsLab/rl_training"
+          },
+          "rl_training": {
+            "value": "可参考原厂 M20 训练工程，Pro 的资产与实机参数需厂商确认",
+            "url": "https://github.com/DeepRoboticsLab/rl_training"
           }
         }
       },
@@ -1424,6 +1708,14 @@
           "compute": {
             "value": "八核 64 位工业级处理器 ×3",
             "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
+          },
+          "terrain": {
+            "value": "楼梯级高 30 cm，高台 100 cm，斜坡 45°（原厂测试口径）",
+            "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
+          },
+          "teleop_data": {
+            "value": "原厂部署程序支持键盘、手柄及 ROS 2 指令，并公开状态／关节／IMU 主题",
+            "url": "https://github.com/DeepRoboticsLab/sdk_deploy"
           }
         }
       }
@@ -1442,8 +1734,8 @@
         "url": "https://www.limxdynamics.com/pdf/Tron1_1_b803c2ea26.pdf"
       },
       "weight": {
-        "value": "小于 20 kg",
-        "url": "https://www.limxdynamics.com/pdf/Tron1_1_b803c2ea26.pdf"
+        "value": "净重 ≤20 kg，按足端配置核对",
+        "url": "https://www.limxdynamics.com/zh/products/tron1/spec"
       },
       "use": {
         "value": "双足／轮足控制、强化学习、教学",
@@ -1506,6 +1798,30 @@
       "rl_training": {
         "value": "原厂训练项目及对应策略运行示例",
         "url": "https://github.com/limxdynamics/tron1-rl-isaaclab"
+      },
+      "dimensions": {
+        "value": "站立尺寸 ≤392 × 420 × 845 mm，随足端和姿态变化",
+        "url": "https://www.limxdynamics.com/zh/products/tron1/spec"
+      },
+      "weight": {
+        "value": "净重 ≤20 kg（原厂规格表）",
+        "url": "https://www.limxdynamics.com/zh/products/tron1/spec"
+      },
+      "compute": {
+        "value": "第 12 代 Intel i3，16 GB 内存，512 GB 存储",
+        "url": "https://www.limxdynamics.com/zh/products/tron1/spec"
+      },
+      "bus": {
+        "value": "外设 USB 3.0 ×1、千兆以太网 ×1；24 V 外设电源",
+        "url": "https://www.limxdynamics.com/zh/products/tron1/spec"
+      },
+      "max_torque": {
+        "value": "原厂执行器额定 30 N·m、峰值 60 N·m，未逐轴区分",
+        "url": "https://www.limxdynamics.com/zh/products/tron1/spec"
+      },
+      "teleop_data": {
+        "value": "原厂列出手持遥控器、数据记录与回放工具，开发功能按标准版／EDU 交付核对",
+        "url": "https://www.limxdynamics.com/zh/products/tron1/spec"
       }
     },
     "variants": [
@@ -1520,6 +1836,10 @@
           "walk_speed": {
             "value": "轮足最高 3 m/s",
             "url": "https://www.limxdynamics.com/pdf/Tron1_1_b803c2ea26.pdf"
+          },
+          "terrain": {
+            "value": "轮足状态实测：攀爬角度 ≤30°，越障高度 ≤20 cm",
+            "url": "https://www.limxdynamics.com/zh/products/tron1/spec"
           }
         }
       },
@@ -1534,6 +1854,18 @@
           "walk_speed": {
             "value": "点足小于 1 m/s",
             "url": "https://www.limxdynamics.com/en/products/tron1/spec"
+          },
+          "wheel_diameter": {
+            "value": "不适用：该配置采用点足／脚掌足端，不安装轮胎",
+            "url": "https://www.limxdynamics.com/zh/products/tron1/spec"
+          },
+          "wheel_torque": {
+            "value": "不适用：该配置不采用连续旋转驱动轮",
+            "url": "https://www.limxdynamics.com/zh/products/tron1/spec"
+          },
+          "terrain": {
+            "value": "原厂 30°／20 cm 数据基于轮足状态；此足端需单独核实",
+            "url": "https://www.limxdynamics.com/zh/products/tron1/spec"
           }
         }
       },
@@ -1548,6 +1880,18 @@
           "walk_speed": {
             "value": "面足小于 1 m/s",
             "url": "https://www.limxdynamics.com/en/products/tron1/spec"
+          },
+          "wheel_diameter": {
+            "value": "不适用：该配置采用点足／脚掌足端，不安装轮胎",
+            "url": "https://www.limxdynamics.com/zh/products/tron1/spec"
+          },
+          "wheel_torque": {
+            "value": "不适用：该配置不采用连续旋转驱动轮",
+            "url": "https://www.limxdynamics.com/zh/products/tron1/spec"
+          },
+          "terrain": {
+            "value": "原厂 30°／20 cm 数据基于轮足状态；此足端需单独核实",
+            "url": "https://www.limxdynamics.com/zh/products/tron1/spec"
           }
         }
       }

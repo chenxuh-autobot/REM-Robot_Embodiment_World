@@ -204,6 +204,18 @@
         "title": "G1-D URDF",
         "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/g1_d_description",
         "scope": "原厂 G1-D 双臂衍生配置描述，不是双足 G1 模型。"
+      },
+      {
+        "kind": "驱动",
+        "title": "ROS 2 驱动与接口",
+        "url": "https://github.com/unitreerobotics/unitree_ros2",
+        "scope": "G1 EDU：原厂 ROS 2 示例，使用 DDS 消息与实机通信"
+      },
+      {
+        "kind": "SDK",
+        "title": "策略部署参考",
+        "url": "https://github.com/unitreerobotics/unitree_rl_lab",
+        "scope": "G1 EDU：原厂 RL Lab 提供 29 轴实机部署示例"
       }
     ],
     "notes": [
@@ -358,6 +370,12 @@
         "title": "Unitree XR Teleoperate · R1",
         "url": "https://github.com/unitreerobotics/xr_teleoperate",
         "scope": "原厂遥操和记录流程，支持 5／7 轴臂构型。"
+      },
+      {
+        "kind": "驱动",
+        "title": "ROS 2 驱动与接口",
+        "url": "https://github.com/unitreerobotics/unitree_ros2",
+        "scope": "R1 EDU：原厂 ROS 2 示例，使用 DDS 消息与实机通信"
       }
     ],
     "notes": [
@@ -517,6 +535,18 @@
         "title": "Unitree XR Teleoperate · H1 / H1-2",
         "url": "https://github.com/unitreerobotics/xr_teleoperate",
         "scope": "原厂 XR 遥操作与记录，分别支持 4 和 7 轴臂。"
+      },
+      {
+        "kind": "驱动",
+        "title": "ROS 2 驱动与接口",
+        "url": "https://github.com/unitreerobotics/unitree_ros2",
+        "scope": "H1：原厂 ROS 2 示例，使用 DDS 消息与实机通信"
+      },
+      {
+        "kind": "仿真",
+        "title": "Isaac Lab 训练工程",
+        "url": "https://github.com/unitreerobotics/unitree_sim_isaaclab",
+        "scope": "H1-2：原厂 Isaac Lab 交互仿真"
       }
     ],
     "notes": [
@@ -672,6 +702,12 @@
         "title": "H2 Plus · 原厂开发生态",
         "url": "https://www.unitree.com/H2plus/",
         "scope": "官方介绍 Isaac TeleOp、Isaac Lab、Isaac ROS 与 GR00T 工作流。"
+      },
+      {
+        "kind": "驱动",
+        "title": "ROS 2 驱动与接口",
+        "url": "https://github.com/unitreerobotics/unitree_ros2",
+        "scope": "H2 EDU：原厂 ROS 2 示例，使用 DDS 消息与实机通信"
       }
     ],
     "notes": [
@@ -816,6 +852,18 @@
         "title": "Unitree RL MJLab",
         "url": "https://github.com/unitreerobotics/unitree_rl_mjlab",
         "scope": "原厂基于 MuJoCo 的学习步态、仿真和实机部署入口。"
+      },
+      {
+        "kind": "仿真",
+        "title": "Isaac Lab 训练工程",
+        "url": "https://github.com/unitreerobotics/unitree_rl_lab",
+        "scope": "家族共有：原厂 Isaac Lab 项目包含 Go2 仿真任务；实机开发权限与仿真资产分开核对"
+      },
+      {
+        "kind": "驱动",
+        "title": "ROS 2 驱动与接口",
+        "url": "https://github.com/unitreerobotics/unitree_ros2",
+        "scope": "Go2 EDU：原厂 ROS 2 示例与 DDS 消息接口"
       }
     ],
     "notes": [
@@ -934,6 +982,12 @@
         "title": "二次开发文档",
         "url": "https://support.unitree.com/home/en/B2_developer",
         "scope": "原厂接口和开发环境说明。"
+      },
+      {
+        "kind": "驱动",
+        "title": "ROS 2 驱动与接口",
+        "url": "https://github.com/unitreerobotics/unitree_ros2",
+        "scope": "家族共有：原厂 ROS 2 示例与 DDS 消息接口"
       }
     ],
     "notes": [
@@ -973,8 +1027,8 @@
       },
       {
         "label": "载荷",
-        "value": "最大 14 kg（基础 Spot）",
-        "url": "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf"
+        "value": "当前官网载荷接口最大安装质量 20.43 kg；不等同于全工况动态搬运负载",
+        "url": "https://bostondynamics.com/products/spot/"
       },
       {
         "label": "最高速度",
@@ -1038,11 +1092,24 @@
         "title": "Spot ROS 2",
         "url": "https://github.com/bdaiinstitute/spot_ros2",
         "scope": "Robotics and AI Institute 维护的 ROS 2 封装；注意 SDK 版本与功能范围。"
+      },
+      {
+        "kind": "仿真",
+        "title": "机器人描述与资产",
+        "url": "https://github.com/boston-dynamics/spot-sdk/blob/master/docs/concepts/robot_services.md",
+        "scope": "家族共有：Robot State Service 可通过 GetRobotHardwareConfiguration 获取实机 URDF／骨架配置"
+      },
+      {
+        "kind": "仿真",
+        "title": "Isaac Lab 训练工程",
+        "url": "https://github.com/isaac-sim/IsaacLab/blob/release/3.0.0-beta2/source/isaaclab_tasks/isaaclab_tasks/manager_based/locomotion/velocity/config/spot/flat_env_cfg.py",
+        "scope": "Spot 基础版：NVIDIA Isaac Lab 提供基础 Spot 的平地速度跟踪任务，需匹配框架版本"
       }
     ],
     "notes": [
       "Spot 仿真资产和 Spot API 服务是不同层级。用仿真模型验证运动学后，需要再对接原厂任务和实机服务。",
-      "加装手臂与其它设备后应重新计算整机可分配载荷。"
+      "加装手臂与其它设备后应重新计算整机可分配载荷。",
+      "原厂产品页的载荷安装质量与 SDK 集成文档的低于 14 kg 要求口径不同，应按所购硬件、扩展载荷和运行场景核对。"
     ],
     "tags": [
       "Spot Arm",
@@ -1137,6 +1204,36 @@
         "title": "ANYmal 实机地形运动研究",
         "url": "https://www.science.org/doi/10.1126/scirobotics.abk2822",
         "scope": "论文用于核对足式运动研究与平台背景。"
+      },
+      {
+        "kind": "仿真",
+        "title": "机器人描述与资产",
+        "url": "https://github.com/ANYbotics/anymal_d_simple_description",
+        "scope": "ANYmal D 巡检配置（公开规格书）：原厂公开 ANYmal D 简化 URDF／网格，完整控制环境按 Research 社区权限"
+      },
+      {
+        "kind": "仿真",
+        "title": "Isaac Lab 训练工程",
+        "url": "https://github.com/isaac-sim/IsaacLab/blob/main/source/isaaclab_assets/isaaclab_assets/robots/anymal.py",
+        "scope": "ANYmal D 巡检配置（公开规格书）：Isaac Lab 提供 ANYMAL_D_CFG 机器人配置与 USD 资产，可用于自定义运动任务"
+      },
+      {
+        "kind": "SDK",
+        "title": "开发 SDK 与接口",
+        "url": "https://github.com/ANYbotics/anymal_b_simple_description",
+        "scope": "ANYmal B 研究构型：公开简化机器人描述；扩展仿真与控制软件仅向 ANYmal Research 社区成员提供"
+      },
+      {
+        "kind": "仿真",
+        "title": "Isaac Lab 训练工程",
+        "url": "https://github.com/isaac-sim/IsaacLab",
+        "scope": "ANYmal B 研究构型：Isaac Lab 提供 ANYmal B 运动任务"
+      },
+      {
+        "kind": "SDK",
+        "title": "开发 SDK 与接口",
+        "url": "https://github.com/ANYbotics/anymal_c_simple_description",
+        "scope": "ANYmal C 研究构型：公开简化机器人描述；扩展仿真与控制软件仅向 ANYmal Research 社区成员提供"
       }
     ],
     "notes": [
@@ -1157,7 +1254,7 @@
     "maker": "云深处科技 / DEEP Robotics",
     "maker_zh": "云深处科技",
     "category": "quadruped",
-    "summary": "面向室外与工业巡检的绝影 X30。X30 Pro 和 Max 对应不同算力、感知和整机质量。",
+    "summary": "面向室外与工业巡检的绝影 X30 系列，现行 X30 与 X30 Pro 的算力、感知和整机质量分别列出。",
     "release": {
       "date": "2023",
       "meaning": "云深处官方沿革记载 X30 发布",
@@ -1172,12 +1269,12 @@
     "specs": [
       {
         "label": "整机质量",
-        "value": "Pro 约 56 kg；Max 约 59 kg",
+        "value": "X30 约 56 kg；X30 Pro 约 59 kg",
         "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
       },
       {
         "label": "站立尺寸",
-        "value": "Pro 约 1000 × 470 × 695 mm；Max 高约 715 mm",
+        "value": "X30 约 1000 × 470 × 695 mm；X30 Pro 高约 715 mm",
         "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
       },
       {
@@ -1197,7 +1294,7 @@
       },
       {
         "label": "处理器",
-        "value": "Pro 为 2 个八核工业处理器；Max 为 3 个",
+        "value": "X30 为 2 个八核工业处理器；X30 Pro 为 3 个",
         "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
       },
       {
@@ -1208,12 +1305,12 @@
     ],
     "variants": [
       {
-        "name": "X30 Pro",
+        "name": "X30",
         "detail": "约 56 kg，双八核处理器，具体传感器组合按产品表。",
         "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
       },
       {
-        "name": "X30 Max",
+        "name": "X30 Pro",
         "detail": "约 59 kg，三八核处理器，外部接口和功能见产品对照表。",
         "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
       }
@@ -1246,7 +1343,8 @@
     ],
     "notes": [
       "原厂已公开 X30 的模型。目前未核实到可下载的 X30 低层 SDK，具体接口可通过开发者资源中心查询。",
-      "云深处官方产品沿革核实了发布年份，早期新闻页面存在日期口径差异。"
+      "云深处官方产品沿革核实了发布年份，早期新闻页面存在日期口径差异。",
+      "现行官网对照型号为 X30／X30 Pro，旧条目使用的 Pro／Max 命名已按当前原厂资料更正。"
     ],
     "tags": [
       "绝影 X30",
@@ -1326,6 +1424,24 @@
         "title": "Lite3 策略部署与仿真",
         "url": "https://github.com/DeepRoboticsLab/sdk_deploy/tree/main/src/Lite3_sdk_deploy",
         "scope": "原厂 sim-to-sim 与 sim-to-real 目录。"
+      },
+      {
+        "kind": "仿真",
+        "title": "机器人描述与资产",
+        "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/tree/main/Lite3",
+        "scope": "家族共有：原厂模型库提供 Lite3 URDF、MJCF 与 USD"
+      },
+      {
+        "kind": "仿真",
+        "title": "Isaac Lab 训练工程",
+        "url": "https://github.com/DeepRoboticsLab/rl_training",
+        "scope": "家族共有：原厂 rl_training 基于 Isaac Lab，提供 Lite3 任务"
+      },
+      {
+        "kind": "驱动",
+        "title": "ROS 2 驱动与接口",
+        "url": "https://github.com/DeepRoboticsLab/sdk_deploy",
+        "scope": "Lite3 探索版：原厂 sdk_deploy 提供 ROS 2 状态与控制主题及实机部署"
       }
     ],
     "notes": [
@@ -1447,6 +1563,12 @@
         "title": "二次开发文档",
         "url": "https://support.unitree.com/home/en/Go2-W_developer/Quick_Start",
         "scope": "原厂接口和开发环境说明。"
+      },
+      {
+        "kind": "驱动",
+        "title": "ROS 2 驱动与接口",
+        "url": "https://github.com/unitreerobotics/unitree_ros2",
+        "scope": "家族共有：原厂 ROS 2 示例与 DDS 消息接口"
       }
     ],
     "notes": [
@@ -1553,6 +1675,12 @@
         "title": "二次开发文档",
         "url": "https://support.unitree.com/home/en/B2_developer",
         "scope": "原厂接口和开发环境说明。"
+      },
+      {
+        "kind": "驱动",
+        "title": "ROS 2 驱动与接口",
+        "url": "https://github.com/unitreerobotics/unitree_ros2",
+        "scope": "家族共有：原厂 ROS 2 示例与 DDS 消息接口"
       }
     ],
     "notes": [
@@ -1735,6 +1863,30 @@
         "title": "DEEP Robotics Downloads",
         "url": "https://www.deeprobotics.us/downloads/",
         "scope": "原厂资料下载总入口。"
+      },
+      {
+        "kind": "仿真",
+        "title": "Isaac Lab 训练工程",
+        "url": "https://github.com/DeepRoboticsLab/rl_training",
+        "scope": "家族共有：原厂 Isaac Lab 训练代码支持 M20／M20S"
+      },
+      {
+        "kind": "仿真",
+        "title": "机器人描述与资产",
+        "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/tree/main/M20",
+        "scope": "LYNX M20：原厂 M20 URDF、MJCF 与 USD"
+      },
+      {
+        "kind": "SDK",
+        "title": "开发 SDK 与接口",
+        "url": "https://github.com/DeepRoboticsLab/sdk_deploy/tree/main/src/M20S_sdk_deploy",
+        "scope": "LYNX M20S：原厂提供独立 M20S 部署目录，需匹配固件及授权"
+      },
+      {
+        "kind": "仿真",
+        "title": "机器人描述与资产",
+        "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/tree/main/M20S",
+        "scope": "LYNX M20S：原厂 M20S 专用模型"
       }
     ],
     "notes": [
@@ -1851,6 +2003,30 @@
         "title": "LimX 开源生态",
         "url": "https://github.com/limxdynamics/limxdynamics",
         "scope": "部署、训练、仿真与型号匹配索引。"
+      },
+      {
+        "kind": "驱动",
+        "title": "ROS 2 驱动与接口",
+        "url": "https://github.com/limxdynamics/tron1-rl-deploy-ros2",
+        "scope": "家族共有：原厂提供独立 ROS 2 策略部署仓库"
+      },
+      {
+        "kind": "SDK",
+        "title": "策略部署参考",
+        "url": "https://github.com/limxdynamics/tron1-rl-deploy-python",
+        "scope": "家族共有：原厂 ONNX 控制器支持点足、面足、轮足仿真和实机"
+      },
+      {
+        "kind": "仿真",
+        "title": "机器人描述与资产",
+        "url": "https://github.com/limxdynamics/tron1-robot-description",
+        "scope": "家族共有：原厂各足端的 URDF／xacro 与网格"
+      },
+      {
+        "kind": "仿真",
+        "title": "Isaac Lab 训练工程",
+        "url": "https://github.com/limxdynamics/tron1-rl-isaaclab",
+        "scope": "家族共有：原厂 Isaac Lab 提供三种足端训练任务"
       }
     ],
     "notes": [
@@ -1967,7 +2143,8 @@
     "notes": [
       "现行产品页公布的 19／21 轴属于当前 G1-A／G1-D 家族。旧版 G1-D 的厂商规格与部分 URDF 采用 17／19 轴，选用兼容交付批次的配置。",
       "G1-A 为固定底座，G1-D 标准版为手动移动，旗舰版为主动移动。分别核对升降、底盘、末端以及实机 SDK 权限。",
-      "发布时间采用 G1-D 首次核实的日本渠道预售日期。"
+      "发布时间采用 G1-D 首次核实的日本渠道预售日期。",
+      "现行旗舰主动底盘配置标称约 6 h，上身与其他设备工况分别核对。"
     ],
     "tags": [
       "G1-D",
