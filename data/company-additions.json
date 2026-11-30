@@ -1108,60 +1108,122 @@
     "maker": "小鹏机器人 / XPENG",
     "maker_zh": "小鹏机器人",
     "category": "humanoid",
-    "summary": "小鹏 2026 AI Day 展示的新一代通用人形，采用三颗图灵芯片与全身触觉，面向零售门店助手。",
+    "summary": "小鹏全尺寸人形系列，收录2026现行官网配置与2025科技日版本，按年份区分本体和开发信息。",
     "release": {
       "date": "2026-11-25",
-      "meaning": "小鹏第八届 AI Day 首次公开展示本条所述新一代通用 IRON。",
-      "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
+      "meaning": "本条现行配置对应2026-11-25科技日；另收录2025-11-05发布的82自由度版本。",
+      "url": "https://www.xpeng.com/pressroom/news/01a212b0d830a1e838d68a02a2110174"
     },
     "official": [
       {
-        "title": "查看官方资料",
-        "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
+        "title": "IRON 官方产品页",
+        "url": "https://www.xiaopeng.com/airobot.html"
+      },
+      {
+        "title": "2026 科技日官方公告",
+        "url": "https://www.xpeng.com/pressroom/news/01a212b0d830a1e838d68a02a2110174"
+      },
+      {
+        "title": "2025 科技日官方公告",
+        "url": "https://www.xiaopeng.com/news/company_news/5511.html"
       }
     ],
     "specs": [
       {
-        "label": "关节自由度",
-        "value": "76 自由度，采用 2026-11-25 官方公告",
-        "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
+        "label": "整机高度",
+        "value": "170 cm（2026现行官网配置）",
+        "url": "https://www.xiaopeng.com/airobot.html"
       },
       {
-        "label": "计算平台",
-        "value": "三颗自研图灵 AI 芯片",
-        "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
+        "label": "整机重量",
+        "value": "62 kg（2026现行官网配置）",
+        "url": "https://www.xiaopeng.com/airobot.html"
       },
       {
-        "label": "传感器",
-        "value": "超过 1500 个触觉感知点，覆盖超过 80% 关键身体区域",
-        "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
+        "label": "整机与手部自由度",
+        "value": "全身76、单手21（2026）；2025版本另见型号参数",
+        "url": "https://www.xiaopeng.com/airobot.html"
+      },
+      {
+        "label": "计算与算力",
+        "value": "三颗自研图灵AI芯片，2250 TOPS有效算力",
+        "url": "https://www.xiaopeng.com/airobot.html"
+      },
+      {
+        "label": "感知配置",
+        "value": "2026：4颗摄像头、1颗超声波雷达、9个麦克风、1500+全身触点",
+        "url": "https://www.xiaopeng.com/airobot.html"
+      },
+      {
+        "label": "续航与补能",
+        "value": "2026：充电20分钟，工作1.5小时；支持自主充电",
+        "url": "https://www.xiaopeng.com/airobot.html"
       }
     ],
     "variants": [
       {
-        "name": "IRON",
-        "detail": "采用原厂产品页公开配置。",
-        "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
+        "name": "IRON 2026 · 现行官网配置",
+        "detail": "2026-11-25科技日配置；170 cm、62 kg，全身76自由度、单手21自由度。官网功能与最终量产版本可能有差异。",
+        "url": "https://www.xiaopeng.com/airobot.html"
+      },
+      {
+        "name": "IRON 2025 · 科技日版",
+        "detail": "2025-11-05发布，全身82自由度、单手22自由度，三颗图灵芯片2250 TOPS，采用全固态电池。",
+        "url": "https://www.xiaopeng.com/news/company_news/5511.html"
       }
     ],
     "resources": [
       {
         "kind": "文档",
-        "title": "官方产品与规格",
-        "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174",
-        "scope": "原厂本体配置与应用说明。"
+        "title": "IRON 官方产品参数与合作入口",
+        "url": "https://www.xiaopeng.com/airobot.html",
+        "scope": "现行本体参数、补能、视觉触觉、能力包与商务合作入口。"
+      },
+      {
+        "kind": "文档",
+        "title": "2025 版 IRON 发布与 SDK 计划",
+        "url": "https://www.xiaopeng.com/news/company_news/5511.html",
+        "scope": "2025-11-05发布；记录82/22自由度、三图灵芯片、固态电池和计划开放SDK，公告本身不提供SDK下载。"
+      },
+      {
+        "kind": "文档",
+        "title": "2026 版 IRON 架构与交付计划",
+        "url": "https://www.xiaopeng.com/news/company_news/5628.html",
+        "scope": "本体感知、端侧部署、生态能力包及2027量产和应用计划；计划不等同已完成交付。"
+      },
+      {
+        "kind": "论文",
+        "title": "UniT · 小鹏机器人研究代码",
+        "url": "https://github.com/xpeng-robotics/UniT",
+        "scope": "小鹏机器人研究团队公开的跨本体策略学习、tokenizer和GR1仿真评估代码；不是IRON整机SDK或本体模型。"
+      },
+      {
+        "kind": "文档",
+        "title": "Fe₀ · IRON 研究评估",
+        "url": "https://xpeng-robotics.github.io/fe0/",
+        "scope": "研究团队在IRON-R01-1.11上的模型评估；研究硬件代号与商业年份版对应关系未公开确认。"
       }
     ],
     "notes": [
-      "采用 2026-11-25 最新公告，早期原型的 62／82 自由度、尺寸与手部参数不混用。",
-      "门店训练和正式发布为未来计划；截至本次核实不表述为已完成商业交付。",
-      "未核实到可公开下载的本型号 SDK、URDF、仿真工程或实机数据集。",
-      "配图为 2026-11-25 新一代 IRON 与何小鹏同台的官方发布会实机画面。"
+      "2026现行官网：170 cm、62 kg、全身76自由度、单手21自由度；2025科技日：全身82、单手22。用型号选择器分别查看，不跨代复用尺寸、关节数与续航。",
+      "2025版于2025-11-05发布；官方报道页面刊发于2025-11-17。未将2024初代广泛引用的178 cm、70 kg默认套到2025或2026版。",
+      "2026官网标称充电20分钟、工作1.5小时，未公布对应负载和作业工况；7×24小时服务依赖自主补能，不代表单次电池续航。",
+      "截至2026-11-30，官方仍以2027年1月硬件量产、Q1门店实习、Q2正式发布为计划；现行官网同时提示功能和外观可能与最终量产产品不同。",
+      "已找到小鹏机器人研究团队UniT及Fe₀资料，但UniT公开仿真评估采用GR1；不可据此标为IRON已开放URDF、MuJoCo、Isaac Lab、ROS 2或实机SDK。",
+      "未核实到可公开下载的IRON整机SDK、URDF、实机控制接口与公开本体数据集；量产售价、单臂负载、峰值扭矩及额定步速仍待原厂公开。",
+      "配图保留2026-11-25发布会官方实机画面；2025版仅在型号参数中作为历史配置收录。"
     ],
     "tags": [
       "IRON",
       "小鹏机器人",
-      "xpeng-iron"
+      "xpeng-iron",
+      "IRON 2025",
+      "IRON 2026",
+      "82自由度",
+      "76自由度",
+      "图灵芯片",
+      "UniT",
+      "Fe0"
     ]
   }
 ]

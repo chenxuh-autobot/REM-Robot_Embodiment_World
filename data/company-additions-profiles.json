@@ -1367,44 +1367,114 @@
   },
   "xpeng-iron": {
     "country": "中国",
-    "productUrl": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174",
+    "productUrl": "https://www.xiaopeng.com/airobot.html",
     "overview": {
+      "height": {
+        "value": "170 cm（2026官网配置）",
+        "url": "https://www.xiaopeng.com/airobot.html"
+      },
+      "weight": {
+        "value": "62 kg（2026官网配置）",
+        "url": "https://www.xiaopeng.com/airobot.html"
+      },
       "dof": {
-        "value": "76 自由度（2026-11-25 新一代）",
-        "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
+        "value": "76（2026官网配置）；2025版见型号切换",
+        "url": "https://www.xiaopeng.com/airobot.html"
+      },
+      "endurance": {
+        "value": "2026：充电20分钟，工作1.5小时（厂商标称）",
+        "url": "https://www.xiaopeng.com/airobot.html"
       },
       "use": {
-        "value": "零售门店助手、导航与操作",
-        "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
+        "value": "商业导购、导览、接待及人机交互",
+        "url": "https://www.xiaopeng.com/airobot.html"
       },
       "production": {
-        "value": "官方计划 2027 Q1 门店训练，Q2 正式公开发布",
-        "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
+        "value": "计划2027年1月硬件量产、Q1门店实习、Q2正式发布",
+        "url": "https://www.xiaopeng.com/news/company_news/5628.html"
       }
     },
-    "common": {
-      "joint_dof": {
-        "value": "76 自由度，采用 2026-11-25 官方公告",
-        "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
-      },
-      "compute": {
-        "value": "三颗自研图灵 AI 芯片",
-        "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
-      },
-      "sensors": {
-        "value": "超过 1500 个触觉感知点，覆盖超过 80% 关键身体区域",
-        "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
-      },
-      "sdk": {
-        "value": "官方宣布建设开放机器人生态供合作伙伴下载能力包；尚未公布公开 SDK 下载入口",
-        "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
-      }
-    },
+    "common": {},
     "variants": [
       {
-        "id": "standard",
-        "name": "IRON",
-        "fields": {}
+        "id": "iron-2026",
+        "name": "IRON 2026 · 现行官网配置",
+        "fields": {
+          "joint_dof": {
+            "value": "全身76自由度；单手21；仿生腰3；腿部6+1（原厂口径），未给出全身主动／被动关节逐项表",
+            "url": "https://www.xiaopeng.com/airobot.html"
+          },
+          "endurance": {
+            "value": "充电20分钟，工作1.5小时；支持自主充电及返岗，工况与电池容量未公开",
+            "url": "https://www.xiaopeng.com/airobot.html"
+          },
+          "compute": {
+            "value": "三颗自研图灵AI芯片，模型与全身运控端侧部署",
+            "url": "https://www.xiaopeng.com/airobot.html"
+          },
+          "ai_power": {
+            "value": "2250 TOPS有效算力（原厂标称，精度口径未列）",
+            "url": "https://www.xiaopeng.com/airobot.html"
+          },
+          "sensors": {
+            "value": "4颗摄像头、1颗超声波雷达、9个麦克风、双足底力反馈；1500+全身触点，单手375个触觉传感器，核心区域触觉覆盖率>80%",
+            "url": "https://www.xiaopeng.com/airobot.html"
+          },
+          "bus": {
+            "value": "双路通信冗余；具体关节总线协议、带宽及控制周期未公开",
+            "url": "https://www.xiaopeng.com/airobot.html"
+          },
+          "sdk": {
+            "value": "已展示能力包下载与机器人生态合作平台；未核实公开整机SDK下载、版本文档及访问权限",
+            "url": "https://www.xiaopeng.com/news/company_news/5628.html"
+          },
+          "torque_control": {
+            "value": "原厂披露手臂力控一体关节与全身控制；逐关节力矩API及开发权限未公开",
+            "url": "https://www.xiaopeng.com/news/company_news/5628.html"
+          },
+          "policy_deploy": {
+            "value": "原厂模型可端侧运行，生态支持新技能开发；第三方自定义Policy部署接口尚未公开核实",
+            "url": "https://www.xiaopeng.com/news/company_news/5628.html"
+          },
+          "teleop_data": {
+            "value": "原厂数据工厂约5万m²、覆盖250+场景及15类岗位；采集接口、遥操作工具与原始数据未公开下载",
+            "url": "https://www.xiaopeng.com/airobot.html"
+          }
+        }
+      },
+      {
+        "id": "iron-2025",
+        "name": "IRON 2025 · 科技日版",
+        "fields": {
+          "joint_dof": {
+            "value": "全身82自由度，单手22自由度；采用仿人脊椎与谐波关节，主动／被动逐轴表未公开",
+            "url": "https://www.xiaopeng.com/news/company_news/5511.html"
+          },
+          "endurance": {
+            "value": "采用全固态电池；官方发布资料未公布续航时长或电池容量",
+            "url": "https://www.xiaopeng.com/news/company_news/5511.html"
+          },
+          "compute": {
+            "value": "三颗自研图灵AI芯片；VLT + VLA + VLM高阶大小脑架构",
+            "url": "https://www.xiaopeng.com/news/company_news/5511.html"
+          },
+          "ai_power": {
+            "value": "2250 TOPS有效算力（原厂标称，精度口径未列）",
+            "url": "https://www.xiaopeng.com/news/company_news/5511.html"
+          },
+          "sdk": {
+            "value": "2025年宣布将向全球开发者开放SDK；该公告未提供SDK下载地址",
+            "url": "https://www.xiaopeng.com/news/company_news/5511.html"
+          },
+          "policy_deploy": {
+            "value": "原厂VLT/VLA/VLM驱动对话、行走和交互；第三方Policy部署API未公开核实",
+            "url": "https://www.xiaopeng.com/news/company_news/5511.html"
+          },
+          "teleop_data": {
+            "value": "原厂已在广州建立具身智能数据工厂；该发布资料未给出公开采集工具或数据集",
+            "url": "https://www.xiaopeng.com/news/company_news/5511.html"
+          }
+        }
       }
     ]
   }
