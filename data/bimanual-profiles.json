@@ -162,7 +162,12 @@
         "url": "https://docs.trossenrobotics.com/aloha_docs/2.0/specifications.html"
       }
     },
-    "common": {},
+    "common": {
+      "base_drive": {
+        "value": "斯坦福原型采用 AgileX TRACER 两轮差速底盘",
+        "url": "https://arxiv.org/html/2401.02117"
+      }
+    },
     "variants": [
       {
         "id": "stanford",
@@ -295,7 +300,12 @@
         "url": "https://global.agilex.ai/products/cobot-magic-bimanual-teleoperation-platform-mobile-aloha"
       }
     },
-    "common": {},
+    "common": {
+      "base_drive": {
+        "value": "TRACER 2.0，两轮差速",
+        "url": "https://www.agilex.ai/news/6accaf530e51cea781bd7ed0"
+      }
+    },
     "variants": [
       {
         "id": "integrated",

@@ -278,7 +278,16 @@
         "url": "https://www.agibot.com/news/newsroom/agibot-announces-the-rollout-of-its-5-00-31"
       }
     },
-    "common": {},
+    "common": {
+      "base_drive": {
+        "value": "轮式移动底盘与可调腰部",
+        "url": "https://arxiv.org/html/2503.06669"
+      },
+      "end_effector": {
+        "value": "标准夹爪、6 DoF 灵巧手或视触觉夹爪",
+        "url": "https://arxiv.org/html/2503.06669"
+      }
+    },
     "variants": [
       {
         "id": "g1",
@@ -353,7 +362,16 @@
         "url": "https://www.agibot.com/news/newsroom/agibot-announces-the-rollout-of-its-5-00-31"
       }
     },
-    "common": {},
+    "common": {
+      "base_drive": {
+        "value": "四轮四驱，可原地转向与蟹行",
+        "url": "https://www.agibot.com.cn/products/G1_Max"
+      },
+      "work_height": {
+        "value": "0–2 m",
+        "url": "https://www.agibot.com.cn/products/G1_Max"
+      }
+    },
     "variants": [
       {
         "id": "g1-max",
@@ -424,7 +442,12 @@
         "url": "https://www.agibot.com/news/newsroom/agibot-s-15-000th-robot-rolls-off-the-pr-82"
       }
     },
-    "common": {},
+    "common": {
+      "base_drive": {
+        "value": "四舵轮全向驱动，最大移动速度 1.5 m/s",
+        "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+      }
+    },
     "variants": [
       {
         "id": "g2-high-compute",
@@ -2775,6 +2798,14 @@
       },
       "sensors": {
         "value": "头部双目相机与胸部广角相机",
+        "url": "https://www.unitree.com/G1-D/"
+      },
+      "work_height": {
+        "value": "官网说明 0–2 m，依机型与动作组合",
+        "url": "https://www.unitree.com/G1-D/"
+      },
+      "end_effector": {
+        "value": "两指夹爪、三指或五指灵巧手",
         "url": "https://www.unitree.com/G1-D/"
       }
     },

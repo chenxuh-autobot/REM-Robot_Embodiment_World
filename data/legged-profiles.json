@@ -389,6 +389,10 @@
       "bus": {
         "value": "开发侧采用 Cyclone DDS 以太网通信，内部电机总线按硬件核对",
         "url": "https://github.com/unitreerobotics/unitree_sdk2"
+      },
+      "wheel_diameter": {
+        "value": "7 英寸充气胎",
+        "url": "https://www.unitree.com/go2-w/"
       }
     },
     "variants": [
@@ -484,6 +488,14 @@
       "bus": {
         "value": "开发侧采用 Cyclone DDS 以太网通信，内部电机总线按硬件核对",
         "url": "https://github.com/unitreerobotics/unitree_sdk2"
+      },
+      "wheel_diameter": {
+        "value": "225 mm",
+        "url": "https://www.unitree.com/cn/b2-w/"
+      },
+      "wheel_torque": {
+        "value": "40 N·m",
+        "url": "https://www.unitree.com/cn/b2-w/"
       }
     },
     "variants": [
@@ -567,6 +579,10 @@
       "urdf": {
         "value": "原厂 As2-W URDF 与网格",
         "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/as2w_description"
+      },
+      "wheel_diameter": {
+        "value": "7 英寸（约 178 mm）",
+        "url": "https://www.unitree.com/mobile/As2-W/"
       }
     },
     "variants": [

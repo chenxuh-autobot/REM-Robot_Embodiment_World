@@ -51,11 +51,38 @@ SPEC_GROUPS = (
         ("rl_training", "RL 训练代码"), ("teleop_data", "遥操作及数据采集"),
     )),
 )
-EXTRA_MECHANICAL_FIELDS = (
-    ("dimensions", "本体尺寸"), ("weight", "本体重量"),
-    ("reach", "工作半径"), ("repeatability", "重复定位精度"),
-    ("body_payload", "整机负载"),
-)
+DEVELOPMENT_FIELDS = SPEC_GROUPS[2][1]
+COMPUTING_FIELDS = SPEC_GROUPS[1][1]
+PARAMETER_STANDARDS = {
+    "humanoid": (
+        ("运动与操作", (("joint_dof", "关节自由度"), ("max_torque", "最大关节扭矩"), ("arm_payload", "单臂负载"), ("walk_speed", "行走速度"), ("endurance", "续航时间"))),
+        ("硬件配置", COMPUTING_FIELDS), ("开发能力", DEVELOPMENT_FIELDS),
+    ),
+    "arm": (
+        ("机械臂性能", (("joint_dof", "关节自由度"), ("arm_payload", "末端负载"), ("reach", "工作半径"), ("repeatability", "重复定位精度"), ("max_torque", "关节扭矩"), ("walk_speed", "运动速度"), ("weight", "机械臂重量"))),
+        ("控制与硬件", (("compute", "控制计算平台"), ("sensors", "力觉与视觉传感"), ("bus", "控制与通信接口"), ("endurance", "供电方式"), ("end_effector", "末端执行器"))),
+        ("开发能力", DEVELOPMENT_FIELDS),
+    ),
+    "bimanual": (
+        ("双臂与工作空间", (("joint_dof", "双臂自由度"), ("arm_payload", "单臂负载"), ("reach", "工作空间／臂展"), ("repeatability", "重复定位精度"), ("max_torque", "关节扭矩"), ("dimensions", "工作站尺寸"), ("weight", "整机重量"))),
+        ("底盘与采集硬件", (("base_drive", "底盘形式"), ("walk_speed", "底盘速度"), ("endurance", "供电与续航"), ("compute", "计算平台"), ("sensors", "相机与传感器"), ("bus", "控制与通信接口"), ("end_effector", "夹爪／末端"))),
+        ("开发与遥操作", DEVELOPMENT_FIELDS),
+    ),
+    "wheeled-humanoid": (
+        ("上身操作", (("joint_dof", "全身／双臂自由度"), ("arm_payload", "单臂负载"), ("max_torque", "关节扭矩"), ("work_height", "作业高度"), ("end_effector", "末端执行器"))),
+        ("移动底盘", (("base_drive", "底盘与驱动"), ("walk_speed", "移动速度"), ("endurance", "续航与补能"), ("body_payload", "整机负载"))),
+        ("感知与计算", COMPUTING_FIELDS), ("开发能力", DEVELOPMENT_FIELDS),
+    ),
+    "quadruped": (
+        ("足式运动", (("joint_dof", "腿部自由度"), ("max_torque", "最大关节扭矩"), ("walk_speed", "行走速度"), ("terrain", "地形通过能力"), ("endurance", "续航时间"), ("body_payload", "整机负载"), ("dimensions", "本体尺寸"), ("weight", "整机重量"))),
+        ("感知与计算", COMPUTING_FIELDS), ("开发能力", DEVELOPMENT_FIELDS),
+    ),
+    "wheeled": (
+        ("轮足运动", (("joint_dof", "腿部与轮轴自由度"), ("max_torque", "腿部关节扭矩"), ("wheel_torque", "轮端扭矩"), ("wheel_diameter", "轮径／轮胎"), ("walk_speed", "轮足移动速度"), ("terrain", "越障能力"), ("body_payload", "整机负载"), ("endurance", "续航时间"), ("dimensions", "本体尺寸"), ("weight", "整机重量"))),
+        ("感知与计算", COMPUTING_FIELDS), ("开发能力", DEVELOPMENT_FIELDS),
+    ),
+}
+PARAMETER_STANDARDS["compact"] = PARAMETER_STANDARDS["humanoid"]
 UNKNOWN_SPEC = "暂无可核实的公开资料"
 KINDS = ("SDK", "仿真", "驱动", "文档", "数据", "论文", "硬件")
 KIND_DESCRIPTIONS = {
@@ -109,7 +136,8 @@ def read_profiles(rows):
     platform_ids = {row["id"] for row in rows}
     assert set(profiles) == platform_ids, (platform_ids - profiles.keys(), profiles.keys() - platform_ids)
     overview_keys = dict(OVERVIEW_FIELDS).keys()
-    spec_keys = {key for _, fields in SPEC_GROUPS for key, _ in fields} | dict(EXTRA_MECHANICAL_FIELDS).keys()
+    spec_keys = {key for groups in PARAMETER_STANDARDS.values() for _, fields in groups for key, _ in fields}
+    spec_keys.update(("arm_payload", "reach"))  # Optional mounted arm fields on mobile bases.
 
     def verify_fields(fields, keys, context):
         assert fields.keys() <= keys, (context, fields.keys() - keys)
@@ -364,15 +392,15 @@ def product_overview(profile):
     return f'<dl class="product-overview" aria-label="整机概览">{"".join(stats)}</dl>'
 
 
-def parameter_groups(fields, speed_label):
+def parameter_groups(fields, category):
     groups = []
-    for title, metrics in SPEC_GROUPS:
+    for title, metrics in PARAMETER_STANDARDS[category]:
         items = []
-        if title == "机械性能":
-            metrics += tuple((key, label) for key, label in EXTRA_MECHANICAL_FIELDS if key in fields)
+        if category == "quadruped" and title == "足式运动" and "reach" in fields:
+            metrics += (("reach", "扩展机械臂工作半径"),)
+        if category == "quadruped" and title == "足式运动" and "arm_payload" in fields and "机械臂" in fields["arm_payload"]["value"] and "不适用" not in fields["arm_payload"]["value"]:
+            metrics += (("arm_payload", "扩展机械臂负载"),)
         for key, label in metrics:
-            if key == "walk_speed":
-                label = speed_label
             fact = fields.get(key)
             value = esc(fact["value"]) if fact else f'<span class="dim">{UNKNOWN_SPEC}</span>'
             source = external(fact["url"], "来源") if fact else ""
@@ -383,16 +411,12 @@ def parameter_groups(fields, speed_label):
 
 def product_parameters(profile, category):
     models = profile["variants"]
-    speed_label = {
-        "arm": "运动速度", "bimanual": "运动速度",
-        "wheeled": "移动速度", "wheeled-humanoid": "移动速度",
-    }.get(category, "行走速度")
     options = "".join(f'<option value="{model["id"]}">{esc(model["name"])}</option>' for model in models)
     controls = (f'<div class="model-picker" data-model-controls hidden><label for="model-select">型号</label>'
                 f'<select id="model-select" data-model-select>{options}</select></div>' if len(models) > 1 else "")
     panels = "".join(f'<section class="model-panel" data-model-panel="{model["id"]}" aria-label="{esc(model["name"])}">'
                      f'<h3 class="model-panel__name">{esc(model["name"])}</h3>'
-                     f'{parameter_groups(profile["common"] | model["fields"], speed_label)}</section>' for model in models)
+                     f'{parameter_groups(profile["common"] | model["fields"], category)}</section>' for model in models)
     return f'''
   <section id="specifications" class="detail-section" data-model-specs>
     <div class="wrap">
