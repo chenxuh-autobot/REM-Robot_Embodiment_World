@@ -84,11 +84,11 @@ PARAMETER_STANDARDS = {
         ("感知与计算", COMPUTING_FIELDS), ("开发能力", DEVELOPMENT_FIELDS),
     ),
     "quadruped": (
-        ("足式运动", (("joint_dof", "腿部自由度"), ("max_torque", "最大关节扭矩"), ("walk_speed", "行走速度"), ("terrain", "地形通过能力"), ("endurance", "续航时间"), ("body_payload", "整机负载"), ("dimensions", "本体尺寸"), ("weight", "整机重量"))),
+        ("足式运动", (("joint_dof", "腿部自由度"), ("max_torque", "最大关节扭矩"), ("walk_speed", "行走速度"), ("terrain", "地形通过能力"), ("step_height", "越障高度"), ("max_slope", "爬坡角度"), ("protection", "防护等级"), ("endurance", "续航时间"), ("body_payload", "整机负载"), ("dimensions", "本体尺寸"), ("weight", "整机重量"))),
         ("感知与计算", COMPUTING_FIELDS), ("开发能力", DEVELOPMENT_FIELDS),
     ),
     "wheeled": (
-        ("轮足运动", (("joint_dof", "腿部与轮轴自由度"), ("max_torque", "腿部关节扭矩"), ("wheel_torque", "轮端扭矩"), ("wheel_diameter", "轮径／轮胎"), ("walk_speed", "轮足移动速度"), ("terrain", "越障能力"), ("body_payload", "整机负载"), ("endurance", "续航时间"), ("dimensions", "本体尺寸"), ("weight", "整机重量"))),
+        ("轮足运动", (("joint_dof", "腿部与轮轴自由度"), ("max_torque", "腿部关节扭矩"), ("wheel_torque", "轮端扭矩"), ("wheel_diameter", "轮径／轮胎"), ("walk_speed", "轮足移动速度"), ("terrain", "越障能力"), ("step_height", "越障高度"), ("max_slope", "爬坡角度"), ("protection", "防护等级"), ("ground_clearance", "离地间隙"), ("body_payload", "整机负载"), ("endurance", "续航时间"), ("dimensions", "本体尺寸"), ("weight", "整机重量"))),
         ("感知与计算", COMPUTING_FIELDS), ("开发能力", DEVELOPMENT_FIELDS),
     ),
 }

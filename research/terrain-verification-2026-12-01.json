@@ -1,0 +1,36 @@
+{
+  "verified_on": "2026-12-01",
+  "scope": "B2 / B2-W distinct terrain and protection parameters",
+  "sources": [
+    {
+      "robot_id": "unitree-b2",
+      "url": "https://www.unitree.com/b2/",
+      "publisher": "Unitree Robotics",
+      "facts": {
+        "single_forward_stair_cm": 40,
+        "continuous_stair_height_cm": [
+          20,
+          25
+        ],
+        "climbing_angle": ">45 degrees",
+        "ingress_protection": "IP67"
+      },
+      "scope": "Official product specifications. Configuration and application conditions may vary; not a guarantee for every operating condition. No values transferred between robot families."
+    },
+    {
+      "robot_id": "unitree-b2-w",
+      "url": "https://www.unitree.com/b2-w/",
+      "publisher": "Unitree Robotics",
+      "facts": {
+        "single_forward_stair_cm": 40,
+        "continuous_stair_height_cm": [
+          20,
+          25
+        ],
+        "climbing_angle": ">45 degrees",
+        "ingress_protection": "IP67"
+      },
+      "scope": "Official product specifications. Configuration and application conditions may vary; not a guarantee for every operating condition. No values transferred between robot families."
+    }
+  ]
+}
