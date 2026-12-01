@@ -473,6 +473,14 @@
       "policy_deploy": {
         "value": "可将用户策略输出接入 SDK2 低层关节命令；需自行完成动作映射、频率与限位处理",
         "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/go2w"
+      },
+      "step_height": {
+        "value": "最大爬升落差 <70 cm（官网规格表 Max Climb Drop Height；非连续楼梯级高）",
+        "url": "https://www.unitree.com/go2-w/"
+      },
+      "max_slope": {
+        "value": "35°（官网规格表 Max Climb Angle）",
+        "url": "https://www.unitree.com/go2-w/"
       }
     },
     "variants": [
@@ -694,6 +702,18 @@
       },
       "terrain": {
         "value": "楼梯台阶 30 cm；高台 40–80 cm；斜坡约 45°（实验室口径）",
+        "url": "https://www.unitree.com/mobile/As2-W/"
+      },
+      "step_height": {
+        "value": "楼梯级高 30 cm；最大爬升高度约 0.4–0.8 m（X／EDU 官网规格表，实验室条件）",
+        "url": "https://www.unitree.com/mobile/As2-W/"
+      },
+      "max_slope": {
+        "value": "约 45°（X／EDU 官网规格表，实验室条件）",
+        "url": "https://www.unitree.com/mobile/As2-W/"
+      },
+      "protection": {
+        "value": "IP54（X／EDU 官网规格表）",
         "url": "https://www.unitree.com/mobile/As2-W/"
       }
     },

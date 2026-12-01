@@ -1,0 +1,36 @@
+{
+  "verified_on": "2026-12-02",
+  "publisher": "Unitree Robotics",
+  "scope": "Individually sourced Go2-W and As2-W terrain/protection values; no cross-model inheritance",
+  "sources": [
+    {
+      "robot_id": "unitree-go2-w",
+      "url": "https://www.unitree.com/go2-w/",
+      "applicable_variants": [
+        "go2w"
+      ],
+      "verified_parameters": {
+        "step_height": "最大爬升落差 <70 cm（官网规格表 Max Climb Drop Height；非连续楼梯级高）",
+        "max_slope": "35°（官网规格表 Max Climb Angle）"
+      }
+    },
+    {
+      "robot_id": "unitree-as2-w",
+      "url": "https://www.unitree.com/mobile/As2-W/",
+      "applicable_variants": [
+        "standard",
+        "edu"
+      ],
+      "verified_parameters": {
+        "step_height": "楼梯级高 30 cm；最大爬升高度约 0.4–0.8 m（X／EDU 官网规格表，实验室条件）",
+        "max_slope": "约 45°（X／EDU 官网规格表，实验室条件）",
+        "protection": "IP54（X／EDU 官网规格表）"
+      }
+    }
+  ],
+  "interpretation_notes": [
+    "Go2-W specification table says strictly less than 70 cm; do not replace it with the rounded marketing headline or interpret it as continuous stair height.",
+    "As2-W table specifies stair height separately from maximum climb height. Both X and EDU columns list the same values. Manufacturer states laboratory test conditions and configuration/application variability.",
+    "No ground clearance or Go2-W IP rating was inferred from other dimensions or robot models."
+  ]
+}
