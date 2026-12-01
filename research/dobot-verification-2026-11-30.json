@@ -1,0 +1,195 @@
+{
+  "verified_on": "2026-11-30",
+  "families": 13,
+  "configurations": 30,
+  "method": "厂商产品规格、原厂发布资料、原厂代码及明确署名的社区驱动；参数附直接来源，未确认字段留空。",
+  "scope_notes": [
+    "同系列SKU放入型号选择器，Atom D与双足Atom分开记录。",
+    "RoboPilot按开发方案链接，不作为独立本体。",
+    "Rover X1按轮腿形态归轮足；CES演示性能不作为额定性能。",
+    "SDK与模型按型号和固件限定，不从别的本体推定支持。"
+  ],
+  "entries": [
+    {
+      "id": "dobot-rover-x1",
+      "category": "wheeled",
+      "models": [
+        "Rover X1"
+      ],
+      "sources": [
+        "https://www.dobot-robots.com/insights/news/inffni-a-sub-brand-of-dobot-robotics-makes-its-mark-at-ces-2026.html",
+        "https://www.dobot.cn/news/blog/1445.html",
+        "https://www.dobot.cn/products/humanoid-robots/rover-x1.html"
+      ]
+    },
+    {
+      "id": "dobot-magician",
+      "category": "arm",
+      "models": [
+        "Magician",
+        "Magician Lite"
+      ],
+      "sources": [
+        "https://github.com/Dobot-Arm/DobotLink",
+        "https://github.com/Dobot-Arm/Magician_ROS",
+        "https://www.dobot-robots.com/products/education/magician-lite.html",
+        "https://www.dobot-robots.com/products/education/magician.html"
+      ]
+    },
+    {
+      "id": "dobot-mg400",
+      "category": "arm",
+      "models": [
+        "MG400"
+      ],
+      "sources": [
+        "https://github.com/Dobot-Arm/MG400_ROS",
+        "https://github.com/Dobot-Arm/TCP-IP-4Axis-Python",
+        "https://github.com/HarvestX/MG400_ROS2",
+        "https://www.dobot-robots.com/products/desktop-four-axis/mg400.html"
+      ]
+    },
+    {
+      "id": "dobot-m1-pro",
+      "category": "arm",
+      "models": [
+        "M1 Pro"
+      ],
+      "sources": [
+        "https://github.com/Dobot-Arm/MG400_ROS/blob/main/README-EN.md",
+        "https://github.com/Dobot-Arm/TCP-IP-4Axis-Python",
+        "https://www.dobot-robots.com/products/dobot-series/m1-pro.html"
+      ]
+    },
+    {
+      "id": "dobot-x-trainer",
+      "category": "bimanual",
+      "models": [
+        "X-Trainer（双Nova2标准平台）"
+      ],
+      "sources": [
+        "https://github.com/Dobot-Edu/X-Trainer-Data-Teleoperation-UI",
+        "https://github.com/Dobot-Edu/X-Trainer-Pi0.5-JAX",
+        "https://github.com/Dobot-Edu/X-trainer-tube/blob/main/assets/docs/README.md",
+        "https://www.dobot.cn/products/humanoid-robots/x-trainer.html?lang=cn"
+      ]
+    },
+    {
+      "id": "dobot-nova",
+      "category": "arm",
+      "models": [
+        "Nova 2",
+        "Nova 5"
+      ],
+      "sources": [
+        "https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4",
+        "https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4/tree/main/cra_description",
+        "https://github.com/Dobot-Arm/TCP-IP-Python-V4",
+        "https://www.dobot.cn/products/nova-series/dobot-nova-series.html",
+        "https://www.dobot.cn/service/download-center"
+      ]
+    },
+    {
+      "id": "dobot-cra",
+      "category": "arm",
+      "models": [
+        "CR3A",
+        "CR5A",
+        "CR7A",
+        "CR10A",
+        "CR12A",
+        "CR16A",
+        "CR20A",
+        "CR6AL",
+        "CR16AL",
+        "CR30A"
+      ],
+      "sources": [
+        "https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4",
+        "https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4/tree/main/cra_description",
+        "https://github.com/Dobot-Arm/TCP-IP-Python-V4",
+        "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html",
+        "https://www.dobot.cn/products/cra-series/dobot-cra-series.html",
+        "https://www.dobot.cn/service/download-center"
+      ]
+    },
+    {
+      "id": "dobot-magician-e6",
+      "category": "arm",
+      "models": [
+        "Magician E6"
+      ],
+      "sources": [
+        "https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4",
+        "https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4/tree/main/cra_description",
+        "https://github.com/Dobot-Arm/TCP-IP-Python-V4",
+        "https://www.dobot.cn/products/education/magician-e6.html",
+        "https://www.dobot.cn/service/download-center"
+      ]
+    },
+    {
+      "id": "dobot-crh",
+      "category": "arm",
+      "models": [
+        "CR7HT",
+        "CR12HT",
+        "CR30H",
+        "CR30HT",
+        "CR30H-Food"
+      ],
+      "sources": [
+        "https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4/tree/main/cr30h_moveit",
+        "https://www.dobot.cn/products/cr30h/cr-30h.html",
+        "https://www.dobot.cn/products/cr30h/crh.html",
+        "https://www.dobot.cn/service/download-center"
+      ]
+    },
+    {
+      "id": "dobot-vega7",
+      "category": "arm",
+      "models": [
+        "VEGA 7"
+      ],
+      "sources": [
+        "https://www.dobot.cn/news/blog/1647.html",
+        "https://www.dobot.cn/products/humanoid-robots/vega7.html"
+      ]
+    },
+    {
+      "id": "dobot-atom",
+      "category": "humanoid",
+      "models": [
+        "Standard 标准版",
+        "Max 旗舰版"
+      ],
+      "sources": [
+        "https://github.com/Dobot-Arm/dobot_atom_ros2",
+        "https://github.com/Dobot-Arm/dobot_atom_sdk",
+        "https://github.com/Dobot-Edu/Atom-Pi0.5-JAX",
+        "https://github.com/embodied-dobot/atom-locomotion-training",
+        "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+      ]
+    },
+    {
+      "id": "dobot-lumo",
+      "category": "compact",
+      "models": [
+        "L1 标准款",
+        "L1 旗舰款"
+      ],
+      "sources": [
+        "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+      ]
+    },
+    {
+      "id": "dobot-atom-d",
+      "category": "bimanual",
+      "models": [
+        "Atom D 数采版"
+      ],
+      "sources": [
+        "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+      ]
+    }
+  ]
+}

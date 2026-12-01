@@ -1,0 +1,377 @@
+{
+  "dobot-magician": {
+    "country": "中国",
+    "productUrl": "https://www.dobot-robots.com/products/education/magician.html",
+    "overview": {
+      "use": {
+        "value": "机器人教学、绘图、抓取与编程实验",
+        "url": "https://www.dobot-robots.com/products/education/magician.html"
+      }
+    },
+    "common": {
+      "sdk": {
+        "value": "原厂提供通信协议／程序库；DobotLink公开Magician与Lite的设备通信层",
+        "url": "https://github.com/Dobot-Arm/DobotLink"
+      }
+    },
+    "variants": [
+      {
+        "id": "magician",
+        "name": "Magician",
+        "fields": {
+          "joint_dof": {
+            "value": "4个旋转轴（底座、后臂、前臂、末端旋转）",
+            "url": "https://www.dobot-robots.com/products/education/magician.html"
+          },
+          "arm_payload": {
+            "value": "500 g",
+            "url": "https://www.dobot-robots.com/products/education/magician.html"
+          },
+          "reach": {
+            "value": "320 mm",
+            "url": "https://www.dobot-robots.com/products/education/magician.html"
+          },
+          "repeatability": {
+            "value": "±0.2 mm",
+            "url": "https://www.dobot-robots.com/products/education/magician.html"
+          },
+          "weight": {
+            "value": "3.4 kg（净重）",
+            "url": "https://www.dobot-robots.com/products/education/magician.html"
+          },
+          "walk_speed": {
+            "value": "250 g负载时 J1–J3最高320°/s，J4最高480°/s",
+            "url": "https://www.dobot-robots.com/products/education/magician.html"
+          },
+          "compute": {
+            "value": "Dobot集成控制器；上位机运行DobotLab／DobotStudio",
+            "url": "https://www.dobot-robots.com/products/education/magician.html"
+          },
+          "bus": {
+            "value": "USB；Wi-Fi／蓝牙为选配；可扩展I/O、UART与步进电机",
+            "url": "https://www.dobot-robots.com/products/education/magician.html"
+          },
+          "endurance": {
+            "value": "输入100–240 V AC；本体12 V / 6.5 A DC，最大78 W",
+            "url": "https://www.dobot-robots.com/products/education/magician.html"
+          },
+          "end_effector": {
+            "value": "可配气动夹爪、吸盘、笔夹、3D打印与激光附件",
+            "url": "https://www.dobot-robots.com/products/education/magician.html"
+          },
+          "teleop_data": {
+            "value": "支持手动拖动示教和轨迹回放",
+            "url": "https://www.dobot-robots.com/products/education/magician.html"
+          },
+          "ros2": {
+            "value": "原厂已核实资源为ROS 1 Kinetic示例；未据此标记ROS 2支持",
+            "url": "https://github.com/Dobot-Arm/Magician_ROS"
+          }
+        }
+      },
+      {
+        "id": "magician-lite",
+        "name": "Magician Lite",
+        "fields": {
+          "joint_dof": {
+            "value": "4个旋转轴（底座、后臂、前臂、末端工具）",
+            "url": "https://www.dobot-robots.com/products/education/magician-lite.html"
+          },
+          "arm_payload": {
+            "value": "250 g",
+            "url": "https://www.dobot-robots.com/products/education/magician-lite.html"
+          },
+          "reach": {
+            "value": "340 mm",
+            "url": "https://www.dobot-robots.com/products/education/magician-lite.html"
+          },
+          "repeatability": {
+            "value": "±0.2 mm",
+            "url": "https://www.dobot-robots.com/products/education/magician-lite.html"
+          },
+          "weight": {
+            "value": "2.4 kg（本体）；Magic Box外置控制器另98 g",
+            "url": "https://www.dobot-robots.com/products/education/magician-lite.html"
+          },
+          "walk_speed": {
+            "value": "J1–J3最高300°/s，J4最高200°/s",
+            "url": "https://www.dobot-robots.com/products/education/magician-lite.html"
+          },
+          "compute": {
+            "value": "Magic Box外置控制器：ARM Cortex-M4，168 MHz；支持MicroPython",
+            "url": "https://www.dobot-robots.com/products/education/magician-lite.html"
+          },
+          "bus": {
+            "value": "USB虚拟串口／串口；Magic Box另支持蓝牙、I/O、I²C、PWM与步进接口",
+            "url": "https://www.dobot-robots.com/products/education/magician-lite.html"
+          },
+          "endurance": {
+            "value": "输入100–240 V AC；12 V / 5 A DC，最大60 W",
+            "url": "https://www.dobot-robots.com/products/education/magician-lite.html"
+          },
+          "end_effector": {
+            "value": "笔夹、吸盘与软体夹爪；视觉／传感器套件选配",
+            "url": "https://www.dobot-robots.com/products/education/magician-lite.html"
+          },
+          "teleop_data": {
+            "value": "DobotLab支持示教回放、Blockly和Python编程",
+            "url": "https://www.dobot-robots.com/products/education/magician-lite.html"
+          }
+        }
+      }
+    ]
+  },
+  "dobot-mg400": {
+    "country": "中国",
+    "productUrl": "https://www.dobot-robots.com/products/desktop-four-axis/mg400.html",
+    "overview": {
+      "use": {
+        "value": "轻量搬运、上下料、装配与桌面自动化",
+        "url": "https://www.dobot-robots.com/products/desktop-four-axis/mg400.html"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "4个旋转轴；J1 ±160°，J2 −25°至85°，J3 −25°至105°，J4 ±360°",
+        "url": "https://www.dobot-robots.com/products/desktop-four-axis/mg400.html"
+      },
+      "arm_payload": {
+        "value": "额定500 g；最大750 g",
+        "url": "https://www.dobot-robots.com/products/desktop-four-axis/mg400.html"
+      },
+      "reach": {
+        "value": "440 mm",
+        "url": "https://www.dobot-robots.com/products/desktop-four-axis/mg400.html"
+      },
+      "repeatability": {
+        "value": "±0.05 mm",
+        "url": "https://www.dobot-robots.com/products/desktop-four-axis/mg400.html"
+      },
+      "weight": {
+        "value": "8 kg",
+        "url": "https://www.dobot-robots.com/products/desktop-four-axis/mg400.html"
+      },
+      "walk_speed": {
+        "value": "J1–J4最大关节速度均300°/s",
+        "url": "https://www.dobot-robots.com/products/desktop-four-axis/mg400.html"
+      },
+      "bus": {
+        "value": "TCP/IP、Modbus TCP",
+        "url": "https://www.dobot-robots.com/products/desktop-four-axis/mg400.html"
+      },
+      "endurance": {
+        "value": "100–240 V AC、50/60 Hz；额定48 V，功耗150 W",
+        "url": "https://www.dobot-robots.com/products/desktop-four-axis/mg400.html"
+      },
+      "compute": {
+        "value": "控制器集成本体；支持DobotStudio Pro／CRStudio",
+        "url": "https://www.dobot-robots.com/products/desktop-four-axis/mg400.html"
+      },
+      "teleop_data": {
+        "value": "支持拖动示教；需自行将运动与反馈接口封装为采集流程",
+        "url": "https://www.dobot-robots.com/products/desktop-four-axis/mg400.html"
+      },
+      "sdk": {
+        "value": "原厂公开四轴TCP/IP Python SDK，适配控制器V1.5.6.0及以上",
+        "url": "https://github.com/Dobot-Arm/TCP-IP-4Axis-Python"
+      },
+      "policy_deploy": {
+        "value": "可经Python SDK在外部上位机发送运动指令；需自行实现策略时序和状态反馈",
+        "url": "https://github.com/Dobot-Arm/TCP-IP-4Axis-Python"
+      },
+      "ros2": {
+        "value": "HarvestX社区ROS 2 Humble驱动，面向MG400固件1.5.6.0；非原厂驱动",
+        "url": "https://github.com/HarvestX/MG400_ROS2"
+      },
+      "urdf": {
+        "value": "原厂ROS仓库含mg400_description.urdf和RViz展示",
+        "url": "https://github.com/Dobot-Arm/MG400_ROS"
+      }
+    },
+    "variants": [
+      {
+        "id": "mg400",
+        "name": "MG400",
+        "fields": {}
+      }
+    ]
+  },
+  "dobot-m1-pro": {
+    "country": "中国",
+    "productUrl": "https://www.dobot-robots.com/products/dobot-series/m1-pro.html",
+    "overview": {
+      "use": {
+        "value": "轻工业装配、搬运、点胶与质量检测",
+        "url": "https://www.dobot-robots.com/products/dobot-series/m1-pro.html"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "4轴SCARA：J1/J2/J4旋转，J3升降平移（5–245 mm）",
+        "url": "https://www.dobot-robots.com/products/dobot-series/m1-pro.html"
+      },
+      "arm_payload": {
+        "value": "最大1.5 kg",
+        "url": "https://www.dobot-robots.com/products/dobot-series/m1-pro.html"
+      },
+      "reach": {
+        "value": "400 mm",
+        "url": "https://www.dobot-robots.com/products/dobot-series/m1-pro.html"
+      },
+      "repeatability": {
+        "value": "±0.02 mm",
+        "url": "https://www.dobot-robots.com/products/dobot-series/m1-pro.html"
+      },
+      "weight": {
+        "value": "15.7 kg",
+        "url": "https://www.dobot-robots.com/products/dobot-series/m1-pro.html"
+      },
+      "walk_speed": {
+        "value": "J1/J2最高180°/s，J3最高1000 mm/s，J4最高1000°/s",
+        "url": "https://www.dobot-robots.com/products/dobot-series/m1-pro.html"
+      },
+      "compute": {
+        "value": "控制箱集成于本体，支持DobotStudio Pro／CRStudio",
+        "url": "https://www.dobot-robots.com/products/dobot-series/m1-pro.html"
+      },
+      "bus": {
+        "value": "TCP/IP、Modbus TCP、Modbus RTU",
+        "url": "https://www.dobot-robots.com/products/dobot-series/m1-pro.html"
+      },
+      "sensors": {
+        "value": "支持碰撞检测；编码器接口用于动态抓取和跟踪",
+        "url": "https://www.dobot-robots.com/products/dobot-series/m1-pro.html"
+      },
+      "endurance": {
+        "value": "100–240 V AC，50/60 Hz",
+        "url": "https://www.dobot-robots.com/products/dobot-series/m1-pro.html"
+      },
+      "sdk": {
+        "value": "原厂开放MG400／M1 Pro四轴TCP/IP Python SDK，控制器V1.5.6.0及以上",
+        "url": "https://github.com/Dobot-Arm/TCP-IP-4Axis-Python"
+      },
+      "policy_deploy": {
+        "value": "外部上位机可通过TCP/IP Python SDK发送运动与状态命令，策略循环需自行实现",
+        "url": "https://github.com/Dobot-Arm/TCP-IP-4Axis-Python"
+      }
+    },
+    "variants": [
+      {
+        "id": "m1-pro",
+        "name": "M1 Pro",
+        "fields": {}
+      }
+    ]
+  },
+  "dobot-x-trainer": {
+    "country": "中国",
+    "productUrl": "https://www.dobot.cn/products/humanoid-robots/x-trainer.html?lang=cn",
+    "overview": {
+      "dof": {
+        "value": "双从臂12个旋转轴，夹爪与双主手另计",
+        "url": "https://www.dobot.cn/products/humanoid-robots/x-trainer.html?lang=cn"
+      },
+      "arm_payload": {
+        "value": "每条从臂额定2 kg",
+        "url": "https://www.dobot.cn/products/humanoid-robots/x-trainer.html?lang=cn"
+      },
+      "reach": {
+        "value": "每条从臂625 mm",
+        "url": "https://www.dobot.cn/products/humanoid-robots/x-trainer.html?lang=cn"
+      },
+      "repeatability": {
+        "value": "从臂0.05 mm",
+        "url": "https://www.dobot.cn/products/humanoid-robots/x-trainer.html?lang=cn"
+      },
+      "weight": {
+        "value": "从臂11 kg/条；主手1 kg/个；整套净重未公布",
+        "url": "https://www.dobot.cn/products/humanoid-robots/x-trainer.html?lang=cn"
+      },
+      "use": {
+        "value": "双臂遥操作、示教采集、模仿学习与VLA实机验证",
+        "url": "https://www.dobot.cn/products/humanoid-robots/x-trainer.html?lang=cn"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "双Nova2从臂各6个旋转轴；另有双6轴主手，夹爪独立开合",
+        "url": "https://www.dobot.cn/products/humanoid-robots/x-trainer.html?lang=cn"
+      },
+      "arm_payload": {
+        "value": "每条Nova2从臂额定2 kg",
+        "url": "https://www.dobot.cn/products/humanoid-robots/x-trainer.html?lang=cn"
+      },
+      "reach": {
+        "value": "从臂625 mm；主手437 mm",
+        "url": "https://www.dobot.cn/products/humanoid-robots/x-trainer.html?lang=cn"
+      },
+      "repeatability": {
+        "value": "从臂0.05 mm",
+        "url": "https://www.dobot.cn/products/humanoid-robots/x-trainer.html?lang=cn"
+      },
+      "weight": {
+        "value": "从臂11 kg/条、主手1 kg/个、夹爪0.6 kg/个（含相机／支架）；固定底座290 kg；非整套净重",
+        "url": "https://www.dobot.cn/products/humanoid-robots/x-trainer.html?lang=cn"
+      },
+      "walk_speed": {
+        "value": "固定式底座，无自主行驶速度",
+        "url": "https://www.dobot.cn/products/humanoid-robots/x-trainer.html?lang=cn"
+      },
+      "dimensions": {
+        "value": "固定底座使用尺寸1400×1000×1960 mm（含相机支架）；发货1500×1100×820 mm",
+        "url": "https://www.dobot.cn/products/humanoid-robots/x-trainer.html?lang=cn"
+      },
+      "base_drive": {
+        "value": "固定式一体底座；无移动驱动",
+        "url": "https://www.dobot.cn/products/humanoid-robots/x-trainer.html?lang=cn"
+      },
+      "sensors": {
+        "value": "3路深度相机，覆盖全局和手端；深度FOV 87°×58°、最高1280×720",
+        "url": "https://www.dobot.cn/products/humanoid-robots/x-trainer.html?lang=cn"
+      },
+      "compute": {
+        "value": "训练主机不标配；官网推荐i9-14900KF、RTX4090 24GB、32GB RAM、2TB存储",
+        "url": "https://www.dobot.cn/products/humanoid-robots/x-trainer.html?lang=cn"
+      },
+      "bus": {
+        "value": "主手USB；底座Ethernet／TCP/IP；相机USB2／USB3.1；端到端运动接口25 Hz（非运动速度）",
+        "url": "https://www.dobot.cn/products/humanoid-robots/x-trainer.html?lang=cn"
+      },
+      "endurance": {
+        "value": "外接100–240 V AC；主手DC12 V 2 A，底座150 W，从臂每条最高250 W",
+        "url": "https://www.dobot.cn/products/humanoid-robots/x-trainer.html?lang=cn"
+      },
+      "end_effector": {
+        "value": "双从手夹爪最大开合95 mm，支持力0–15 N",
+        "url": "https://www.dobot.cn/products/humanoid-robots/x-trainer.html?lang=cn"
+      },
+      "sdk": {
+        "value": "公开Web控制台及底层Python模块，可配置双臂、主手、夹爪和相机",
+        "url": "https://github.com/Dobot-Edu/X-Trainer-Data-Teleoperation-UI"
+      },
+      "policy_deploy": {
+        "value": "提供Pi0.5 JAX微调、policy server与X-Trainer实机client；可运行训练后的策略",
+        "url": "https://github.com/Dobot-Edu/X-Trainer-Pi0.5-JAX"
+      },
+      "teleop_data": {
+        "value": "双主手遥操作、三视角同步录制与PKL预览；支持采集数据转换为LeRobot",
+        "url": "https://github.com/Dobot-Edu/X-Trainer-Data-Teleoperation-UI"
+      },
+      "urdf": {
+        "value": "原厂LeIsaac项目说明包含X-Trainer URDF导入及碰撞／动力学调优",
+        "url": "https://github.com/Dobot-Edu/X-trainer-tube/blob/main/assets/docs/README.md"
+      },
+      "isaac_lab": {
+        "value": "原厂X-Trainer-LeIsaac工程：Isaac Sim 4.5／Isaac Lab 0.47.1，含任务、遥操作采集与模型评估",
+        "url": "https://github.com/Dobot-Edu/X-trainer-tube/blob/main/assets/docs/README.md"
+      }
+    },
+    "variants": [
+      {
+        "id": "standard",
+        "name": "X-Trainer（双Nova2标准平台）",
+        "fields": {}
+      }
+    ]
+  }
+}

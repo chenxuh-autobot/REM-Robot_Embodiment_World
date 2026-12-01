@@ -1,0 +1,349 @@
+[
+  {
+    "id": "dobot-magician",
+    "name": "DOBOT Magician",
+    "short_name": "Magician",
+    "maker": "DOBOT Robotics",
+    "maker_zh": "越疆机器人",
+    "category": "arm",
+    "summary": "面向教学、编程与桌面操作的四轴机械臂，包含 Magician 与独立规格的 Magician Lite。",
+    "release": {
+      "date": "2016-08",
+      "meaning": "厂商年表记录 Magician 于2016年8月发布；该时间不代表 Lite 的发布时间。",
+      "url": "https://www.dobot-robots.com/about/about-dobot?lang=en"
+    },
+    "official": [
+      {
+        "title": "产品官网",
+        "url": "https://www.dobot-robots.com/products/education/magician.html"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Magician 轴数",
+        "value": "4个旋转轴",
+        "url": "https://www.dobot-robots.com/products/education/magician.html"
+      },
+      {
+        "label": "Magician 负载／臂展",
+        "value": "500 g／320 mm",
+        "url": "https://www.dobot-robots.com/products/education/magician.html"
+      },
+      {
+        "label": "Lite 负载／臂展",
+        "value": "250 g／340 mm",
+        "url": "https://www.dobot-robots.com/products/education/magician-lite.html"
+      },
+      {
+        "label": "重复定位精度",
+        "value": "两者均为 ±0.2 mm",
+        "url": "https://www.dobot-robots.com/products/education/magician.html"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Magician",
+        "detail": "500 g负载、320 mm工作半径、3.4 kg净重；标准版与教育版主要为附件套装差异。",
+        "url": "https://www.dobot-robots.com/products/education/magician.html"
+      },
+      {
+        "name": "Magician Lite",
+        "detail": "250 g负载、340 mm工作半径、2.4 kg；Magic Box为外置控制器，独立列规格。",
+        "url": "https://www.dobot-robots.com/products/education/magician-lite.html"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "文档",
+        "title": "Magician 产品参数与原厂手册",
+        "url": "https://www.dobot-robots.com/products/education/magician.html",
+        "scope": "Magician 本体、标准／教育附件包、SDK与DobotLab。"
+      },
+      {
+        "kind": "文档",
+        "title": "Magician Lite 参数与手册",
+        "url": "https://www.dobot-robots.com/products/education/magician-lite.html",
+        "scope": "Lite 与 Magic Box 独立参数，勿套用 Magician 负载。"
+      },
+      {
+        "kind": "SDK",
+        "title": "DobotLink 开源设备通信层",
+        "url": "https://github.com/Dobot-Arm/DobotLink",
+        "scope": "厂商列明 Magician、Magician Lite、Magician Go 支持。"
+      },
+      {
+        "kind": "驱动",
+        "title": "原厂 Magician ROS 示例",
+        "url": "https://github.com/Dobot-Arm/Magician_ROS",
+        "scope": "ROS 1 Kinetic／Ubuntu16.04示例，不代表 ROS 2 支持。"
+      }
+    ],
+    "notes": [
+      "四轴桌面机械臂不能直接等同六轴姿态操作机械臂；滑轨和视觉套件属于扩展附件。",
+      "Lite的Magic Box参数与机械臂本体分开；外置控制器98 g不计作本体净重。",
+      "尚未核实原厂 Isaac Lab、MuJoCo及RL训练工程，未据教学虚拟实验室推定兼容。"
+    ],
+    "tags": [
+      "教育",
+      "桌面机械臂",
+      "四轴",
+      "拖动示教"
+    ]
+  },
+  {
+    "id": "dobot-mg400",
+    "name": "DOBOT MG400",
+    "short_name": "MG400",
+    "maker": "DOBOT Robotics",
+    "maker_zh": "越疆机器人",
+    "category": "arm",
+    "summary": "用于轻量搬运、上下料与桌面自动化的四轴机械臂，提供原厂TCP/IP SDK和ROS描述。",
+    "release": {
+      "date": "2020-12-22",
+      "meaning": "原厂新闻稿宣布MG400发布。",
+      "url": "https://www.dobot-robots.com/insights/news/dobot-eyes-the-industrial-market-and-launches-four-robots.html"
+    },
+    "official": [
+      {
+        "title": "产品官网",
+        "url": "https://www.dobot-robots.com/products/desktop-four-axis/mg400.html"
+      }
+    ],
+    "specs": [
+      {
+        "label": "关节自由度",
+        "value": "4个旋转轴",
+        "url": "https://www.dobot-robots.com/products/desktop-four-axis/mg400.html"
+      },
+      {
+        "label": "负载",
+        "value": "额定500 g，最大750 g",
+        "url": "https://www.dobot-robots.com/products/desktop-four-axis/mg400.html"
+      },
+      {
+        "label": "工作半径",
+        "value": "440 mm",
+        "url": "https://www.dobot-robots.com/products/desktop-four-axis/mg400.html"
+      },
+      {
+        "label": "重复定位精度",
+        "value": "±0.05 mm",
+        "url": "https://www.dobot-robots.com/products/desktop-four-axis/mg400.html"
+      },
+      {
+        "label": "本体重量",
+        "value": "8 kg",
+        "url": "https://www.dobot-robots.com/products/desktop-four-axis/mg400.html"
+      }
+    ],
+    "variants": [],
+    "resources": [
+      {
+        "kind": "文档",
+        "title": "MG400 参数与原厂手册",
+        "url": "https://www.dobot-robots.com/products/desktop-four-axis/mg400.html",
+        "scope": "本体参数、DobotStudio Pro与四轴机器人指南。"
+      },
+      {
+        "kind": "SDK",
+        "title": "原厂四轴TCP/IP Python SDK",
+        "url": "https://github.com/Dobot-Arm/TCP-IP-4Axis-Python",
+        "scope": "明确适配MG400／M1 Pro，控制器V1.5.6.0及以上。"
+      },
+      {
+        "kind": "仿真",
+        "title": "原厂MG400描述与RViz示例",
+        "url": "https://github.com/Dobot-Arm/MG400_ROS",
+        "scope": "包含URDF及ROS 1实机控制；RViz展示不等于动力学训练。"
+      },
+      {
+        "kind": "驱动",
+        "title": "MG400 ROS 2 社区驱动",
+        "url": "https://github.com/HarvestX/MG400_ROS2",
+        "scope": "HarvestX发布的Humble分支；非越疆原厂ROS 2驱动，要求固件1.5.6.0。"
+      }
+    ],
+    "notes": [
+      "额定负载500 g与最大负载750 g分开记录，工作姿态与末端附件影响实际可用负载。",
+      "原厂四轴SDK与六轴V4 SDK分属不同接口；不得直接套用CRA／Nova驱动。",
+      "尚未核实原厂Isaac Lab／MuJoCo训练工程或开放关节力矩控制。"
+    ],
+    "tags": [
+      "四轴",
+      "桌面自动化",
+      "TCP/IP",
+      "URDF"
+    ]
+  },
+  {
+    "id": "dobot-m1-pro",
+    "name": "DOBOT M1 Pro",
+    "short_name": "M1 Pro",
+    "maker": "DOBOT Robotics",
+    "maker_zh": "越疆机器人",
+    "category": "arm",
+    "summary": "集成控制器的四轴SCARA机械臂，面向轻工业装配、搬运与点胶。",
+    "release": {
+      "date": "",
+      "meaning": "尚未核实M1 Pro首发日期；不沿用2016年原始M1的发布时间。",
+      "url": "https://www.dobot-robots.com/products/dobot-series/m1-pro.html"
+    },
+    "official": [
+      {
+        "title": "产品官网",
+        "url": "https://www.dobot-robots.com/products/dobot-series/m1-pro.html"
+      }
+    ],
+    "specs": [
+      {
+        "label": "关节结构",
+        "value": "3个旋转轴＋1个升降平移轴",
+        "url": "https://www.dobot-robots.com/products/dobot-series/m1-pro.html"
+      },
+      {
+        "label": "最大负载",
+        "value": "1.5 kg",
+        "url": "https://www.dobot-robots.com/products/dobot-series/m1-pro.html"
+      },
+      {
+        "label": "工作半径",
+        "value": "400 mm",
+        "url": "https://www.dobot-robots.com/products/dobot-series/m1-pro.html"
+      },
+      {
+        "label": "重复定位精度",
+        "value": "±0.02 mm",
+        "url": "https://www.dobot-robots.com/products/dobot-series/m1-pro.html"
+      },
+      {
+        "label": "本体重量",
+        "value": "15.7 kg",
+        "url": "https://www.dobot-robots.com/products/dobot-series/m1-pro.html"
+      }
+    ],
+    "variants": [],
+    "resources": [
+      {
+        "kind": "文档",
+        "title": "M1 Pro 参数与原厂手册",
+        "url": "https://www.dobot-robots.com/products/dobot-series/m1-pro.html",
+        "scope": "运动范围、速度、供电与DobotStudio Pro指南。"
+      },
+      {
+        "kind": "SDK",
+        "title": "原厂四轴TCP/IP Python SDK",
+        "url": "https://github.com/Dobot-Arm/TCP-IP-4Axis-Python",
+        "scope": "明确列明M1 Pro，控制器V1.5.6.0及以上。"
+      },
+      {
+        "kind": "驱动",
+        "title": "原厂四轴ROS接口说明",
+        "url": "https://github.com/Dobot-Arm/MG400_ROS/blob/main/README-EN.md",
+        "scope": "README列明接口适配MG400／M1 Pro；仓库几何描述为MG400，勿当作M1 Pro URDF。"
+      }
+    ],
+    "notes": [
+      "M1 Pro为SCARA：J3是升降平移轴，不能写为四个旋转轴。",
+      "原厂MG400 ROS仓库提供共用通信接口，但其MG400几何模型不可当作M1 Pro本体模型。",
+      "尚未核实M1 Pro专用ROS 2、URDF、Isaac Lab、MuJoCo或RL训练工程。"
+    ],
+    "tags": [
+      "SCARA",
+      "四轴",
+      "轻工业",
+      "TCP/IP"
+    ]
+  },
+  {
+    "id": "dobot-x-trainer",
+    "name": "DOBOT X-Trainer",
+    "short_name": "X-Trainer",
+    "maker": "DOBOT Robotics",
+    "maker_zh": "越疆机器人",
+    "category": "bimanual",
+    "summary": "采用双Nova2从臂、双六轴主手和三视角相机的固定式遥操作与模仿学习平台。",
+    "release": {
+      "date": "2024-04-02",
+      "meaning": "原厂产品页明确记录X-Trainer发布时间。",
+      "url": "https://www.dobot.cn/products/humanoid-robots/x-trainer.html?lang=cn"
+    },
+    "official": [
+      {
+        "title": "产品官网",
+        "url": "https://www.dobot.cn/products/humanoid-robots/x-trainer.html?lang=cn"
+      }
+    ],
+    "specs": [
+      {
+        "label": "执行臂自由度",
+        "value": "双Nova2各6轴，共12个旋转轴；夹爪与主手另计",
+        "url": "https://www.dobot.cn/products/humanoid-robots/x-trainer.html?lang=cn"
+      },
+      {
+        "label": "单臂额定负载",
+        "value": "2 kg",
+        "url": "https://www.dobot.cn/products/humanoid-robots/x-trainer.html?lang=cn"
+      },
+      {
+        "label": "单臂工作半径",
+        "value": "625 mm",
+        "url": "https://www.dobot.cn/products/humanoid-robots/x-trainer.html?lang=cn"
+      },
+      {
+        "label": "重复定位精度",
+        "value": "0.05 mm（从臂）",
+        "url": "https://www.dobot.cn/products/humanoid-robots/x-trainer.html?lang=cn"
+      },
+      {
+        "label": "动作接口",
+        "value": "25 Hz端到端运动接口",
+        "url": "https://www.dobot.cn/products/humanoid-robots/x-trainer.html?lang=cn"
+      }
+    ],
+    "variants": [
+      {
+        "name": "X-Trainer（标准配置）",
+        "detail": "2条Nova2从臂＋2个6轴主手＋2个夹爪＋3路深度相机＋固定底座；训练主机不标配。",
+        "url": "https://www.dobot.cn/products/humanoid-robots/x-trainer.html?lang=cn"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "文档",
+        "title": "X-Trainer 原厂配置与参数",
+        "url": "https://www.dobot.cn/products/humanoid-robots/x-trainer.html?lang=cn",
+        "scope": "主手、从臂、夹爪、固定底座分别列规格。"
+      },
+      {
+        "kind": "SDK",
+        "title": "遥操作、采集与推理Web控制台",
+        "url": "https://github.com/Dobot-Edu/X-Trainer-Data-Teleoperation-UI",
+        "scope": "Dobot-Edu开源：硬件配置、双臂采集、PKL预览和Diffusion Policy推理。"
+      },
+      {
+        "kind": "数据",
+        "title": "Pi0.5 数据转换、微调与实机推理",
+        "url": "https://github.com/Dobot-Edu/X-Trainer-Pi0.5-JAX",
+        "scope": "原厂教育团队发布；采集数据转LeRobot，支持Pi0.5全参／LoRA微调及实机闭环验证。"
+      },
+      {
+        "kind": "仿真",
+        "title": "X-Trainer Isaac Lab／LeIsaac工程",
+        "url": "https://github.com/Dobot-Edu/X-trainer-tube/blob/main/assets/docs/README.md",
+        "scope": "含X-Trainer模型导入、三视角相机、真实Leader控制仿真、HDF5采集与LeRobot评估。"
+      }
+    ],
+    "notes": [
+      "从臂每条11 kg、主手每个1 kg、夹爪每个0.6 kg（含相机和支架）分别记录；290 kg是固定底座参数，不是整套净重。",
+      "原厂推荐RTX4090训练电脑属于非标配项，不能作为机器人内置算力。",
+      "开源工程以遥操作和模仿学习为主，未据Isaac Lab框架名称推定已提供RL训练策略。"
+    ],
+    "tags": [
+      "双臂",
+      "遥操作",
+      "模仿学习",
+      "VLA",
+      "Nova2"
+    ]
+  }
+]

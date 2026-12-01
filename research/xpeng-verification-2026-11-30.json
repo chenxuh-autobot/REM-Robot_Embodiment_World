@@ -1,0 +1,25 @@
+{
+  "verified_on": "2026-11-30",
+  "id": "xpeng-iron",
+  "versions": [
+    {
+      "name": "IRON 2026 · 现行官网配置",
+      "id": "iron-2026",
+      "sourced_fields": 10
+    },
+    {
+      "name": "IRON 2025 · 科技日版",
+      "id": "iron-2025",
+      "sourced_fields": 7
+    }
+  ],
+  "sources": [
+    "https://www.xiaopeng.com/airobot.html",
+    "https://www.xiaopeng.com/news/company_news/5511.html",
+    "https://www.xiaopeng.com/news/company_news/5628.html",
+    "https://www.xpeng.com/pressroom/news/01a212b0d830a1e838d68a02a2110174",
+    "https://github.com/xpeng-robotics/UniT",
+    "https://xpeng-robotics.github.io/fe0/"
+  ],
+  "scope": "2026官网参数与2025科技日参数分别记录。未将2024初代尺寸复用，研究GR1模型不作为IRON仿真资产。"
+}

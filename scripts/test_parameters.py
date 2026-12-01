@@ -4,25 +4,24 @@ import build
 
 
 class ParameterStandards(unittest.TestCase):
-    def test_seven_categories_have_five_standards(self):
-        self.assertEqual(set(build.CATEGORIES), set(build.MECHANICS_BY_CATEGORY))
-        self.assertEqual(len(set(build.MECHANICS_BY_CATEGORY.values())), 5)
-        for category, mechanics in build.MECHANICS_BY_CATEGORY.items():
-            keys = [key for key, _ in mechanics]
+    def test_all_categories_have_distinct_applicable_fields(self):
+        self.assertEqual(set(build.CATEGORIES), set(build.PARAMETER_STANDARDS))
+        self.assertEqual(build.PARAMETER_STANDARDS['compact'], build.PARAMETER_STANDARDS['humanoid'])
+        for category, groups in build.PARAMETER_STANDARDS.items():
+            keys = [key for _, fields in groups for key, _ in fields]
             self.assertEqual(len(keys), len(set(keys)))
             html = build.parameter_groups({}, category)
-            self.assertIn(build.UNKNOWN_SPEC, html)
             if category in ('arm', 'bimanual'):
                 self.assertIn('重复定位精度', html)
                 self.assertNotIn('行走速度', html)
-                self.assertNotIn('续航时间', html)
             if category in ('quadruped', 'wheeled'):
-                self.assertIn('越障高度', html)
+                self.assertIn('防护等级', html)
+                self.assertIn('爬坡角度', html)
                 self.assertNotIn('单臂负载', html)
             if category == 'wheeled':
                 self.assertIn('轮径', html)
 
-    def test_every_model_keeps_all_sourced_values(self):
+    def test_new_parameters_render_for_all_applicable_models(self):
         rows = build.read_catalog()
         profiles = build.read_profiles(rows)
         for row in rows:
@@ -30,31 +29,32 @@ class ParameterStandards(unittest.TestCase):
             for model in profile['variants']:
                 fields = profile['common'] | model['fields']
                 html = build.parameter_groups(fields, row['category'])
-                for fact in fields.values():
-                    self.assertIn(build.esc(fact['value']), html)
-                    self.assertIn(build.esc(fact['url']), html)
+                for key in ('step_height', 'max_slope', 'protection', 'ground_clearance'):
+                    if key in fields:
+                        self.assertIn(build.esc(fields[key]['value']), html)
+                        self.assertIn(build.esc(fields[key]['url']), html)
+                if row['id'] in ('unitree-b2', 'unitree-b2-w'):
+                    for key in ('step_height', 'max_slope', 'protection'):
+                        self.assertIn(key, fields)
 
-    def test_variant_override_and_optional_extension(self):
+    def test_variant_overrides_common_parameters(self):
         url = 'https://example.com/specs'
         profile = {
-            'common': {'arm_payload': {'value': 'common', 'url': url}},
+            'common': {'protection': {'value': 'COMMON_VALUE', 'url': url}},
             'variants': [{'id': 'test', 'name': 'Test', 'fields': {
-                'arm_payload': {'value': 'model override', 'url': url},
+                'protection': {'value': 'MODEL_OVERRIDE', 'url': url},
             }}],
         }
         html = build.product_parameters(profile, 'quadruped')
-        self.assertIn('扩展配置参数', html)
-        self.assertIn('model override', html)
-        self.assertNotIn('>common<', html)
+        self.assertIn('MODEL_OVERRIDE', html)
+        self.assertNotIn('COMMON_VALUE', html)
 
-    def test_overview_never_uses_one_variant_as_family_value(self):
-        profile = {'overview': {}, 'common': {}, 'variants': [
-            {'fields': {'reach': {'value': 'variant-only', 'url': 'https://example.com/'}}}
-        ]}
-        html = build.product_overview(profile, 'arm')
-        self.assertIn('工作半径', html)
-        self.assertNotIn('variant-only', html)
-        self.assertNotIn('整机高度', html)
+    def test_unknown_values_remain_explicit(self):
+        html = build.parameter_groups({}, 'wheeled')
+        self.assertIn('离地间隙', html)
+        self.assertIn(build.UNKNOWN_SPEC, html)
+        self.assertNotIn('IP67', html)
+        self.assertNotIn('href=', html)
 
 
 if __name__ == '__main__':

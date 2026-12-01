@@ -20,9 +20,17 @@
 
 新增企业产品记录存放在 `company-additions.json`，对应型号详情在 `company-additions-profiles.json`，与原有分类数据一同参与构建。
 
-各类本体共用页面布局，参数由 `scripts/build.py` 中的分类标准决定。分型号详情存放在 `*-profiles.json`，其中 `humanoid-profiles.json` 收录三类人形，`arm-profiles.json` 收录单臂，`bimanual-profiles.json` 收录双臂，`legged-profiles.json` 收录四足和轮足。每条记录用条目 ID 关联目录，包含国家、官网入口、整机概览、共有参数和具体型号。共有参数适用于该记录下所有型号，型号字段优先显示。
+各类本体共用详情布局，详细参数按类别采用五套独立标准。分型号详情存放在 `*-profiles.json`，其中 `humanoid-profiles.json` 收录原有人形，`company-additions-profiles.json` 收录新增企业产品，`arm-profiles.json` 收录单臂，`bimanual-profiles.json` 收录双臂，`legged-profiles.json` 收录四足和轮足。每条记录用条目 ID 关联目录，包含国家、官网入口、分类整机概览、共有参数和具体型号。共有参数适用于该记录下所有型号，型号字段优先显示。
 
-每个已核实参数都带来源链接，空缺显示为「暂无可核实的公开资料」。固定供电、无移动底盘及无机械臂等情况按本体适用范围标注。机械性能还可补充本体尺寸、重量、工作半径、重复定位精度与整机负载。机型配图在 `media.json` 标注官方产品图或实机画面及其来源。
+| 详情标准 | 适用类别 | 核心机械指标 |
+|---|---|---|
+| 双足人形 | 半尺寸、全尺寸人形 | 自由度、关节扭矩、单臂负载、步速、续航 |
+| 机械臂 | 单臂、双臂机械臂 | 末端负载、工作半径／工作空间、重复定位精度、双臂遥操作或底盘配置 |
+| 轮式人形 | 轮式人形 | 上身操作、作业高度、末端执行器、底盘驱动与续航 |
+| 四足 | 四足机器人 | 腿部自由度、地形通过能力、整机负载、步速与续航 |
+| 轮足 | 轮足机器人 | 腿部与轮轴自由度、轮径／轮端扭矩、越障能力、负载与续航 |
+
+每套标准还列出适用的计算、感知、控制接口与开发能力。每个已核实参数都带来源链接，空缺显示为「暂无可核实的公开资料」。不同型号的参数及接口以对应型号为准。机型配图在 `media.json` 标注官方产品图或实机画面及其来源。
 
 ## 首页配图
 
@@ -34,22 +42,12 @@ Asset type: original landscape hero artwork for a bilingual embodied AI robot ca
 Scene: an editorial studio photograph of three invented robotic embodiments in a dark robotics lab. A graphite and brushed-aluminum compact biped with a narrow rectangular sensor visor stands in the central-right middle distance. A wheel-legged field robot lower left and a single white and dark-metal bench manipulator farther right make the montage read as a varied hardware collection. Make the mechanisms plausible and distinct. The entire robots and important details fit with breathing room; allow safe overscan at every edge for responsive crops. Strong tonal depth against a near-black studio, cool metallic surfaces, restrained warm coral-red edge lighting, soft haze only in the far background, subtle hard-floor reflections. Sophisticated engineered realism, sharp hardware photography, sculptural silhouettes, crisp readable image at small screen width. Use no visual identity of any real product or manufacturer. No Unitree G1 references, logos, lettering, diagrams, data overlays, watermarks, frames or borders. Do not place any text in the image.
 ```
 
-## 分类参数标准
+首屏概览也使用五套类别标准（`OVERVIEW_STANDARDS`）。半尺寸与全尺寸人形共用一套，单臂与双臂共用一套，其余三类各自独立；同类条目字段和顺序保持一致。优先采用明确的家族概览，再使用各型号共有值；型号不同或资料不齐时指向本体参数，避免把单个配置当成全系列。售价与供货折叠展示，保留来源。机械臂集成平台引用部件性能时明确标明部件口径。
 
-七个类别使用五套详细机械参数标准：
+2026-11-30 进行了全站缺项核实，覆盖59个条目与149个配置，新增325项带来源资料，修订24项既有资料。按型号展开后补齐441个详细参数单元格，概览缺项由62项降至41项。计数包括明确的不适用、开发权限和版本条件，并非全部为实测数值。[核实范围、来源与剩余缺项](../research/verification-2026-11-30.json) 可用于后续维护。缺项不等于产品不支持该功能。
 
-| 类别 | 主要参数 |
-|---|---|
-| 半尺寸、全尺寸人形 | 尺寸、重量、关节自由度、扭矩、单臂负载、行走速度、续航 |
-| 单臂、双臂机械臂 | 尺寸、重量、机械臂自由度、单臂负载、工作半径、重复定位精度、运动速度、扭矩 |
-| 轮式人形 | 尺寸、重量、关节自由度、单臂负载、工作半径、重复定位精度、整机负载、底盘移动速度、续航、转弯半径 |
-| 四足 | 尺寸、重量、腿部关节自由度、扭矩、整机负载、行走速度、续航、越障高度、爬坡角度、防护等级 |
-| 轮足 | 尺寸、重量、关节自由度（含轮驱口径）、扭矩、整机负载、轮足移动速度、续航、轮径、离地间隙、越障高度、爬坡角度、防护等级 |
+越疆产品分组存放在 `dobot-*.json` 及对应的 `*-profiles.json` 中。系列内按型号切换参数；Atom D 与双足 Atom 分开收录，Rover X1 按轮腿结构归入轮足。RoboPilot 作为兼容机械臂的开发方案链接。公开演示数据、首发价格与额定规格分别注明口径，未核实的 SKU 权限与参数不作推断。
 
-计算、传感器、总线和开发资源继续使用共有分组。标准内未公开的参数始终显示「暂无可核实的公开资料」。有来源的额外配置参数单列在扩展配置中，例如 Spot Arm 的负载；不会丢弃已有来源或用推测填充新字段。固定机械臂不默认要求续航，四足与轮足不默认要求单臂负载。
+### 地形与防护的独立字段
 
-概览也按类别选择字段：人形显示高度、自由度和重量；机械臂显示工作半径、机械臂自由度和单臂负载；轮式人形显示高度、单臂负载和底盘速度；四足与轮足显示重量、整机负载和移动速度。各类同时保留应用、售价和量产情况。概览仅使用 overview 或 common 的已核实数据，不从某个具体型号推断整个系列；型号差异在下方选择型号查看。
-
-新增字段：`turning_radius`、`step_height`、`max_slope`、`protection`、`wheel_diameter`、`ground_clearance`。这些字段与现有参数一样必须提供 value 和 https 来源。此变更定义字段，不补造实机参数。
-
-验证：`python3 -m unittest discover -s scripts -p 'test_*.py'`，再运行构建及 `--check`。
+四足及轮足参数标准额外提供 `step_height`（越障高度）、`max_slope`（爬坡角度）、`protection`（防护等级）；轮足另有 `ground_clearance`（离地间隙）。保留原 `terrain` 综合描述及其来源。厂商给出的 >45° 是能力下界，不写成精确最大值；单次正向跨越与连续爬楼梯的台阶高度分开说明。缺少公开资料的字段保持未知，不在型号间套用防护等级或通过能力。

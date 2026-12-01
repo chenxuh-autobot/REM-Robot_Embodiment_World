@@ -68,6 +68,14 @@
       "rl_training": {
         "value": "作者代码以模仿学习为主，尚未核实 ALOHA 2 原厂 RL 训练工程",
         "url": "https://aloha-2.github.io/"
+      },
+      "base_drive": {
+        "value": "台面固定框架，无移动底盘",
+        "url": "https://docs.trossenrobotics.com/aloha_docs/2.0/specifications.html"
+      },
+      "end_effector": {
+        "value": "ViperX 从臂与 WidowX 主臂均配两指夹爪，ALOHA 版本专用手指",
+        "url": "https://docs.trossenrobotics.com/aloha_docs/2.0/specifications.html"
       }
     },
     "variants": [
@@ -162,7 +170,12 @@
         "url": "https://docs.trossenrobotics.com/aloha_docs/2.0/specifications.html"
       }
     },
-    "common": {},
+    "common": {
+      "base_drive": {
+        "value": "斯坦福原型采用 AgileX TRACER 两轮差速底盘",
+        "url": "https://arxiv.org/html/2401.02117"
+      }
+    },
     "variants": [
       {
         "id": "stanford",
@@ -223,6 +236,14 @@
           "teleop_data": {
             "value": "作者开放整机遥操、示教数据与训练入口",
             "url": "https://mobile-aloha.github.io/"
+          },
+          "reach": {
+            "value": "原型可作业高度约 0.65–2.0 m，向底盘外伸约 1 m；非单臂球形半径",
+            "url": "https://arxiv.org/html/2401.02117"
+          },
+          "end_effector": {
+            "value": "主从操作臂配两指夹爪",
+            "url": "https://arxiv.org/html/2401.02117"
           }
         }
       },
@@ -273,6 +294,30 @@
           "teleop_data": {
             "value": "原厂移动版支持主从臂、底盘与多相机采集",
             "url": "https://github.com/Interbotix/aloha"
+          },
+          "base_drive": {
+            "value": "SLATE 移动底盘，区别于斯坦福 TRACER 原型",
+            "url": "https://docs.trossenrobotics.com/aloha_docs/2.0/specifications.html"
+          },
+          "arm_payload": {
+            "value": "ViperX 300S 从臂建议工作负载每臂 0.75 kg，按臂展工况",
+            "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/avx300s.html"
+          },
+          "reach": {
+            "value": "所配 ViperX 300S 从臂工作半径 750 mm，整机工作空间取决于安装",
+            "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/avx300s.html"
+          },
+          "repeatability": {
+            "value": "所配 ViperX 300S 约 1 mm，非移动底盘定位精度",
+            "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/avx300s.html"
+          },
+          "end_effector": {
+            "value": "ALOHA 版本 ViperX／WidowX 两指夹爪，物料表含专用手指",
+            "url": "https://docs.trossenrobotics.com/aloha_docs/2.0/specifications.html"
+          },
+          "bus": {
+            "value": "主从臂经 USB 接入 DYNAMIXEL 串行总线，SLATE 底盘使用配套驱动",
+            "url": "https://docs.trossenrobotics.com/aloha_docs/2.0/specifications.html"
           }
         }
       }
@@ -295,7 +340,16 @@
         "url": "https://global.agilex.ai/products/cobot-magic-bimanual-teleoperation-platform-mobile-aloha"
       }
     },
-    "common": {},
+    "common": {
+      "base_drive": {
+        "value": "TRACER 2.0，两轮差速",
+        "url": "https://www.agilex.ai/news/6accaf530e51cea781bd7ed0"
+      },
+      "end_effector": {
+        "value": "所配 PiPER 主从臂采用电动平行夹爪，具体末端依交付套件",
+        "url": "https://github.com/agilexrobotics/aloha-agilex"
+      }
+    },
     "variants": [
       {
         "id": "integrated",
@@ -352,6 +406,18 @@
           "teleop_data": {
             "value": "四臂主从同步示教，原厂 data_tools 提供数据转换",
             "url": "https://github.com/agilexrobotics/data_tools"
+          },
+          "arm_payload": {
+            "value": "所配 PiPER 单臂额定 1.5 kg，集成工况需核对",
+            "url": "https://global.agilex.ai/products/piper-6-dof-robotic-arm"
+          },
+          "reach": {
+            "value": "所配 PiPER 单臂工作半径 626 mm",
+            "url": "https://global.agilex.ai/products/piper-6-dof-robotic-arm"
+          },
+          "repeatability": {
+            "value": "所配 PiPER 标称 ±0.1 mm，非整机定位精度",
+            "url": "https://global.agilex.ai/products/piper-6-dof-robotic-arm"
           }
         }
       }
@@ -418,6 +484,10 @@
       "teleop_data": {
         "value": "原厂 dora 数据采集工程支持示教端、VR 与仿真",
         "url": "https://github.com/enactic/dora-openarm-data-collection"
+      },
+      "base_drive": {
+        "value": "固定式机械臂／工作站或穿戴式示教机构，无自主移动底盘",
+        "url": "https://docs.openarm.dev/overview/whats-new-in-2.0/"
       }
     },
     "variants": [
@@ -450,15 +520,31 @@
             "url": "https://github.com/enactic/openarm_mujoco"
           },
           "isaac_lab": {
-            "value": "原厂 Isaac Lab 仿真与任务工程",
-            "url": "https://github.com/enactic/openarm_isaac_lab"
+            "value": "原厂仓库 PR #18 提供 V2+Cell USD 与任务，当前仍为未合并贡献，需单独核对分支",
+            "url": "https://github.com/enactic/openarm_isaac_lab/pull/18"
           },
           "rl_training": {
-            "value": "原厂 Isaac Lab 工程提供强化学习任务，按硬件版本选择",
-            "url": "https://github.com/enactic/openarm_isaac_lab"
+            "value": "V2+Cell 任务见未合并 PR #18；main 的既有任务需检查资产版本后使用",
+            "url": "https://github.com/enactic/openarm_isaac_lab/pull/18"
           },
           "reach": {
             "value": "单臂臂展 606 mm（原厂产品图）",
+            "url": "https://docs.openarm.dev/hardware/openarm-2.0/general/"
+          },
+          "weight": {
+            "value": "约 5.5 kg／臂（2.0 本体，不含整套工作站）",
+            "url": "https://docs.openarm.dev/hardware/openarm-2.0/general/"
+          },
+          "end_effector": {
+            "value": "紧凑电动夹爪、可更换手指，内置 Arducam B0495 USB 相机",
+            "url": "https://docs.openarm.dev/hardware/openarm-2.0/gripper/"
+          },
+          "dimensions": {
+            "value": "原厂图示安装高度 773 mm，底板 190 × 250 mm；臂姿态另计",
+            "url": "https://docs.openarm.dev/hardware/openarm-2.0/general/"
+          },
+          "bus": {
+            "value": "整机原厂图标称 1 kHz CAN-FD 控制，需匹配电机和驱动版本",
             "url": "https://docs.openarm.dev/hardware/openarm-2.0/general/"
           }
         }
@@ -482,6 +568,26 @@
           "mujoco": {
             "value": "原厂维护 v1 的 MJCF 场景",
             "url": "https://github.com/enactic/openarm_mujoco"
+          },
+          "end_effector": {
+            "value": "连杆驱动平行夹爪，不含二代内置相机",
+            "url": "https://docs.openarm.dev/overview/whats-new-in-2.0/"
+          },
+          "arm_payload": {
+            "value": "标称 4.1 kg／峰值 6.0 kg，含末端；原厂说明与 2.0 相同载荷口径",
+            "url": "https://docs.openarm.dev/overview/whats-new-in-2.0/"
+          },
+          "max_torque": {
+            "value": "同 2.0 电机阵列，峰值模组 7／27／40 N·m；非末端负载",
+            "url": "https://docs.openarm.dev/overview/whats-new-in-2.0/"
+          },
+          "isaac_lab": {
+            "value": "原厂 main 提供单／双臂 Reach、Lift、Drawer 环境，测试版本 Isaac Lab 2.3.0",
+            "url": "https://github.com/enactic/openarm_isaac_lab"
+          },
+          "rl_training": {
+            "value": "原厂 main 含 rsl_rl／rl_games／skrl 训练入口与四个操作任务",
+            "url": "https://github.com/enactic/openarm_isaac_lab"
           }
         }
       },
@@ -512,6 +618,34 @@
           "reach": {
             "value": "单臂臂展 606 mm（原厂产品图）",
             "url": "https://docs.openarm.dev/hardware/openarm-2.0/general/"
+          },
+          "weight": {
+            "value": "约 100 kg／Cell，实际随相机及电脑配置变化",
+            "url": "https://docs.openarm.dev/hardware/openarm-cell/general/"
+          },
+          "endurance": {
+            "value": "约 480 W 加所装 PC 功耗，使用外接电源",
+            "url": "https://docs.openarm.dev/hardware/openarm-cell/general/"
+          },
+          "end_effector": {
+            "value": "采用 2.0 紧凑夹爪与可更换手指，按 Cell 工装配置",
+            "url": "https://docs.openarm.dev/overview/whats-new-in-2.0/"
+          },
+          "max_torque": {
+            "value": "2.0 臂电机模组峰值 7／27／40 N·m",
+            "url": "https://docs.openarm.dev/hardware/openarm-2.0/motor/"
+          },
+          "isaac_lab": {
+            "value": "原厂仓库 PR #18 提供 V2+Cell USD 与任务，当前仍为未合并贡献，需单独核对分支",
+            "url": "https://github.com/enactic/openarm_isaac_lab/pull/18"
+          },
+          "rl_training": {
+            "value": "V2+Cell 任务见未合并 PR #18；main 的既有任务需检查资产版本后使用",
+            "url": "https://github.com/enactic/openarm_isaac_lab/pull/18"
+          },
+          "dimensions": {
+            "value": "外部尺寸约 1100（宽）×926（深）×1883（高）mm",
+            "url": "https://docs.openarm.dev/hardware/openarm-cell/general/"
           }
         }
       },
@@ -536,16 +670,48 @@
             "url": "https://docs.openarm.dev/overview/whats-new-in-2.0/"
           },
           "teleop_data": {
-            "value": "作为同构采集主臂，公开进度以 KER 文档为准",
-            "url": "https://docs.openarm.dev/overview/whats-new-in-2.0/"
+            "value": "原厂公开 KER 左右臂标定治具与校准流程，设计仍在发布进程中",
+            "url": "https://docs.openarm.dev/hardware/openarm-ker/calibration-workflow/"
           },
           "bus": {
-            "value": "无动力示教机构，感知通信接口以正式发布资料为准",
-            "url": "https://docs.openarm.dev/overview/whats-new-in-2.0/"
+            "value": "带独立 ID 的编码器模块菊花链串联，具体上位机接口按公开实现",
+            "url": "https://docs.openarm.dev/hardware/openarm-ker/encoder-module/"
           },
           "compute": {
             "value": "示教主臂由外部采集机处理，配套方案待正式发布",
             "url": "https://docs.openarm.dev/overview/whats-new-in-2.0/"
+          },
+          "weight": {
+            "value": "约 1.7 kg（无动力 KER 主臂设备）",
+            "url": "https://docs.openarm.dev/hardware/openarm-ker/general/"
+          },
+          "reach": {
+            "value": "单侧肩轴至手柄图示 395.2 mm；同构连杆缩至 2.0 的 70%",
+            "url": "https://docs.openarm.dev/hardware/openarm-ker/general/"
+          },
+          "max_torque": {
+            "value": "无驱动电机，主动输出扭矩不适用",
+            "url": "https://docs.openarm.dev/hardware/openarm-ker/general/"
+          },
+          "arm_payload": {
+            "value": "无动力示教输入设备，操作臂额定负载指标不适用",
+            "url": "https://docs.openarm.dev/hardware/openarm-ker/general/"
+          },
+          "sensors": {
+            "value": "各轴磁编码器，7+1 自由度输入模组可串联读取",
+            "url": "https://docs.openarm.dev/hardware/openarm-ker/encoder-module/"
+          },
+          "dimensions": {
+            "value": "原厂图示纵向尺寸 420 mm、双肩间距 213.5 mm",
+            "url": "https://docs.openarm.dev/hardware/openarm-ker/general/"
+          },
+          "end_effector": {
+            "value": "左右示教手柄与夹爪触发输入，无主动抓取输出",
+            "url": "https://docs.openarm.dev/hardware/openarm-ker/calibration-workflow/"
+          },
+          "rl_training": {
+            "value": "无动力主臂作为示教输入，自身执行强化学习策略不适用",
+            "url": "https://docs.openarm.dev/hardware/openarm-ker/general/"
           }
         }
       }

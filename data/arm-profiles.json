@@ -60,6 +60,10 @@
       "teleop_data": {
         "value": "LeRobot 支持主从臂遥操作、图像采集和数据集录制",
         "url": "https://huggingface.co/docs/lerobot/so101"
+      },
+      "end_effector": {
+        "value": "舵机驱动两指夹爪，作者另提供 TPU 柔顺夹指设计",
+        "url": "https://github.com/TheRobotStudio/SO-ARM100"
       }
     },
     "variants": [
@@ -78,6 +82,14 @@
           "max_torque": {
             "value": "12 V STS3215 舵机标称堵转扭矩 30 kg·cm，约 2.94 N·m。非连续工作扭矩",
             "url": "https://github.com/TheRobotStudio/SO-ARM100"
+          },
+          "isaac_lab": {
+            "value": "NVIDIA 官方 SO-101 教程含状态／腕相机任务，实机需按电压与标定适配",
+            "url": "https://github.com/isaac-sim/IsaacLabTutorial"
+          },
+          "rl_training": {
+            "value": "官方教程提供 RSL-RL PPO 状态教师与视觉策略蒸馏训练",
+            "url": "https://github.com/isaac-sim/IsaacLabTutorial"
           }
         }
       },
@@ -96,6 +108,14 @@
           "max_torque": {
             "value": "7.4 V 舵机在 6 V 下标称堵转扭矩 16.5 kg·cm，约 1.62 N·m。非连续工作扭矩",
             "url": "https://github.com/TheRobotStudio/SO-ARM100"
+          },
+          "isaac_lab": {
+            "value": "NVIDIA 官方 SO-101 教程含状态／腕相机任务，实机需按电压与标定适配",
+            "url": "https://github.com/isaac-sim/IsaacLabTutorial"
+          },
+          "rl_training": {
+            "value": "官方教程提供 RSL-RL PPO 状态教师与视觉策略蒸馏训练",
+            "url": "https://github.com/isaac-sim/IsaacLabTutorial"
           }
         }
       },
@@ -109,6 +129,18 @@
           },
           "sensors": {
             "value": "关节编码器。主臂减速比按轴采用 1:191、1:345、1:147",
+            "url": "https://huggingface.co/docs/lerobot/so101"
+          },
+          "isaac_lab": {
+            "value": "官方 SO-101 主臂遥操示例；需自行编译 Isaac Capture 的 so101_leader 插件",
+            "url": "https://github.com/isaac-sim/IsaacLab/blob/main/docs/source/features/isaac_teleop.rst"
+          },
+          "rl_training": {
+            "value": "示教主臂作为输入设备，自身策略训练不适用",
+            "url": "https://github.com/isaac-sim/IsaacLab/blob/main/docs/source/features/isaac_teleop.rst"
+          },
+          "end_effector": {
+            "value": "同构夹爪示教轴，采集开合输入，主臂不作为自主抓取执行端",
             "url": "https://huggingface.co/docs/lerobot/so101"
           }
         }
@@ -184,6 +216,14 @@
       "compute": {
         "value": "外部 Linux 主机运行 SDK，本体控制器具体型号未公开",
         "url": "https://github.com/agilexrobotics/piper_sdk"
+      },
+      "end_effector": {
+        "value": "官方模型支持 AGX 平行夹爪与 Revo2 系列灵巧手，按交付选件",
+        "url": "https://github.com/agilexrobotics/agx_arm_urdf"
+      },
+      "sensors": {
+        "value": "SDK 可读取关节位置、速度、电流／力矩及状态；视觉按外接配置",
+        "url": "https://github.com/agilexrobotics/pyAgxArm"
       }
     },
     "variants": [
@@ -214,6 +254,18 @@
           "mujoco": {
             "value": "MuJoCo Menagerie 提供标准 PiPER MJCF",
             "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/agilex_piper"
+          },
+          "isaac_lab": {
+            "value": "原厂 Agilex-College 提供 PiPER 叠方块 Isaac Lab 外部工程、示教录制与回放",
+            "url": "https://github.com/agilexrobotics/Agilex-College/blob/master/isaac_sim/agx_arm_IsaacLab/IsaacLab_Data_Collection/README_EN.md"
+          },
+          "rl_training": {
+            "value": "原厂示例含 Stable-Baselines3 PPO 训练入口及 sb3_ppo_cfg.yaml；按工程版本配置任务",
+            "url": "https://github.com/agilexrobotics/Agilex-College/blob/master/isaac_sim/agx_arm_IsaacLab/IsaacLab_Data_Collection/scripts/sb3/train.py"
+          },
+          "teleop_data": {
+            "value": "支持实机主从采集；原厂 Isaac Lab 示例另支持键盘／SpaceMouse／手势示教与 HDF5 回放",
+            "url": "https://github.com/agilexrobotics/Agilex-College/blob/master/isaac_sim/agx_arm_IsaacLab/IsaacLab_Data_Collection/README_EN.md"
           }
         }
       },
@@ -250,6 +302,10 @@
           "urdf": {
             "value": "原厂 piper_l 模型目录，按交付关节配置核对",
             "url": "https://github.com/agilexrobotics/agx_arm_urdf/tree/main/piper_l"
+          },
+          "joint_dof": {
+            "value": "6 个旋转关节，夹爪或灵巧手另计；原厂 SDK 六轴定义",
+            "url": "https://github.com/agilexrobotics/pyAgxArm/blob/master/pyAgxArm/api/constants.py"
           }
         }
       },
@@ -260,6 +316,10 @@
           "urdf": {
             "value": "原厂 piper_h 模型目录，按交付关节配置核对",
             "url": "https://github.com/agilexrobotics/agx_arm_urdf/tree/main/piper_h"
+          },
+          "joint_dof": {
+            "value": "6 个旋转关节，夹爪或灵巧手另计；原厂 SDK 六轴定义",
+            "url": "https://github.com/agilexrobotics/pyAgxArm/blob/master/pyAgxArm/api/constants.py"
           }
         }
       }
@@ -346,6 +406,14 @@
       "max_torque": {
         "value": "控制接口力矩上限：关节 1–4 为 87 N·m，关节 5–7 为 12 N·m",
         "url": "https://frankarobotics.github.io/docs/robot_specifications.html"
+      },
+      "end_effector": {
+        "value": "可选 Franka Hand 两指夹爪，行程 80 mm、连续夹持力 30–70 N",
+        "url": "https://download.franka.de/documents/220010_Product%20Manual_Franka%20Hand_1.2_EN.pdf"
+      },
+      "teleop_data": {
+        "value": "原厂 Franka GELLO 提供 ROS 2 关节遥操作、夹爪控制与示教采集",
+        "url": "https://franka.de/gello"
       }
     },
     "variants": [
@@ -374,6 +442,18 @@
           "mujoco": {
             "value": "MuJoCo Menagerie 提供早期 FR3 MJCF",
             "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/franka_fr3"
+          },
+          "weight": {
+            "value": "约 17.8 kg（FR3 Arm v1，未含末端）",
+            "url": "https://franka.de/hubfs/Hardware%20Manual%20Franka%20Research%203_Arm_v1_R02210_1.1_EN.pdf"
+          },
+          "repeatability": {
+            "value": "位姿重复性优于 ±0.1 mm（ISO 9283，2024/04 原厂数据表）",
+            "url": "https://download.franka.de/documents/Datasheet%20Franka%20Research%203_R02212_1.2_EN.pdf"
+          },
+          "walk_speed": {
+            "value": "原厂机械规格末端最高 2 m/s，受姿态和轨迹约束",
+            "url": "https://download.franka.de/documents/Datasheet%20Franka%20Research%203_R02212_1.2_EN.pdf"
           }
         }
       }
@@ -476,6 +556,14 @@
       "max_torque": {
         "value": "控制接口力矩上限：关节 1–4 为 87 N·m，关节 5–7 为 12 N·m",
         "url": "https://frankarobotics.github.io/docs/robot_specifications.html"
+      },
+      "end_effector": {
+        "value": "可选 Franka Hand 两指夹爪，行程 80 mm、连续夹持力 30–70 N",
+        "url": "https://download.franka.de/documents/220010_Product%20Manual_Franka%20Hand_1.2_EN.pdf"
+      },
+      "repeatability": {
+        "value": "位姿重复性优于 ±0.1 mm（ISO 9283，按手册测试工况）",
+        "url": "https://download.franka.de/documents/100010_Product%20Manual%20Franka%20Emika%20Robot_10.21_EN.pdf"
       }
     },
     "variants": [
@@ -560,6 +648,14 @@
       "torque_control": {
         "value": "PolyScope 5.23 起提供 direct_torque，现行版本支持 500 Hz 目标关节力矩，需兼容固件",
         "url": "https://www.universal-robots.com/manuals/EN/HTML/SW5_26/Content/prod-scriptmanual/all_scripts/direct_torque.htm"
+      },
+      "end_effector": {
+        "value": "标准工具法兰，可装夹爪、吸盘等工具；末端工具需另配并配置负载",
+        "url": "https://www.universal-robots.com/manuals/EN/PDF/SW5_20/user-manual-UR5e-PDF_online/710-965-00_UR5e_User_Manual_en_Global.pdf"
+      },
+      "teleop_data": {
+        "value": "原厂 RTDE 客户端可记录机器人状态数据，遥操上层由用户实现",
+        "url": "https://github.com/UniversalRobots/RTDE_Python_Client_Library"
       }
     },
     "variants": [
@@ -648,6 +744,18 @@
       "urdf": {
         "value": "原厂 ROS 2 描述包提供 URDF／xacro",
         "url": "https://github.com/xArm-Developer/xarm_ros2/blob/humble/ReadMe.md"
+      },
+      "end_effector": {
+        "value": "可配原厂电动夹爪、真空夹爪及 Robotiq，工具类型按 SDK 设置",
+        "url": "https://github.com/xArm-Developer/xArm-Python-SDK/blob/master/doc/api/xarm_api.md"
+      },
+      "sensors": {
+        "value": "提供关节状态／力矩反馈，可选外置六轴力矩传感器与视觉",
+        "url": "https://github.com/xArm-Developer/xArm-Python-SDK/blob/master/doc/api/xarm_api.md"
+      },
+      "teleop_data": {
+        "value": "SDK 支持拖动示教轨迹录制、回放及关节状态读取，可接入用户采集流程",
+        "url": "https://github.com/xArm-Developer/xArm-Python-SDK/blob/master/doc/api/xarm_api.md"
       }
     },
     "variants": [
@@ -758,6 +866,14 @@
       "teleop_data": {
         "value": "BridgeData V2 开放 WidowX 平台数据和采集流程，核对实验的型号与相机",
         "url": "https://rail-berkeley.github.io/bridgedata/"
+      },
+      "end_effector": {
+        "value": "标配两指平行夹爪，开口约 30–74 mm，支持自定义夹指",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/wx250s.html"
+      },
+      "torque_control": {
+        "value": "原厂 SDK 提供电流／PWM 控制模式，须逐轴核对舵机支持；非直接 Nm 力矩标定接口",
+        "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/ros_interface/ros2/overview/xs_msgs.html"
       }
     },
     "variants": [
@@ -850,6 +966,10 @@
       "urdf": {
         "value": "原厂描述包提供六轴／七轴机器人模型",
         "url": "https://github.com/Kinovarobotics/ros2_kortex/tree/main/kortex_description"
+      },
+      "teleop_data": {
+        "value": "Kortex 可回读关节／末端反馈并发送命令，可接入用户遥操作与同步数据记录流程",
+        "url": "https://github.com/Kinovarobotics/Kinova-kortex2_Gen3_G3L"
       }
     },
     "variants": [
@@ -880,6 +1000,10 @@
           "mujoco": {
             "value": "MuJoCo Menagerie 提供 Gen3 七轴模型",
             "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/kinova_gen3"
+          },
+          "end_effector": {
+            "value": "官方兼容 Robotiq 2F-85／2F-140，按固件兼容矩阵选择",
+            "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf"
           }
         }
       },
@@ -906,6 +1030,10 @@
           "torque_control": {
             "value": "原厂 Gen3 低层接口，使用与六轴对应的执行器数量和增益",
             "url": "https://github.com/Kinovarobotics/Kinova-kortex2_Gen3_G3L"
+          },
+          "end_effector": {
+            "value": "官方兼容 Robotiq 2F-85／2F-140，按固件兼容矩阵选择",
+            "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf"
           }
         }
       },
@@ -932,6 +1060,22 @@
           "torque_control": {
             "value": "Lite 的公开低层纯力矩接口支持待核实",
             "url": "https://www.kinovarobotics.com/uploads/Kinova_Onepager_Gen3-Lite_2024_EN_2024-07-11-171759_yykn.pdf"
+          },
+          "end_effector": {
+            "value": "集成两指欠驱动夹爪",
+            "url": "https://www.kinovarobotics.com/product/gen3-lite-robots"
+          },
+          "weight": {
+            "value": "5.4 kg（含集成夹爪，原厂整机规格）",
+            "url": "https://www.kinovarobotics.com/product/gen3-lite-robots"
+          },
+          "walk_speed": {
+            "value": "最高末端速度 0.25 m/s，固定安装",
+            "url": "https://www.kinovarobotics.com/product/gen3-lite-robots"
+          },
+          "endurance": {
+            "value": "外部直流 21–30 V，额定 24 V；平均功耗约 20 W",
+            "url": "https://www.kinovarobotics.com/product/gen3-lite-robots"
           }
         }
       }

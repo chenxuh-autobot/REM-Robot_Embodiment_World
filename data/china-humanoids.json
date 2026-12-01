@@ -217,6 +217,30 @@
         "title": "PM01 开放开发文档",
         "url": "https://www.engineai.com.cn/open/docs/pm01/pm01/01?entry=home",
         "scope": "厂商文档与产品概述。"
+      },
+      {
+        "kind": "仿真",
+        "title": "Isaac Lab 训练工程",
+        "url": "https://github.com/engineai-robotics/engineai_rl_lab",
+        "scope": "家族共有：原厂 engineai_rl_lab 提供 PM01 基型 Isaac Lab 2.3.2 任务；各版需核对关节、末端资产与交付权限"
+      },
+      {
+        "kind": "SDK",
+        "title": "开发 SDK 与接口",
+        "url": "https://github.com/engineai-robotics/engineai_robotics_native_sdk",
+        "scope": "PM01 2026 教育版：公开 Native SDK 和 ROS 2 工作区，实机功能以固件和权限为准"
+      },
+      {
+        "kind": "驱动",
+        "title": "ROS 2 驱动与接口",
+        "url": "https://github.com/engineai-robotics/engineai_ros2_workspace",
+        "scope": "PM01 2026 教育版：原厂 ROS 2 Humble 工作区"
+      },
+      {
+        "kind": "仿真",
+        "title": "MuJoCo 模型与仿真",
+        "url": "https://github.com/engineai-robotics/GMR/tree/main/assets/engineai_pm01",
+        "scope": "PM01 2026 教育版：原厂 GMR 收录 MJCF 与网格，核对实机构型"
       }
     ],
     "notes": [

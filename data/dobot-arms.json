@@ -1,0 +1,521 @@
+[
+  {
+    "id": "dobot-nova",
+    "name": "Nova",
+    "short_name": "Nova",
+    "maker": "DOBOT 越疆机器人",
+    "maker_zh": "越疆机器人",
+    "category": "arm",
+    "summary": "面向商业零售与轻量操作的六轴协作机械臂，提供 Nova 2 与 Nova 5。",
+    "release": {
+      "date": "2022-08",
+      "meaning": "官方发展历程记载 2022 年 8 月发布；11 月 22 日另举办全球线上发布活动。",
+      "url": "https://www.dobot-robots.com/about/about-dobot"
+    },
+    "official": [
+      {
+        "title": "访问产品官网",
+        "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+      }
+    ],
+    "specs": [
+      {
+        "label": "关节自由度",
+        "value": "6 个旋转关节",
+        "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+      },
+      {
+        "label": "额定负载",
+        "value": "2 / 5 kg，按型号",
+        "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+      },
+      {
+        "label": "工作半径",
+        "value": "625 / 850 mm，按型号",
+        "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+      },
+      {
+        "label": "重复定位精度",
+        "value": "±0.05 mm",
+        "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+      },
+      {
+        "label": "本体重量",
+        "value": "11 / 14 kg，按型号；不含控制柜",
+        "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+      },
+      {
+        "label": "应用场景",
+        "value": "咖啡、餐饮零售、理疗及轻量操作集成",
+        "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Nova 2",
+        "detail": "负载 2 kg；工作半径 625 mm；本体重量 11 kg",
+        "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+      },
+      {
+        "name": "Nova 5",
+        "detail": "负载 5 kg；工作半径 850 mm；本体重量 14 kg",
+        "url": "https://www.dobot.cn/products/nova-series/dobot-nova-series.html"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "SDK",
+        "title": "Python TCP/IP V4 API",
+        "url": "https://github.com/Dobot-Arm/TCP-IP-Python-V4",
+        "scope": "CRA / E6 / Nova；控制器 V4.4.0.0 及以上，MIT 开源。"
+      },
+      {
+        "kind": "驱动",
+        "title": "ROS 2 V4 · Humble / MoveIt",
+        "url": "https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4",
+        "scope": "Nova 对应机型；请核对仓库现有型号与控制器版本。"
+      },
+      {
+        "kind": "仿真",
+        "title": "URDF / Xacro / STL 与 Gazebo 配置",
+        "url": "https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4/tree/main/cra_description",
+        "scope": "机器人描述及网格；Gazebo 配置位于同仓库 dobot_gazebo。未据此宣称支持 Isaac Lab 或 MuJoCo。"
+      },
+      {
+        "kind": "文档",
+        "title": "官方手册、固件与 CAD 下载中心",
+        "url": "https://www.dobot.cn/service/download-center",
+        "scope": "按实际本体、控制柜及固件筛选；软件与硬件版本需配套。"
+      }
+    ],
+    "notes": [
+      "首次发布月份采用原厂发展历程，全球线上发布活动为 2022-11-22。",
+      "参数按当前中文官网的 DSC 控制柜配置；海外 CCBOX 尺寸和接口可能不同。",
+      "Gazebo / URDF 不代表已提供 Isaac Lab 或 MuJoCo 训练任务。"
+    ],
+    "tags": [
+      "单臂机械臂",
+      "越疆机器人",
+      "Nova"
+    ]
+  },
+  {
+    "id": "dobot-cra",
+    "name": "CRA",
+    "short_name": "CRA",
+    "maker": "DOBOT 越疆机器人",
+    "maker_zh": "越疆机器人",
+    "category": "arm",
+    "summary": "覆盖多种负载与工作半径的六轴协作臂系列，常规 CRA 与带力矩传感器的 CRAF 分开辨认。",
+    "release": {
+      "date": "2023-05",
+      "meaning": "2023 年 5 月 Automate 展会发布，报道日期为 5 月 24 日；后续型号各自追加。",
+      "url": "https://www.dobot-robots.com/insights/news/715.html"
+    },
+    "official": [
+      {
+        "title": "访问产品官网",
+        "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+      }
+    ],
+    "specs": [
+      {
+        "label": "关节自由度",
+        "value": "6 个旋转关节",
+        "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+      },
+      {
+        "label": "额定负载",
+        "value": "3–30 kg，按型号；海外页面含长臂与 30 kg 型号",
+        "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html"
+      },
+      {
+        "label": "工作半径",
+        "value": "620–1800 mm，按型号",
+        "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html"
+      },
+      {
+        "label": "重复定位精度",
+        "value": "±0.02–±0.05 mm，按型号及官网版本",
+        "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html"
+      },
+      {
+        "label": "本体重量",
+        "value": "16.5–73 kg，按型号及官网版本",
+        "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html"
+      },
+      {
+        "label": "应用场景",
+        "value": "上下料、装配、检测、焊接、搬运和码垛",
+        "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+      }
+    ],
+    "variants": [
+      {
+        "name": "CR3A",
+        "detail": "负载 3 kg；工作半径 620 mm；本体重量 16.5 kg（中文官网配置）",
+        "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+      },
+      {
+        "name": "CR5A",
+        "detail": "负载 5 kg；工作半径 900 mm；本体重量 25 kg（中文官网配置）",
+        "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+      },
+      {
+        "name": "CR7A",
+        "detail": "负载 7 kg；工作半径 800 mm；本体重量 24.5 kg（中文官网配置）",
+        "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+      },
+      {
+        "name": "CR10A",
+        "detail": "负载 10 kg；工作半径 1300 mm；本体重量 40 kg（中文官网配置）",
+        "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+      },
+      {
+        "name": "CR12A",
+        "detail": "负载 12 kg；工作半径 1200 mm；本体重量 39.5 kg（中文官网配置）",
+        "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+      },
+      {
+        "name": "CR16A",
+        "detail": "负载 16 kg；工作半径 1000 mm；本体重量 40 kg（中文官网配置）",
+        "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+      },
+      {
+        "name": "CR20A",
+        "detail": "负载 20 kg；工作半径 1700 mm；本体重量 70 kg（中文官网配置）",
+        "url": "https://www.dobot.cn/products/cra-series/dobot-cra-series.html"
+      },
+      {
+        "name": "CR6AL",
+        "detail": "负载 6 kg；工作半径 1800 mm；本体重量 41.5 kg",
+        "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html"
+      },
+      {
+        "name": "CR16AL",
+        "detail": "负载 16 kg；工作半径 1300 mm；本体重量 40 kg",
+        "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html"
+      },
+      {
+        "name": "CR30A",
+        "detail": "负载 30 kg；工作半径 1305 mm；本体重量 70 kg",
+        "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "SDK",
+        "title": "Python TCP/IP V4 API",
+        "url": "https://github.com/Dobot-Arm/TCP-IP-Python-V4",
+        "scope": "CRA / E6 / Nova；控制器 V4.4.0.0 及以上，MIT 开源。"
+      },
+      {
+        "kind": "驱动",
+        "title": "ROS 2 V4 · Humble / MoveIt",
+        "url": "https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4",
+        "scope": "CRA 对应机型；请核对仓库现有型号与控制器版本。"
+      },
+      {
+        "kind": "仿真",
+        "title": "URDF / Xacro / STL 与 Gazebo 配置",
+        "url": "https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4/tree/main/cra_description",
+        "scope": "机器人描述及网格；Gazebo 配置位于同仓库 dobot_gazebo。未据此宣称支持 Isaac Lab 或 MuJoCo。"
+      },
+      {
+        "kind": "文档",
+        "title": "官方手册、固件与 CAD 下载中心",
+        "url": "https://www.dobot.cn/service/download-center",
+        "scope": "按实际本体、控制柜及固件筛选；软件与硬件版本需配套。"
+      }
+    ],
+    "notes": [
+      "中文官网与海外更新页存在速度、CR7A 精度及 CR20A 重量差异。常规七型采用中文参数，新增三型采用海外参数，逐项标明。",
+      "海外页对常规型号更新后列出 TCP 3–5.5 m/s，但中文页仍为 2 m/s；不将更新值套用所有既有硬件。",
+      "CRAF 力控版、IP68 版与 CRS / CRAS 安全皮肤版的专属能力，不视为普通 CRA 标配。",
+      "原厂 ROS 2 包不自动证明 CR16AL / CR30A 或任意控制柜固件均兼容。"
+    ],
+    "tags": [
+      "单臂机械臂",
+      "越疆机器人",
+      "CRA"
+    ]
+  },
+  {
+    "id": "dobot-magician-e6",
+    "name": "Magician E6",
+    "short_name": "Magician E6",
+    "maker": "DOBOT 越疆机器人",
+    "maker_zh": "越疆机器人",
+    "category": "arm",
+    "summary": "控制器内置的桌面六轴教育协作机械臂，适合教学、运动规划与轻量抓取实验。",
+    "release": {
+      "date": "2023-03-29",
+      "meaning": "Bett UK 2023 于 3 月 29 日举行 Magician E6 发布活动；报道于 3 月 31 日发布。",
+      "url": "https://www.dobot-robots.com/insights/news/690.html"
+    },
+    "official": [
+      {
+        "title": "访问产品官网",
+        "url": "https://www.dobot.cn/products/education/magician-e6.html"
+      }
+    ],
+    "specs": [
+      {
+        "label": "关节自由度",
+        "value": "6 个旋转关节",
+        "url": "https://www.dobot.cn/products/education/magician-e6.html"
+      },
+      {
+        "label": "额定负载",
+        "value": "0.75 kg（现行产品页）",
+        "url": "https://www.dobot.cn/products/education/magician-e6.html"
+      },
+      {
+        "label": "工作半径",
+        "value": "450 mm",
+        "url": "https://www.dobot.cn/products/education/magician-e6.html"
+      },
+      {
+        "label": "重复定位精度",
+        "value": "±0.1 mm",
+        "url": "https://www.dobot.cn/products/education/magician-e6.html"
+      },
+      {
+        "label": "本体重量",
+        "value": "≤7.2 kg",
+        "url": "https://www.dobot.cn/products/education/magician-e6.html"
+      },
+      {
+        "label": "应用场景",
+        "value": "机器人教育、科研、桌面自动化与视觉抓取验证",
+        "url": "https://www.dobot.cn/products/education/magician-e6.html"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Magician E6",
+        "detail": "负载 750 g（现行版本；2023 首发报道为 500 g）",
+        "url": "https://www.dobot.cn/products/education/magician-e6.html"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "SDK",
+        "title": "Python TCP/IP V4 API",
+        "url": "https://github.com/Dobot-Arm/TCP-IP-Python-V4",
+        "scope": "CRA / E6 / Nova；控制器 V4.4.0.0 及以上，MIT 开源。"
+      },
+      {
+        "kind": "驱动",
+        "title": "ROS 2 V4 · Humble / MoveIt",
+        "url": "https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4",
+        "scope": "Magician E6 对应机型；请核对仓库现有型号与控制器版本。"
+      },
+      {
+        "kind": "仿真",
+        "title": "URDF / Xacro / STL 与 Gazebo 配置",
+        "url": "https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4/tree/main/cra_description",
+        "scope": "机器人描述及网格；Gazebo 配置位于同仓库 dobot_gazebo。未据此宣称支持 Isaac Lab 或 MuJoCo。"
+      },
+      {
+        "kind": "文档",
+        "title": "官方手册、固件与 CAD 下载中心",
+        "url": "https://www.dobot.cn/service/download-center",
+        "scope": "按实际本体、控制柜及固件筛选；软件与硬件版本需配套。"
+      }
+    ],
+    "notes": [
+      "750 g 采用现行中外官网参数；首发报道中的 500 g 不与现行配置混算。",
+      "使用 V4 API 前需核对控制器版本；公开位置伺服不等于低层关节纯力矩控制。"
+    ],
+    "tags": [
+      "单臂机械臂",
+      "越疆机器人",
+      "Magician E6"
+    ]
+  },
+  {
+    "id": "dobot-crh",
+    "name": "CRH",
+    "short_name": "CRH",
+    "maker": "DOBOT 越疆机器人",
+    "maker_zh": "越疆机器人",
+    "category": "arm",
+    "summary": "覆盖高节拍轻中载与 30 kg 重载的六轴协作臂家族；不同型号的传感器与控制柜独立核对。",
+    "release": {
+      "date": "2025-06-27",
+      "meaning": "CR30H 于 2025 年 6 月 27 日名古屋发布；CR7HT / CR12HT 另于 2026-10-14 发布报道。",
+      "url": "https://www.dobot-robots.com/insights/news/dobot-unveils-next-generation-collaborative-robots-in-nagoya.html"
+    },
+    "official": [
+      {
+        "title": "访问产品官网",
+        "url": "https://www.dobot.cn/products/cr30h/crh.html"
+      }
+    ],
+    "specs": [
+      {
+        "label": "关节自由度",
+        "value": "6 个旋转关节",
+        "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+      },
+      {
+        "label": "额定负载",
+        "value": "7.5 / 12 / 30 kg，按型号",
+        "url": "https://www.dobot.cn/products/cr30h/crh.html"
+      },
+      {
+        "label": "应用场景",
+        "value": "高节拍上下料、装配、搬运和重载码垛",
+        "url": "https://www.dobot.cn/products/cr30h/crh.html"
+      }
+    ],
+    "variants": [
+      {
+        "name": "CR7HT",
+        "detail": "负载 7.5 kg；本体重量 22.4 kg",
+        "url": "https://www.dobot.cn/products/cr30h/crh.html"
+      },
+      {
+        "name": "CR12HT",
+        "detail": "负载 12 kg；本体重量 34.6 kg",
+        "url": "https://www.dobot.cn/products/cr30h/crh.html"
+      },
+      {
+        "name": "CR30H",
+        "detail": "负载 30 kg；工作半径 1800 mm；本体重量 100 kg（本体）；控制柜另重 19 kg",
+        "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+      },
+      {
+        "name": "CR30HT",
+        "detail": "负载 30 kg；工作半径 1800 mm；本体重量 102 kg（本体）；控制柜另重 19 kg",
+        "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+      },
+      {
+        "name": "CR30H-Food",
+        "detail": "负载 30 kg；工作半径 1800 mm；本体重量 100 kg（本体）；控制柜另重 19 kg",
+        "url": "https://www.dobot.cn/products/cr30h/cr-30h.html"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "文档",
+        "title": "CR7HT / CR12HT 产品参数",
+        "url": "https://www.dobot.cn/products/cr30h/crh.html",
+        "scope": "7.5 / 12 kg 型号的当前官方公开参数。"
+      },
+      {
+        "kind": "文档",
+        "title": "CR30H / CR30HT / Food 产品参数",
+        "url": "https://www.dobot.cn/products/cr30h/cr-30h.html",
+        "scope": "30 kg 型号本体、控制柜与工具电气参数。"
+      },
+      {
+        "kind": "驱动",
+        "title": "原厂 CR30H ROS 2 / MoveIt 配置",
+        "url": "https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4/tree/main/cr30h_moveit",
+        "scope": "仅确认仓库含 CR30H 配置；实机控制柜兼容性须核对。"
+      },
+      {
+        "kind": "文档",
+        "title": "CC365 / V4.7 软件与手册",
+        "url": "https://www.dobot.cn/service/download-center",
+        "scope": "下载中心单列 CR30H、CR30HT、CR30H-Food 版本；不兼容旧控制器 V3、V4.3–V4.6。"
+      }
+    ],
+    "notes": [
+      "CR7HT / CR12HT 与 CR30H 使用不同产品参数页，不借用其臂展、供电或重量。",
+      "CR30HT 是扭矩传感器版，CR30H-Food 为食品洁净版；不可将传感器配置跨型号套用。",
+      "CC365 / V4.7 软件与 CRA 的 V4.5 / V4.6 不混用。",
+      "CR7HT / CR12HT 尚未从公开产品页核实臂展与专用开源资产，保留待查。"
+    ],
+    "tags": [
+      "单臂机械臂",
+      "越疆机器人",
+      "CRH"
+    ]
+  },
+  {
+    "id": "dobot-vega7",
+    "name": "VEGA 7",
+    "short_name": "VEGA 7",
+    "maker": "DOBOT 越疆机器人",
+    "maker_zh": "越疆机器人",
+    "category": "arm",
+    "summary": "面向具身智能的七轴冗余力控臂，提供全关节扭矩感知及末端多协议接口，可集成双臂系统。",
+    "release": {
+      "date": "2026-10-12",
+      "meaning": "官方七轴力控协作臂 VEGA 发布报道日期；VEGA 7 现行详细参数来自产品页。",
+      "url": "https://www.dobot.cn/news/blog/1647.html"
+    },
+    "official": [
+      {
+        "title": "访问产品官网",
+        "url": "https://www.dobot.cn/products/humanoid-robots/vega7.html"
+      }
+    ],
+    "specs": [
+      {
+        "label": "关节自由度",
+        "value": "7 个旋转关节",
+        "url": "https://www.dobot.cn/products/humanoid-robots/vega7.html"
+      },
+      {
+        "label": "额定负载",
+        "value": "7 kg",
+        "url": "https://www.dobot.cn/products/humanoid-robots/vega7.html"
+      },
+      {
+        "label": "工作半径",
+        "value": "725 mm",
+        "url": "https://www.dobot.cn/products/humanoid-robots/vega7.html"
+      },
+      {
+        "label": "重复定位精度",
+        "value": "±0.03 mm",
+        "url": "https://www.dobot.cn/products/humanoid-robots/vega7.html"
+      },
+      {
+        "label": "本体重量",
+        "value": "12 kg（单臂）",
+        "url": "https://www.dobot.cn/products/humanoid-robots/vega7.html"
+      },
+      {
+        "label": "应用场景",
+        "value": "精密插拔装配、轮式双臂集成、遥操作与具身数据采集",
+        "url": "https://www.dobot.cn/products/humanoid-robots/vega7.html"
+      }
+    ],
+    "variants": [
+      {
+        "name": "VEGA 7",
+        "detail": "负载 7 kg；工作半径 725 mm；本体重量 12 kg（单臂）",
+        "url": "https://www.dobot.cn/products/humanoid-robots/vega7.html"
+      }
+    ],
+    "resources": [
+      {
+        "kind": "文档",
+        "title": "VEGA 7 官方技术规格",
+        "url": "https://www.dobot.cn/products/humanoid-robots/vega7.html",
+        "scope": "7 轴、力控、供电、末端通信和关节范围。"
+      },
+      {
+        "kind": "文档",
+        "title": "VEGA 官方发布报道",
+        "url": "https://www.dobot.cn/news/blog/1647.html",
+        "scope": "核实产品发布事件；SDK 与仿真资产待原厂进一步公开。"
+      }
+    ],
+    "notes": [
+      "原厂图为双臂集成展示，配图裁切其中单臂；12 kg 本体重量、7 kg 负载均为单臂参数，不是整套双臂系统参数。",
+      "尚未核实该型号专用公开 SDK、ROS 2 驱动、URDF、Isaac Lab / MuJoCo 资产或 RL 训练代码；不挪用 CRA / Nova 的六轴仓库。",
+      "力控带宽、传感器分辨率与力控精度是不同指标，不能互相替代。"
+    ],
+    "tags": [
+      "单臂机械臂",
+      "越疆机器人",
+      "VEGA 7"
+    ]
+  }
+]

@@ -588,5 +588,135 @@
     "kind": "official-photo",
     "rights": "原厂公开发布的产品素材，图像权利归原权利人；用于本体识别与资料引用",
     "url": "https://s-cdn.xpeng.com/commoncms/prod/2026-11-25/b2d739b7343d4131b5840eda59f5dc48.jpg"
+  },
+  "dobot-atom": {
+    "file": "dobot-atom-product.webp",
+    "width": 345,
+    "height": 797,
+    "alt": "atom · 越疆官方产品渲染",
+    "credit": "越疆机器人",
+    "url": "https://www.dobot.cn/media/upload/2025/06/atom/Max.png",
+    "kind": "product-render",
+    "rights": "厂商公开产品素材，版权归原权利人；用于学习参考与来源说明"
+  },
+  "dobot-lumo": {
+    "file": "dobot-lumo-product.webp",
+    "width": 664,
+    "height": 1600,
+    "alt": "lumo · 越疆官方产品渲染",
+    "credit": "越疆机器人",
+    "url": "https://www.dobot.cn/themes/en/default/upload/lumo/import-robot-body-src.webp",
+    "kind": "product-render",
+    "rights": "厂商公开产品素材，版权归原权利人；用于学习参考与来源说明"
+  },
+  "dobot-atom-d": {
+    "file": "dobot-atom-d-product.webp",
+    "width": 300,
+    "height": 607,
+    "alt": "atom-d · 越疆官方产品渲染",
+    "credit": "越疆机器人",
+    "url": "https://www.dobot.cn/media/upload/2025/06/atom/Data%20Collection.png",
+    "kind": "product-render",
+    "rights": "厂商公开产品素材，版权归原权利人；用于学习参考与来源说明"
+  },
+  "dobot-nova": {
+    "file": "dobot-nova-product.webp",
+    "width": 240,
+    "height": 360,
+    "alt": "nova · 越疆官方产品图",
+    "credit": "越疆机器人",
+    "kind": "product-render",
+    "url": "https://www.dobot.cn/media/upload/Nova/list/nova2-2.png",
+    "rights": "厂商公开产品素材，图像权利归原权利人"
+  },
+  "dobot-cra": {
+    "file": "dobot-cra-product.webp",
+    "width": 480,
+    "height": 720,
+    "alt": "cra · 越疆官方产品图",
+    "credit": "越疆机器人",
+    "kind": "product-render",
+    "url": "https://www.dobot.cn/media/upload/2023_news/CRA/cr/5a.png",
+    "rights": "厂商公开产品素材，图像权利归原权利人"
+  },
+  "dobot-crh": {
+    "file": "dobot-crh-product.webp",
+    "width": 314,
+    "height": 500,
+    "alt": "crh · 越疆官方产品图",
+    "credit": "越疆机器人",
+    "kind": "product-render",
+    "url": "https://www.dobot.cn/media/upload/2025/06/cr30h/itme1.png",
+    "rights": "厂商公开产品素材，图像权利归原权利人"
+  },
+  "dobot-magician-e6": {
+    "file": "dobot-magician-e6-product.webp",
+    "width": 778,
+    "height": 1100,
+    "alt": "magician-e6 · 越疆官方产品图",
+    "credit": "越疆机器人",
+    "kind": "product-render",
+    "url": "https://www.dobot.cn/media/upload/2023_news/e6/3.png",
+    "rights": "厂商公开产品素材，图像权利归原权利人"
+  },
+  "dobot-vega7": {
+    "file": "dobot-vega7-product.webp",
+    "width": 355,
+    "height": 555,
+    "alt": "VEGA 7 单臂模块 · 原厂双臂集成图左臂裁切",
+    "credit": "越疆机器人",
+    "kind": "product-render",
+    "url": "https://www.dobot.cn/themes/en/default/upload/vega7/assets/hero-robot-hd.webp",
+    "rights": "厂商公开产品素材，图像权利归原权利人；由原厂双臂集成渲染图裁切左臂，未改动机器人结构"
+  },
+  "dobot-magician": {
+    "file": "dobot-magician-product.webp",
+    "width": 1000,
+    "height": 1600,
+    "alt": "Magician · 越疆官方产品图",
+    "credit": "越疆机器人",
+    "kind": "product-render",
+    "rights": "厂商公开产品素材，图像权利归原权利人",
+    "url": "https://www.dobot.cn/media/upload/education/banner/DOBOT%20Magician-mobile.png"
+  },
+  "dobot-mg400": {
+    "file": "dobot-mg400-product.webp",
+    "width": 480,
+    "height": 720,
+    "alt": "MG400 · 越疆官方产品图",
+    "credit": "越疆机器人",
+    "kind": "product-render",
+    "rights": "厂商公开产品素材，图像权利归原权利人",
+    "url": "https://www.dobot.cn/media/upload/CR-list/lists/mg400-(1).png"
+  },
+  "dobot-m1-pro": {
+    "file": "dobot-m1-pro-product.webp",
+    "width": 1067,
+    "height": 1600,
+    "alt": "M1 Pro · 越疆官方产品图",
+    "credit": "越疆机器人",
+    "kind": "product-render",
+    "rights": "厂商公开产品素材，图像权利归原权利人",
+    "url": "https://www.dobot.cn/media/upload/CR-list/lists/m1pro-ys.png"
+  },
+  "dobot-x-trainer": {
+    "file": "dobot-x-trainer-product.webp",
+    "width": 1600,
+    "height": 1378,
+    "alt": "X-Trainer · 越疆官方双臂产品图",
+    "credit": "越疆机器人",
+    "kind": "product-render",
+    "rights": "厂商公开产品素材，图像权利归原权利人",
+    "url": "https://www.dobot.cn/media/upload/2024/09/x-trainer/1.png"
+  },
+  "dobot-rover-x1": {
+    "file": "dobot-rover-x1-product.webp",
+    "width": 480,
+    "height": 720,
+    "alt": "Rover X1 · 原厂产品图",
+    "credit": "越疆机器人",
+    "kind": "product-render",
+    "rights": "厂商公开产品素材，图像权利归原权利人",
+    "url": "https://www.dobot.cn/media/upload/2025/11/rover/rover-list.png"
   }
 }
