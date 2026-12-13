@@ -547,7 +547,9 @@
             "value": "整机原厂图标称 1 kHz CAN-FD 控制，需匹配电机和驱动版本",
             "url": "https://docs.openarm.dev/hardware/openarm-2.0/general/"
           }
-        }
+        },
+        "predecessor": "v1",
+        "change": "第二代更新了夹爪设计，并提供对应的示教设备和评测工位。"
       },
       {
         "id": "v1",

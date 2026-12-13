@@ -1,0 +1,102 @@
+[
+  {
+    "id": "bd-atlas",
+    "name": "Boston Dynamics Atlas",
+    "short_name": "Atlas",
+    "maker": "Boston Dynamics",
+    "maker_zh": "波士顿动力",
+    "category": "humanoid",
+    "summary": "面向工厂搬运与订单拣选的电动人形机器人，可自主换电，支持 VR 遥操作。",
+    "release": {
+      "date": "2026-01-05",
+      "meaning": "波士顿动力在 CES 展示量产设计。",
+      "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/"
+    },
+    "official": [
+      {
+        "title": "Atlas",
+        "url": "https://bostondynamics.com/products/atlas/"
+      },
+      {
+        "title": "Atlas · PDF",
+        "url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf"
+      }
+    ],
+    "specs": [
+      {
+        "label": "DoF",
+        "value": "56",
+        "url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf"
+      }
+    ],
+    "variants": [],
+    "resources": [
+      {
+        "kind": "文档",
+        "title": "Atlas · PDF",
+        "url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
+        "scope": "第二页列出尺寸、载荷条件、感知和充换电数据。"
+      }
+    ],
+    "notes": [
+      "本条目对应 2026 年产品版，液压原型与早期电动研究版的模型不得混用。"
+    ],
+    "tags": [
+      "电动",
+      "波士顿动力",
+      "Atlas",
+      "Orbit"
+    ]
+  },
+  {
+    "id": "unitree-as2",
+    "name": "Unitree As2",
+    "short_name": "As2",
+    "maker": "Unitree",
+    "maker_zh": "宇树科技",
+    "category": "quadruped",
+    "summary": "工业四足平台。四种配置采用相同的 12 轴机身，关节扭矩、负载、续航和开发权限各不相同。",
+    "release": {
+      "date": "2026-02-24",
+      "meaning": "宇树发布四足版 As2。",
+      "url": "https://www.unitree.com/about/"
+    },
+    "official": [
+      {
+        "title": "Unitree As2",
+        "url": "https://www.unitree.com/As2/"
+      }
+    ],
+    "specs": [
+      {
+        "label": "DoF",
+        "value": "12",
+        "url": "https://www.unitree.com/As2/"
+      }
+    ],
+    "variants": [],
+    "resources": [
+      {
+        "kind": "文档",
+        "title": "As2",
+        "url": "https://www.unitree.com/As2/",
+        "scope": "按型号查看标准配置与选配件。"
+      },
+      {
+        "kind": "仿真",
+        "title": "unitree_ros · as2_description",
+        "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/README.md",
+        "scope": "12 轴足式 URDF 与 MJCF，As2-W 使用独立模型。"
+      }
+    ],
+    "notes": [
+      "行走负载与站立负载分列。续航取连续行走工况，爬阶能力按台阶高度记录。"
+    ],
+    "tags": [
+      "As2 AIR",
+      "As2 PRO",
+      "宇树",
+      "as2_description"
+    ]
+  }
+]

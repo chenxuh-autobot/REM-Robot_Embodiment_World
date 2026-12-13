@@ -718,5 +718,25 @@
     "kind": "product-render",
     "rights": "厂商公开产品素材，图像权利归原权利人",
     "url": "https://www.dobot.cn/media/upload/2025/11/rover/rover-list.png"
+  },
+  "bd-atlas": {
+    "file": "bd-atlas.png",
+    "width": 632,
+    "height": 1024,
+    "alt": "Boston Dynamics Atlas",
+    "credit": "Boston Dynamics",
+    "kind": "product-render",
+    "rights": "官方发布的产品素材，图像权利归原权利人",
+    "url": "https://bostondynamics.com/wp-content/uploads/2025/12/atlas-battery-walk-real-collage-768x1245-1-632x1024.png"
+  },
+  "unitree-as2": {
+    "file": "unitree-as2.png",
+    "width": 800,
+    "height": 800,
+    "alt": "Unitree As2",
+    "credit": "Unitree",
+    "kind": "product-render",
+    "rights": "官方发布的产品素材，图像权利归原权利人",
+    "url": "https://www.unitree.com/images/11d0a76afbb74e8fb7f692652b4c33e0_800x800.png"
   }
 }

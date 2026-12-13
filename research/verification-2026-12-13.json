@@ -1,0 +1,904 @@
+{
+  "date": "2026-12-13",
+  "platforms": 74,
+  "configurations": 185,
+  "resolved_field_count": 2823,
+  "unique_reference_urls": 608,
+  "response_codes": {
+    "200": 566,
+    "000": 18,
+    "403": 8,
+    "429": 10,
+    "567": 6
+  },
+  "scope": "HTTP response checks cover catalog and profile reference URLs, excluding media. HTTP 200 alone does not confirm a specification or a complete download. Code 000 indicates no HTTP status was received. A numeric text match can include unrelated numbers. The text scan was a triage pass before final source changes, excludes nonnumeric claims and cannot determine accuracy. May flag unit conversions and values in other document sections.",
+  "numeric_scan_before_final_source_edits": {
+    "agibot-x2": {
+      "configurations": 6,
+      "fields": 78,
+      "numeric_tokens_present": 34,
+      "check_manually": [
+        "ultra-refresh.walk_speed",
+        "ultra-refresh.height",
+        "ultra.height",
+        "edu.height",
+        "standard.joint_dof",
+        "standard.walk_speed"
+      ],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "booster-k1": {
+      "configurations": 4,
+      "fields": 49,
+      "numeric_tokens_present": 12,
+      "check_manually": [],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "booster-t1": {
+      "configurations": 4,
+      "fields": 72,
+      "numeric_tokens_present": 22,
+      "check_manually": [
+        "custom-gripper.joint_dof",
+        "custom-dex.joint_dof"
+      ],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "booster-t2": {
+      "configurations": 6,
+      "fields": 120,
+      "numeric_tokens_present": 48,
+      "check_manually": [],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "noetix-bumi": {
+      "configurations": 5,
+      "fields": 82,
+      "numeric_tokens_present": 0,
+      "check_manually": [],
+      "unreadable_numeric": 35,
+      "current_sources_to_recheck": []
+    },
+    "dobot-lumo": {
+      "configurations": 2,
+      "fields": 30,
+      "numeric_tokens_present": 16,
+      "check_manually": [
+        "l1-standard.height",
+        "l1-flagship.height"
+      ],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "noetix-e1": {
+      "configurations": 2,
+      "fields": 28,
+      "numeric_tokens_present": 2,
+      "check_manually": [],
+      "unreadable_numeric": 10,
+      "current_sources_to_recheck": []
+    },
+    "engineai-pm01": {
+      "configurations": 2,
+      "fields": 29,
+      "numeric_tokens_present": 12,
+      "check_manually": [
+        "education-2026.weight"
+      ],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "fourier-n1": {
+      "configurations": 1,
+      "fields": 13,
+      "numeric_tokens_present": 4,
+      "check_manually": [],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "galbot-et1": {
+      "configurations": 3,
+      "fields": 17,
+      "numeric_tokens_present": 11,
+      "check_manually": [],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "noetix-n2": {
+      "configurations": 2,
+      "fields": 27,
+      "numeric_tokens_present": 0,
+      "check_manually": [],
+      "unreadable_numeric": 12,
+      "current_sources_to_recheck": []
+    },
+    "toddlerbot": {
+      "configurations": 3,
+      "fields": 33,
+      "numeric_tokens_present": 6,
+      "check_manually": [
+        "v1.arm_payload",
+        "v1.height"
+      ],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "unitree-g1": {
+      "configurations": 6,
+      "fields": 93,
+      "numeric_tokens_present": 35,
+      "check_manually": [
+        "standard.height",
+        "edu.height",
+        "edu-flagship-a-b.height",
+        "edu-flagship-c.height",
+        "plus.height",
+        "plus-edu.height"
+      ],
+      "unreadable_numeric": 4,
+      "current_sources_to_recheck": [
+        "https://shop.unitree.com/collections/humanoid-robot",
+        "https://shop.unitree.com/products/unitree-g1",
+        "https://support.unitree.com/home/en/G1_developer/quick_development"
+      ]
+    },
+    "unitree-r1": {
+      "configurations": 3,
+      "fields": 33,
+      "numeric_tokens_present": 13,
+      "check_manually": [],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": [
+        "https://shop.unitree.com/collections/humanoid-robot"
+      ]
+    },
+    "bd-atlas": {
+      "configurations": 1,
+      "fields": 8,
+      "numeric_tokens_present": 4,
+      "check_manually": [],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "xiaomi-cyberone": {
+      "configurations": 1,
+      "fields": 5,
+      "numeric_tokens_present": 3,
+      "check_manually": [],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "dobot-atom": {
+      "configurations": 2,
+      "fields": 13,
+      "numeric_tokens_present": 3,
+      "check_manually": [],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "engineai-t800": {
+      "configurations": 4,
+      "fields": 52,
+      "numeric_tokens_present": 19,
+      "check_manually": [
+        "max.joint_dof"
+      ],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "fourier-gr1": {
+      "configurations": 4,
+      "fields": 66,
+      "numeric_tokens_present": 20,
+      "check_manually": [
+        "gr-1.height",
+        "gr-1.joint_dof",
+        "gr-1l.height",
+        "gr-1l.joint_dof",
+        "gr-1-pro.height",
+        "gr-1-pro.joint_dof",
+        "gr-1l-pro.height",
+        "gr-1l-pro.joint_dof"
+      ],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "fourier-gr2": {
+      "configurations": 2,
+      "fields": 36,
+      "numeric_tokens_present": 12,
+      "check_manually": [
+        "base-hand.height",
+        "base-hand.joint_dof",
+        "dexterous-hand.height",
+        "dexterous-hand.joint_dof"
+      ],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "xpeng-iron": {
+      "configurations": 2,
+      "fields": 19,
+      "numeric_tokens_present": 7,
+      "check_manually": [],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "limx-luna": {
+      "configurations": 1,
+      "fields": 16,
+      "numeric_tokens_present": 5,
+      "check_manually": [],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "limx-oli": {
+      "configurations": 1,
+      "fields": 18,
+      "numeric_tokens_present": 6,
+      "check_manually": [],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "unitree-h1": {
+      "configurations": 2,
+      "fields": 37,
+      "numeric_tokens_present": 12,
+      "check_manually": [
+        "h1.joint_dof"
+      ],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": [
+        "https://shop.unitree.com/collections/humanoid-robot",
+        "https://support.unitree.com/home/en/H1_developer"
+      ]
+    },
+    "unitree-h2": {
+      "configurations": 3,
+      "fields": 48,
+      "numeric_tokens_present": 15,
+      "check_manually": [
+        "standard.endurance",
+        "standard.height",
+        "edu.endurance",
+        "edu.height",
+        "plus.endurance",
+        "plus.height"
+      ],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": [
+        "https://shop.unitree.com/collections/humanoid-robot"
+      ]
+    },
+    "ubtech-walker-c": {
+      "configurations": 1,
+      "fields": 6,
+      "numeric_tokens_present": 3,
+      "check_manually": [],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "ubtech-walker-s2": {
+      "configurations": 2,
+      "fields": 19,
+      "numeric_tokens_present": 8,
+      "check_manually": [],
+      "unreadable_numeric": 1,
+      "current_sources_to_recheck": []
+    },
+    "xhumanoid-tienkung3": {
+      "configurations": 1,
+      "fields": 7,
+      "numeric_tokens_present": 1,
+      "check_manually": [],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "agibot-a2": {
+      "configurations": 4,
+      "fields": 16,
+      "numeric_tokens_present": 7,
+      "check_manually": [],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": [
+        "https://store.agibot.com/products/a2-lite"
+      ]
+    },
+    "agibot-a3": {
+      "configurations": 2,
+      "fields": 28,
+      "numeric_tokens_present": 12,
+      "check_manually": [
+        "a3.joint_dof",
+        "ultra.joint_dof"
+      ],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": [
+        "https://www.jiemian.com/article/14015940.html"
+      ]
+    },
+    "agibot-genie-g1": {
+      "configurations": 1,
+      "fields": 13,
+      "numeric_tokens_present": 3,
+      "check_manually": [
+        "g1.joint_dof"
+      ],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "galbot-g1": {
+      "configurations": 1,
+      "fields": 16,
+      "numeric_tokens_present": 6,
+      "check_manually": [],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": [
+        "https://www.youtube.com/watch?v=9ML9mOcHSQA"
+      ]
+    },
+    "galbot-s1": {
+      "configurations": 1,
+      "fields": 16,
+      "numeric_tokens_present": 7,
+      "check_manually": [],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "reachy-2": {
+      "configurations": 4,
+      "fields": 76,
+      "numeric_tokens_present": 6,
+      "check_manually": [],
+      "unreadable_numeric": 12,
+      "current_sources_to_recheck": []
+    },
+    "unitree-g1-d": {
+      "configurations": 3,
+      "fields": 43,
+      "numeric_tokens_present": 13,
+      "check_manually": [
+        "g1-d-flagship.height",
+        "g1-d-standard.height",
+        "g1-a-standard.height"
+      ],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": [
+        "https://support.unitree.com/home/en/developer/"
+      ]
+    },
+    "agibot-genie-g1-max": {
+      "configurations": 1,
+      "fields": 10,
+      "numeric_tokens_present": 4,
+      "check_manually": [],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "agibot-genie-g2": {
+      "configurations": 4,
+      "fields": 55,
+      "numeric_tokens_present": 19,
+      "check_manually": [
+        "g2-high-compute.height",
+        "g2-low-compute.height"
+      ],
+      "unreadable_numeric": 5,
+      "current_sources_to_recheck": [
+        "https://store.agibot.com/products/g2-max"
+      ]
+    },
+    "dobot-cra": {
+      "configurations": 10,
+      "fields": 160,
+      "numeric_tokens_present": 35,
+      "check_manually": [],
+      "unreadable_numeric": 25,
+      "current_sources_to_recheck": [
+        "https://www.dobot-robots.com/insights/news/715.html",
+        "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html",
+        "https://www.dobot-robots.com/insights/news/dobot-robotics-expands-its-offering-in-the-german-market.html"
+      ]
+    },
+    "dobot-crh": {
+      "configurations": 5,
+      "fields": 58,
+      "numeric_tokens_present": 31,
+      "check_manually": [],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": [
+        "https://www.dobot-robots.com/insights/news/dobot-unveils-next-generation-collaborative-robots-in-nagoya.html"
+      ]
+    },
+    "dobot-m1-pro": {
+      "configurations": 1,
+      "fields": 12,
+      "numeric_tokens_present": 1,
+      "check_manually": [],
+      "unreadable_numeric": 6,
+      "current_sources_to_recheck": [
+        "https://www.dobot-robots.com/products/dobot-series/m1-pro.html",
+        "https://www.youtube.com/watch?v=Kd4DjFHZzbk"
+      ]
+    },
+    "dobot-magician": {
+      "configurations": 2,
+      "fields": 25,
+      "numeric_tokens_present": 6,
+      "check_manually": [],
+      "unreadable_numeric": 8,
+      "current_sources_to_recheck": [
+        "https://www.dobot-robots.com/products/education/magician.html",
+        "https://www.dobot-robots.com/about/about-dobot?lang=en",
+        "https://www.dobot-robots.com/products/education/magician-lite.html"
+      ]
+    },
+    "dobot-mg400": {
+      "configurations": 1,
+      "fields": 14,
+      "numeric_tokens_present": 0,
+      "check_manually": [],
+      "unreadable_numeric": 7,
+      "current_sources_to_recheck": [
+        "https://www.dobot-robots.com/products/desktop-four-axis/mg400.html",
+        "https://www.dobot-robots.com/insights/news/dobot-eyes-the-industrial-market-and-launches-four-robots.html"
+      ]
+    },
+    "franka-panda": {
+      "configurations": 1,
+      "fields": 21,
+      "numeric_tokens_present": 5,
+      "check_manually": [
+        "fer.reach",
+        "fer.repeatability"
+      ],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "franka-fr3": {
+      "configurations": 2,
+      "fields": 38,
+      "numeric_tokens_present": 9,
+      "check_manually": [
+        "v2.reach",
+        "v2.weight",
+        "v2.repeatability",
+        "v1.reach",
+        "v1.weight"
+      ],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "kinova-gen3": {
+      "configurations": 3,
+      "fields": 49,
+      "numeric_tokens_present": 9,
+      "check_manually": [
+        "gen3-7dof.reach",
+        "gen3-7dof.weight",
+        "gen3-6dof.reach",
+        "gen3-6dof.weight",
+        "gen3-lite.walk_speed"
+      ],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "dobot-magician-e6": {
+      "configurations": 1,
+      "fields": 17,
+      "numeric_tokens_present": 7,
+      "check_manually": [],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": [
+        "https://www.dobot-robots.com/insights/news/690.html"
+      ]
+    },
+    "dobot-nova": {
+      "configurations": 2,
+      "fields": 34,
+      "numeric_tokens_present": 14,
+      "check_manually": [],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": [
+        "https://www.dobot-robots.com/about/about-dobot"
+      ]
+    },
+    "piper": {
+      "configurations": 4,
+      "fields": 63,
+      "numeric_tokens_present": 6,
+      "check_manually": [],
+      "unreadable_numeric": 10,
+      "current_sources_to_recheck": [
+        "https://global.agilex.ai/products/piper-6-dof-robotic-arm",
+        "https://global.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist",
+        "https://global.agilex.ai/products/piper"
+      ]
+    },
+    "so-101": {
+      "configurations": 3,
+      "fields": 47,
+      "numeric_tokens_present": 3,
+      "check_manually": [
+        "follower-12v.max_torque",
+        "follower-7v4.max_torque"
+      ],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "xarm-7": {
+      "configurations": 2,
+      "fields": 29,
+      "numeric_tokens_present": 8,
+      "check_manually": [],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": [
+        "https://www.shop.ufactory.cc/products/xarm-7"
+      ]
+    },
+    "ur5e": {
+      "configurations": 1,
+      "fields": 18,
+      "numeric_tokens_present": 2,
+      "check_manually": [
+        "ur5e.arm_payload",
+        "ur5e.reach",
+        "ur5e.weight",
+        "ur5e.repeatability"
+      ],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "dobot-vega7": {
+      "configurations": 1,
+      "fields": 12,
+      "numeric_tokens_present": 7,
+      "check_manually": [],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "widowx-250s": {
+      "configurations": 1,
+      "fields": 17,
+      "numeric_tokens_present": 4,
+      "check_manually": [],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "aloha-2": {
+      "configurations": 2,
+      "fields": 40,
+      "numeric_tokens_present": 8,
+      "check_manually": [
+        "stationary.arm_payload",
+        "solo.arm_payload"
+      ],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "cobot-magic": {
+      "configurations": 1,
+      "fields": 18,
+      "numeric_tokens_present": 0,
+      "check_manually": [],
+      "unreadable_numeric": 4,
+      "current_sources_to_recheck": [
+        "https://www.hackster.io/agilexrobotics/achieve-precise-actions-with-mobile-aloha-system-745a37",
+        "https://global.agilex.ai/products/cobot-magic-bimanual-teleoperation-platform-mobile-aloha",
+        "https://global.agilex.ai/products/piper-6-dof-robotic-arm"
+      ]
+    },
+    "dobot-atom-d": {
+      "configurations": 1,
+      "fields": 6,
+      "numeric_tokens_present": 1,
+      "check_manually": [],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "dobot-x-trainer": {
+      "configurations": 1,
+      "fields": 18,
+      "numeric_tokens_present": 7,
+      "check_manually": [],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "mobile-aloha": {
+      "configurations": 2,
+      "fields": 34,
+      "numeric_tokens_present": 10,
+      "check_manually": [
+        "stanford.reach",
+        "trossen-mobile.arm_payload"
+      ],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "openarm": {
+      "configurations": 4,
+      "fields": 82,
+      "numeric_tokens_present": 9,
+      "check_manually": [
+        "v2.joint_dof",
+        "v2.reach",
+        "v2.weight",
+        "v2.dimensions",
+        "v1.max_torque",
+        "cell.joint_dof",
+        "cell.reach",
+        "cell.dimensions",
+        "ker.reach",
+        "ker.dimensions"
+      ],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "limx-tron-2": {
+      "configurations": 3,
+      "fields": 53,
+      "numeric_tokens_present": 8,
+      "check_manually": [],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "anymal": {
+      "configurations": 4,
+      "fields": 50,
+      "numeric_tokens_present": 5,
+      "check_manually": [
+        "b.joint_dof"
+      ],
+      "unreadable_numeric": 10,
+      "current_sources_to_recheck": [
+        "https://www.anybotics.com/robotics/anymal/",
+        "https://www.anybotics.com/news/the-next-step-in-robotic-industrial-inspection/",
+        "https://www.anybotics.com/anymal-technical-specifications.pdf",
+        "https://www.anybotics.com/robotics/anymal-x/",
+        "https://www.science.org/doi/10.1126/scirobotics.abk2822"
+      ]
+    },
+    "spot": {
+      "configurations": 3,
+      "fields": 60,
+      "numeric_tokens_present": 15,
+      "check_manually": [
+        "spot.joint_dof",
+        "arm.joint_dof"
+      ],
+      "unreadable_numeric": 3,
+      "current_sources_to_recheck": []
+    },
+    "xiaomi-cyberdog-2": {
+      "configurations": 1,
+      "fields": 11,
+      "numeric_tokens_present": 1,
+      "check_manually": [
+        "standard.joint_dof",
+        "standard.dimensions",
+        "standard.walk_speed",
+        "standard.endurance",
+        "standard.weight"
+      ],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": [
+        "https://ir.mi.com/system/files-encrypted/nasdaq_kms/assets/2023/08/29/6-36-44/2023082900551.pdf"
+      ]
+    },
+    "deep-lite3": {
+      "configurations": 4,
+      "fields": 82,
+      "numeric_tokens_present": 30,
+      "check_manually": [],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "deep-x30": {
+      "configurations": 2,
+      "fields": 32,
+      "numeric_tokens_present": 14,
+      "check_manually": [],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "unitree-as2": {
+      "configurations": 4,
+      "fields": 63,
+      "numeric_tokens_present": 28,
+      "check_manually": [
+        "air.height",
+        "pro.height",
+        "x.height",
+        "edu.height"
+      ],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": []
+    },
+    "unitree-b2": {
+      "configurations": 1,
+      "fields": 21,
+      "numeric_tokens_present": 7,
+      "check_manually": [],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": [
+        "https://support.unitree.com/home/en/B2_developer"
+      ]
+    },
+    "unitree-go2": {
+      "configurations": 4,
+      "fields": 79,
+      "numeric_tokens_present": 28,
+      "check_manually": [
+        "air.dimensions",
+        "pro.dimensions",
+        "x.dimensions",
+        "edu.dimensions"
+      ],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": [
+        "https://support.unitree.com/home/en/Go2_developer"
+      ]
+    },
+    "deep-lynx-m20": {
+      "configurations": 3,
+      "fields": 60,
+      "numeric_tokens_present": 15,
+      "check_manually": [
+        "m20.height",
+        "m20-pro.height",
+        "m20s.height"
+      ],
+      "unreadable_numeric": 4,
+      "current_sources_to_recheck": []
+    },
+    "dobot-rover-x1": {
+      "configurations": 1,
+      "fields": 4,
+      "numeric_tokens_present": 0,
+      "check_manually": [],
+      "unreadable_numeric": 1,
+      "current_sources_to_recheck": [
+        "https://www.dobot-robots.com/insights/news/inffni-a-sub-brand-of-dobot-robotics-makes-its-mark-at-ces-2026.html"
+      ]
+    },
+    "limx-tron-1": {
+      "configurations": 3,
+      "fields": 67,
+      "numeric_tokens_present": 11,
+      "check_manually": [],
+      "unreadable_numeric": 10,
+      "current_sources_to_recheck": [
+        "https://support.limxdynamics.com/en/docs/tron-1-sdk/low-level-development"
+      ]
+    },
+    "unitree-as2-w": {
+      "configurations": 2,
+      "fields": 33,
+      "numeric_tokens_present": 15,
+      "check_manually": [
+        "standard.height",
+        "edu.height"
+      ],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": [
+        "https://support.unitree.com/home/en/developer/"
+      ]
+    },
+    "unitree-b2-w": {
+      "configurations": 1,
+      "fields": 22,
+      "numeric_tokens_present": 6,
+      "check_manually": [],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": [
+        "https://www.youtube.com/watch?v=X2UxtKLZnNo",
+        "https://support.unitree.com/home/en/B2_developer"
+      ]
+    },
+    "unitree-go2-w": {
+      "configurations": 1,
+      "fields": 21,
+      "numeric_tokens_present": 6,
+      "check_manually": [
+        "go2w.dimensions"
+      ],
+      "unreadable_numeric": 0,
+      "current_sources_to_recheck": [
+        "https://www.youtube.com/watch?v=b9Qd4yMoabc",
+        "https://support.unitree.com/home/en/Go2-W_developer/Quick_Start"
+      ]
+    }
+  },
+  "follow_up_urls": {
+    "https://global.agilex.ai/products/cobot-magic-bimanual-teleoperation-platform-mobile-aloha": "429",
+    "https://global.agilex.ai/products/open-piper-bimanual-manipulation": "429",
+    "https://global.agilex.ai/products/piper": "429",
+    "https://global.agilex.ai/products/piper-6-dof-robotic-arm": "429",
+    "https://global.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist": "429",
+    "https://ir.mi.com/system/files-encrypted/nasdaq_kms/assets/2023/08/29/6-36-44/2023082900551.pdf": "403",
+    "https://shop.unitree.com/collections/humanoid-robot": "429",
+    "https://shop.unitree.com/products/unitree-g1": "429",
+    "https://store.agibot.com/products/a2-lite": "429",
+    "https://store.agibot.com/products/g2-max": "429",
+    "https://support.limxdynamics.com/en/docs/tron-1-sdk/low-level-development": "000",
+    "https://support.unitree.com/home/en/B2_developer": "567",
+    "https://support.unitree.com/home/en/G1_developer/quick_development": "567",
+    "https://support.unitree.com/home/en/Go2-W_developer/Quick_Start": "567",
+    "https://support.unitree.com/home/en/Go2_developer": "567",
+    "https://support.unitree.com/home/en/H1_developer": "567",
+    "https://support.unitree.com/home/en/developer/": "567",
+    "https://www.anybotics.com/anymal-technical-specifications.pdf": "403",
+    "https://www.anybotics.com/news/the-next-step-in-robotic-industrial-inspection/": "403",
+    "https://www.anybotics.com/robotics/anymal-x/": "403",
+    "https://www.anybotics.com/robotics/anymal/": "403",
+    "https://www.dobot-robots.com/about/about-dobot": "000",
+    "https://www.dobot-robots.com/about/about-dobot?lang=en": "000",
+    "https://www.dobot-robots.com/insights/news/690.html": "000",
+    "https://www.dobot-robots.com/insights/news/715.html": "000",
+    "https://www.dobot-robots.com/insights/news/dobot-eyes-the-industrial-market-and-launches-four-robots.html": "000",
+    "https://www.dobot-robots.com/insights/news/dobot-robotics-expands-its-offering-in-the-german-market.html": "000",
+    "https://www.dobot-robots.com/insights/news/dobot-unveils-next-generation-collaborative-robots-in-nagoya.html": "000",
+    "https://www.dobot-robots.com/insights/news/inffni-a-sub-brand-of-dobot-robotics-makes-its-mark-at-ces-2026.html": "000",
+    "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html": "000",
+    "https://www.dobot-robots.com/products/desktop-four-axis/mg400.html": "000",
+    "https://www.dobot-robots.com/products/dobot-series/m1-pro.html": "000",
+    "https://www.dobot-robots.com/products/education/magician-lite.html": "000",
+    "https://www.dobot-robots.com/products/education/magician.html": "000",
+    "https://www.hackster.io/agilexrobotics/achieve-precise-actions-with-mobile-aloha-system-745a37": "403",
+    "https://www.jiemian.com/article/14015940.html": "403",
+    "https://www.science.org/doi/10.1126/scirobotics.abk2822": "403",
+    "https://www.shop.ufactory.cc/products/xarm-7": "429",
+    "https://www.youtube.com/watch?v=9ML9mOcHSQA": "000",
+    "https://www.youtube.com/watch?v=Kd4DjFHZzbk": "000",
+    "https://www.youtube.com/watch?v=X2UxtKLZnNo": "000",
+    "https://www.youtube.com/watch?v=b9Qd4yMoabc": "000"
+  },
+  "follow_up_web_reader": {
+    "https://global.agilex.ai/products/cobot-magic-bimanual-teleoperation-platform-mobile-aloha": "response excerpt",
+    "https://global.agilex.ai/products/open-piper-bimanual-manipulation": "response excerpt",
+    "https://global.agilex.ai/products/piper": "response excerpt",
+    "https://global.agilex.ai/products/piper-6-dof-robotic-arm": "response excerpt",
+    "https://global.agilex.ai/products/piper-x-6-dof-robotic-arm-spherical-wrist": "response excerpt",
+    "https://ir.mi.com/system/files-encrypted/nasdaq_kms/assets/2023/08/29/6-36-44/2023082900551.pdf": "response excerpt",
+    "https://shop.unitree.com/collections/humanoid-robot": "response excerpt",
+    "https://shop.unitree.com/products/unitree-g1": "response excerpt",
+    "https://store.agibot.com/products/a2-lite": "response excerpt",
+    "https://store.agibot.com/products/g2-max": "response excerpt",
+    "https://support.limxdynamics.com/en/docs/tron-1-sdk/low-level-development": "unavailable",
+    "https://support.unitree.com/home/en/B2_developer": "title only",
+    "https://support.unitree.com/home/en/G1_developer/quick_development": "title only",
+    "https://support.unitree.com/home/en/Go2-W_developer/Quick_Start": "title only",
+    "https://support.unitree.com/home/en/Go2_developer": "unavailable",
+    "https://support.unitree.com/home/en/H1_developer": "title only",
+    "https://support.unitree.com/home/en/developer/": "title only",
+    "https://www.anybotics.com/anymal-technical-specifications.pdf": "response excerpt",
+    "https://www.anybotics.com/news/the-next-step-in-robotic-industrial-inspection/": "response excerpt",
+    "https://www.anybotics.com/robotics/anymal-x/": "response excerpt",
+    "https://www.anybotics.com/robotics/anymal/": "response excerpt",
+    "https://www.dobot-robots.com/about/about-dobot": "response excerpt",
+    "https://www.dobot-robots.com/about/about-dobot?lang=en": "response excerpt",
+    "https://www.dobot-robots.com/insights/news/690.html": "response excerpt",
+    "https://www.dobot-robots.com/insights/news/715.html": "response excerpt",
+    "https://www.dobot-robots.com/insights/news/dobot-eyes-the-industrial-market-and-launches-four-robots.html": "response excerpt",
+    "https://www.dobot-robots.com/insights/news/dobot-robotics-expands-its-offering-in-the-german-market.html": "response excerpt",
+    "https://www.dobot-robots.com/insights/news/dobot-unveils-next-generation-collaborative-robots-in-nagoya.html": "response excerpt",
+    "https://www.dobot-robots.com/insights/news/inffni-a-sub-brand-of-dobot-robotics-makes-its-mark-at-ces-2026.html": "response excerpt",
+    "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html": "response excerpt",
+    "https://www.dobot-robots.com/products/desktop-four-axis/mg400.html": "response excerpt",
+    "https://www.dobot-robots.com/products/dobot-series/m1-pro.html": "response excerpt",
+    "https://www.dobot-robots.com/products/education/magician-lite.html": "response excerpt",
+    "https://www.dobot-robots.com/products/education/magician.html": "response excerpt",
+    "https://www.hackster.io/agilexrobotics/achieve-precise-actions-with-mobile-aloha-system-745a37": "unavailable",
+    "https://www.jiemian.com/article/14015940.html": "response excerpt",
+    "https://www.science.org/doi/10.1126/scirobotics.abk2822": "response excerpt",
+    "https://www.shop.ufactory.cc/products/xarm-7": "response excerpt",
+    "https://www.youtube.com/watch?v=9ML9mOcHSQA": "unavailable",
+    "https://www.youtube.com/watch?v=Kd4DjFHZzbk": "unavailable",
+    "https://www.youtube.com/watch?v=X2UxtKLZnNo": "response excerpt",
+    "https://www.youtube.com/watch?v=b9Qd4yMoabc": "unavailable"
+  }
+}

@@ -432,8 +432,18 @@
           "mujoco": {
             "value": "MuJoCo Menagerie 提供 FR3 v2 MJCF",
             "url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/franka_fr3_v2"
+          },
+          "reach": {
+            "value": "855 mm",
+            "url": "https://franka.de/hubfs/Brochure_FrankaResearch3_February2026.pdf?hsLang=en#page=9"
+          },
+          "arm_payload": {
+            "value": "额定 3 kg",
+            "url": "https://franka.de/hubfs/Brochure_FrankaResearch3_February2026.pdf?hsLang=en#page=9"
           }
-        }
+        },
+        "predecessor": "v1",
+        "change": "机械臂重量由约 17.8 kg 增至 18.3 kg。两版重复定位精度均优于 ±0.1 mm，仿真时选对应 MJCF。"
       },
       {
         "id": "v1",
@@ -669,19 +679,19 @@
           },
           "arm_payload": {
             "value": "5 kg",
-            "url": "https://www.universal-robots.com/products/ur5e/"
+            "url": "https://www.universal-robots.com/manuals/EN/HTML/SW5_19/Content/prod-usr-man/complianceUR5e/H_g5_sections/appendix_g5/tech_spec_sheet.htm"
           },
           "reach": {
             "value": "850 mm",
-            "url": "https://www.universal-robots.com/products/ur5e/"
+            "url": "https://www.universal-robots.com/manuals/EN/HTML/SW5_19/Content/prod-usr-man/complianceUR5e/H_g5_sections/appendix_g5/tech_spec_sheet.htm"
           },
           "weight": {
             "value": "20.7 kg",
-            "url": "https://www.universal-robots.com/products/ur5e/"
+            "url": "https://www.universal-robots.com/manuals/EN/HTML/SW5_19/Content/prod-usr-man/complianceUR5e/H_g5_sections/appendix_g5/tech_spec_sheet.htm"
           },
           "repeatability": {
             "value": "±0.03 mm",
-            "url": "https://www.universal-robots.com/products/ur5e/"
+            "url": "https://www.universal-robots.com/manuals/EN/HTML/SW5_19/Content/prod-usr-man/complianceUR5e/H_g5_sections/appendix_g5/tech_spec_sheet.htm"
           }
         }
       }
@@ -987,11 +997,11 @@
           },
           "reach": {
             "value": "902 mm",
-            "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf"
+            "url": "https://www.kinovarobotics.com/uploads/Kinova_Onepager_Gen3_2026_EN.pdf#page=2"
           },
           "weight": {
             "value": "8.2 kg（含视觉模块，未装夹爪）",
-            "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf"
+            "url": "https://www.kinovarobotics.com/uploads/Kinova_Onepager_Gen3_2026_EN.pdf#page=2"
           },
           "torque_control": {
             "value": "原厂提供 Gen3 关节力矩低层示例，需相应伺服模式",
@@ -1021,11 +1031,11 @@
           },
           "reach": {
             "value": "891 mm",
-            "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf"
+            "url": "https://www.kinovarobotics.com/uploads/Kinova_Onepager_Gen3_2026_EN.pdf#page=2"
           },
           "weight": {
             "value": "7.2 kg（含视觉模块，未装夹爪）",
-            "url": "https://www.kinovarobotics.com/uploads/User-Guide-Gen3-R07.pdf"
+            "url": "https://www.kinovarobotics.com/uploads/Kinova_Onepager_Gen3_2026_EN.pdf#page=2"
           },
           "torque_control": {
             "value": "原厂 Gen3 低层接口，使用与六轴对应的执行器数量和增益",

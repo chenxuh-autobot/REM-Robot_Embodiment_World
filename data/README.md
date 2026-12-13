@@ -1,49 +1,25 @@
-# 数据源与字段
+# 数据维护与查阅指南
 
-条目按本体类别存放在 JSON 文件中，图像来源在 media.json 中单列。每个机型都需要本地图片、替代文字、来源和署名。已核实的许可用 license 和 licenseUrl 记录，其他图片用 rights 说明出版和来源。每个机型的规格、版本和链接由 scripts/build.py 生成到 docs/robots/ 下。
+目录将本体系列和具体型号分开。每个系列有一个稳定的条目 ID，每种配置在该系列下有独立的型号 ID。分享链接可直接定位型号，例如 [G1+ EDU](https://chenxuh-autobot.github.io/REM-Robot_Embodiment_World/robots/unitree-g1/?model=plus-edu)。
 
-| 字段 | 内容 |
-|---|---|
-| id | URL 使用的稳定标识，小写短横线 |
-| short_name | 可选显示名，用于目录和详情标题。搜索同时匹配原始名称与显示名 |
-| maker_zh | 厂商或研究机构的中文显示名。搜索同时匹配原始名称。海外机构采用中文译名，缺少通行译名时使用音译 |
-| category | compact、humanoid、wheeled-humanoid、arm、bimanual、quadruped、wheeled |
-| release | 事件日期、类型和来源链接。无法确认时日期为空 |
-| official | 厂商产品页、官方项目页或官方资料 |
-| specs | 指标、数值、同一口径的来源链接 |
-| variants | 厂商版本或有资料支持的配置差异 |
-| resources | 资源类别、直接链接及适用范围 |
-| notes | 权限条件、型号匹配、开发注意事项 |
-| tags | 目录可检索的别称和术语 |
+## 维护一个条目
 
-资料优先采用厂商规格、文档、代码仓库，以及论文和数据项目原始页面。发布、商售和项目公开时间按事件文字区分。没有足够依据的数据保留为未确认，仿真链接标注模型使用范围。
+1. 在对应分类 JSON 中填写系列名称、机构、分类、事件、产品页、开发资源、备注和搜索别名。事件日期可以精确到年、月或日，必须写明事件性质和出处。演示日期与上市日期应分别表述。
+2. 在对应的 `*-profiles.json` 中维护具体型号。每条事实保留数值、单位、测试条件和原始网址。系列内的通用事实放入 `common`，配置特有值放入 `variants[].fields`，后者优先。只有确认适用于所有型号的事实才能共用。
+3. 升级版可用 `predecessor` 指向同系列基础型号，并用 `change` 说明有来源的变化。两版在同一参数行对齐，共用证据仍需保留。一项只在旧版披露时，不自动外推。整机重量、臂重、单臂和双臂负载分别核实。
+4. `overview` 记录系列范围、用途和公开供货情况。单一配置的明确物理量可以沿用到参数表。多配置系列的范围只显示在系列概览。历史 `specs` 和 `variants` 文本保留为研究记录，网页的配置事实来自对应的 profile。
+5. 在 `i18n/en.json` 中为中文原文提供英文译文。没有对应译文时构建会报错。界面默认英文，切换后在本机保存偏好。新增厂商或型号时核对构建脚本中的英文名。
+6. 将图片放在 `docs/assets/media`，在 `media.json` 中填写图像来源、作者和权利说明。G1 卡片另用[厂商目录图](https://www.unitree.com/images/fb1eee1cce424ca0893a3d426a55e004_428x404.png)。首页使用 X30、X2 和 UR5e 的原产品素材。
+7. 执行 `python3 scripts/build.py` 和 `python3 scripts/build.py --check`，同时提交数据和生成文件。
 
-新增企业产品记录存放在 `company-additions.json`，对应型号详情在 `company-additions-profiles.json`，与原有分类数据一同参与构建。
+## 使用数据
 
-各类本体共用详情布局，详细参数按类别采用五套独立标准。分型号详情存放在 `*-profiles.json`，其中 `humanoid-profiles.json` 收录原有人形，`company-additions-profiles.json` 收录新增企业产品，`arm-profiles.json` 收录单臂，`bimanual-profiles.json` 收录双臂，`legged-profiles.json` 收录四足和轮足。每条记录用条目 ID 关联目录，包含国家、官网入口、分类整机概览、共有参数和具体型号。共有参数适用于该记录下所有型号，型号字段优先显示。
+页面逐项标注来源编号，文末列出完整来源。对比表按配置展开，缺少可比值时明确说明。差异筛选按记录文本比较，同义表述和单位换算也可能触发差异。软件链接按系列收录，权限以型号、交付合同及固件为准。目录 CSV 导出所有匹配系列的当前配置，包括尚未滚动加载的结果。详情页导出当前配置，对比页导出选中的全部配置。
 
-| 详情标准 | 适用类别 | 核心机械指标 |
-|---|---|---|
-| 双足人形 | 半尺寸、全尺寸人形 | 自由度、关节扭矩、单臂负载、步速、续航 |
-| 机械臂 | 单臂、双臂机械臂 | 末端负载、工作半径／工作空间、重复定位精度、双臂遥操作或底盘配置 |
-| 轮式人形 | 轮式人形 | 上身操作、作业高度、末端执行器、底盘驱动与续航 |
-| 四足 | 四足机器人 | 腿部自由度、地形通过能力、整机负载、步速与续航 |
-| 轮足 | 轮足机器人 | 腿部与轮轴自由度、轮径／轮端扭矩、越障能力、负载与续航 |
+## 核查记录
 
-每套标准还列出适用的计算、感知、控制接口与开发能力。每个已核实参数都带来源链接，空缺显示为「暂无可核实的公开资料」。不同型号的参数及接口以对应型号为准。机型配图在 `media.json` 标注官方产品图或实机画面及其来源。
+[2026-12-13 复核清单](../research/verification-2026-12-13.json) 覆盖全部条目。HTTP 响应只说明当次请求的返回状态。数值文本扫描用于发现潜在差异，不能证明数值准确。单位换算、图片表格、动态页面和长手册均可能导致漏检。待复核网址没有被当成无效产品或不支持某功能的证据。
 
-## 首页配图
-
-图片使用内置 ImageGen 生成，站点以 WebP 发布。概念图中的本体为虚构设计。
-
-```text
-Use case: stylized-concept.
-Asset type: original landscape hero artwork for a bilingual embodied AI robot catalog website, approximately 5:4 or 4:3 framing.
-Scene: an editorial studio photograph of three invented robotic embodiments in a dark robotics lab. A graphite and brushed-aluminum compact biped with a narrow rectangular sensor visor stands in the central-right middle distance. A wheel-legged field robot lower left and a single white and dark-metal bench manipulator farther right make the montage read as a varied hardware collection. Make the mechanisms plausible and distinct. The entire robots and important details fit with breathing room; allow safe overscan at every edge for responsive crops. Strong tonal depth against a near-black studio, cool metallic surfaces, restrained warm coral-red edge lighting, soft haze only in the far background, subtle hard-floor reflections. Sophisticated engineered realism, sharp hardware photography, sculptural silhouettes, crisp readable image at small screen width. Use no visual identity of any real product or manufacturer. No Unitree G1 references, logos, lettering, diagrams, data overlays, watermarks, frames or borders. Do not place any text in the image.
-```
-
-首屏概览也使用五套类别标准（`OVERVIEW_STANDARDS`）。半尺寸与全尺寸人形共用一套，单臂与双臂共用一套，其余三类各自独立；同类条目字段和顺序保持一致。优先采用明确的家族概览，再使用各型号共有值；型号不同或资料不齐时指向本体参数，避免把单个配置当成全系列。售价与供货折叠展示，保留来源。机械臂集成平台引用部件性能时明确标明部件口径。
-
-2026-11-30 进行了全站缺项核实，覆盖59个条目与149个配置，新增325项带来源资料，修订24项既有资料。按型号展开后补齐441个详细参数单元格，概览缺项由62项降至41项。计数包括明确的不适用、开发权限和版本条件，并非全部为实测数值。[核实范围、来源与剩余缺项](../research/verification-2026-11-30.json) 可用于后续维护。缺项不等于产品不支持该功能。
-
-越疆产品分组存放在 `dobot-*.json` 及对应的 `*-profiles.json` 中。系列内按型号切换参数；Atom D 与双足 Atom 分开收录，Rover X1 按轮腿结构归入轮足。RoboPilot 作为兼容机械臂的开发方案链接。公开演示数据、首发价格与额定规格分别注明口径，未核实的 SKU 权限与参数不作推断。
+- [智元 2026 年产品手册](https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf) 与 [G2 用户手册](https://www.agibot.com/DOCS/OS/g2-user-manual) 给出的整机自由度存在差异，条目保留双方说明。
+- [宇树机型描述索引](https://github.com/unitreerobotics/unitree_ros/blob/master/robots/README.md) 列出 G1+、H2 Plus 及 As2 资产的关节构型。[robot_lab](https://github.com/fan-ziqi/robot_lab) 提供 B2、B2-W 和 Go2-W 的社区训练任务。
+- 新增 [Atlas 产品版](https://bostondynamics.com/products/atlas/) 与 [As2 四足版](https://www.unitree.com/As2/)。其他历史核查记录保留在 research 目录。

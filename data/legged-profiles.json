@@ -80,6 +80,10 @@
       "teleop_data": {
         "value": "原厂 App 提供实时高清图传、远程监控与遥控；原始训练数据采集需开发接口",
         "url": "https://www.unitree.com/go2/"
+      },
+      "height": {
+        "value": "40 cm（标准站姿）",
+        "url": "https://www.unitree.com/go2/"
       }
     },
     "variants": [
@@ -350,6 +354,14 @@
       "teleop_data": {
         "value": "原厂示例支持运动指令，并提供前后相机图像抓取与保存；连续数据集需自行同步状态",
         "url": "https://github.com/unitreerobotics/unitree_sdk2_python/blob/master/example/b2/camera/capture_image.py"
+      },
+      "isaac_lab": {
+        "value": "社区环境 RobotLab-Isaac-Velocity-Rough-Unitree-B2-v0",
+        "url": "https://github.com/fan-ziqi/robot_lab"
+      },
+      "rl_training": {
+        "value": "robot_lab 提供速度跟踪任务训练代码，未验证具体固件的实机迁移。",
+        "url": "https://github.com/fan-ziqi/robot_lab"
       }
     },
     "variants": [
@@ -461,6 +473,14 @@
       "policy_deploy": {
         "value": "可将用户策略输出接入 SDK2 低层关节命令；需自行完成动作映射、频率与限位处理",
         "url": "https://github.com/unitreerobotics/unitree_sdk2_python/tree/master/example/go2w"
+      },
+      "isaac_lab": {
+        "value": "社区环境 RobotLab-Isaac-Velocity-Rough-Unitree-Go2W-v0",
+        "url": "https://github.com/fan-ziqi/robot_lab"
+      },
+      "rl_training": {
+        "value": "robot_lab 提供速度跟踪任务训练代码，未验证具体固件的实机迁移。",
+        "url": "https://github.com/fan-ziqi/robot_lab"
       }
     },
     "variants": [
@@ -576,6 +596,14 @@
       "teleop_data": {
         "value": "原厂示例支持运动指令，并提供前后相机图像抓取与保存；连续数据集需自行同步状态",
         "url": "https://github.com/unitreerobotics/unitree_sdk2_python/blob/master/example/b2w/camera/capture_image.py"
+      },
+      "isaac_lab": {
+        "value": "社区环境 RobotLab-Isaac-Velocity-Rough-Unitree-B2W-v0",
+        "url": "https://github.com/fan-ziqi/robot_lab"
+      },
+      "rl_training": {
+        "value": "robot_lab 提供速度跟踪任务训练代码，未验证具体固件的实机迁移。",
+        "url": "https://github.com/fan-ziqi/robot_lab"
       }
     },
     "variants": [
@@ -670,6 +698,10 @@
       },
       "terrain": {
         "value": "楼梯台阶 30 cm；高台 40–80 cm；斜坡约 45°（实验室口径）",
+        "url": "https://www.unitree.com/mobile/As2-W/"
+      },
+      "height": {
+        "value": "52.1 cm（站姿）",
         "url": "https://www.unitree.com/mobile/As2-W/"
       }
     },
@@ -1208,6 +1240,10 @@
           "bus": {
             "value": "以太网，外部供电接口 72 V",
             "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
+          },
+          "height": {
+            "value": "695 mm",
+            "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
           }
         }
       },
@@ -1229,6 +1265,10 @@
           },
           "bus": {
             "value": "以太网、USB 2.0／3.0，外部供电 24／12／5 V",
+            "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
+          },
+          "height": {
+            "value": "715 mm",
             "url": "https://www.deeprobotics.cn/en/products/detail/6.html"
           }
         }
@@ -1561,6 +1601,10 @@
       },
       "dimensions": {
         "value": "约 820 × 430 × 570 mm",
+        "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
+      },
+      "height": {
+        "value": "57 cm（常规站姿）",
         "url": "https://www.deeprobotics.cn/en/index.php/products/detail/1.html"
       }
     },

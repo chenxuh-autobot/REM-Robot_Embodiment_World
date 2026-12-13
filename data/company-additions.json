@@ -507,9 +507,9 @@
     "category": "wheeled-humanoid",
     "summary": "面向工业与物流的重载轮式双臂平台，配备升降结构、四轮转向底盘和可热插拔双电池。",
     "release": {
-      "date": "",
-      "meaning": "首次正式发布日期待核实，参数采用现行官方资料。",
-      "url": "https://www.galbot.com/s1/"
+      "date": "2026-01",
+      "meaning": "银河通用发布工业重载 S1。",
+      "url": "https://www.prnasia.com/story/519649-1.shtml"
     },
     "official": [
       {
@@ -594,9 +594,9 @@
     "category": "compact",
     "summary": "面向互动和演艺的紧凑双足人形，标准版、专业版与旗舰版分别列手部及计算配置。",
     "release": {
-      "date": "",
-      "meaning": "首次正式发布日期待核实，参数采用现行官方资料。",
-      "url": "https://www.galbot.com/et1/"
+      "date": "2026-12-09",
+      "meaning": "银河通用在海淀生态大会发布 ET1。",
+      "url": "https://www.bjnews.com.cn/detail/1796873608129881.html"
     },
     "official": [
       {
@@ -665,9 +665,9 @@
     "category": "compact",
     "summary": "面向高动态运动、展示与科研的紧凑人形，原厂公开 N2 DDS SDK 与 Isaac Gym 训练框架。",
     "release": {
-      "date": "",
-      "meaning": "首次正式发布日期待核实，参数采用现行官方资料。",
-      "url": "https://www.noetixrobotics.com/en/detail/N2/"
+      "date": "2025-05-11",
+      "meaning": "松延动力现场演示 N2 并推出 EDU 版，早期 N2 已公开。",
+      "url": "https://www.ithome.com/0/852/215.htm"
     },
     "official": [
       {
@@ -760,9 +760,9 @@
     "category": "compact",
     "summary": "面向研究和展示的双足人形，提供标准版与 EDU，原厂公开 E1 SDK 和 Isaac Lab 训练框架。",
     "release": {
-      "date": "",
-      "meaning": "首次正式发布日期待核实，参数采用现行官方资料。",
-      "url": "https://www.noetixrobotics.com/en/detail/E1/"
+      "date": "2025-05-11",
+      "meaning": "松延动力公布 E1 参数并推出 EDU 版。",
+      "url": "https://www.ithome.com/0/852/215.htm"
     },
     "official": [
       {

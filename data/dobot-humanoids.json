@@ -100,9 +100,9 @@
     "category": "compact",
     "summary": "1.24米的紧凑双足人形，标准款与旗舰款采用不同计算和感知配置。",
     "release": {
-      "date": "",
-      "meaning": "尚未核实原厂公开发布日，产品页现可访问。",
-      "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+      "date": "2026-08-05",
+      "meaning": "越疆发布鹿萌 LUMO，L1 各配置以产品页为准。",
+      "url": "https://huacheng.gz-cmc.com/pages/2026/08/05/0b59352888924f938f74210c96dbc891.html"
     },
     "official": [
       {
@@ -177,9 +177,9 @@
     "category": "bimanual",
     "summary": "采用双七自由度机械臂与二自由度头部的支架式遥操作数采平台。",
     "release": {
-      "date": "",
-      "meaning": "Atom系列官网公开列出数采版，未核实Atom D独立发布日。",
-      "url": "https://www.dobot.cn/products/humanoid-robots/dobot-atom.html"
+      "date": "2026-04",
+      "meaning": "越疆申报稿列出 Atom D 数采平台，此为文件公开月份。",
+      "url": "https://reportdocs.static.szse.cn/UpFiles/rasinfodisc1/202604/RAS_202604_272005F41F9358A48B4829A080128F69CE2E7E.pdf#page=110"
     },
     "official": [
       {

@@ -198,6 +198,14 @@
           "sensors": {
             "value": "头部双目环境感知与交互相机",
             "url": "https://open-eu.agibot.com/docs/en/aimdk/a3/v3_2/dev_guide/01-a3_overview"
+          },
+          "height": {
+            "value": "173 cm",
+            "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
+          },
+          "weight": {
+            "value": "55 kg",
+            "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
           }
         }
       },
@@ -248,8 +256,22 @@
           "compute": {
             "value": "RK3588（运控）、RK3588S2（头部）与 NVIDIA Thor（具身计算）",
             "url": "https://open-eu.agibot.com/docs/en/aimdk/a3-ultra/v3_3/dev_guide/01-a3_overview"
+          },
+          "height": {
+            "value": "174 cm",
+            "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
+          },
+          "weight": {
+            "value": "60 kg",
+            "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
+          },
+          "ai_power": {
+            "value": "700 TOPS（产品手册，未注明精度）",
+            "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
           }
-        }
+        },
+        "predecessor": "a3",
+        "change": "身高增加 1 cm，重量增加 5 kg，增加灵巧手和自主充电，综合续航从 10 h 变为 8 h。"
       }
     ]
   },
@@ -426,8 +448,8 @@
         "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
       },
       "dof": {
-        "value": "26（G2）／21（G2 Max），均不含末端",
-        "url": "https://www.agibot.com/file/ueditor/php/upload/file/20260918/1789725798615894.pdf"
+        "value": "G2 产品手册列 26 轴，用户手册列 25 轴。G2 Max 为 21 轴。",
+        "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
       },
       "weight": {
         "value": "185 kg（G2）",
@@ -435,7 +457,7 @@
       },
       "use": {
         "value": "精密装配、分拣、搬运及零售服务",
-        "url": "https://www.agibot.com/file/ueditor/php/upload/file/20260918/1789725798615894.pdf"
+        "url": "https://agibot.com/public/uploads/file/AGIBOT-Product-Brochure-20260722.pdf"
       },
       "price": {
         "value": "G2 Max 官方商城询价",
@@ -458,8 +480,8 @@
         "name": "G2 高算力版",
         "fields": {
           "joint_dof": {
-            "value": "含底盘时官方产品手册列 26 自由度，不含末端。单臂 7 个旋转轴、头 3 轴、躯干 5 轴，采用折叠式升降和全向四舵轮",
-            "url": "https://www.agibot.com/file/ueditor/php/upload/file/20260918/1789725798615894.pdf"
+            "value": "用户手册列 25 轴，产品手册列 26 轴，均不含末端。每臂 7 轴，差异原因未说明。",
+            "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
           },
           "arm_payload": {
             "value": "单臂额定 5 kg，双臂额定 10 kg、峰值 15 kg",
@@ -483,7 +505,7 @@
           },
           "sdk": {
             "value": "原厂提供二次开发接口。独立下载与实机权限以交付版本为准",
-            "url": "https://www.agibot.com/file/ueditor/php/upload/file/20260918/1789725798615894.pdf"
+            "url": "https://agibot.com/public/uploads/file/AGIBOT-Product-Brochure-20260722.pdf"
           },
           "torque_control": {
             "value": "机载手臂具备全关节力矩传感，用户可用的关节力矩命令接口待核实",
@@ -499,7 +521,7 @@
           },
           "compute": {
             "value": "NVIDIA Jetson T5000，128 GB 内存",
-            "url": "https://www.agibot.com/file/ueditor/php/upload/file/20260918/1789725798615894.pdf"
+            "url": "https://agibot.com/public/uploads/file/AGIBOT-Product-Brochure-20260722.pdf"
           },
           "ai_power": {
             "value": "2070 TFLOPS（FP4）",
@@ -512,6 +534,22 @@
           "end_effector": {
             "value": "标准机械臂法兰及 M8 通信接口，支持选配灵巧手／夹爪；不支持带电插拔",
             "url": "https://www.agibot.com.cn/support/manuals/genie/g2/user-manual"
+          },
+          "dimensions": {
+            "value": "760 × 640 × 1225–1795 mm",
+            "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
+          },
+          "height": {
+            "value": "122.5–179.5 cm",
+            "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
+          },
+          "weight": {
+            "value": "185 kg",
+            "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+          },
+          "reach": {
+            "value": "装配 O10 时双臂跨度 2.3 m",
+            "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
           }
         }
       },
@@ -520,8 +558,8 @@
         "name": "G2 低算力版",
         "fields": {
           "joint_dof": {
-            "value": "含底盘时官方产品手册列 26 自由度，不含末端。单臂 7 个旋转轴、头 3 轴、躯干 5 轴，采用折叠式升降和全向四舵轮",
-            "url": "https://www.agibot.com/file/ueditor/php/upload/file/20260918/1789725798615894.pdf"
+            "value": "用户手册列 25 轴，产品手册列 26 轴，均不含末端。每臂 7 轴，差异原因未说明。",
+            "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
           },
           "arm_payload": {
             "value": "单臂额定 5 kg，双臂额定 10 kg、峰值 15 kg",
@@ -545,7 +583,7 @@
           },
           "sdk": {
             "value": "原厂提供二次开发接口。独立下载与实机权限以交付版本为准",
-            "url": "https://www.agibot.com/file/ueditor/php/upload/file/20260918/1789725798615894.pdf"
+            "url": "https://agibot.com/public/uploads/file/AGIBOT-Product-Brochure-20260722.pdf"
           },
           "torque_control": {
             "value": "机载手臂具备全关节力矩传感，用户可用的关节力矩命令接口待核实",
@@ -574,6 +612,22 @@
           "end_effector": {
             "value": "标准机械臂法兰及 M8 通信接口，支持选配灵巧手／夹爪；不支持带电插拔",
             "url": "https://www.agibot.com.cn/support/manuals/genie/g2/user-manual"
+          },
+          "dimensions": {
+            "value": "760 × 640 × 1225–1795 mm",
+            "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
+          },
+          "height": {
+            "value": "122.5–179.5 cm",
+            "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
+          },
+          "weight": {
+            "value": "185 kg",
+            "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+          },
+          "reach": {
+            "value": "装配 O10 时双臂跨度 2.3 m",
+            "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
           }
         }
       },
@@ -583,23 +637,23 @@
         "fields": {
           "joint_dof": {
             "value": "首发配置为 7 轴单臂。后续产品手册展示双臂版，整机轴数待核实",
-            "url": "https://www.agibot.com/file/ueditor/php/upload/file/20260918/1789725798615894.pdf"
+            "url": "https://agibot.com/public/uploads/file/AGIBOT-Product-Brochure-20260722.pdf"
           },
           "arm_payload": {
             "value": "单臂额定 3 kg",
-            "url": "https://www.agibot.com/file/ueditor/php/upload/file/20260918/1789725798615894.pdf"
+            "url": "https://agibot.com/public/uploads/file/AGIBOT-Product-Brochure-20260722.pdf"
           },
           "walk_speed": {
             "value": "全向移动，最高 1.5 m/s",
-            "url": "https://www.agibot.com/file/ueditor/php/upload/file/20260918/1789725798615894.pdf"
+            "url": "https://agibot.com/public/uploads/file/AGIBOT-Product-Brochure-20260722.pdf"
           },
           "sensors": {
             "value": "鱼眼相机、3D 激光雷达、超声波传感器",
-            "url": "https://www.agibot.com/file/ueditor/php/upload/file/20260918/1789725798615894.pdf"
+            "url": "https://agibot.com/public/uploads/file/AGIBOT-Product-Brochure-20260722.pdf"
           },
           "policy_deploy": {
             "value": "原厂提供与 MEgo 数采构型对应的训练到实机部署流程",
-            "url": "https://www.agibot.com/file/ueditor/php/upload/file/20260918/1789725798615894.pdf"
+            "url": "https://agibot.com/public/uploads/file/AGIBOT-Product-Brochure-20260722.pdf"
           },
           "teleop_data": {
             "value": "原厂发布资料介绍采集与作业一体的流程",
@@ -616,16 +670,16 @@
             "url": "https://store.agibot.com/products/g2-max"
           },
           "arm_payload": {
-            "value": "单臂额定 20 kg，双臂标称 40 kg、峰值 50 kg",
-            "url": "https://store.agibot.com/products/g2-max"
+            "value": "单臂额定 20 kg，双臂额定 40 kg、峰值 50 kg",
+            "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
           },
           "walk_speed": {
-            "value": "最高 1.5 m/s",
-            "url": "https://store.agibot.com/products/g2-max"
+            "value": "≤1.5 m/s",
+            "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
           },
           "endurance": {
-            "value": "约 8 h，支持自动回充与换电",
-            "url": "https://store.agibot.com/products/g2-max"
+            "value": "约 8 h，支持自动回充、自主及手动换电",
+            "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
           },
           "compute": {
             "value": "NVIDIA Jetson T5000",
@@ -642,6 +696,10 @@
           "policy_deploy": {
             "value": "原厂提供 Genie Studio 2.0 部署流程。SDK 下载及接口范围按配置确认",
             "url": "https://store.agibot.com/products/g2-max"
+          },
+          "work_height": {
+            "value": "0.1–2.5 m",
+            "url": "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf"
           }
         }
       }
@@ -741,8 +799,26 @@
           "policy_deploy": {
             "value": "AimDK 提供 ONNX 策略的部署示例，核对支持的本体构型",
             "url": "https://x2-aimdk.agibot.com/zh-cn/dev/rl_contents.html"
+          },
+          "height": {
+            "value": "≈131 cm",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "weight": {
+            "value": "≈39 kg",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "dimensions": {
+            "value": "1310 × 460 × 210 mm",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "reach": {
+            "value": "单臂 558 mm，不含末端",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
           }
-        }
+        },
+        "predecessor": "ultra",
+        "change": "颈部从 1 轴升级到 2 轴，整机由 30 轴变为 31 轴，传感器列表增加 UWB。"
       },
       {
         "id": "ultra",
@@ -807,6 +883,22 @@
           "policy_deploy": {
             "value": "AimDK 提供 ONNX 策略的部署示例，核对支持的本体构型",
             "url": "https://x2-aimdk.agibot.com/zh-cn/dev/rl_contents.html"
+          },
+          "height": {
+            "value": "≈131 cm",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "weight": {
+            "value": "≈39 kg",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "dimensions": {
+            "value": "1310 × 460 × 210 mm",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "reach": {
+            "value": "单臂 558 mm，不含末端",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
           }
         }
       },
@@ -869,6 +961,22 @@
           "policy_deploy": {
             "value": "AimDK 提供 ONNX 策略的部署示例，核对支持的本体构型",
             "url": "https://x2-aimdk.agibot.com/zh-cn/dev/rl_contents.html"
+          },
+          "height": {
+            "value": "≈131 cm",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "weight": {
+            "value": "≈33 kg",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "dimensions": {
+            "value": "1310 × 460 × 210 mm",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
+          },
+          "reach": {
+            "value": "单臂 558 mm，不含末端",
+            "url": "https://x2-aimdk.agibot.com/zh-cn/latest/about_agibot_X2/robot_specifications.html"
           }
         }
       },
@@ -1324,6 +1432,14 @@
           "compute": {
             "value": "Jetson AGX Orin 32 GB，运控和感知共用",
             "url": "https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/"
+          },
+          "height": {
+            "value": "118 cm",
+            "url": "https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/"
+          },
+          "weight": {
+            "value": "约 30 kg",
+            "url": "https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/"
           }
         }
       },
@@ -1333,6 +1449,14 @@
         "fields": {
           "compute": {
             "value": "Express-i7 运控 + Jetson AGX Orin 32 GB 感知",
+            "url": "https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/"
+          },
+          "height": {
+            "value": "118 cm",
+            "url": "https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/"
+          },
+          "weight": {
+            "value": "约 30 kg",
             "url": "https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/"
           }
         }
@@ -1502,6 +1626,14 @@
           "sensors": {
             "value": "头部与腹部双目相机、麦克风阵列，可选激光雷达",
             "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          },
+          "height": {
+            "value": "≈140 cm",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          },
+          "weight": {
+            "value": "≈42 kg",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
           }
         }
       },
@@ -1523,6 +1655,14 @@
           },
           "sensors": {
             "value": "头部与腹部双目相机、麦克风阵列，可选激光雷达。支持臂端相机",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          },
+          "height": {
+            "value": "≈140 cm",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          },
+          "weight": {
+            "value": "≈43 kg",
             "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
           }
         }
@@ -1546,6 +1686,14 @@
           "sensors": {
             "value": "头部与腹部双目相机、麦克风阵列，可选激光雷达。支持臂端相机",
             "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          },
+          "height": {
+            "value": "≈140 cm",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          },
+          "weight": {
+            "value": "≈43 kg",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
           }
         }
       },
@@ -1567,6 +1715,14 @@
           },
           "sensors": {
             "value": "头部与腹部双目相机、麦克风阵列，可选激光雷达",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          },
+          "height": {
+            "value": "≈140 cm",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          },
+          "weight": {
+            "value": "≈42 kg",
             "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
           }
         }
@@ -1590,6 +1746,14 @@
           "sensors": {
             "value": "头部与腹部双目相机、麦克风阵列，可选激光雷达。支持臂端相机",
             "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          },
+          "height": {
+            "value": "≈140 cm",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          },
+          "weight": {
+            "value": "≈43 kg",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
           }
         }
       },
@@ -1611,6 +1775,14 @@
           },
           "sensors": {
             "value": "头部与腹部双目相机、麦克风阵列，可选激光雷达。支持臂端相机",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          },
+          "height": {
+            "value": "≈140 cm",
+            "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
+          },
+          "weight": {
+            "value": "≈43 kg",
             "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/"
           }
         }
@@ -1712,6 +1884,18 @@
           "mujoco": {
             "value": "原厂 GMR 收录 MJCF 与网格，核对实机构型",
             "url": "https://github.com/engineai-robotics/GMR/tree/main/assets/engineai_pm01"
+          },
+          "height": {
+            "value": "140 cm",
+            "url": "https://en.engineai.com.cn/product-pm01.html"
+          },
+          "weight": {
+            "value": "≈44 kg",
+            "url": "https://en.engineai.com.cn/product-pm01.html"
+          },
+          "dimensions": {
+            "value": "1400 × 540 × 253 mm",
+            "url": "https://en.engineai.com.cn/product-pm01.html"
           }
         }
       },
@@ -1742,6 +1926,18 @@
           "sdk": {
             "value": "原厂提供导航版与教育版的独立手册。开发权限按购置配置核对",
             "url": "https://www.engineai.com.cn/product-support-pm01"
+          },
+          "height": {
+            "value": "140 cm",
+            "url": "https://en.engineai.com.cn/product-pm01.html"
+          },
+          "weight": {
+            "value": "≈44.5 kg",
+            "url": "https://en.engineai.com.cn/product-pm01.html"
+          },
+          "dimensions": {
+            "value": "1400 × 540 × 295 mm",
+            "url": "https://en.engineai.com.cn/product-pm01.html"
           }
         }
       }
@@ -1784,6 +1980,10 @@
       "rl_training": {
         "value": "原厂公开 whole-body tracking 与 AMP 训练、策略导出及仿真验证；实机部署需匹配 native SDK",
         "url": "https://github.com/engineai-robotics/engineai_rl_lab"
+      },
+      "height": {
+        "value": "173 cm",
+        "url": "https://www.engineai.com.cn/product-t800"
       }
     },
     "variants": [
@@ -1872,6 +2072,10 @@
           "mujoco": {
             "value": "原厂 GMR 收录 MJCF 与网格，核对实机构型",
             "url": "https://github.com/engineai-robotics/GMR/tree/main/assets/engineai_t800"
+          },
+          "weight": {
+            "value": "≈84.5 kg",
+            "url": "https://www.engineai.com.cn/open/docs/t800/05/02?entry=docs"
           }
         }
       },
@@ -1930,6 +2134,10 @@
           "mujoco": {
             "value": "原厂 GMR 收录 MJCF 与网格，核对实机构型",
             "url": "https://github.com/engineai-robotics/GMR/tree/main/assets/engineai_t800"
+          },
+          "weight": {
+            "value": "≈85.3 kg",
+            "url": "https://www.engineai.com.cn/open/docs/t800/05/02?entry=docs"
           }
         }
       },
@@ -2038,6 +2246,14 @@
       "policy_deploy": {
         "value": "原厂 GRx 客户端可读关节状态并发送控制命令，策略推理由用户集成并匹配服务版本",
         "url": "https://github.com/FFTAI/fourier-grx-client"
+      },
+      "height": {
+        "value": "165 cm",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR1/GR-1_Introduction/"
+      },
+      "weight": {
+        "value": "约 52 kg",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR1/GR-1_Introduction/"
       }
     },
     "variants": [
@@ -2196,6 +2412,14 @@
       "bus": {
         "value": "关节采用 Ethernet；对外提供百兆／千兆以太网、USB 3.0 与 USB-C",
         "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR2/GR-2_Introduction/"
+      },
+      "height": {
+        "value": "175 cm",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR2/GR-2_Introduction/"
+      },
+      "weight": {
+        "value": "约 63 kg",
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR2/GR-2_Introduction/"
       }
     },
     "variants": [
@@ -2310,7 +2534,7 @@
     "overview": {
       "height": {
         "value": "136–166 cm（轮式版）",
-        "url": "https://pollen-robotics.com/assets/reachy2/datasheets/dual-arm-mobile-base.pdf"
+        "url": "https://pollen-robotics.com/assets/reachy2/datasheets/reachy2-dual-arm-mobile-base.pdf"
       },
       "dof": {
         "value": "上身 10／17 轴，底座与夹爪另计",
@@ -2318,7 +2542,7 @@
       },
       "weight": {
         "value": "45 kg（单臂轮式）／50 kg（双臂轮式）",
-        "url": "https://pollen-robotics.com/assets/reachy2/datasheets/dual-arm-mobile-base.pdf"
+        "url": "https://pollen-robotics.com/assets/reachy2/datasheets/reachy2-dual-arm-mobile-base.pdf"
       },
       "use": {
         "value": "研究教学、遥操作、具身策略验证",
@@ -2336,7 +2560,7 @@
     "common": {
       "arm_payload": {
         "value": "单臂约 3 kg",
-        "url": "https://pollen-robotics.com/assets/reachy2/datasheets/dual-arm-mobile-base.pdf"
+        "url": "https://pollen-robotics.com/assets/reachy2/datasheets/reachy2-dual-arm-mobile-base.pdf"
       },
       "compute": {
         "value": "SolidRun Bedrock V3000 工业电脑，可使用外部 AI 计算机",
@@ -2344,7 +2568,7 @@
       },
       "bus": {
         "value": "关节 EtherCAT，规格表标注底层控制环 500 Hz",
-        "url": "https://pollen-robotics.com/assets/reachy2/datasheets/dual-arm-mobile-base.pdf"
+        "url": "https://pollen-robotics.com/assets/reachy2/datasheets/reachy2-dual-arm-mobile-base.pdf"
       },
       "sdk": {
         "value": "开源 Python SDK，含关节、末端、相机和移动底座接口",
@@ -2386,7 +2610,7 @@
         "fields": {
           "joint_dof": {
             "value": "17 个上身旋转轴（2 条 7 轴臂、3 轴颈），底座与夹爪另计。配三轮全向底座",
-            "url": "https://pollen-robotics.com/assets/reachy2/datasheets/dual-arm-mobile-base.pdf"
+            "url": "https://pollen-robotics.com/assets/reachy2/datasheets/reachy2-dual-arm-mobile-base.pdf"
           },
           "walk_speed": {
             "value": "厂商安全指南列移动速度上限 2.5 m/s",
@@ -2398,7 +2622,7 @@
           },
           "sensors": {
             "value": "头部双目 RGB、ToF 与躯干 RGB-D，底座配激光雷达",
-            "url": "https://pollen-robotics.com/assets/reachy2/datasheets/dual-arm-mobile-base.pdf"
+            "url": "https://pollen-robotics.com/assets/reachy2/datasheets/reachy2-dual-arm-mobile-base.pdf"
           },
           "teleop_data": {
             "value": "原厂 VR 遥操与 LeRobot 录制示例，可选择是否启用底座",
@@ -2411,6 +2635,14 @@
           "body_payload": {
             "value": "移动底座承载 80 kg（含上身及扩展设备，不等于额外可搬运负载）",
             "url": "https://docs.pollen-robotics.com/hardware-guide/specifications/mobile-base/"
+          },
+          "weight": {
+            "value": "50 kg",
+            "url": "https://pollen-robotics.com/assets/reachy2/datasheets/reachy2-dual-arm-mobile-base.pdf"
+          },
+          "height": {
+            "value": "136–166 cm",
+            "url": "https://pollen-robotics.com/assets/reachy2/datasheets/reachy2-dual-arm-mobile-base.pdf"
           }
         }
       },
@@ -2420,7 +2652,7 @@
         "fields": {
           "joint_dof": {
             "value": "10 个上身旋转轴（1 条 7 轴臂、3 轴颈），底座与夹爪另计。配三轮全向底座",
-            "url": "https://pollen-robotics.com/assets/reachy2/datasheets/single-arm-mobile-base.pdf"
+            "url": "https://pollen-robotics.com/assets/reachy2/datasheets/reachy2-single-arm-mobile-base.pdf"
           },
           "walk_speed": {
             "value": "厂商安全指南列移动速度上限 2.5 m/s",
@@ -2432,7 +2664,7 @@
           },
           "sensors": {
             "value": "头部双目 RGB、ToF 与躯干 RGB-D，底座配激光雷达",
-            "url": "https://pollen-robotics.com/assets/reachy2/datasheets/single-arm-mobile-base.pdf"
+            "url": "https://pollen-robotics.com/assets/reachy2/datasheets/reachy2-single-arm-mobile-base.pdf"
           },
           "teleop_data": {
             "value": "原厂 VR 遥操与 LeRobot 录制示例，可选择是否启用底座",
@@ -2449,6 +2681,14 @@
           "body_payload": {
             "value": "移动底座承载 80 kg（含上身及扩展设备，不等于额外可搬运负载）",
             "url": "https://docs.pollen-robotics.com/hardware-guide/specifications/mobile-base/"
+          },
+          "weight": {
+            "value": "45 kg",
+            "url": "https://pollen-robotics.com/assets/reachy2/datasheets/reachy2-single-arm-mobile-base.pdf"
+          },
+          "height": {
+            "value": "136–166 cm",
+            "url": "https://pollen-robotics.com/assets/reachy2/datasheets/reachy2-single-arm-mobile-base.pdf"
           }
         }
       },
@@ -2601,6 +2841,14 @@
           "sdk": {
             "value": "开放 Python API 与 Dynamixel 控制代码",
             "url": "https://github.com/hshi74/toddlerbot"
+          },
+          "height": {
+            "value": "56 cm（论文平台）",
+            "url": "https://proceedings.mlr.press/v305/shi25a.html"
+          },
+          "weight": {
+            "value": "3.4 kg（论文平台）",
+            "url": "https://proceedings.mlr.press/v305/shi25a.html"
           }
         }
       },
@@ -2745,6 +2993,18 @@
           "walk_speed": {
             "value": "原厂 G1 用户手册列平地稳定控制最高 2 m/s，特殊配置及安全限速影响实用速度",
             "url": "https://marketing.unitree.com/article/en/G1/User_Manual.html"
+          },
+          "height": {
+            "value": "132 cm",
+            "url": "https://www.unitree.com/g1/"
+          },
+          "weight": {
+            "value": "≈35 kg",
+            "url": "https://www.unitree.com/g1/"
+          },
+          "dimensions": {
+            "value": "站立 1320 × 450 × 200 mm，折叠 690 × 450 × 300 mm",
+            "url": "https://www.unitree.com/g1/"
           }
         }
       },
@@ -2807,6 +3067,18 @@
           "walk_speed": {
             "value": "原厂 G1 用户手册列平地稳定控制最高 2 m/s，特殊配置及安全限速影响实用速度",
             "url": "https://marketing.unitree.com/article/en/G1/User_Manual.html"
+          },
+          "height": {
+            "value": "132 cm",
+            "url": "https://www.unitree.com/g1/"
+          },
+          "weight": {
+            "value": "≈35 kg+",
+            "url": "https://www.unitree.com/g1/"
+          },
+          "dimensions": {
+            "value": "站立 1320 × 450 × 200 mm，折叠 690 × 450 × 300 mm",
+            "url": "https://www.unitree.com/g1/"
           }
         }
       },
@@ -2869,6 +3141,18 @@
           "walk_speed": {
             "value": "原厂 G1 用户手册列平地稳定控制最高 2 m/s，特殊配置及安全限速影响实用速度",
             "url": "https://marketing.unitree.com/article/en/G1/User_Manual.html"
+          },
+          "height": {
+            "value": "132 cm",
+            "url": "https://www.unitree.com/g1/"
+          },
+          "weight": {
+            "value": "≈35 kg+",
+            "url": "https://www.unitree.com/g1/"
+          },
+          "dimensions": {
+            "value": "站立 1320 × 450 × 200 mm，折叠 690 × 450 × 300 mm",
+            "url": "https://www.unitree.com/g1/"
           }
         }
       },
@@ -2911,6 +3195,18 @@
           "walk_speed": {
             "value": "原厂 G1 用户手册列平地稳定控制最高 2 m/s，特殊配置及安全限速影响实用速度",
             "url": "https://marketing.unitree.com/article/en/G1/User_Manual.html"
+          },
+          "height": {
+            "value": "132 cm",
+            "url": "https://www.unitree.com/g1/"
+          },
+          "weight": {
+            "value": "≈35 kg+",
+            "url": "https://www.unitree.com/g1/"
+          },
+          "dimensions": {
+            "value": "站立 1320 × 450 × 200 mm，折叠 690 × 450 × 300 mm",
+            "url": "https://www.unitree.com/g1/"
           }
         }
       },
@@ -2941,8 +3237,34 @@
           "max_torque": {
             "value": "厂商公布肩／腰扭矩较 G1 提升 110%，臂部提升 43%",
             "url": "https://www.unitree.com/cn/G1plus/"
+          },
+          "height": {
+            "value": "134 cm",
+            "url": "https://www.unitree.com/cn/G1plus/"
+          },
+          "weight": {
+            "value": "≈35 kg",
+            "url": "https://www.unitree.com/cn/G1plus/"
+          },
+          "compute": {
+            "value": "8 核 CPU",
+            "url": "https://www.unitree.com/cn/G1plus/"
+          },
+          "endurance": {
+            "value": "约 2 h，9000 mAh 快拆电池",
+            "url": "https://www.unitree.com/cn/G1plus/"
+          },
+          "urdf": {
+            "value": "原厂 g1_pl.urdf 为 31 轴机身，含 2 轴颈、不含手。与 25 轴基础款有别。",
+            "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/README.md"
+          },
+          "dimensions": {
+            "value": "站立 1340 × 450 × 200 mm，折叠 690 × 450 × 300 mm",
+            "url": "https://www.unitree.com/cn/G1plus/"
           }
-        }
+        },
+        "predecessor": "standard",
+        "change": "新增两个头部关节，23 轴增至 25 轴。身高增加 2 cm，单臂最大负载约从 2 kg 增至 3 kg。"
       },
       {
         "id": "plus-edu",
@@ -2971,8 +3293,34 @@
           "max_torque": {
             "value": "厂商公布肩／腰扭矩较 G1 提升 110%，臂部提升 43%",
             "url": "https://www.unitree.com/cn/G1plus/"
+          },
+          "height": {
+            "value": "134 cm",
+            "url": "https://www.unitree.com/cn/G1plus/"
+          },
+          "weight": {
+            "value": "≈35 kg+",
+            "url": "https://www.unitree.com/cn/G1plus/"
+          },
+          "compute": {
+            "value": "8 核 CPU",
+            "url": "https://www.unitree.com/cn/G1plus/"
+          },
+          "endurance": {
+            "value": "约 2 h，9000 mAh 快拆电池",
+            "url": "https://www.unitree.com/cn/G1plus/"
+          },
+          "urdf": {
+            "value": "原厂 g1_pl.urdf 为 31 轴机身，含 2 轴颈、不含手。与 25 轴基础款有别。",
+            "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/README.md"
+          },
+          "dimensions": {
+            "value": "站立 1340 × 450 × 200 mm，折叠 690 × 450 × 300 mm",
+            "url": "https://www.unitree.com/cn/G1plus/"
           }
-        }
+        },
+        "predecessor": "edu",
+        "change": "头部新增 2 轴，选配范围从 23–43 轴变为 25–45 轴。单臂最大负载约从 3 kg 增至 4 kg。"
       }
     ]
   },
@@ -3067,6 +3415,14 @@
           "base_drive": {
             "value": "双轮差速驱动底盘，可原地 360° 旋转",
             "url": "https://www.unitree.com/G1-D/"
+          },
+          "height": {
+            "value": "126–168 cm",
+            "url": "https://www.unitree.com/G1-D/"
+          },
+          "weight": {
+            "value": "≈90 kg",
+            "url": "https://www.unitree.com/G1-D/"
           }
         }
       },
@@ -3105,6 +3461,14 @@
           "base_drive": {
             "value": "无主动驱动底盘，手动推行的升降立柱平台",
             "url": "https://www.unitree.com/G1-D/"
+          },
+          "height": {
+            "value": "126–168 cm",
+            "url": "https://www.unitree.com/G1-D/"
+          },
+          "weight": {
+            "value": "≈90 kg",
+            "url": "https://www.unitree.com/G1-D/"
           }
         }
       },
@@ -3134,6 +3498,14 @@
           },
           "work_height": {
             "value": "固定上身本体高 635 mm；实际作业高度取决安装平台与手臂姿态，未列统一垂直作业范围",
+            "url": "https://www.unitree.com/G1-D/"
+          },
+          "height": {
+            "value": "63.5 cm",
+            "url": "https://www.unitree.com/G1-D/"
+          },
+          "weight": {
+            "value": "≈22 kg",
             "url": "https://www.unitree.com/G1-D/"
           }
         }
@@ -3235,6 +3607,14 @@
           "compute": {
             "value": "标配 Intel Core i5（平台功能）与 Core i7（用户开发）；可选 Orin NX 等模组",
             "url": "https://www.unitree.com/h1/"
+          },
+          "height": {
+            "value": "180 cm",
+            "url": "https://www.unitree.com/h1/"
+          },
+          "weight": {
+            "value": "≈47 kg",
+            "url": "https://www.unitree.com/h1/"
           }
         }
       },
@@ -3293,8 +3673,18 @@
           "arm_payload": {
             "value": "额定约 7 kg，峰值约 21 kg，按手臂姿态与工况",
             "url": "https://www.unitree.com/h1/"
+          },
+          "height": {
+            "value": "178 cm",
+            "url": "https://www.unitree.com/h1/"
+          },
+          "weight": {
+            "value": "≈70 kg",
+            "url": "https://www.unitree.com/h1/"
           }
-        }
+        },
+        "predecessor": "h1",
+        "change": "踝与腕增加关节，总数从 19 增至 27，整机重量从约 47 kg 增至 70 kg。"
       }
     ]
   },
@@ -3355,6 +3745,14 @@
       "bus": {
         "value": "开发侧使用 Cyclone DDS",
         "url": "https://github.com/unitreerobotics/unitree_sdk2"
+      },
+      "height": {
+        "value": "182 cm",
+        "url": "https://www.unitree.com/H2/"
+      },
+      "weight": {
+        "value": "约 70 kg",
+        "url": "https://www.unitree.com/H2/"
       }
     },
     "variants": [
@@ -3469,8 +3867,22 @@
           "teleop_data": {
             "value": "原厂列出 Isaac TeleOp 示范数据采集工作流",
             "url": "https://www.unitree.com/H2plus/"
+          },
+          "urdf": {
+            "value": "h2_plus 包含五指手，机身 31 轴，含手 75 轴。",
+            "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/README.md"
+          },
+          "height": {
+            "value": "182 cm",
+            "url": "https://www.unitree.com/H2plus/"
+          },
+          "weight": {
+            "value": "≈70 kg",
+            "url": "https://www.unitree.com/H2plus/"
           }
-        }
+        },
+        "predecessor": "standard",
+        "change": "保留 31 轴机身，新增 Jetson Thor 与腕部相机，选装双手后可达 75 轴。"
       }
     ]
   },
@@ -3533,6 +3945,14 @@
           "urdf": {
             "value": "原厂 R1 AIR URDF 与网格",
             "url": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/r1_air_description"
+          },
+          "height": {
+            "value": "123 cm",
+            "url": "https://www.unitree.com/R1/"
+          },
+          "weight": {
+            "value": "≈27 kg",
+            "url": "https://www.unitree.com/R1/"
           }
         }
       },
@@ -3559,6 +3979,14 @@
           "mujoco": {
             "value": "原厂 MJCF 与网格",
             "url": "https://github.com/unitreerobotics/unitree_mujoco/tree/main/unitree_robots/r1"
+          },
+          "height": {
+            "value": "123 cm",
+            "url": "https://www.unitree.com/R1/"
+          },
+          "weight": {
+            "value": "≈29 kg",
+            "url": "https://www.unitree.com/R1/"
           }
         }
       },
@@ -3613,6 +4041,14 @@
           "teleop_data": {
             "value": "原厂 XR 遥操作与记录，支持 5／7 轴臂",
             "url": "https://github.com/unitreerobotics/xr_teleoperate"
+          },
+          "height": {
+            "value": "123 cm",
+            "url": "https://www.unitree.com/R1/"
+          },
+          "weight": {
+            "value": "≈29 kg",
+            "url": "https://www.unitree.com/R1/"
           }
         }
       }

@@ -1,139 +1,33 @@
 <!doctype html>
-<html lang="zh-CN" data-type="product" data-radius="soft" data-motion>
+<html lang="en" data-type="software" data-motion data-radius="soft">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>REM-Robot_Embodiment_World</title>
-<meta name="description" content="追求小而精，涵盖具身智能业界和学界常见本体硬件，包含发布时间、本体参数、型号、开发接口、仿真资产和实机数据。">
-<meta name="theme-color" content="#0a0a0a">
-<meta name="page-type" content="product">
-<meta name="site-kind" content="tech">
+<title>Robot Embodiment Catalog | REM</title>
+<meta name="description" content="Compare robot hardware, model configurations and research resources with links to original sources.">
+<meta name="theme-color" content="#ffffff">
+<meta name="page-type" content="software">
+<meta name="site-kind" content="software">
+<meta property="og:title" content="Robot Embodiment Catalog | REM">
+<meta property="og:description" content="Compare robot hardware, model configurations and research resources with links to original sources.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="REM-Robot_Embodiment_World">
-<meta property="og:description" content="追求小而精，涵盖具身智能业界和学界常见本体硬件，包含发布时间、本体参数、型号、开发接口、仿真资产和实机数据。">
 <meta property="og:url" content="https://chenxuh-autobot.github.io/REM-Robot_Embodiment_World/">
-<meta property="og:image" content="https://chenxuh-autobot.github.io/REM-Robot_Embodiment_World/assets/media/embodiment-lab.webp">
-<meta name="twitter:card" content="summary_large_image">
-
+<meta property="og:image" content="https://chenxuh-autobot.github.io/REM-Robot_Embodiment_World/assets/media/g1-catalog.png">
 <link rel="canonical" href="https://chenxuh-autobot.github.io/REM-Robot_Embodiment_World/">
-<link rel="icon" href="./assets/rem.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&amp;family=Martian+Mono:wght@400;500&amp;display=swap">
+<link rel="icon" href="./assets/rem.svg">
+<link rel="preload" href="./assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="./assets/taste/motion.css">
-<link rel="stylesheet" href="./assets/site.css?v=8bdc258bb0">
+<link rel="stylesheet" href="./assets/site.css?v=fda7056cf6">
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
-</head>
-<body class="page--home">
-
-<header class="nav">
-  <div class="wrap nav__bar">
-    <a class="skip-link" href="#main">跳到主要内容</a>
-    <a class="brand" href="./" aria-label="REM 首页"><img src="./assets/rem.svg" alt="" width="32" height="32"><span>REM<span class="brand__sub">本体图鉴</span></span></a>
-    <nav class="nav__links" aria-label="主导航">
-      <a class="nav__link" href="./" aria-current="page">首页</a><a class="nav__link" href="./catalog/">本体目录</a><a class="nav__link" href="./about/">资料口径</a>
-    </nav>
-    <a class="nav__repo" href="https://github.com/chenxuh-autobot/REM-Robot_Embodiment_World" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only">（新窗口）</span></a>
-  </div>
-</header>
-
-<main id="main">
-  <section class="hero home-hero" data-enter aria-labelledby="home-title">
-    <div class="wrap hero__wrap">
-      <div class="hero__copy hero-text">
-        <p class="kicker hero__eyebrow"><span></span> ROBOT EMBODIMENT WORLD</p>
-        <h1 id="home-title">机器人<span>本体世界</span></h1>
-        <p class="hero__lead">追求小而精，涵盖具身智能业界和学界常见本体硬件，包含发布时间、本体参数、型号、开发接口、仿真资产和实机数据。</p>
-        <div class="btn-row"><a class="btn btn--primary" href="./catalog/">浏览机型</a><a class="btn btn--secondary" href="#categories">按形态查找</a></div>
-        <dl class="hero__facts">
-          <div><dt>本体类别</dt><dd>07</dd></div>
-          <div><dt>共收录本体</dt><dd>72</dd></div>
-          <div><dt>目录更新</dt><dd class="date">2026.11</dd></div>
-        </dl>
-      </div>
-      <div class="hero__stage" data-visual>
-        <img class="hero__image" src="./assets/media/embodiment-lab.webp" srcset="./assets/media/embodiment-lab-704.webp 704w, ./assets/media/embodiment-lab.webp 1402w" sizes="(max-width: 650px) calc(100vw - 36px), (max-width: 1440px) 45vw, 628px" alt="AI 生成的机器人实验室概念图，包含人形机器人、轮足机器人和机械臂" width="1402" height="1122" fetchpriority="high">
-      </div>
-    </div>
-  </section>
-  <section id="categories" class="home-categories">
-    <div class="wrap">
-      <div class="section-head"><div><p class="kicker">EMBODIMENTS</p><h2>按本体形态浏览</h2></div></div>
-      <div class="category-grid grid">
-    <a class="category-tile card category-tile--compact" href="./catalog/?category=compact">
-      <div class="category-tile__art"><img class="category-tile__img" src="./assets/media/agibot-x2-product.webp" alt="智元灵犀 X2 Ultra 旗舰焕新版 · 官方产品图" width="486" height="926" loading="lazy" decoding="async"></div>
-      <div class="category-tile__body">
-        <span class="category-tile__kicker">COMPACT HUMANOIDS</span>
-        <h3>半尺寸人形</h3><p>紧凑双足、教学与全身控制</p>
-        <span class="category-tile__count">14 个条目</span>
-      </div>
-    </a>
-    <a class="category-tile card category-tile--humanoid" href="./catalog/?category=humanoid">
-      <div class="category-tile__art"><img class="category-tile__img" src="./assets/media/unitree-h1-product.webp" alt="Unitree H1 · 官方产品图" width="478" height="850" loading="lazy" decoding="async"></div>
-      <div class="category-tile__body">
-        <span class="category-tile__kicker">FULL-SIZE HUMANOIDS</span>
-        <h3>全尺寸人形</h3><p>成人尺度的全身动力学与操作</p>
-        <span class="category-tile__count">15 个条目</span>
-      </div>
-    </a>
-    <a class="category-tile card category-tile--wheeled-humanoid" href="./catalog/?category=wheeled-humanoid">
-      <div class="category-tile__art"><img class="category-tile__img" src="./assets/media/unitree-g1-d-product.webp" alt="Unitree G1-D 旗舰版 · 官方产品图" width="412" height="910" loading="lazy" decoding="async"></div>
-      <div class="category-tile__body">
-        <span class="category-tile__kicker">WHEELED HUMANOIDS</span>
-        <h3>轮式人形</h3><p>轮式底盘上的人形操作与数据采集</p>
-        <span class="category-tile__count">7 个条目</span>
-      </div>
-    </a>
-    <a class="category-tile card category-tile--arm" href="./catalog/?category=arm">
-      <div class="category-tile__art"><img class="category-tile__img" src="./assets/media/franka-fr3-product.webp" alt="FR3 · 厂商双臂演示实拍" width="900" height="657" loading="lazy" decoding="async"></div>
-      <div class="category-tile__body">
-        <span class="category-tile__kicker">SINGLE ARMS</span>
-        <h3>单臂机械臂</h3><p>桌面采数、冗余逆解与力控</p>
-        <span class="category-tile__count">16 个条目</span>
-      </div>
-    </a>
-    <a class="category-tile card category-tile--bimanual" href="./catalog/?category=bimanual">
-      <div class="category-tile__art"><img class="category-tile__img" src="./assets/media/aloha-2-product.webp" alt="ALOHA 2 固定工作站 · 作者产品渲染图" width="900" height="805" loading="lazy" decoding="async"></div>
-      <div class="category-tile__body">
-        <span class="category-tile__kicker">BIMANUAL SYSTEMS</span>
-        <h3>双臂机械臂</h3><p>主从遥操作、双手协作与移动操作</p>
-        <span class="category-tile__count">7 个条目</span>
-      </div>
-    </a>
-    <a class="category-tile card category-tile--quadruped" href="./catalog/?category=quadruped">
-      <div class="category-tile__art"><img class="category-tile__img" src="./assets/media/unitree-go2-product.webp" alt="Go2 · 宇树官方产品渲染" width="1800" height="1531" loading="lazy" decoding="async"></div>
-      <div class="category-tile__body">
-        <span class="category-tile__kicker">QUADRUPEDS</span>
-        <h3>四足机器人</h3><p>多足接触、步态与巡检</p>
-        <span class="category-tile__count">7 个条目</span>
-      </div>
-    </a>
-    <a class="category-tile card category-tile--wheeled" href="./catalog/?category=wheeled">
-      <div class="category-tile__art"><img class="category-tile__img" src="./assets/media/unitree-go2-w-product.webp" alt="Go2-W · 宇树官方产品渲染" width="1478" height="788" loading="lazy" decoding="async"></div>
-      <div class="category-tile__body">
-        <span class="category-tile__kicker">WHEEL-LEGGED</span>
-        <h3>轮足机器人</h3><p>轮式移动与腿式越障</p>
-        <span class="category-tile__count">6 个条目</span>
-      </div>
-    </a></div>
-    </div>
-  </section>
-  <section class="source-band" data-moment="giant-type-pass" data-moment-opts='{"image":"../../media/unitree-go2.png","focusY":48}'>
-    <div class="wrap source-band__inner">
-      <p class="kicker">DATA &amp; SOURCES</p><h2 class="mo-gt__type">从参数到代码</h2>
-      <div class="source-band__links"><p>规格、时间与开发链接都可追溯到条目的来源。不同版本、实机接口与仿真模型分别标注。</p><a class="btn btn--secondary" href="./about/">查看资料口径</a></div>
-    </div>
-  </section>
-</main>
-
-<footer class="site-footer closing">
-  <div class="wrap footer__inner">
-    <div><a class="footer__brand" href="./">REM-Robot_Embodiment_World</a><p>个人整理资料，仅供学习参考使用。</p></div>
-    <div class="footer__links"><a href="./about/#media">图像来源</a><a href="./catalog/#filters">检索机型</a><a class="" href="https://github.com/chenxuh-autobot/REM-Robot_Embodiment_World" target="_blank" rel="noopener noreferrer">GitHub 源码<span class="sr-only">（新窗口）</span></a></div>
-  </div>
-</footer>
+<script defer src="./assets/catalog.js?v=4836bb9737"></script>
+<script defer src="./assets/site.js?v=b5993554cb"></script>
 <script type="module" src="./assets/taste/motion.js"></script>
-<script type="module" src="./assets/site.js?v=1208cb3948"></script>
-<script type="module" src="./assets/moments/moments.js"></script>
+</head>
+<body data-base="./" data-mode="catalog" data-robot="">
+<a href="#main" class="skip">Skip to content</a>
+<header class="nav"></header>
+<main id="main"><noscript><h1>Robot Embodiment Catalog</h1><ul><li><a href="./robots/unitree-g1/">Unitree · G1</a></li><li><a href="./robots/unitree-as2/">Unitree · As2</a></li><li><a href="./robots/piper/">AgileX Robotics · PiPER</a></li><li><a href="./robots/bd-atlas/">Boston Dynamics · Atlas</a></li><li><a href="./robots/agibot-x2/">AGIBOT · X2</a></li><li><a href="./robots/franka-fr3/">Franka Robotics · FR3</a></li><li><a href="./robots/booster-t1/">Booster Robotics · T1</a></li><li><a href="./robots/unitree-h2/">Unitree · H2</a></li><li><a href="./robots/galbot-et1/">Galbot · ET1</a></li><li><a href="./robots/spot/">Boston Dynamics · Spot</a></li><li><a href="./robots/openarm/">Enactic · OpenArm</a></li><li><a href="./robots/agibot-genie-g2/">AGIBOT · Genie G2</a></li><li><a href="./robots/booster-k1/">Booster Robotics · K1</a></li><li><a href="./robots/booster-t2/">Booster Robotics · T2</a></li><li><a href="./robots/noetix-bumi/">Noetix Robotics · Bumi</a></li><li><a href="./robots/dobot-lumo/">DOBOT · LUMO</a></li><li><a href="./robots/noetix-e1/">Noetix Robotics · E1</a></li><li><a href="./robots/engineai-pm01/">ENGINEAI · PM01</a></li><li><a href="./robots/fourier-n1/">Fourier · N1</a></li><li><a href="./robots/noetix-n2/">Noetix Robotics · N2</a></li><li><a href="./robots/toddlerbot/">Stanford · TML Lab · ToddlerBot</a></li><li><a href="./robots/unitree-r1/">Unitree · R1</a></li><li><a href="./robots/xiaomi-cyberone/">Xiaomi · CyberOne</a></li><li><a href="./robots/dobot-atom/">DOBOT · Atom</a></li><li><a href="./robots/engineai-t800/">ENGINEAI · T800</a></li><li><a href="./robots/fourier-gr1/">Fourier · GR-1</a></li><li><a href="./robots/fourier-gr2/">Fourier · GR-2</a></li><li><a href="./robots/xpeng-iron/">XPENG · IRON</a></li><li><a href="./robots/limx-luna/">LimX Dynamics · Luna</a></li><li><a href="./robots/limx-oli/">LimX Dynamics · Oli</a></li><li><a href="./robots/unitree-h1/">Unitree · H1 / H1-2</a></li><li><a href="./robots/ubtech-walker-c/">UBTECH · Walker C</a></li><li><a href="./robots/ubtech-walker-s2/">UBTECH · Walker S2</a></li><li><a href="./robots/xhumanoid-tienkung3/">X-Humanoid · Tien Kung 3.0</a></li><li><a href="./robots/agibot-a2/">AGIBOT · A2</a></li><li><a href="./robots/agibot-a3/">AGIBOT · A3</a></li><li><a href="./robots/agibot-genie-g1/">AGIBOT · Genie G1</a></li><li><a href="./robots/galbot-g1/">Galbot · G1</a></li><li><a href="./robots/galbot-s1/">Galbot · S1</a></li><li><a href="./robots/reachy-2/">Pollen Robotics · Hugging Face · Reachy 2</a></li><li><a href="./robots/unitree-g1-d/">Unitree · G1-A / G1-D</a></li><li><a href="./robots/agibot-genie-g1-max/">AGIBOT · Genie G1 MAX</a></li><li><a href="./robots/dobot-cra/">DOBOT · CRA</a></li><li><a href="./robots/dobot-crh/">DOBOT · CRH</a></li><li><a href="./robots/dobot-m1-pro/">DOBOT · M1 Pro</a></li><li><a href="./robots/dobot-magician/">DOBOT · Magician</a></li><li><a href="./robots/dobot-mg400/">DOBOT · MG400</a></li><li><a href="./robots/franka-panda/">Franka Robotics · Panda</a></li><li><a href="./robots/kinova-gen3/">Kinova Robotics · Gen3</a></li><li><a href="./robots/dobot-magician-e6/">DOBOT · Magician E6</a></li><li><a href="./robots/dobot-nova/">DOBOT · Nova</a></li><li><a href="./robots/so-101/">The Robot Studio × Hugging Face · SO-101</a></li><li><a href="./robots/xarm-7/">UFACTORY · xArm 7</a></li><li><a href="./robots/ur5e/">Universal Robots · UR5e</a></li><li><a href="./robots/dobot-vega7/">DOBOT · VEGA 7</a></li><li><a href="./robots/widowx-250s/">Trossen Robotics / Interbotix · WidowX 250S</a></li><li><a href="./robots/aloha-2/">Google DeepMind · Stanford · Trossen Robotics · ALOHA 2</a></li><li><a href="./robots/cobot-magic/">AgileX Robotics · COBOT MAGIC</a></li><li><a href="./robots/dobot-atom-d/">DOBOT · Atom D</a></li><li><a href="./robots/dobot-x-trainer/">DOBOT · X-Trainer</a></li><li><a href="./robots/mobile-aloha/">Stanford · Trossen Robotics · Mobile ALOHA</a></li><li><a href="./robots/limx-tron-2/">LimX Dynamics · TRON 2</a></li><li><a href="./robots/anymal/">ANYbotics · ANYmal</a></li><li><a href="./robots/xiaomi-cyberdog-2/">Xiaomi · CyberDog 2</a></li><li><a href="./robots/deep-lite3/">DEEP Robotics · Lite3</a></li><li><a href="./robots/deep-x30/">DEEP Robotics · X30</a></li><li><a href="./robots/unitree-b2/">Unitree · B2</a></li><li><a href="./robots/unitree-go2/">Unitree · Go2</a></li><li><a href="./robots/deep-lynx-m20/">DEEP Robotics · LYNX M20</a></li><li><a href="./robots/dobot-rover-x1/">DOBOT · Rover X1</a></li><li><a href="./robots/limx-tron-1/">LimX Dynamics · TRON 1</a></li><li><a href="./robots/unitree-as2-w/">Unitree · As2-W</a></li><li><a href="./robots/unitree-b2-w/">Unitree · B2-W</a></li><li><a href="./robots/unitree-go2-w/">Unitree · Go2-W</a></li></ul></noscript></main>
+<footer class="closing"></footer>
+<div id="toast" role="status"></div>
 </body>
 </html>

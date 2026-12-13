@@ -1,142 +1,33 @@
 <!doctype html>
-<html lang="zh-CN" data-type="product" data-radius="soft" data-motion>
+<html lang="en" data-type="software" data-motion data-radius="soft">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PM01 | REM-Robot_Embodiment_World</title>
-<meta name="description" content="众擎的紧凑双足人形，公开 ROS 2 文档、机器人描述与运动重定向资源。现行教育版、导航版分列。">
-<meta name="theme-color" content="#0a0a0a">
-<meta name="page-type" content="product">
-<meta name="site-kind" content="tech">
+<title>ENGINEAI · PM01 | REM</title>
+<meta name="description" content="ENGINEAI’s compact biped humanoid, public ROS 2 documentation, robot description and motion redirection resources. The current education version and navigation version are divided into categories.">
+<meta name="theme-color" content="#ffffff">
+<meta name="page-type" content="software">
+<meta name="site-kind" content="software">
+<meta property="og:title" content="ENGINEAI · PM01 | REM">
+<meta property="og:description" content="ENGINEAI’s compact biped humanoid, public ROS 2 documentation, robot description and motion redirection resources. The current education version and navigation version are divided into categories.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="PM01 | REM-Robot_Embodiment_World">
-<meta property="og:description" content="众擎的紧凑双足人形，公开 ROS 2 文档、机器人描述与运动重定向资源。现行教育版、导航版分列。">
 <meta property="og:url" content="https://chenxuh-autobot.github.io/REM-Robot_Embodiment_World/robots/engineai-pm01/">
 <meta property="og:image" content="https://chenxuh-autobot.github.io/REM-Robot_Embodiment_World/assets/media/engineai-pm01-product.webp">
-<meta name="twitter:card" content="summary_large_image">
-
 <link rel="canonical" href="https://chenxuh-autobot.github.io/REM-Robot_Embodiment_World/robots/engineai-pm01/">
-<link rel="icon" href="../../assets/rem.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&amp;family=Martian+Mono:wght@400;500&amp;display=swap">
+<link rel="icon" href="../../assets/rem.svg">
+<link rel="preload" href="../../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/taste/motion.css">
-<link rel="stylesheet" href="../../assets/site.css?v=8bdc258bb0">
+<link rel="stylesheet" href="../../assets/site.css?v=fda7056cf6">
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
-</head>
-<body class="page--detail">
-
-<header class="nav">
-  <div class="wrap nav__bar">
-    <a class="skip-link" href="#main">跳到主要内容</a>
-    <a class="brand" href="../../" aria-label="REM 首页"><img src="../../assets/rem.svg" alt="" width="32" height="32"><span>REM<span class="brand__sub">本体图鉴</span></span></a>
-    <nav class="nav__links" aria-label="主导航">
-      <a class="nav__link" href="../../">首页</a><a class="nav__link" href="../../catalog/">本体目录</a><a class="nav__link" href="../../about/">资料口径</a>
-    </nav>
-    <a class="nav__repo" href="https://github.com/chenxuh-autobot/REM-Robot_Embodiment_World" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only">（新窗口）</span></a>
-  </div>
-</header>
-
-<main id="main">
-  <section class="hero detail-hero product-hero" data-enter>
-    <div class="wrap">
-      <nav class="breadcrumb" aria-label="面包屑"><a href="../../catalog/">本体目录</a><span aria-hidden="true">/</span><a href="../../catalog/?category=compact">半尺寸人形</a></nav>
-      <div class="detail-hero__grid">
-        <div class="detail-hero__copy">
-          <p class="kicker">COMPACT HUMANOIDS</p><h1>PM01</h1>
-
-          <dl class="detail-meta">
-            <div class="detail-meta__maker"><dt class="sr-only">生产公司</dt><dd>众擎机器人</dd></div>
-            <div><dt>所属国家</dt><dd>中国</dd></div>
-            <div><dt>发布时间</dt><dd><time datetime="2024-12-24">2024-12-24</time></dd></div>
-          </dl>
-          <div class="btn-row"><a class="btn btn--primary" href="https://www.engineai.com.cn/product-pm01" target="_blank" rel="noopener noreferrer">访问产品官网<span class="sr-only">（新窗口）</span></a><a class="btn btn--secondary" href="#resources">查看开发资源</a></div>
-        </div>
-        <div class="detail-hero__art detail-hero__art--compact" data-visual><img class="detail-hero__img" src="../../assets/media/engineai-pm01-product.webp" alt="众擎 PM01 · 官方产品图" width="366" height="856" fetchpriority="high"></div>
-      </div>
-      <dl class="product-overview" aria-label="整机概览"><div class="overview-item"><dt>整机高度</dt><dd><a class="overview-value" href="https://en.engineai.com.cn/product-pm01.html" target="_blank" rel="noopener noreferrer">140 cm<span class="sr-only">（新窗口）</span></a></dd></div><div class="overview-item"><dt>整机重量</dt><dd><a class="overview-value" href="https://en.engineai.com.cn/product-pm01.html" target="_blank" rel="noopener noreferrer">约 44–44.5 kg（2026 版）<span class="sr-only">（新窗口）</span></a></dd></div><div class="overview-item"><dt>整机自由度</dt><dd><a class="overview-value" href="https://en.engineai.com.cn/product-pm01.html" target="_blank" rel="noopener noreferrer">24 轴（2026 版）<span class="sr-only">（新窗口）</span></a></dd></div><div class="overview-item"><dt>单臂负载</dt><dd><span class="dim">暂无可核实的公开资料</span></dd></div><div class="overview-item"><dt>行走速度</dt><dd><a class="overview-value" href="#specifications">按型号区分，查看本体参数</a></dd></div><div class="overview-item"><dt>续航时间</dt><dd><a class="overview-value" href="https://en.engineai.com.cn/product-pm01.html" target="_blank" rel="noopener noreferrer">约 2 h<span class="sr-only">（新窗口）</span></a></dd></div><div class="overview-item"><dt>应用场景</dt><dd><a class="overview-value" href="https://en.engineai.com.cn/product-pm01.html" target="_blank" rel="noopener noreferrer">科研教育、二次开发、导航<span class="sr-only">（新窗口）</span></a></dd></div></dl><details class="overview-purchasing"><summary>售价与供货参考</summary><p>公开售价 · <a class="" href="https://www.engineai.com.cn/about-news-media/23.html" target="_blank" rel="noopener noreferrer">早期商用版原厂公告价 ¥88,000（含税）<span class="sr-only">（新窗口）</span></a></p><p>供货情况 · <a class="" href="https://www.engineai.com.cn/about-news-media/23.html" target="_blank" rel="noopener noreferrer">原厂开放下单，首批交付计划为 2025 年第二季度<span class="sr-only">（新窗口）</span></a></p></details>
-    </div>
-  </section>
-  <nav class="section-nav" aria-label="机型详情导航"><div class="wrap"><a href="#specifications">本体参数</a><a href="#resources">开发资源</a><a href="#notes">开发笔记</a></div></nav>
-
-  <section id="specifications" class="detail-section" data-model-specs>
-    <div class="wrap">
-      <div class="section-head parameter-head">
-        <div><p class="kicker">SPECIFICATIONS</p><h2>本体参数</h2></div><div class="model-picker" data-model-controls hidden><label for="model-select">型号</label><select id="model-select" data-model-select><option value="education-2026">PM01 2026 教育版</option><option value="navigation-2026">PM01 2026 导航版</option></select></div>
-      </div>
-      <section class="model-panel" data-model-panel="education-2026" aria-label="PM01 2026 教育版"><h3 class="model-panel__name">PM01 2026 教育版</h3><div class="parameter-group"><h4>运动与操作</h4><dl class="spec-list"><div class="spec-row"><dt>关节自由度</dt><dd>24 个旋转轴，每臂 5、每腿 6、腰 1、颈 1</dd><dd class="spec-ref"><a class="" href="https://en.engineai.com.cn/product-pm01.html" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></dd></div><div class="spec-row"><dt>最大关节扭矩</dt><dd>164 N·m（2026 产品规格）</dd><dd class="spec-ref"><a class="" href="https://en.engineai.com.cn/product-pm01.html" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></dd></div><div class="spec-row"><dt>单臂负载</dt><dd><span class="dim">暂无可核实的公开资料</span></dd><dd class="spec-ref"></dd></div><div class="spec-row"><dt>行走速度</dt><dd>前进运动速度 &gt;2 m/s（硬件能力）</dd><dd class="spec-ref"><a class="" href="https://www.engineai.com.cn/open/docs/pm01/pm01/01?entry=home" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></dd></div><div class="spec-row"><dt>续航时间</dt><dd>约 2 h</dd><dd class="spec-ref"><a class="" href="https://en.engineai.com.cn/product-pm01.html" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></dd></div></dl></div><div class="parameter-group"><h4>硬件配置</h4><dl class="spec-list"><div class="spec-row"><dt>计算平台</dt><dd>运控 CPU + Jetson Orin NX 16 GB</dd><dd class="spec-ref"><a class="" href="https://en.engineai.com.cn/product-pm01.html" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></dd></div><div class="spec-row"><dt>AI 算力</dt><dd><span class="dim">暂无可核实的公开资料</span></dd><dd class="spec-ref"></dd></div><div class="spec-row"><dt>传感器配置</dt><dd>头部与腰部双目相机</dd><dd class="spec-ref"><a class="" href="https://en.engineai.com.cn/product-pm01.html" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></dd></div><div class="spec-row"><dt>通信总线</dt><dd>有线网络用于 ROS 2 和 SDK 二次开发</dd><dd class="spec-ref"><a class="" href="https://www.engineai.com.cn/product-support-pm01" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></dd></div></dl></div><div class="parameter-group"><h4>开发能力</h4><dl class="spec-list"><div class="spec-row"><dt>SDK 开放程度</dt><dd>公开 Native SDK 和 ROS 2 工作区，实机功能以固件和权限为准</dd><dd class="spec-ref"><a class="" href="https://github.com/engineai-robotics/engineai_robotics_native_sdk" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></dd></div><div class="spec-row"><dt>ROS 2 支持</dt><dd>原厂 ROS 2 Humble 工作区</dd><dd class="spec-ref"><a class="" href="https://github.com/engineai-robotics/engineai_ros2_workspace" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></dd></div><div class="spec-row"><dt>底层力矩控制</dt><dd>ROS 2 关节命令支持 PD 与扭矩前馈。纯扭矩模式暂未开放</dd><dd class="spec-ref"><a class="" href="https://www.engineai.com.cn/open/docs/pm01/ros2-interface/03?entry=home" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></dd></div><div class="spec-row"><dt>自定义 Policy 部署</dt><dd>Native SDK 提供自定义 Runner、仿真与实机部署</dd><dd class="spec-ref"><a class="" href="https://github.com/engineai-robotics/engineai_robotics_native_sdk" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></dd></div><div class="spec-row"><dt>URDF 模型</dt><dd>原厂模型库，按 PM01 对应版本下载</dd><dd class="spec-ref"><a class="" href="https://github.com/engineai-robotics/engineai_robotics_description" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></dd></div><div class="spec-row"><dt>Isaac Lab 支持</dt><dd>原厂 engineai_rl_lab 提供 PM01 基型 Isaac Lab 2.3.2 任务；各版需核对关节、末端资产与交付权限</dd><dd class="spec-ref"><a class="" href="https://github.com/engineai-robotics/engineai_rl_lab" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></dd></div><div class="spec-row"><dt>MuJoCo 支持</dt><dd>原厂 GMR 收录 MJCF 与网格，核对实机构型</dd><dd class="spec-ref"><a class="" href="https://github.com/engineai-robotics/GMR/tree/main/assets/engineai_pm01" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></dd></div><div class="spec-row"><dt>RL 训练代码</dt><dd>原厂公开 whole-body tracking 与 AMP 训练、策略导出及仿真验证；实机部署需匹配 native SDK</dd><dd class="spec-ref"><a class="" href="https://github.com/engineai-robotics/engineai_rl_lab" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></dd></div><div class="spec-row"><dt>遥操作及数据采集</dt><dd><span class="dim">暂无可核实的公开资料</span></dd><dd class="spec-ref"></dd></div></dl></div></section><section class="model-panel" data-model-panel="navigation-2026" aria-label="PM01 2026 导航版"><h3 class="model-panel__name">PM01 2026 导航版</h3><div class="parameter-group"><h4>运动与操作</h4><dl class="spec-list"><div class="spec-row"><dt>关节自由度</dt><dd>24 轴，旋转关节布局见 2026 导航版手册</dd><dd class="spec-ref"><a class="" href="https://en.engineai.com.cn/product-pm01.html" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></dd></div><div class="spec-row"><dt>最大关节扭矩</dt><dd>164 N·m（2026 产品规格）</dd><dd class="spec-ref"><a class="" href="https://en.engineai.com.cn/product-pm01.html" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></dd></div><div class="spec-row"><dt>单臂负载</dt><dd><span class="dim">暂无可核实的公开资料</span></dd><dd class="spec-ref"></dd></div><div class="spec-row"><dt>行走速度</dt><dd><span class="dim">暂无可核实的公开资料</span></dd><dd class="spec-ref"></dd></div><div class="spec-row"><dt>续航时间</dt><dd>约 2 h</dd><dd class="spec-ref"><a class="" href="https://en.engineai.com.cn/product-pm01.html" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></dd></div></dl></div><div class="parameter-group"><h4>硬件配置</h4><dl class="spec-list"><div class="spec-row"><dt>计算平台</dt><dd>Jetson Orin NX 16 GB</dd><dd class="spec-ref"><a class="" href="https://en.engineai.com.cn/product-pm01.html" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></dd></div><div class="spec-row"><dt>AI 算力</dt><dd><span class="dim">暂无可核实的公开资料</span></dd><dd class="spec-ref"></dd></div><div class="spec-row"><dt>传感器配置</dt><dd>双目相机及导航传感器，具体配置按原厂导航版手册</dd><dd class="spec-ref"><a class="" href="https://en.engineai.com.cn/product-pm01.html" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></dd></div><div class="spec-row"><dt>通信总线</dt><dd><span class="dim">暂无可核实的公开资料</span></dd><dd class="spec-ref"></dd></div></dl></div><div class="parameter-group"><h4>开发能力</h4><dl class="spec-list"><div class="spec-row"><dt>SDK 开放程度</dt><dd>原厂提供导航版与教育版的独立手册。开发权限按购置配置核对</dd><dd class="spec-ref"><a class="" href="https://www.engineai.com.cn/product-support-pm01" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></dd></div><div class="spec-row"><dt>ROS 2 支持</dt><dd><span class="dim">暂无可核实的公开资料</span></dd><dd class="spec-ref"></dd></div><div class="spec-row"><dt>底层力矩控制</dt><dd><span class="dim">暂无可核实的公开资料</span></dd><dd class="spec-ref"></dd></div><div class="spec-row"><dt>自定义 Policy 部署</dt><dd><span class="dim">暂无可核实的公开资料</span></dd><dd class="spec-ref"></dd></div><div class="spec-row"><dt>URDF 模型</dt><dd><span class="dim">暂无可核实的公开资料</span></dd><dd class="spec-ref"></dd></div><div class="spec-row"><dt>Isaac Lab 支持</dt><dd>原厂 engineai_rl_lab 提供 PM01 基型 Isaac Lab 2.3.2 任务；各版需核对关节、末端资产与交付权限</dd><dd class="spec-ref"><a class="" href="https://github.com/engineai-robotics/engineai_rl_lab" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></dd></div><div class="spec-row"><dt>MuJoCo 支持</dt><dd><span class="dim">暂无可核实的公开资料</span></dd><dd class="spec-ref"></dd></div><div class="spec-row"><dt>RL 训练代码</dt><dd>原厂公开 whole-body tracking 与 AMP 训练、策略导出及仿真验证；实机部署需匹配 native SDK</dd><dd class="spec-ref"><a class="" href="https://github.com/engineai-robotics/engineai_rl_lab" target="_blank" rel="noopener noreferrer">来源<span class="sr-only">（新窗口）</span></a></dd></div><div class="spec-row"><dt>遥操作及数据采集</dt><dd><span class="dim">暂无可核实的公开资料</span></dd><dd class="spec-ref"></dd></div></dl></div></section>
-    </div>
-  </section>
-  <section id="resources" class="detail-section resources">
-    <div class="wrap">
-      <div class="section-head"><div><p class="kicker">DEVELOPER RESOURCES</p><h2>开发资源</h2></div></div>
-      <div class="resource-grid"><section class="resource-group"><h3>SDK</h3><p>控制、状态读取与策略部署</p><ul><li><a class="resource-title" href="https://engineai.com.cn/open/docs/pm01/01/01" target="_blank" rel="noopener noreferrer">PM01 ROS 2 入门<span class="sr-only">（新窗口）</span></a><p>众擎的 PM01 开发指南，从 ROS 2 环境到本体通信。</p></li><li><a class="resource-title" href="https://github.com/engineai-robotics/engineai_robotics_native_sdk" target="_blank" rel="noopener noreferrer">开发 SDK 与接口<span class="sr-only">（新窗口）</span></a><p>PM01 2026 教育版：公开 Native SDK 和 ROS 2 工作区，实机功能以固件和权限为准</p></li></ul></section><section class="resource-group"><h3>仿真</h3><p>从 URDF、MJCF 或仿真工程开始</p><ul><li><a class="resource-title" href="https://github.com/engineai-robotics/GMR" target="_blank" rel="noopener noreferrer">EngineAI PM01 MuJoCo / GMR<span class="sr-only">（新窗口）</span></a><p>众擎仓库收录 PM01 MJCF 和动作重定向流程。</p></li><li><a class="resource-title" href="https://github.com/engineai-robotics/engineai_robotics_description" target="_blank" rel="noopener noreferrer">EngineAI 机器人描述<span class="sr-only">（新窗口）</span></a><p>原厂模型入口，按仓库版本选择 PM01。</p></li><li><a class="resource-title" href="https://github.com/engineai-robotics/engineai_rl_lab" target="_blank" rel="noopener noreferrer">Isaac Lab 训练工程<span class="sr-only">（新窗口）</span></a><p>家族共有：原厂 engineai_rl_lab 提供 PM01 基型 Isaac Lab 2.3.2 任务；各版需核对关节、末端资产与交付权限</p></li><li><a class="resource-title" href="https://github.com/engineai-robotics/GMR/tree/main/assets/engineai_pm01" target="_blank" rel="noopener noreferrer">MuJoCo 模型与仿真<span class="sr-only">（新窗口）</span></a><p>PM01 2026 教育版：原厂 GMR 收录 MJCF 与网格，核对实机构型</p></li></ul></section><section class="resource-group"><h3>驱动</h3><p>ROS、总线及中间件接口</p><ul><li><a class="resource-title" href="https://github.com/engineai-robotics/engineai_ros2_workspace" target="_blank" rel="noopener noreferrer">ROS 2 驱动与接口<span class="sr-only">（新窗口）</span></a><p>PM01 2026 教育版：原厂 ROS 2 Humble 工作区</p></li></ul></section><section class="resource-group"><h3>文档</h3><p>厂商手册、接口说明与指南</p><ul><li><a class="resource-title" href="https://www.engineai.com.cn/open/docs/pm01/pm01/01?entry=home" target="_blank" rel="noopener noreferrer">PM01 开放开发文档<span class="sr-only">（新窗口）</span></a><p>厂商文档与产品概述。</p></li></ul></section></div>
-    </div>
-  </section>
-  <section id="notes" class="detail-section">
-    <div class="wrap detail-layout">
-      <div><p class="kicker">INTEGRATION NOTES</p><h2>开发笔记</h2></div>
-      <div class="detail-notes">
-        <ul><li>配图为众擎 PM01 官方产品图。规格采用原厂公开的 2026 款配置。</li><li>将仿真策略迁移到实机时，按当前固件核对关节顺序和开发接口。</li></ul>
-        <h3>官方资料</h3><ul class="official-list"><li><a class="" href="https://www.engineai.com.cn/about-news-media/35.html" target="_blank" rel="noopener noreferrer">发布资料<span class="sr-only">（新窗口）</span></a></li><li><a class="" href="https://www.engineai.com.cn/product-pm01" target="_blank" rel="noopener noreferrer">查看官网<span class="sr-only">（新窗口）</span></a></li><li><a class="" href="https://en.engineai.com.cn/product-pm01.html" target="_blank" rel="noopener noreferrer">官方规格对照<span class="sr-only">（新窗口）</span></a></li><li><a class="" href="https://www.engineai.com.cn/product-support-pm01" target="_blank" rel="noopener noreferrer">官方资料下载<span class="sr-only">（新窗口）</span></a></li></ul>
-      </div>
-    </div>
-  </section>
-  <section class="detail-section related">
-    <div class="wrap">
-      <div class="section-head"><div><p class="kicker">IN THIS CATEGORY</p><h2>同类平台</h2></div><a class="section-link" href="../../catalog/?category=compact">查看半尺寸人形</a></div>
-      <div class="robot-grid grid">
-  <article class="robot-card card" data-robot data-id="agibot-x2" data-category="compact" data-date="2025-03-11" data-name="灵犀X2" data-kinds="SDK 仿真" data-search="agibot-x2 灵犀X2 AGIBOT 灵犀 X2 智元机器人 智元机器人 / AGIBOT 半尺寸人形 COMPACT HUMANOIDS 面向交互和开发的紧凑双足人形系列。原厂已提供 X2 Ultra 的 AimDK，也发布了 EDU 与 Ultra 对应的 URDF 和 MuJoCo 模型。 灵犀X2 智元X2 X2 Ultra X2 EDU AimDK X2 Ultra X2 EDU X2 Ultra 旗舰焕新版 X2 Ultra 旗舰版 X2 EDU X2 具身版 X2 青春焕新版 X2 标准版（早期）">
-    <a class="robot-card__link" href="../../robots/agibot-x2/">
-      <div class="robot-card__visual robot-card__visual--compact">
-        <span class="robot-card__category">半尺寸人形</span>
-        <img class="robot-card__image" src="../../assets/media/agibot-x2-product.webp" alt="智元灵犀 X2 Ultra 旗舰焕新版 · 官方产品图" width="486" height="926" loading="lazy" decoding="async">
-      </div>
-      <div class="robot-card__body">
-        <div class="robot-card__eyebrow"><span>智元机器人</span><span>2025</span></div>
-        <h3>灵犀X2</h3>
-        <div class="robot-card__flags"><span>SDK</span><span>仿真</span></div>
-      </div>
-    </a>
-  </article>
-  <article class="robot-card card" data-robot data-id="booster-k1" data-category="compact" data-date="2025-10-24" data-name="K1" data-kinds="SDK 仿真" data-search="booster-k1 K1 Booster K1 加速进化 加速进化 · Booster Robotics 半尺寸人形 COMPACT HUMANOIDS 面向教学、机器人足球和入门研究的小型双足平台，三种主配置共用 22 自由度本体。 教学 RoboCup 全身控制 ROS 2 极客版 Geek 教育版 Education 专业版 Professional K1 Air K1 探索版 K1 极客版 K1 教育版 K1 专业版 K1 Air 探索版">
-    <a class="robot-card__link" href="../../robots/booster-k1/">
-      <div class="robot-card__visual robot-card__visual--compact">
-        <span class="robot-card__category">半尺寸人形</span>
-        <img class="robot-card__image" src="../../assets/media/booster-k1-product.webp" alt="Booster K1 · 官方产品图" width="489" height="926" loading="lazy" decoding="async">
-      </div>
-      <div class="robot-card__body">
-        <div class="robot-card__eyebrow"><span>加速进化</span><span>2025</span></div>
-        <h3>K1</h3>
-        <div class="robot-card__flags"><span>SDK</span><span>仿真</span></div>
-      </div>
-    </a>
-  </article>
-  <article class="robot-card card" data-robot data-id="booster-t1" data-category="compact" data-date="2024-08" data-name="T1" data-kinds="SDK 仿真" data-search="booster-t1 T1 Booster T1 加速进化 加速进化 · Booster Robotics 半尺寸人形 COMPACT HUMANOIDS 在 RoboCup 和高校研究中使用的小型双足平台，适合步态控制、强化学习和仿真到实机部署。 RoboCup 全身控制 ROS 2 Sim-to-Real 基础版 Basic 标准版 Standard 7 自由度双臂模型 T1 基础版 T1 标准版 T1 定制夹爪版 T1 定制灵巧手版">
-    <a class="robot-card__link" href="../../robots/booster-t1/">
-      <div class="robot-card__visual robot-card__visual--compact">
-        <span class="robot-card__category">半尺寸人形</span>
-        <img class="robot-card__image" src="../../assets/media/booster-t1-product.webp" alt="Booster T1 · 官方产品图" width="305" height="629" loading="lazy" decoding="async">
-      </div>
-      <div class="robot-card__body">
-        <div class="robot-card__eyebrow"><span>加速进化</span><span>2024</span></div>
-        <h3>T1</h3>
-        <div class="robot-card__flags"><span>SDK</span><span>仿真</span></div>
-      </div>
-    </a>
-  </article></div>
-    </div>
-  </section>
-</main>
-
-<footer class="site-footer closing">
-  <div class="wrap footer__inner">
-    <div><a class="footer__brand" href="../../">REM-Robot_Embodiment_World</a><p>个人整理资料，仅供学习参考使用。</p></div>
-    <div class="footer__links"><a href="../../about/#media">图像来源</a><a href="../../catalog/#filters">检索机型</a><a class="" href="https://github.com/chenxuh-autobot/REM-Robot_Embodiment_World" target="_blank" rel="noopener noreferrer">GitHub 源码<span class="sr-only">（新窗口）</span></a></div>
-  </div>
-</footer>
+<script defer src="../../assets/catalog.js?v=4836bb9737"></script>
+<script defer src="../../assets/site.js?v=b5993554cb"></script>
 <script type="module" src="../../assets/taste/motion.js"></script>
-<script type="module" src="../../assets/site.js?v=1208cb3948"></script>
-
+</head>
+<body data-base="../../" data-mode="detail" data-robot="engineai-pm01">
+<a href="#main" class="skip">Skip to content</a>
+<header class="nav"></header>
+<main id="main"><noscript><a href="../../">Catalog</a><h1>PM01</h1><p>ENGINEAI’s compact biped humanoid, public ROS 2 documentation, robot description and motion redirection resources. The current education version and navigation version are divided into categories.</p><h2>PM01 2026 Education Edition</h2><dl><dt>isaac lab</dt><dd><a href="https://github.com/engineai-robotics/engineai_rl_lab">The original engineai_rl_lab provides PM01 base Isaac Lab 2.3.2 tasks. Each version needs to check joints, terminal assets and delivery permissions</a></dd><dt>rl training</dt><dd><a href="https://github.com/engineai-robotics/engineai_rl_lab">The manufacturer discloses whole-body tracking and AMP training, policy export and simulation verification. Real machine deployment needs to match the native SDK</a></dd><dt>joint dof</dt><dd><a href="https://en.engineai.com.cn/product-pm01.html">24 axes of rotation, 5 for each arm, 6 for each leg, 1 for waist, 1 for neck</a></dd><dt>max torque</dt><dd><a href="https://en.engineai.com.cn/product-pm01.html">164 N·m (2026 product specifications)</a></dd><dt>walk speed</dt><dd><a href="https://www.engineai.com.cn/open/docs/pm01/pm01/01?entry=home">Forward movement speed &gt;2 m/s (hardware capability)</a></dd><dt>endurance</dt><dd><a href="https://en.engineai.com.cn/product-pm01.html">About 2 hours</a></dd><dt>compute</dt><dd><a href="https://en.engineai.com.cn/product-pm01.html">Operation CPU + Jetson Orin NX 16 GB</a></dd><dt>sensors</dt><dd><a href="https://en.engineai.com.cn/product-pm01.html">Head and waist binocular camera</a></dd><dt>bus</dt><dd><a href="https://www.engineai.com.cn/product-support-pm01">Wired network is used for ROS 2 and SDK custom development</a></dd><dt>urdf</dt><dd><a href="https://github.com/engineai-robotics/engineai_robotics_description">Original model library, download according to the version corresponding to PM01</a></dd><dt>sdk</dt><dd><a href="https://github.com/engineai-robotics/engineai_robotics_native_sdk">Expose the Native SDK and ROS 2 workspace. Actual machine functions are subject to firmware and permissions.</a></dd><dt>ros2</dt><dd><a href="https://github.com/engineai-robotics/engineai_ros2_workspace">Original ROS 2 Humble workspace</a></dd><dt>torque control</dt><dd><a href="https://www.engineai.com.cn/open/docs/pm01/ros2-interface/03?entry=home">ROS 2 joint commands support PD and torque feedforward. Pure torque mode is not available yet</a></dd><dt>policy deploy</dt><dd><a href="https://github.com/engineai-robotics/engineai_robotics_native_sdk">Native SDK provides custom Runner, simulation and real machine deployment</a></dd><dt>mujoco</dt><dd><a href="https://github.com/engineai-robotics/GMR/tree/main/assets/engineai_pm01">Original GMR contains MJCF and grid, check the actual configuration</a></dd><dt>height</dt><dd><a href="https://en.engineai.com.cn/product-pm01.html">140 cm</a></dd><dt>weight</dt><dd><a href="https://en.engineai.com.cn/product-pm01.html">≈44 kg</a></dd><dt>dimensions</dt><dd><a href="https://en.engineai.com.cn/product-pm01.html">1400 × 540 × 253 mm</a></dd></dl><h2>PM01 2026 Navigation Edition</h2><dl><dt>isaac lab</dt><dd><a href="https://github.com/engineai-robotics/engineai_rl_lab">The original engineai_rl_lab provides PM01 base Isaac Lab 2.3.2 tasks. Each version needs to check joints, terminal assets and delivery permissions</a></dd><dt>rl training</dt><dd><a href="https://github.com/engineai-robotics/engineai_rl_lab">The manufacturer discloses whole-body tracking and AMP training, policy export and simulation verification. Real machine deployment needs to match the native SDK</a></dd><dt>joint dof</dt><dd><a href="https://en.engineai.com.cn/product-pm01.html">24 axes, please see the 2026 Navigation Edition manual for the layout of the rotating joints.</a></dd><dt>max torque</dt><dd><a href="https://en.engineai.com.cn/product-pm01.html">164 N·m (2026 product specifications)</a></dd><dt>endurance</dt><dd><a href="https://en.engineai.com.cn/product-pm01.html">About 2 hours</a></dd><dt>compute</dt><dd><a href="https://en.engineai.com.cn/product-pm01.html">Jetson Orin NX 16 GB</a></dd><dt>sensors</dt><dd><a href="https://en.engineai.com.cn/product-pm01.html">Binocular camera and navigation sensor, the specific configuration is according to the original navigation manual.</a></dd><dt>sdk</dt><dd><a href="https://www.engineai.com.cn/product-support-pm01">The manufacturer provides independent manuals for navigation version and education version. Development permissions are checked according to purchased configuration</a></dd><dt>height</dt><dd><a href="https://en.engineai.com.cn/product-pm01.html">140 cm</a></dd><dt>weight</dt><dd><a href="https://en.engineai.com.cn/product-pm01.html">≈44.5 kg</a></dd><dt>dimensions</dt><dd><a href="https://en.engineai.com.cn/product-pm01.html">1400 × 540 × 295 mm</a></dd></dl></noscript></main>
+<footer class="closing"></footer>
+<div id="toast" role="status"></div>
 </body>
 </html>

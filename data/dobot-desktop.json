@@ -14,8 +14,16 @@
     },
     "official": [
       {
+        "title": "DOBOT Magician · CN",
+        "url": "https://www.dobot.cn/products/education/magician.html"
+      },
+      {
         "title": "产品官网",
         "url": "https://www.dobot-robots.com/products/education/magician.html"
+      },
+      {
+        "title": "Magician Lite · CN",
+        "url": "https://www.dobot.cn/products/education/magician-lite.html"
       }
     ],
     "specs": [
@@ -105,6 +113,10 @@
     },
     "official": [
       {
+        "title": "DOBOT MG400 · CN",
+        "url": "https://www.dobot.cn/products/desktop-four-axis/mg400.html"
+      },
+      {
         "title": "产品官网",
         "url": "https://www.dobot-robots.com/products/desktop-four-axis/mg400.html"
       }
@@ -184,11 +196,15 @@
     "category": "arm",
     "summary": "集成控制器的四轴SCARA机械臂，面向轻工业装配、搬运与点胶。",
     "release": {
-      "date": "",
-      "meaning": "尚未核实M1 Pro首发日期；不沿用2016年原始M1的发布时间。",
-      "url": "https://www.dobot-robots.com/products/dobot-series/m1-pro.html"
+      "date": "2021-11-23",
+      "meaning": "越疆公开第二代 M1 Pro 介绍视频。",
+      "url": "https://www.youtube.com/watch?v=Kd4DjFHZzbk"
     },
     "official": [
+      {
+        "title": "DOBOT M1 Pro · CN",
+        "url": "https://www.dobot.cn/products/dobot-series/m1-pro.html"
+      },
       {
         "title": "产品官网",
         "url": "https://www.dobot-robots.com/products/dobot-series/m1-pro.html"

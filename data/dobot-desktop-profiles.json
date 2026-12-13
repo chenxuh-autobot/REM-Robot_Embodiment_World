@@ -1,7 +1,7 @@
 {
   "dobot-magician": {
     "country": "中国",
-    "productUrl": "https://www.dobot-robots.com/products/education/magician.html",
+    "productUrl": "https://www.dobot.cn/products/education/magician.html",
     "overview": {
       "use": {
         "value": "机器人教学、绘图、抓取与编程实验",
@@ -25,15 +25,15 @@
           },
           "arm_payload": {
             "value": "500 g",
-            "url": "https://www.dobot-robots.com/products/education/magician.html"
+            "url": "https://www.dobot.cn/products/education/magician.html"
           },
           "reach": {
             "value": "320 mm",
-            "url": "https://www.dobot-robots.com/products/education/magician.html"
+            "url": "https://www.dobot.cn/products/education/magician.html"
           },
           "repeatability": {
             "value": "±0.2 mm",
-            "url": "https://www.dobot-robots.com/products/education/magician.html"
+            "url": "https://www.dobot.cn/products/education/magician.html"
           },
           "weight": {
             "value": "3.4 kg（净重）",
@@ -79,15 +79,15 @@
           },
           "arm_payload": {
             "value": "250 g",
-            "url": "https://www.dobot-robots.com/products/education/magician-lite.html"
+            "url": "https://www.dobot.cn/products/education/magician-lite.html"
           },
           "reach": {
             "value": "340 mm",
-            "url": "https://www.dobot-robots.com/products/education/magician-lite.html"
+            "url": "https://www.dobot.cn/products/education/magician-lite.html"
           },
           "repeatability": {
             "value": "±0.2 mm",
-            "url": "https://www.dobot-robots.com/products/education/magician-lite.html"
+            "url": "https://www.dobot.cn/products/education/magician-lite.html"
           },
           "weight": {
             "value": "2.4 kg（本体）；Magic Box外置控制器另98 g",
@@ -123,7 +123,7 @@
   },
   "dobot-mg400": {
     "country": "中国",
-    "productUrl": "https://www.dobot-robots.com/products/desktop-four-axis/mg400.html",
+    "productUrl": "https://www.dobot.cn/products/desktop-four-axis/mg400.html",
     "overview": {
       "use": {
         "value": "轻量搬运、上下料、装配与桌面自动化",
@@ -198,7 +198,7 @@
   },
   "dobot-m1-pro": {
     "country": "中国",
-    "productUrl": "https://www.dobot-robots.com/products/dobot-series/m1-pro.html",
+    "productUrl": "https://www.dobot.cn/products/dobot-series/m1-pro.html",
     "overview": {
       "use": {
         "value": "轻工业装配、搬运、点胶与质量检测",
@@ -259,7 +259,12 @@
       {
         "id": "m1-pro",
         "name": "M1 Pro",
-        "fields": {}
+        "fields": {
+          "arm_payload": {
+            "value": "额定 1.5 kg",
+            "url": "https://www.dobot.cn/products/dobot-series/m1-pro.html"
+          }
+        }
       }
     ]
   },

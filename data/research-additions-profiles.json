@@ -1,0 +1,275 @@
+{
+  "bd-atlas": {
+    "country": "美国",
+    "productUrl": "https://bostondynamics.com/products/atlas/",
+    "overview": {
+      "height": {
+        "value": "190 cm",
+        "url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf"
+      },
+      "weight": {
+        "value": "90 kg",
+        "url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf"
+      },
+      "dof": {
+        "value": "56",
+        "url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf"
+      },
+      "use": {
+        "value": "工厂物料搬运、订单拣选",
+        "url": "https://bostondynamics.com/products/atlas/"
+      }
+    },
+    "common": {
+      "joint_dof": {
+        "value": "56",
+        "url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf"
+      },
+      "reach": {
+        "value": "2.3 m",
+        "url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf"
+      },
+      "arm_payload": {
+        "value": "单手 20 kg",
+        "url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf"
+      },
+      "lift": {
+        "value": "持续 30 kg，瞬时 50 kg",
+        "url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf"
+      },
+      "endurance": {
+        "value": "常规 4 h，重载 2 h，自动换电 3 min",
+        "url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf"
+      },
+      "sensors": {
+        "value": "360° 相机视野，手指及手掌触觉",
+        "url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf"
+      },
+      "teleop_data": {
+        "value": "支持 VR 遥操作、平板控制和自主运行",
+        "url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf"
+      },
+      "protection": {
+        "value": "IP67 · −20 to 40 °C",
+        "url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf"
+      }
+    },
+    "variants": [
+      {
+        "id": "electric-2026",
+        "name": "Atlas · 2026",
+        "fields": {}
+      }
+    ]
+  },
+  "unitree-as2": {
+    "country": "中国",
+    "productUrl": "https://www.unitree.com/As2/",
+    "overview": {
+      "height": {
+        "value": "45.7 cm",
+        "url": "https://www.unitree.com/As2/"
+      },
+      "weight": {
+        "value": "≈20 kg",
+        "url": "https://www.unitree.com/As2/"
+      },
+      "dof": {
+        "value": "12",
+        "url": "https://www.unitree.com/As2/"
+      },
+      "use": {
+        "value": "工业移动与四足研究",
+        "url": "https://www.unitree.com/As2/"
+      }
+    },
+    "common": {
+      "weight": {
+        "value": "≈20 kg",
+        "url": "https://www.unitree.com/As2/"
+      },
+      "joint_dof": {
+        "value": "12",
+        "url": "https://www.unitree.com/As2/"
+      },
+      "dimensions": {
+        "value": "站立 720 × 378 × 457 mm",
+        "url": "https://www.unitree.com/As2/"
+      },
+      "compute": {
+        "value": "8-core CPU",
+        "url": "https://www.unitree.com/As2/"
+      },
+      "bus": {
+        "value": "GbE × 1 · SBUS × 1 · Wi-Fi 6 · Bluetooth 5.2",
+        "url": "https://www.unitree.com/As2/"
+      },
+      "urdf": {
+        "value": "as2_description · URDF",
+        "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/README.md"
+      },
+      "mujoco": {
+        "value": "as2.xml · MJCF",
+        "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/README.md"
+      },
+      "height": {
+        "value": "45.7 cm",
+        "url": "https://www.unitree.com/As2/"
+      }
+    },
+    "variants": [
+      {
+        "id": "air",
+        "name": "As2 AIR",
+        "fields": {
+          "max_torque": {
+            "value": "≈65 N·m",
+            "url": "https://www.unitree.com/As2/"
+          },
+          "body_payload": {
+            "value": "连续行走约 10 kg，站立约 45 kg",
+            "url": "https://www.unitree.com/As2/"
+          },
+          "endurance": {
+            "value": "空载约 2 h，负载 10 kg 时超过 1.5 h",
+            "url": "https://www.unitree.com/As2/"
+          },
+          "walk_speed": {
+            "value": "0–3.0 m/s",
+            "url": "https://www.unitree.com/As2/"
+          },
+          "terrain": {
+            "value": "台阶 20 cm，坡度约 30°",
+            "url": "https://www.unitree.com/As2/"
+          },
+          "sensors": {
+            "value": "HD + Unitree L2 LiDAR",
+            "url": "https://www.unitree.com/As2/"
+          },
+          "sdk": {
+            "value": "厂商标注不支持二次开发",
+            "url": "https://www.unitree.com/As2/"
+          }
+        }
+      },
+      {
+        "id": "pro",
+        "name": "As2 PRO",
+        "fields": {
+          "max_torque": {
+            "value": "≈75 N·m",
+            "url": "https://www.unitree.com/As2/"
+          },
+          "body_payload": {
+            "value": "连续行走约 13 kg，站立约 55 kg",
+            "url": "https://www.unitree.com/As2/"
+          },
+          "endurance": {
+            "value": "空载约 4 h，负载 13 kg 时超过 2.5 h",
+            "url": "https://www.unitree.com/As2/"
+          },
+          "walk_speed": {
+            "value": "0–3.7 m/s",
+            "url": "https://www.unitree.com/As2/"
+          },
+          "terrain": {
+            "value": "台阶 25 cm，坡度约 40°",
+            "url": "https://www.unitree.com/As2/"
+          },
+          "sensors": {
+            "value": "HD + 64–128-line LiDAR",
+            "url": "https://www.unitree.com/As2/"
+          },
+          "sdk": {
+            "value": "厂商标注不支持二次开发",
+            "url": "https://www.unitree.com/As2/"
+          },
+          "protection": {
+            "value": "IP54",
+            "url": "https://www.unitree.com/As2/"
+          }
+        }
+      },
+      {
+        "id": "x",
+        "name": "As2 X",
+        "fields": {
+          "max_torque": {
+            "value": "≈95 N·m",
+            "url": "https://www.unitree.com/As2/"
+          },
+          "body_payload": {
+            "value": "连续行走约 15 kg，站立约 65 kg",
+            "url": "https://www.unitree.com/As2/"
+          },
+          "endurance": {
+            "value": "空载约 4 h，负载 15 kg 时超过 2.5 h",
+            "url": "https://www.unitree.com/As2/"
+          },
+          "walk_speed": {
+            "value": "0–3.7 m/s，最高约 5 m/s",
+            "url": "https://www.unitree.com/As2/"
+          },
+          "terrain": {
+            "value": "台阶 25 cm，坡度约 40°",
+            "url": "https://www.unitree.com/As2/"
+          },
+          "sensors": {
+            "value": "HD + 64–128-line LiDAR",
+            "url": "https://www.unitree.com/As2/"
+          },
+          "sdk": {
+            "value": "厂商标注支持二次开发",
+            "url": "https://www.unitree.com/As2/"
+          },
+          "protection": {
+            "value": "IP54",
+            "url": "https://www.unitree.com/As2/"
+          }
+        }
+      },
+      {
+        "id": "edu",
+        "name": "As2 EDU",
+        "fields": {
+          "max_torque": {
+            "value": "≈95 N·m",
+            "url": "https://www.unitree.com/As2/"
+          },
+          "body_payload": {
+            "value": "连续行走约 15 kg，站立约 65 kg",
+            "url": "https://www.unitree.com/As2/"
+          },
+          "endurance": {
+            "value": "空载约 4 h，负载 15 kg 时超过 2.5 h",
+            "url": "https://www.unitree.com/As2/"
+          },
+          "walk_speed": {
+            "value": "0–3.7 m/s，最高约 5 m/s",
+            "url": "https://www.unitree.com/As2/"
+          },
+          "terrain": {
+            "value": "台阶 25 cm，坡度约 40°",
+            "url": "https://www.unitree.com/As2/"
+          },
+          "sensors": {
+            "value": "HD + 64–128-line LiDAR",
+            "url": "https://www.unitree.com/As2/"
+          },
+          "sdk": {
+            "value": "厂商标注支持二次开发",
+            "url": "https://www.unitree.com/As2/"
+          },
+          "protection": {
+            "value": "IP54",
+            "url": "https://www.unitree.com/As2/"
+          },
+          "compute": {
+            "value": "8 核 CPU，可选 Orin NX 等计算扩展坞",
+            "url": "https://www.unitree.com/As2/"
+          }
+        }
+      }
+    ]
+  }
+}

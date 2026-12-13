@@ -96,6 +96,14 @@
           "torque_control": {
             "value": "JointCmd 定义含 MODE_EFFORT 与 effort 字段；具体力矩模式可用性按交付固件确认",
             "url": "https://docs.ubtrobot.com/walker-s2-edu/docs/sdk/7/2/"
+          },
+          "height": {
+            "value": "176 cm（EDU）",
+            "url": "https://docs.ubtrobot.com/walker-s2-edu/docs/user-guide/6/"
+          },
+          "weight": {
+            "value": "70 kg，不含灵巧手（EDU）",
+            "url": "https://docs.ubtrobot.com/walker-s2-edu/docs/user-guide/6/"
           }
         }
       }
@@ -716,7 +724,12 @@
       {
         "id": "standard",
         "name": "Galbot S1",
-        "fields": {}
+        "fields": {
+          "reach": {
+            "value": "肩到腕 920 mm，腕中心水平范围 0–2400 mm",
+            "url": "https://www.galbot.com/s1/"
+          }
+        }
       }
     ]
   },
@@ -753,13 +766,26 @@
       "sensors": {
         "value": "双目摄像头",
         "url": "https://www.galbot.com/et1/"
+      },
+      "height": {
+        "value": "1250 mm",
+        "url": "https://www.galbot.com/et1/"
+      },
+      "weight": {
+        "value": "32 kg（含电池）",
+        "url": "https://www.galbot.com/et1/"
       }
     },
     "variants": [
       {
         "id": "standard",
         "name": "标准版",
-        "fields": {}
+        "fields": {
+          "joint_dof": {
+            "value": "26",
+            "url": "https://www.galbot.com/et1/"
+          }
+        }
       },
       {
         "id": "pro",
@@ -795,7 +821,9 @@
             "value": "100 TOPS（高性能计算模块）",
             "url": "https://www.galbot.com/et1/"
           }
-        }
+        },
+        "predecessor": "pro",
+        "change": "保留 26 轴机身与 12 轴灵巧手配置，高算力模块由 Orin Nano 40 TOPS 改为 NX 100 TOPS。"
       }
     ]
   },
@@ -848,6 +876,14 @@
       "teleop_data": {
         "value": "原厂支持手动示教与动作录制回放；开发 SDK 可订阅关节及 IMU 状态",
         "url": "https://web.noetixrobotics.com/docs/%E9%80%9A%E7%94%A8%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA/N2%20%E7%BB%BC%E5%90%88%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3/"
+      },
+      "height": {
+        "value": "118 cm",
+        "url": "https://www.noetixrobotics.com/en/detail/N2/"
+      },
+      "weight": {
+        "value": "约 30 kg（产品页口径）",
+        "url": "https://www.noetixrobotics.com/en/detail/N2/"
       }
     },
     "variants": [
@@ -954,6 +990,14 @@
       "teleop_data": {
         "value": "原厂支持手动示教与动作录制回放；开发 SDK 可订阅关节及 IMU 状态",
         "url": "https://web.noetixrobotics.com/docs/%E9%80%9A%E7%94%A8%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA/E1%20%E7%BB%BC%E5%90%88%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3/"
+      },
+      "height": {
+        "value": "140 cm",
+        "url": "https://www.noetixrobotics.com/en/detail/E1/"
+      },
+      "weight": {
+        "value": "40 kg（产品页口径）",
+        "url": "https://www.noetixrobotics.com/en/detail/E1/"
       }
     },
     "variants": [
@@ -1068,6 +1112,14 @@
       "teleop_data": {
         "value": "原厂支持手动示教与动作录制回放；开发 SDK 可订阅关节及 IMU 状态",
         "url": "https://web.noetixrobotics.com/docs/"
+      },
+      "height": {
+        "value": "98 cm",
+        "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
+      },
+      "weight": {
+        "value": "约 17 kg",
+        "url": "https://www.noetixrobotics.com/en/detail/Bumi/"
       }
     },
     "variants": [
@@ -1439,8 +1491,18 @@
           "teleop_data": {
             "value": "原厂数据工厂约5万m²、覆盖250+场景及15类岗位；采集接口、遥操作工具与原始数据未公开下载",
             "url": "https://www.xiaopeng.com/airobot.html"
+          },
+          "height": {
+            "value": "170 cm",
+            "url": "https://www.xiaopeng.com/airobot.html"
+          },
+          "weight": {
+            "value": "62 kg",
+            "url": "https://www.xiaopeng.com/airobot.html"
           }
-        }
+        },
+        "predecessor": "iron-2025",
+        "change": "全身标称自由度由 82 变为 76，单手由 22 变为 21。两次发布均列三颗图灵芯片，主动与被动轴统计方式未详述。"
       },
       {
         "id": "iron-2025",

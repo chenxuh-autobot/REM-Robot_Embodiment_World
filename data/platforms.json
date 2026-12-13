@@ -47,7 +47,7 @@
       },
       {
         "label": "折叠尺寸",
-        "value": "690 × 450 × 200 mm",
+        "value": "690 × 450 × 300 mm",
         "url": "https://www.unitree.com/g1/"
       },
       {
@@ -243,9 +243,9 @@
     "category": "compact",
     "summary": "1.23 米轻量人形。AIR、标准与 EDU 的驱动轴、相机和二次开发权限不同，适合按活动关节与接口需求选型。",
     "release": {
-      "date": "2025-07",
-      "meaning": "宇树官方首次介绍视频",
-      "url": "https://www.youtube.com/watch?v=v1Q4Su54iho"
+      "date": "2025-07-25",
+      "meaning": "宇树官方年表中的系列发布日期。",
+      "url": "https://www.unitree.com/about/"
     },
     "official": [
       {
@@ -399,9 +399,9 @@
     "category": "humanoid",
     "summary": "全尺寸人形 H1 系列。H1 较轻并侧重运动，H1-2 增加踝和腕轴，适合对照全身控制与上肢任务。",
     "release": {
-      "date": "2023-08",
-      "meaning": "H1 官方首次介绍视频",
-      "url": "https://www.youtube.com/watch?v=GtPs_ygfaEA"
+      "date": "2023-08-15",
+      "meaning": "宇树官方年表中的系列发布日期。",
+      "url": "https://www.unitree.com/about/"
     },
     "official": [
       {
@@ -569,9 +569,9 @@
     "category": "humanoid",
     "summary": "1.82 米、31 自由度的人形平台。每臂 7 轴、每腿 6 轴、腰 3 轴，EDU 提供实验接口和末端选项。",
     "release": {
-      "date": "2025-10",
-      "meaning": "宇树发布 H2 介绍视频",
-      "url": "https://www.youtube.com/watch?v=eUdBIFkMh-M"
+      "date": "2025-10-20",
+      "meaning": "宇树官方年表中的系列发布日期。",
+      "url": "https://www.unitree.com/about/"
     },
     "official": [
       {
@@ -731,9 +731,9 @@
     "category": "quadruped",
     "summary": "约 15 kg 的小型四足平台，具有 12 个腿部关节，常用于强化学习步态、地形适应和轻量移动感知。",
     "release": {
-      "date": "2023-07",
-      "meaning": "宇树官方 Go2 首发视频",
-      "url": "https://www.youtube.com/watch?v=6zPvT0ig1VM"
+      "date": "2023-07-12",
+      "meaning": "宇树官方年表中的系列发布日期。",
+      "url": "https://www.unitree.com/about/"
     },
     "official": [
       {
@@ -988,6 +988,12 @@
         "title": "ROS 2 驱动与接口",
         "url": "https://github.com/unitreerobotics/unitree_ros2",
         "scope": "家族共有：原厂 ROS 2 示例与 DDS 消息接口"
+      },
+      {
+        "kind": "仿真",
+        "title": "robot_lab · B2",
+        "url": "https://github.com/fan-ziqi/robot_lab",
+        "scope": "社区 Isaac Lab 训练环境，模型和关节定义见任务配置。"
       }
     ],
     "notes": [
@@ -1464,9 +1470,9 @@
     "category": "wheeled",
     "summary": "Go2 家族的轮足平台，四腿各增加动力轮。适合对照纯四足和轮足的接触建模、速度控制与策略部署。",
     "release": {
-      "date": null,
-      "meaning": "原厂产品页可核实机型；首发日期待核实",
-      "url": null
+      "date": "2024-08-01",
+      "meaning": "经销商发布 Go2-W 演示，日期对应视频。",
+      "url": "https://www.youtube.com/watch?v=b9Qd4yMoabc"
     },
     "official": [
       {
@@ -1569,6 +1575,12 @@
         "title": "ROS 2 驱动与接口",
         "url": "https://github.com/unitreerobotics/unitree_ros2",
         "scope": "家族共有：原厂 ROS 2 示例与 DDS 消息接口"
+      },
+      {
+        "kind": "仿真",
+        "title": "robot_lab · Go2W",
+        "url": "https://github.com/fan-ziqi/robot_lab",
+        "scope": "社区 Isaac Lab 训练环境，模型和关节定义见任务配置。"
       }
     ],
     "notes": [
@@ -1591,9 +1603,9 @@
     "category": "wheeled",
     "summary": "B2 的重型工业轮足配置，公开资料分别标注标准站姿、越障与带载续航，并提供单独轮足模型。",
     "release": {
-      "date": null,
-      "meaning": "原厂在售规格已核实；首发日期待核实",
-      "url": null
+      "date": "2024-12-22",
+      "meaning": "宇树发布 B2-W 升级演示，量产早于本次演示。",
+      "url": "https://www.youtube.com/watch?v=X2UxtKLZnNo"
     },
     "official": [
       {
@@ -1681,6 +1693,12 @@
         "title": "ROS 2 驱动与接口",
         "url": "https://github.com/unitreerobotics/unitree_ros2",
         "scope": "家族共有：原厂 ROS 2 示例与 DDS 消息接口"
+      },
+      {
+        "kind": "仿真",
+        "title": "robot_lab · B2W",
+        "url": "https://github.com/fan-ziqi/robot_lab",
+        "scope": "社区 Isaac Lab 训练环境，模型和关节定义见任务配置。"
       }
     ],
     "notes": [
@@ -1702,9 +1720,9 @@
     "category": "wheeled",
     "summary": "25 kg 级的轮足。标准与 EDU 型号共用基础尺寸，面向轻量工业移动、学习和研究。",
     "release": {
-      "date": null,
-      "meaning": "已核实原厂产品规格；正式首发日期待核实",
-      "url": null
+      "date": "2026-07-24",
+      "meaning": "宇树发布 As2-W 轮足版。",
+      "url": "https://www.ithome.com/0/981/372.htm"
     },
     "official": [
       {

@@ -163,6 +163,22 @@
           "bus": {
             "value": "外部通信：Wi-Fi 6（Sta/AP）、BLE5.2；内部关节总线未公开",
             "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+          },
+          "height": {
+            "value": "124 cm",
+            "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+          },
+          "weight": {
+            "value": "≈40.5 kg",
+            "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+          },
+          "reach": {
+            "value": "596 mm（不含电爪）",
+            "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+          },
+          "dimensions": {
+            "value": "1240 × 560 × 244 mm",
+            "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
           }
         }
       },
@@ -184,6 +200,22 @@
           },
           "bus": {
             "value": "外部通信：Wi-Fi 6（Sta/AP）、BLE5.2、4G/5G；内部关节总线未公开",
+            "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+          },
+          "height": {
+            "value": "124 cm",
+            "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+          },
+          "weight": {
+            "value": "≈41 kg",
+            "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+          },
+          "reach": {
+            "value": "596 mm（不含电爪）",
+            "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
+          },
+          "dimensions": {
+            "value": "1240 × 560 × 244 mm",
             "url": "https://www.dobot.cn/products/humanoid-robots/lumo.html"
           }
         }
